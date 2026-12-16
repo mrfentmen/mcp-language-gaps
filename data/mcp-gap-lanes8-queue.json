@@ -1,0 +1,4502 @@
+[
+ {
+  "name": "car-buying-tracker-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Tracker",
+  "concept": "car-buying tracker",
+  "summary": "MCP server for tracker workflows around car-buying",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "tracker",
+   "car-buying",
+   "mcp"
+  ]
+ },
+ {
+  "name": "car-buying-compare-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Compare",
+  "concept": "car-buying compare",
+  "summary": "MCP server for compare workflows around car-buying",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "compare",
+   "car-buying",
+   "mcp"
+  ]
+ },
+ {
+  "name": "car-buying-guide-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Guide",
+  "concept": "car-buying guide",
+  "summary": "MCP server for guide workflows around car-buying",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "guide",
+   "car-buying",
+   "mcp"
+  ]
+ },
+ {
+  "name": "car-buying-checklist-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Checklist",
+  "concept": "car-buying checklist",
+  "summary": "MCP server for checklist workflows around car-buying",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "checklist",
+   "car-buying",
+   "mcp"
+  ]
+ },
+ {
+  "name": "car-buying-audit-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Audit",
+  "concept": "car-buying audit",
+  "summary": "MCP server for audit workflows around car-buying",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "audit",
+   "car-buying",
+   "mcp"
+  ]
+ },
+ {
+  "name": "used-car-tracker-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Tracker",
+  "concept": "used-car tracker",
+  "summary": "MCP server for tracker workflows around used-car",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "tracker",
+   "used-car",
+   "mcp"
+  ]
+ },
+ {
+  "name": "used-car-compare-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Compare",
+  "concept": "used-car compare",
+  "summary": "MCP server for compare workflows around used-car",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "compare",
+   "used-car",
+   "mcp"
+  ]
+ },
+ {
+  "name": "used-car-guide-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Guide",
+  "concept": "used-car guide",
+  "summary": "MCP server for guide workflows around used-car",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "guide",
+   "used-car",
+   "mcp"
+  ]
+ },
+ {
+  "name": "used-car-checklist-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Checklist",
+  "concept": "used-car checklist",
+  "summary": "MCP server for checklist workflows around used-car",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "checklist",
+   "used-car",
+   "mcp"
+  ]
+ },
+ {
+  "name": "used-car-audit-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Audit",
+  "concept": "used-car audit",
+  "summary": "MCP server for audit workflows around used-car",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "audit",
+   "used-car",
+   "mcp"
+  ]
+ },
+ {
+  "name": "car-lease-tracker-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Tracker",
+  "concept": "car-lease tracker",
+  "summary": "MCP server for tracker workflows around car-lease",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "tracker",
+   "car-lease",
+   "mcp"
+  ]
+ },
+ {
+  "name": "car-lease-compare-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Compare",
+  "concept": "car-lease compare",
+  "summary": "MCP server for compare workflows around car-lease",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "compare",
+   "car-lease",
+   "mcp"
+  ]
+ },
+ {
+  "name": "car-lease-guide-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Guide",
+  "concept": "car-lease guide",
+  "summary": "MCP server for guide workflows around car-lease",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "guide",
+   "car-lease",
+   "mcp"
+  ]
+ },
+ {
+  "name": "car-lease-checklist-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Checklist",
+  "concept": "car-lease checklist",
+  "summary": "MCP server for checklist workflows around car-lease",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "checklist",
+   "car-lease",
+   "mcp"
+  ]
+ },
+ {
+  "name": "car-lease-audit-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Audit",
+  "concept": "car-lease audit",
+  "summary": "MCP server for audit workflows around car-lease",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "audit",
+   "car-lease",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lease-buyout-tracker-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Tracker",
+  "concept": "lease-buyout tracker",
+  "summary": "MCP server for tracker workflows around lease-buyout",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "tracker",
+   "lease-buyout",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lease-buyout-compare-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Compare",
+  "concept": "lease-buyout compare",
+  "summary": "MCP server for compare workflows around lease-buyout",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "compare",
+   "lease-buyout",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lease-buyout-guide-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Guide",
+  "concept": "lease-buyout guide",
+  "summary": "MCP server for guide workflows around lease-buyout",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "guide",
+   "lease-buyout",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lease-buyout-checklist-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Checklist",
+  "concept": "lease-buyout checklist",
+  "summary": "MCP server for checklist workflows around lease-buyout",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "checklist",
+   "lease-buyout",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lease-buyout-audit-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Audit",
+  "concept": "lease-buyout audit",
+  "summary": "MCP server for audit workflows around lease-buyout",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "audit",
+   "lease-buyout",
+   "mcp"
+  ]
+ },
+ {
+  "name": "auto-refinance-tracker-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Tracker",
+  "concept": "auto-refinance tracker",
+  "summary": "MCP server for tracker workflows around auto-refinance",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "tracker",
+   "auto-refinance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "auto-refinance-compare-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Compare",
+  "concept": "auto-refinance compare",
+  "summary": "MCP server for compare workflows around auto-refinance",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "compare",
+   "auto-refinance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "auto-refinance-guide-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Guide",
+  "concept": "auto-refinance guide",
+  "summary": "MCP server for guide workflows around auto-refinance",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "guide",
+   "auto-refinance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "auto-refinance-checklist-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Checklist",
+  "concept": "auto-refinance checklist",
+  "summary": "MCP server for checklist workflows around auto-refinance",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "checklist",
+   "auto-refinance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "auto-refinance-audit-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Audit",
+  "concept": "auto-refinance audit",
+  "summary": "MCP server for audit workflows around auto-refinance",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "audit",
+   "auto-refinance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "gap-insurance-tracker-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Tracker",
+  "concept": "gap-insurance tracker",
+  "summary": "MCP server for tracker workflows around gap-insurance",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "tracker",
+   "gap-insurance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "gap-insurance-compare-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Compare",
+  "concept": "gap-insurance compare",
+  "summary": "MCP server for compare workflows around gap-insurance",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "compare",
+   "gap-insurance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "gap-insurance-guide-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Guide",
+  "concept": "gap-insurance guide",
+  "summary": "MCP server for guide workflows around gap-insurance",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "guide",
+   "gap-insurance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "gap-insurance-checklist-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Checklist",
+  "concept": "gap-insurance checklist",
+  "summary": "MCP server for checklist workflows around gap-insurance",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "checklist",
+   "gap-insurance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "gap-insurance-audit-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Audit",
+  "concept": "gap-insurance audit",
+  "summary": "MCP server for audit workflows around gap-insurance",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "audit",
+   "gap-insurance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "roadside-assist-tracker-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Tracker",
+  "concept": "roadside-assist tracker",
+  "summary": "MCP server for tracker workflows around roadside-assist",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "tracker",
+   "roadside-assist",
+   "mcp"
+  ]
+ },
+ {
+  "name": "roadside-assist-compare-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Compare",
+  "concept": "roadside-assist compare",
+  "summary": "MCP server for compare workflows around roadside-assist",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "compare",
+   "roadside-assist",
+   "mcp"
+  ]
+ },
+ {
+  "name": "roadside-assist-guide-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Guide",
+  "concept": "roadside-assist guide",
+  "summary": "MCP server for guide workflows around roadside-assist",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "guide",
+   "roadside-assist",
+   "mcp"
+  ]
+ },
+ {
+  "name": "roadside-assist-checklist-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Checklist",
+  "concept": "roadside-assist checklist",
+  "summary": "MCP server for checklist workflows around roadside-assist",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "checklist",
+   "roadside-assist",
+   "mcp"
+  ]
+ },
+ {
+  "name": "roadside-assist-audit-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Audit",
+  "concept": "roadside-assist audit",
+  "summary": "MCP server for audit workflows around roadside-assist",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "audit",
+   "roadside-assist",
+   "mcp"
+  ]
+ },
+ {
+  "name": "toll-pass-tracker-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Tracker",
+  "concept": "toll-pass tracker",
+  "summary": "MCP server for tracker workflows around toll-pass",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "tracker",
+   "toll-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "toll-pass-compare-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Compare",
+  "concept": "toll-pass compare",
+  "summary": "MCP server for compare workflows around toll-pass",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "compare",
+   "toll-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "toll-pass-guide-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Guide",
+  "concept": "toll-pass guide",
+  "summary": "MCP server for guide workflows around toll-pass",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "guide",
+   "toll-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "toll-pass-checklist-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Checklist",
+  "concept": "toll-pass checklist",
+  "summary": "MCP server for checklist workflows around toll-pass",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "checklist",
+   "toll-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "toll-pass-audit-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Audit",
+  "concept": "toll-pass audit",
+  "summary": "MCP server for audit workflows around toll-pass",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "audit",
+   "toll-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "car-share-tracker-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Tracker",
+  "concept": "car-share tracker",
+  "summary": "MCP server for tracker workflows around car-share",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "tracker",
+   "car-share",
+   "mcp"
+  ]
+ },
+ {
+  "name": "car-share-compare-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Compare",
+  "concept": "car-share compare",
+  "summary": "MCP server for compare workflows around car-share",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "compare",
+   "car-share",
+   "mcp"
+  ]
+ },
+ {
+  "name": "car-share-guide-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Guide",
+  "concept": "car-share guide",
+  "summary": "MCP server for guide workflows around car-share",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "guide",
+   "car-share",
+   "mcp"
+  ]
+ },
+ {
+  "name": "car-share-checklist-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Checklist",
+  "concept": "car-share checklist",
+  "summary": "MCP server for checklist workflows around car-share",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "checklist",
+   "car-share",
+   "mcp"
+  ]
+ },
+ {
+  "name": "car-share-audit-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Audit",
+  "concept": "car-share audit",
+  "summary": "MCP server for audit workflows around car-share",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "audit",
+   "car-share",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vin-history-tracker-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Tracker",
+  "concept": "vin-history tracker",
+  "summary": "MCP server for tracker workflows around vin-history",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "tracker",
+   "vin-history",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vin-history-compare-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Compare",
+  "concept": "vin-history compare",
+  "summary": "MCP server for compare workflows around vin-history",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "compare",
+   "vin-history",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vin-history-guide-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Guide",
+  "concept": "vin-history guide",
+  "summary": "MCP server for guide workflows around vin-history",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "guide",
+   "vin-history",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vin-history-checklist-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Checklist",
+  "concept": "vin-history checklist",
+  "summary": "MCP server for checklist workflows around vin-history",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "checklist",
+   "vin-history",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vin-history-audit-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Audit",
+  "concept": "vin-history audit",
+  "summary": "MCP server for audit workflows around vin-history",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "audit",
+   "vin-history",
+   "mcp"
+  ]
+ },
+ {
+  "name": "title-transfer-tracker-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Tracker",
+  "concept": "title-transfer tracker",
+  "summary": "MCP server for tracker workflows around title-transfer",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "tracker",
+   "title-transfer",
+   "mcp"
+  ]
+ },
+ {
+  "name": "title-transfer-compare-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Compare",
+  "concept": "title-transfer compare",
+  "summary": "MCP server for compare workflows around title-transfer",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "compare",
+   "title-transfer",
+   "mcp"
+  ]
+ },
+ {
+  "name": "title-transfer-guide-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Guide",
+  "concept": "title-transfer guide",
+  "summary": "MCP server for guide workflows around title-transfer",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "guide",
+   "title-transfer",
+   "mcp"
+  ]
+ },
+ {
+  "name": "title-transfer-checklist-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Checklist",
+  "concept": "title-transfer checklist",
+  "summary": "MCP server for checklist workflows around title-transfer",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "checklist",
+   "title-transfer",
+   "mcp"
+  ]
+ },
+ {
+  "name": "title-transfer-audit-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Audit",
+  "concept": "title-transfer audit",
+  "summary": "MCP server for audit workflows around title-transfer",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "audit",
+   "title-transfer",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trade-in-value-tracker-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Tracker",
+  "concept": "trade-in-value tracker",
+  "summary": "MCP server for tracker workflows around trade-in-value",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "tracker",
+   "trade-in-value",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trade-in-value-compare-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Compare",
+  "concept": "trade-in-value compare",
+  "summary": "MCP server for compare workflows around trade-in-value",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "compare",
+   "trade-in-value",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trade-in-value-guide-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Guide",
+  "concept": "trade-in-value guide",
+  "summary": "MCP server for guide workflows around trade-in-value",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "guide",
+   "trade-in-value",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trade-in-value-checklist-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Checklist",
+  "concept": "trade-in-value checklist",
+  "summary": "MCP server for checklist workflows around trade-in-value",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "checklist",
+   "trade-in-value",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trade-in-value-audit-mcp",
+  "lane": "Auto Buying & Ownership",
+  "laneId": "auto",
+  "angle": "Audit",
+  "concept": "trade-in-value audit",
+  "summary": "MCP server for audit workflows around trade-in-value",
+  "source": "gap-lanes8",
+  "labels": [
+   "auto",
+   "audit",
+   "trade-in-value",
+   "mcp"
+  ]
+ },
+ {
+  "name": "credit-card-tracker-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Tracker",
+  "concept": "credit-card tracker",
+  "summary": "MCP server for tracker workflows around credit-card",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "tracker",
+   "credit-card",
+   "mcp"
+  ]
+ },
+ {
+  "name": "credit-card-compare-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Compare",
+  "concept": "credit-card compare",
+  "summary": "MCP server for compare workflows around credit-card",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "compare",
+   "credit-card",
+   "mcp"
+  ]
+ },
+ {
+  "name": "credit-card-guide-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Guide",
+  "concept": "credit-card guide",
+  "summary": "MCP server for guide workflows around credit-card",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "guide",
+   "credit-card",
+   "mcp"
+  ]
+ },
+ {
+  "name": "credit-card-checklist-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Checklist",
+  "concept": "credit-card checklist",
+  "summary": "MCP server for checklist workflows around credit-card",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "checklist",
+   "credit-card",
+   "mcp"
+  ]
+ },
+ {
+  "name": "credit-card-audit-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Audit",
+  "concept": "credit-card audit",
+  "summary": "MCP server for audit workflows around credit-card",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "audit",
+   "credit-card",
+   "mcp"
+  ]
+ },
+ {
+  "name": "balance-transfer-tracker-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Tracker",
+  "concept": "balance-transfer tracker",
+  "summary": "MCP server for tracker workflows around balance-transfer",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "tracker",
+   "balance-transfer",
+   "mcp"
+  ]
+ },
+ {
+  "name": "balance-transfer-compare-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Compare",
+  "concept": "balance-transfer compare",
+  "summary": "MCP server for compare workflows around balance-transfer",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "compare",
+   "balance-transfer",
+   "mcp"
+  ]
+ },
+ {
+  "name": "balance-transfer-guide-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Guide",
+  "concept": "balance-transfer guide",
+  "summary": "MCP server for guide workflows around balance-transfer",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "guide",
+   "balance-transfer",
+   "mcp"
+  ]
+ },
+ {
+  "name": "balance-transfer-checklist-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Checklist",
+  "concept": "balance-transfer checklist",
+  "summary": "MCP server for checklist workflows around balance-transfer",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "checklist",
+   "balance-transfer",
+   "mcp"
+  ]
+ },
+ {
+  "name": "balance-transfer-audit-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Audit",
+  "concept": "balance-transfer audit",
+  "summary": "MCP server for audit workflows around balance-transfer",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "audit",
+   "balance-transfer",
+   "mcp"
+  ]
+ },
+ {
+  "name": "credit-score-tracker-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Tracker",
+  "concept": "credit-score tracker",
+  "summary": "MCP server for tracker workflows around credit-score",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "tracker",
+   "credit-score",
+   "mcp"
+  ]
+ },
+ {
+  "name": "credit-score-compare-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Compare",
+  "concept": "credit-score compare",
+  "summary": "MCP server for compare workflows around credit-score",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "compare",
+   "credit-score",
+   "mcp"
+  ]
+ },
+ {
+  "name": "credit-score-guide-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Guide",
+  "concept": "credit-score guide",
+  "summary": "MCP server for guide workflows around credit-score",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "guide",
+   "credit-score",
+   "mcp"
+  ]
+ },
+ {
+  "name": "credit-score-checklist-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Checklist",
+  "concept": "credit-score checklist",
+  "summary": "MCP server for checklist workflows around credit-score",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "checklist",
+   "credit-score",
+   "mcp"
+  ]
+ },
+ {
+  "name": "credit-score-audit-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Audit",
+  "concept": "credit-score audit",
+  "summary": "MCP server for audit workflows around credit-score",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "audit",
+   "credit-score",
+   "mcp"
+  ]
+ },
+ {
+  "name": "credit-freeze-tracker-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Tracker",
+  "concept": "credit-freeze tracker",
+  "summary": "MCP server for tracker workflows around credit-freeze",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "tracker",
+   "credit-freeze",
+   "mcp"
+  ]
+ },
+ {
+  "name": "credit-freeze-compare-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Compare",
+  "concept": "credit-freeze compare",
+  "summary": "MCP server for compare workflows around credit-freeze",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "compare",
+   "credit-freeze",
+   "mcp"
+  ]
+ },
+ {
+  "name": "credit-freeze-checklist-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Checklist",
+  "concept": "credit-freeze checklist",
+  "summary": "MCP server for checklist workflows around credit-freeze",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "checklist",
+   "credit-freeze",
+   "mcp"
+  ]
+ },
+ {
+  "name": "credit-freeze-audit-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Audit",
+  "concept": "credit-freeze audit",
+  "summary": "MCP server for audit workflows around credit-freeze",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "audit",
+   "credit-freeze",
+   "mcp"
+  ]
+ },
+ {
+  "name": "identity-theft-tracker-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Tracker",
+  "concept": "identity-theft tracker",
+  "summary": "MCP server for tracker workflows around identity-theft",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "tracker",
+   "identity-theft",
+   "mcp"
+  ]
+ },
+ {
+  "name": "identity-theft-compare-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Compare",
+  "concept": "identity-theft compare",
+  "summary": "MCP server for compare workflows around identity-theft",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "compare",
+   "identity-theft",
+   "mcp"
+  ]
+ },
+ {
+  "name": "identity-theft-guide-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Guide",
+  "concept": "identity-theft guide",
+  "summary": "MCP server for guide workflows around identity-theft",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "guide",
+   "identity-theft",
+   "mcp"
+  ]
+ },
+ {
+  "name": "identity-theft-checklist-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Checklist",
+  "concept": "identity-theft checklist",
+  "summary": "MCP server for checklist workflows around identity-theft",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "checklist",
+   "identity-theft",
+   "mcp"
+  ]
+ },
+ {
+  "name": "identity-theft-audit-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Audit",
+  "concept": "identity-theft audit",
+  "summary": "MCP server for audit workflows around identity-theft",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "audit",
+   "identity-theft",
+   "mcp"
+  ]
+ },
+ {
+  "name": "student-loan-tracker-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Tracker",
+  "concept": "student-loan tracker",
+  "summary": "MCP server for tracker workflows around student-loan",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "tracker",
+   "student-loan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "student-loan-compare-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Compare",
+  "concept": "student-loan compare",
+  "summary": "MCP server for compare workflows around student-loan",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "compare",
+   "student-loan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "student-loan-guide-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Guide",
+  "concept": "student-loan guide",
+  "summary": "MCP server for guide workflows around student-loan",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "guide",
+   "student-loan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "student-loan-checklist-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Checklist",
+  "concept": "student-loan checklist",
+  "summary": "MCP server for checklist workflows around student-loan",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "checklist",
+   "student-loan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "student-loan-audit-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Audit",
+  "concept": "student-loan audit",
+  "summary": "MCP server for audit workflows around student-loan",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "audit",
+   "student-loan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hsa-account-tracker-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Tracker",
+  "concept": "hsa-account tracker",
+  "summary": "MCP server for tracker workflows around hsa-account",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "tracker",
+   "hsa-account",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hsa-account-compare-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Compare",
+  "concept": "hsa-account compare",
+  "summary": "MCP server for compare workflows around hsa-account",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "compare",
+   "hsa-account",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hsa-account-guide-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Guide",
+  "concept": "hsa-account guide",
+  "summary": "MCP server for guide workflows around hsa-account",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "guide",
+   "hsa-account",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hsa-account-checklist-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Checklist",
+  "concept": "hsa-account checklist",
+  "summary": "MCP server for checklist workflows around hsa-account",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "checklist",
+   "hsa-account",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hsa-account-audit-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Audit",
+  "concept": "hsa-account audit",
+  "summary": "MCP server for audit workflows around hsa-account",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "audit",
+   "hsa-account",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fsa-spending-tracker-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Tracker",
+  "concept": "fsa-spending tracker",
+  "summary": "MCP server for tracker workflows around fsa-spending",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "tracker",
+   "fsa-spending",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fsa-spending-compare-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Compare",
+  "concept": "fsa-spending compare",
+  "summary": "MCP server for compare workflows around fsa-spending",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "compare",
+   "fsa-spending",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fsa-spending-guide-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Guide",
+  "concept": "fsa-spending guide",
+  "summary": "MCP server for guide workflows around fsa-spending",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "guide",
+   "fsa-spending",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fsa-spending-checklist-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Checklist",
+  "concept": "fsa-spending checklist",
+  "summary": "MCP server for checklist workflows around fsa-spending",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "checklist",
+   "fsa-spending",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fsa-spending-audit-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Audit",
+  "concept": "fsa-spending audit",
+  "summary": "MCP server for audit workflows around fsa-spending",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "audit",
+   "fsa-spending",
+   "mcp"
+  ]
+ },
+ {
+  "name": "529-plan-tracker-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Tracker",
+  "concept": "529-plan tracker",
+  "summary": "MCP server for tracker workflows around 529-plan",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "tracker",
+   "529-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "529-plan-compare-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Compare",
+  "concept": "529-plan compare",
+  "summary": "MCP server for compare workflows around 529-plan",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "compare",
+   "529-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "529-plan-guide-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Guide",
+  "concept": "529-plan guide",
+  "summary": "MCP server for guide workflows around 529-plan",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "guide",
+   "529-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "529-plan-checklist-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Checklist",
+  "concept": "529-plan checklist",
+  "summary": "MCP server for checklist workflows around 529-plan",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "checklist",
+   "529-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "529-plan-audit-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Audit",
+  "concept": "529-plan audit",
+  "summary": "MCP server for audit workflows around 529-plan",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "audit",
+   "529-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "roth-ira-tracker-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Tracker",
+  "concept": "roth-ira tracker",
+  "summary": "MCP server for tracker workflows around roth-ira",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "tracker",
+   "roth-ira",
+   "mcp"
+  ]
+ },
+ {
+  "name": "roth-ira-compare-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Compare",
+  "concept": "roth-ira compare",
+  "summary": "MCP server for compare workflows around roth-ira",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "compare",
+   "roth-ira",
+   "mcp"
+  ]
+ },
+ {
+  "name": "roth-ira-guide-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Guide",
+  "concept": "roth-ira guide",
+  "summary": "MCP server for guide workflows around roth-ira",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "guide",
+   "roth-ira",
+   "mcp"
+  ]
+ },
+ {
+  "name": "roth-ira-checklist-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Checklist",
+  "concept": "roth-ira checklist",
+  "summary": "MCP server for checklist workflows around roth-ira",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "checklist",
+   "roth-ira",
+   "mcp"
+  ]
+ },
+ {
+  "name": "roth-ira-audit-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Audit",
+  "concept": "roth-ira audit",
+  "summary": "MCP server for audit workflows around roth-ira",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "audit",
+   "roth-ira",
+   "mcp"
+  ]
+ },
+ {
+  "name": "emergency-fund-tracker-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Tracker",
+  "concept": "emergency-fund tracker",
+  "summary": "MCP server for tracker workflows around emergency-fund",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "tracker",
+   "emergency-fund",
+   "mcp"
+  ]
+ },
+ {
+  "name": "emergency-fund-compare-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Compare",
+  "concept": "emergency-fund compare",
+  "summary": "MCP server for compare workflows around emergency-fund",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "compare",
+   "emergency-fund",
+   "mcp"
+  ]
+ },
+ {
+  "name": "emergency-fund-guide-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Guide",
+  "concept": "emergency-fund guide",
+  "summary": "MCP server for guide workflows around emergency-fund",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "guide",
+   "emergency-fund",
+   "mcp"
+  ]
+ },
+ {
+  "name": "emergency-fund-checklist-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Checklist",
+  "concept": "emergency-fund checklist",
+  "summary": "MCP server for checklist workflows around emergency-fund",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "checklist",
+   "emergency-fund",
+   "mcp"
+  ]
+ },
+ {
+  "name": "emergency-fund-audit-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Audit",
+  "concept": "emergency-fund audit",
+  "summary": "MCP server for audit workflows around emergency-fund",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "audit",
+   "emergency-fund",
+   "mcp"
+  ]
+ },
+ {
+  "name": "side-hustle-tracker-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Tracker",
+  "concept": "side-hustle tracker",
+  "summary": "MCP server for tracker workflows around side-hustle",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "tracker",
+   "side-hustle",
+   "mcp"
+  ]
+ },
+ {
+  "name": "side-hustle-compare-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Compare",
+  "concept": "side-hustle compare",
+  "summary": "MCP server for compare workflows around side-hustle",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "compare",
+   "side-hustle",
+   "mcp"
+  ]
+ },
+ {
+  "name": "side-hustle-guide-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Guide",
+  "concept": "side-hustle guide",
+  "summary": "MCP server for guide workflows around side-hustle",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "guide",
+   "side-hustle",
+   "mcp"
+  ]
+ },
+ {
+  "name": "side-hustle-checklist-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Checklist",
+  "concept": "side-hustle checklist",
+  "summary": "MCP server for checklist workflows around side-hustle",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "checklist",
+   "side-hustle",
+   "mcp"
+  ]
+ },
+ {
+  "name": "side-hustle-audit-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Audit",
+  "concept": "side-hustle audit",
+  "summary": "MCP server for audit workflows around side-hustle",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "audit",
+   "side-hustle",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dentist-compare-tracker-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Tracker",
+  "concept": "dentist-compare tracker",
+  "summary": "MCP server for tracker workflows around dentist-compare",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "tracker",
+   "dentist-compare",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dentist-compare-compare-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Compare",
+  "concept": "dentist-compare compare",
+  "summary": "MCP server for compare workflows around dentist-compare",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "compare",
+   "dentist-compare",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dentist-compare-guide-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Guide",
+  "concept": "dentist-compare guide",
+  "summary": "MCP server for guide workflows around dentist-compare",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "guide",
+   "dentist-compare",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dentist-compare-checklist-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Checklist",
+  "concept": "dentist-compare checklist",
+  "summary": "MCP server for checklist workflows around dentist-compare",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "checklist",
+   "dentist-compare",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dentist-compare-audit-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Audit",
+  "concept": "dentist-compare audit",
+  "summary": "MCP server for audit workflows around dentist-compare",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "audit",
+   "dentist-compare",
+   "mcp"
+  ]
+ },
+ {
+  "name": "orthodontics-tracker-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Tracker",
+  "concept": "orthodontics tracker",
+  "summary": "MCP server for tracker workflows around orthodontics",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "tracker",
+   "orthodontics",
+   "mcp"
+  ]
+ },
+ {
+  "name": "orthodontics-compare-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Compare",
+  "concept": "orthodontics compare",
+  "summary": "MCP server for compare workflows around orthodontics",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "compare",
+   "orthodontics",
+   "mcp"
+  ]
+ },
+ {
+  "name": "orthodontics-guide-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Guide",
+  "concept": "orthodontics guide",
+  "summary": "MCP server for guide workflows around orthodontics",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "guide",
+   "orthodontics",
+   "mcp"
+  ]
+ },
+ {
+  "name": "orthodontics-checklist-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Checklist",
+  "concept": "orthodontics checklist",
+  "summary": "MCP server for checklist workflows around orthodontics",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "checklist",
+   "orthodontics",
+   "mcp"
+  ]
+ },
+ {
+  "name": "orthodontics-audit-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Audit",
+  "concept": "orthodontics audit",
+  "summary": "MCP server for audit workflows around orthodontics",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "audit",
+   "orthodontics",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vision-exam-tracker-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Tracker",
+  "concept": "vision-exam tracker",
+  "summary": "MCP server for tracker workflows around vision-exam",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "tracker",
+   "vision-exam",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vision-exam-compare-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Compare",
+  "concept": "vision-exam compare",
+  "summary": "MCP server for compare workflows around vision-exam",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "compare",
+   "vision-exam",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vision-exam-guide-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Guide",
+  "concept": "vision-exam guide",
+  "summary": "MCP server for guide workflows around vision-exam",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "guide",
+   "vision-exam",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vision-exam-checklist-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Checklist",
+  "concept": "vision-exam checklist",
+  "summary": "MCP server for checklist workflows around vision-exam",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "checklist",
+   "vision-exam",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vision-exam-audit-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Audit",
+  "concept": "vision-exam audit",
+  "summary": "MCP server for audit workflows around vision-exam",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "audit",
+   "vision-exam",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lasik-tracker-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Tracker",
+  "concept": "lasik tracker",
+  "summary": "MCP server for tracker workflows around lasik",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "tracker",
+   "lasik",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lasik-compare-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Compare",
+  "concept": "lasik compare",
+  "summary": "MCP server for compare workflows around lasik",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "compare",
+   "lasik",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lasik-guide-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Guide",
+  "concept": "lasik guide",
+  "summary": "MCP server for guide workflows around lasik",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "guide",
+   "lasik",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lasik-checklist-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Checklist",
+  "concept": "lasik checklist",
+  "summary": "MCP server for checklist workflows around lasik",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "checklist",
+   "lasik",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lasik-audit-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Audit",
+  "concept": "lasik audit",
+  "summary": "MCP server for audit workflows around lasik",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "audit",
+   "lasik",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pharmacy-tracker-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Tracker",
+  "concept": "pharmacy tracker",
+  "summary": "MCP server for tracker workflows around pharmacy",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "tracker",
+   "pharmacy",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pharmacy-compare-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Compare",
+  "concept": "pharmacy compare",
+  "summary": "MCP server for compare workflows around pharmacy",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "compare",
+   "pharmacy",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pharmacy-guide-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Guide",
+  "concept": "pharmacy guide",
+  "summary": "MCP server for guide workflows around pharmacy",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "guide",
+   "pharmacy",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pharmacy-checklist-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Checklist",
+  "concept": "pharmacy checklist",
+  "summary": "MCP server for checklist workflows around pharmacy",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "checklist",
+   "pharmacy",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pharmacy-audit-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Audit",
+  "concept": "pharmacy audit",
+  "summary": "MCP server for audit workflows around pharmacy",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "audit",
+   "pharmacy",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vaccine-finder-tracker-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Tracker",
+  "concept": "vaccine-finder tracker",
+  "summary": "MCP server for tracker workflows around vaccine-finder",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "tracker",
+   "vaccine-finder",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vaccine-finder-compare-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Compare",
+  "concept": "vaccine-finder compare",
+  "summary": "MCP server for compare workflows around vaccine-finder",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "compare",
+   "vaccine-finder",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vaccine-finder-guide-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Guide",
+  "concept": "vaccine-finder guide",
+  "summary": "MCP server for guide workflows around vaccine-finder",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "guide",
+   "vaccine-finder",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vaccine-finder-checklist-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Checklist",
+  "concept": "vaccine-finder checklist",
+  "summary": "MCP server for checklist workflows around vaccine-finder",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "checklist",
+   "vaccine-finder",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vaccine-finder-audit-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Audit",
+  "concept": "vaccine-finder audit",
+  "summary": "MCP server for audit workflows around vaccine-finder",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "audit",
+   "vaccine-finder",
+   "mcp"
+  ]
+ },
+ {
+  "name": "urgent-care-tracker-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Tracker",
+  "concept": "urgent-care tracker",
+  "summary": "MCP server for tracker workflows around urgent-care",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "tracker",
+   "urgent-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "urgent-care-compare-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Compare",
+  "concept": "urgent-care compare",
+  "summary": "MCP server for compare workflows around urgent-care",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "compare",
+   "urgent-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "urgent-care-guide-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Guide",
+  "concept": "urgent-care guide",
+  "summary": "MCP server for guide workflows around urgent-care",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "guide",
+   "urgent-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "urgent-care-checklist-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Checklist",
+  "concept": "urgent-care checklist",
+  "summary": "MCP server for checklist workflows around urgent-care",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "checklist",
+   "urgent-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "urgent-care-audit-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Audit",
+  "concept": "urgent-care audit",
+  "summary": "MCP server for audit workflows around urgent-care",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "audit",
+   "urgent-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "physical-therapy-tracker-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Tracker",
+  "concept": "physical-therapy tracker",
+  "summary": "MCP server for tracker workflows around physical-therapy",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "tracker",
+   "physical-therapy",
+   "mcp"
+  ]
+ },
+ {
+  "name": "physical-therapy-compare-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Compare",
+  "concept": "physical-therapy compare",
+  "summary": "MCP server for compare workflows around physical-therapy",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "compare",
+   "physical-therapy",
+   "mcp"
+  ]
+ },
+ {
+  "name": "physical-therapy-guide-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Guide",
+  "concept": "physical-therapy guide",
+  "summary": "MCP server for guide workflows around physical-therapy",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "guide",
+   "physical-therapy",
+   "mcp"
+  ]
+ },
+ {
+  "name": "physical-therapy-checklist-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Checklist",
+  "concept": "physical-therapy checklist",
+  "summary": "MCP server for checklist workflows around physical-therapy",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "checklist",
+   "physical-therapy",
+   "mcp"
+  ]
+ },
+ {
+  "name": "physical-therapy-audit-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Audit",
+  "concept": "physical-therapy audit",
+  "summary": "MCP server for audit workflows around physical-therapy",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "audit",
+   "physical-therapy",
+   "mcp"
+  ]
+ },
+ {
+  "name": "massage-therapy-tracker-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Tracker",
+  "concept": "massage-therapy tracker",
+  "summary": "MCP server for tracker workflows around massage-therapy",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "tracker",
+   "massage-therapy",
+   "mcp"
+  ]
+ },
+ {
+  "name": "massage-therapy-compare-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Compare",
+  "concept": "massage-therapy compare",
+  "summary": "MCP server for compare workflows around massage-therapy",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "compare",
+   "massage-therapy",
+   "mcp"
+  ]
+ },
+ {
+  "name": "massage-therapy-guide-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Guide",
+  "concept": "massage-therapy guide",
+  "summary": "MCP server for guide workflows around massage-therapy",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "guide",
+   "massage-therapy",
+   "mcp"
+  ]
+ },
+ {
+  "name": "massage-therapy-checklist-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Checklist",
+  "concept": "massage-therapy checklist",
+  "summary": "MCP server for checklist workflows around massage-therapy",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "checklist",
+   "massage-therapy",
+   "mcp"
+  ]
+ },
+ {
+  "name": "massage-therapy-audit-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Audit",
+  "concept": "massage-therapy audit",
+  "summary": "MCP server for audit workflows around massage-therapy",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "audit",
+   "massage-therapy",
+   "mcp"
+  ]
+ },
+ {
+  "name": "telehealth-tracker-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Tracker",
+  "concept": "telehealth tracker",
+  "summary": "MCP server for tracker workflows around telehealth",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "tracker",
+   "telehealth",
+   "mcp"
+  ]
+ },
+ {
+  "name": "telehealth-compare-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Compare",
+  "concept": "telehealth compare",
+  "summary": "MCP server for compare workflows around telehealth",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "compare",
+   "telehealth",
+   "mcp"
+  ]
+ },
+ {
+  "name": "telehealth-guide-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Guide",
+  "concept": "telehealth guide",
+  "summary": "MCP server for guide workflows around telehealth",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "guide",
+   "telehealth",
+   "mcp"
+  ]
+ },
+ {
+  "name": "telehealth-checklist-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Checklist",
+  "concept": "telehealth checklist",
+  "summary": "MCP server for checklist workflows around telehealth",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "checklist",
+   "telehealth",
+   "mcp"
+  ]
+ },
+ {
+  "name": "telehealth-audit-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Audit",
+  "concept": "telehealth audit",
+  "summary": "MCP server for audit workflows around telehealth",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "audit",
+   "telehealth",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dermatology-tracker-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Tracker",
+  "concept": "dermatology tracker",
+  "summary": "MCP server for tracker workflows around dermatology",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "tracker",
+   "dermatology",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dermatology-compare-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Compare",
+  "concept": "dermatology compare",
+  "summary": "MCP server for compare workflows around dermatology",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "compare",
+   "dermatology",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dermatology-guide-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Guide",
+  "concept": "dermatology guide",
+  "summary": "MCP server for guide workflows around dermatology",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "guide",
+   "dermatology",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dermatology-checklist-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Checklist",
+  "concept": "dermatology checklist",
+  "summary": "MCP server for checklist workflows around dermatology",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "checklist",
+   "dermatology",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dermatology-audit-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Audit",
+  "concept": "dermatology audit",
+  "summary": "MCP server for audit workflows around dermatology",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "audit",
+   "dermatology",
+   "mcp"
+  ]
+ },
+ {
+  "name": "allergy-care-tracker-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Tracker",
+  "concept": "allergy-care tracker",
+  "summary": "MCP server for tracker workflows around allergy-care",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "tracker",
+   "allergy-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "allergy-care-compare-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Compare",
+  "concept": "allergy-care compare",
+  "summary": "MCP server for compare workflows around allergy-care",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "compare",
+   "allergy-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "allergy-care-guide-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Guide",
+  "concept": "allergy-care guide",
+  "summary": "MCP server for guide workflows around allergy-care",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "guide",
+   "allergy-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "allergy-care-checklist-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Checklist",
+  "concept": "allergy-care checklist",
+  "summary": "MCP server for checklist workflows around allergy-care",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "checklist",
+   "allergy-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "allergy-care-audit-mcp",
+  "lane": "Health & Wellness",
+  "laneId": "health",
+  "angle": "Audit",
+  "concept": "allergy-care audit",
+  "summary": "MCP server for audit workflows around allergy-care",
+  "source": "gap-lanes8",
+  "labels": [
+   "health",
+   "audit",
+   "allergy-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "streaming-tracker-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Tracker",
+  "concept": "streaming tracker",
+  "summary": "MCP server for tracker workflows around streaming",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "tracker",
+   "streaming",
+   "mcp"
+  ]
+ },
+ {
+  "name": "streaming-compare-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Compare",
+  "concept": "streaming compare",
+  "summary": "MCP server for compare workflows around streaming",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "compare",
+   "streaming",
+   "mcp"
+  ]
+ },
+ {
+  "name": "streaming-guide-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Guide",
+  "concept": "streaming guide",
+  "summary": "MCP server for guide workflows around streaming",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "guide",
+   "streaming",
+   "mcp"
+  ]
+ },
+ {
+  "name": "streaming-checklist-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Checklist",
+  "concept": "streaming checklist",
+  "summary": "MCP server for checklist workflows around streaming",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "checklist",
+   "streaming",
+   "mcp"
+  ]
+ },
+ {
+  "name": "streaming-audit-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Audit",
+  "concept": "streaming audit",
+  "summary": "MCP server for audit workflows around streaming",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "audit",
+   "streaming",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cord-cutting-tracker-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Tracker",
+  "concept": "cord-cutting tracker",
+  "summary": "MCP server for tracker workflows around cord-cutting",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "tracker",
+   "cord-cutting",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cord-cutting-compare-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Compare",
+  "concept": "cord-cutting compare",
+  "summary": "MCP server for compare workflows around cord-cutting",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "compare",
+   "cord-cutting",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cord-cutting-guide-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Guide",
+  "concept": "cord-cutting guide",
+  "summary": "MCP server for guide workflows around cord-cutting",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "guide",
+   "cord-cutting",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cord-cutting-checklist-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Checklist",
+  "concept": "cord-cutting checklist",
+  "summary": "MCP server for checklist workflows around cord-cutting",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "checklist",
+   "cord-cutting",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cord-cutting-audit-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Audit",
+  "concept": "cord-cutting audit",
+  "summary": "MCP server for audit workflows around cord-cutting",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "audit",
+   "cord-cutting",
+   "mcp"
+  ]
+ },
+ {
+  "name": "podcast-tracker-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Tracker",
+  "concept": "podcast tracker",
+  "summary": "MCP server for tracker workflows around podcast",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "tracker",
+   "podcast",
+   "mcp"
+  ]
+ },
+ {
+  "name": "podcast-compare-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Compare",
+  "concept": "podcast compare",
+  "summary": "MCP server for compare workflows around podcast",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "compare",
+   "podcast",
+   "mcp"
+  ]
+ },
+ {
+  "name": "podcast-guide-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Guide",
+  "concept": "podcast guide",
+  "summary": "MCP server for guide workflows around podcast",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "guide",
+   "podcast",
+   "mcp"
+  ]
+ },
+ {
+  "name": "podcast-checklist-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Checklist",
+  "concept": "podcast checklist",
+  "summary": "MCP server for checklist workflows around podcast",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "checklist",
+   "podcast",
+   "mcp"
+  ]
+ },
+ {
+  "name": "podcast-audit-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Audit",
+  "concept": "podcast audit",
+  "summary": "MCP server for audit workflows around podcast",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "audit",
+   "podcast",
+   "mcp"
+  ]
+ },
+ {
+  "name": "audiobook-tracker-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Tracker",
+  "concept": "audiobook tracker",
+  "summary": "MCP server for tracker workflows around audiobook",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "tracker",
+   "audiobook",
+   "mcp"
+  ]
+ },
+ {
+  "name": "audiobook-compare-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Compare",
+  "concept": "audiobook compare",
+  "summary": "MCP server for compare workflows around audiobook",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "compare",
+   "audiobook",
+   "mcp"
+  ]
+ },
+ {
+  "name": "audiobook-guide-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Guide",
+  "concept": "audiobook guide",
+  "summary": "MCP server for guide workflows around audiobook",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "guide",
+   "audiobook",
+   "mcp"
+  ]
+ },
+ {
+  "name": "audiobook-checklist-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Checklist",
+  "concept": "audiobook checklist",
+  "summary": "MCP server for checklist workflows around audiobook",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "checklist",
+   "audiobook",
+   "mcp"
+  ]
+ },
+ {
+  "name": "audiobook-audit-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Audit",
+  "concept": "audiobook audit",
+  "summary": "MCP server for audit workflows around audiobook",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "audit",
+   "audiobook",
+   "mcp"
+  ]
+ },
+ {
+  "name": "retro-gaming-tracker-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Tracker",
+  "concept": "retro-gaming tracker",
+  "summary": "MCP server for tracker workflows around retro-gaming",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "tracker",
+   "retro-gaming",
+   "mcp"
+  ]
+ },
+ {
+  "name": "retro-gaming-compare-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Compare",
+  "concept": "retro-gaming compare",
+  "summary": "MCP server for compare workflows around retro-gaming",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "compare",
+   "retro-gaming",
+   "mcp"
+  ]
+ },
+ {
+  "name": "retro-gaming-guide-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Guide",
+  "concept": "retro-gaming guide",
+  "summary": "MCP server for guide workflows around retro-gaming",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "guide",
+   "retro-gaming",
+   "mcp"
+  ]
+ },
+ {
+  "name": "retro-gaming-checklist-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Checklist",
+  "concept": "retro-gaming checklist",
+  "summary": "MCP server for checklist workflows around retro-gaming",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "checklist",
+   "retro-gaming",
+   "mcp"
+  ]
+ },
+ {
+  "name": "retro-gaming-audit-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Audit",
+  "concept": "retro-gaming audit",
+  "summary": "MCP server for audit workflows around retro-gaming",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "audit",
+   "retro-gaming",
+   "mcp"
+  ]
+ },
+ {
+  "name": "esports-tracker-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Tracker",
+  "concept": "esports tracker",
+  "summary": "MCP server for tracker workflows around esports",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "tracker",
+   "esports",
+   "mcp"
+  ]
+ },
+ {
+  "name": "esports-compare-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Compare",
+  "concept": "esports compare",
+  "summary": "MCP server for compare workflows around esports",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "compare",
+   "esports",
+   "mcp"
+  ]
+ },
+ {
+  "name": "esports-guide-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Guide",
+  "concept": "esports guide",
+  "summary": "MCP server for guide workflows around esports",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "guide",
+   "esports",
+   "mcp"
+  ]
+ },
+ {
+  "name": "esports-checklist-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Checklist",
+  "concept": "esports checklist",
+  "summary": "MCP server for checklist workflows around esports",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "checklist",
+   "esports",
+   "mcp"
+  ]
+ },
+ {
+  "name": "esports-audit-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Audit",
+  "concept": "esports audit",
+  "summary": "MCP server for audit workflows around esports",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "audit",
+   "esports",
+   "mcp"
+  ]
+ },
+ {
+  "name": "game-night-tracker-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Tracker",
+  "concept": "game-night tracker",
+  "summary": "MCP server for tracker workflows around game-night",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "tracker",
+   "game-night",
+   "mcp"
+  ]
+ },
+ {
+  "name": "game-night-compare-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Compare",
+  "concept": "game-night compare",
+  "summary": "MCP server for compare workflows around game-night",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "compare",
+   "game-night",
+   "mcp"
+  ]
+ },
+ {
+  "name": "game-night-guide-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Guide",
+  "concept": "game-night guide",
+  "summary": "MCP server for guide workflows around game-night",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "guide",
+   "game-night",
+   "mcp"
+  ]
+ },
+ {
+  "name": "game-night-checklist-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Checklist",
+  "concept": "game-night checklist",
+  "summary": "MCP server for checklist workflows around game-night",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "checklist",
+   "game-night",
+   "mcp"
+  ]
+ },
+ {
+  "name": "game-night-audit-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Audit",
+  "concept": "game-night audit",
+  "summary": "MCP server for audit workflows around game-night",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "audit",
+   "game-night",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trivia-night-tracker-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Tracker",
+  "concept": "trivia-night tracker",
+  "summary": "MCP server for tracker workflows around trivia-night",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "tracker",
+   "trivia-night",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trivia-night-compare-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Compare",
+  "concept": "trivia-night compare",
+  "summary": "MCP server for compare workflows around trivia-night",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "compare",
+   "trivia-night",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trivia-night-guide-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Guide",
+  "concept": "trivia-night guide",
+  "summary": "MCP server for guide workflows around trivia-night",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "guide",
+   "trivia-night",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trivia-night-checklist-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Checklist",
+  "concept": "trivia-night checklist",
+  "summary": "MCP server for checklist workflows around trivia-night",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "checklist",
+   "trivia-night",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trivia-night-audit-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Audit",
+  "concept": "trivia-night audit",
+  "summary": "MCP server for audit workflows around trivia-night",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "audit",
+   "trivia-night",
+   "mcp"
+  ]
+ },
+ {
+  "name": "movie-marathon-tracker-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Tracker",
+  "concept": "movie-marathon tracker",
+  "summary": "MCP server for tracker workflows around movie-marathon",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "tracker",
+   "movie-marathon",
+   "mcp"
+  ]
+ },
+ {
+  "name": "movie-marathon-compare-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Compare",
+  "concept": "movie-marathon compare",
+  "summary": "MCP server for compare workflows around movie-marathon",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "compare",
+   "movie-marathon",
+   "mcp"
+  ]
+ },
+ {
+  "name": "movie-marathon-guide-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Guide",
+  "concept": "movie-marathon guide",
+  "summary": "MCP server for guide workflows around movie-marathon",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "guide",
+   "movie-marathon",
+   "mcp"
+  ]
+ },
+ {
+  "name": "movie-marathon-checklist-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Checklist",
+  "concept": "movie-marathon checklist",
+  "summary": "MCP server for checklist workflows around movie-marathon",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "checklist",
+   "movie-marathon",
+   "mcp"
+  ]
+ },
+ {
+  "name": "movie-marathon-audit-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Audit",
+  "concept": "movie-marathon audit",
+  "summary": "MCP server for audit workflows around movie-marathon",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "audit",
+   "movie-marathon",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vinyl-records-tracker-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Tracker",
+  "concept": "vinyl-records tracker",
+  "summary": "MCP server for tracker workflows around vinyl-records",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "tracker",
+   "vinyl-records",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vinyl-records-compare-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Compare",
+  "concept": "vinyl-records compare",
+  "summary": "MCP server for compare workflows around vinyl-records",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "compare",
+   "vinyl-records",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vinyl-records-guide-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Guide",
+  "concept": "vinyl-records guide",
+  "summary": "MCP server for guide workflows around vinyl-records",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "guide",
+   "vinyl-records",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vinyl-records-checklist-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Checklist",
+  "concept": "vinyl-records checklist",
+  "summary": "MCP server for checklist workflows around vinyl-records",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "checklist",
+   "vinyl-records",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vinyl-records-audit-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Audit",
+  "concept": "vinyl-records audit",
+  "summary": "MCP server for audit workflows around vinyl-records",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "audit",
+   "vinyl-records",
+   "mcp"
+  ]
+ },
+ {
+  "name": "book-club-tracker-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Tracker",
+  "concept": "book-club tracker",
+  "summary": "MCP server for tracker workflows around book-club",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "tracker",
+   "book-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "book-club-compare-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Compare",
+  "concept": "book-club compare",
+  "summary": "MCP server for compare workflows around book-club",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "compare",
+   "book-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "book-club-guide-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Guide",
+  "concept": "book-club guide",
+  "summary": "MCP server for guide workflows around book-club",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "guide",
+   "book-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "book-club-checklist-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Checklist",
+  "concept": "book-club checklist",
+  "summary": "MCP server for checklist workflows around book-club",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "checklist",
+   "book-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "book-club-audit-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Audit",
+  "concept": "book-club audit",
+  "summary": "MCP server for audit workflows around book-club",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "audit",
+   "book-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "film-festival-tracker-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Tracker",
+  "concept": "film-festival tracker",
+  "summary": "MCP server for tracker workflows around film-festival",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "tracker",
+   "film-festival",
+   "mcp"
+  ]
+ },
+ {
+  "name": "film-festival-compare-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Compare",
+  "concept": "film-festival compare",
+  "summary": "MCP server for compare workflows around film-festival",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "compare",
+   "film-festival",
+   "mcp"
+  ]
+ },
+ {
+  "name": "film-festival-guide-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Guide",
+  "concept": "film-festival guide",
+  "summary": "MCP server for guide workflows around film-festival",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "guide",
+   "film-festival",
+   "mcp"
+  ]
+ },
+ {
+  "name": "film-festival-checklist-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Checklist",
+  "concept": "film-festival checklist",
+  "summary": "MCP server for checklist workflows around film-festival",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "checklist",
+   "film-festival",
+   "mcp"
+  ]
+ },
+ {
+  "name": "film-festival-audit-mcp",
+  "lane": "Entertainment & Gaming",
+  "laneId": "entertainment",
+  "angle": "Audit",
+  "concept": "film-festival audit",
+  "summary": "MCP server for audit workflows around film-festival",
+  "source": "gap-lanes8",
+  "labels": [
+   "entertainment",
+   "audit",
+   "film-festival",
+   "mcp"
+  ]
+ },
+ {
+  "name": "moving-company-tracker-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Tracker",
+  "concept": "moving-company tracker",
+  "summary": "MCP server for tracker workflows around moving-company",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "tracker",
+   "moving-company",
+   "mcp"
+  ]
+ },
+ {
+  "name": "moving-company-compare-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Compare",
+  "concept": "moving-company compare",
+  "summary": "MCP server for compare workflows around moving-company",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "compare",
+   "moving-company",
+   "mcp"
+  ]
+ },
+ {
+  "name": "moving-company-guide-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Guide",
+  "concept": "moving-company guide",
+  "summary": "MCP server for guide workflows around moving-company",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "guide",
+   "moving-company",
+   "mcp"
+  ]
+ },
+ {
+  "name": "moving-company-checklist-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Checklist",
+  "concept": "moving-company checklist",
+  "summary": "MCP server for checklist workflows around moving-company",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "checklist",
+   "moving-company",
+   "mcp"
+  ]
+ },
+ {
+  "name": "moving-company-audit-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Audit",
+  "concept": "moving-company audit",
+  "summary": "MCP server for audit workflows around moving-company",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "audit",
+   "moving-company",
+   "mcp"
+  ]
+ },
+ {
+  "name": "storage-unit-tracker-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Tracker",
+  "concept": "storage-unit tracker",
+  "summary": "MCP server for tracker workflows around storage-unit",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "tracker",
+   "storage-unit",
+   "mcp"
+  ]
+ },
+ {
+  "name": "storage-unit-compare-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Compare",
+  "concept": "storage-unit compare",
+  "summary": "MCP server for compare workflows around storage-unit",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "compare",
+   "storage-unit",
+   "mcp"
+  ]
+ },
+ {
+  "name": "storage-unit-guide-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Guide",
+  "concept": "storage-unit guide",
+  "summary": "MCP server for guide workflows around storage-unit",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "guide",
+   "storage-unit",
+   "mcp"
+  ]
+ },
+ {
+  "name": "storage-unit-checklist-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Checklist",
+  "concept": "storage-unit checklist",
+  "summary": "MCP server for checklist workflows around storage-unit",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "checklist",
+   "storage-unit",
+   "mcp"
+  ]
+ },
+ {
+  "name": "storage-unit-audit-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Audit",
+  "concept": "storage-unit audit",
+  "summary": "MCP server for audit workflows around storage-unit",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "audit",
+   "storage-unit",
+   "mcp"
+  ]
+ },
+ {
+  "name": "house-cleaning-tracker-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Tracker",
+  "concept": "house-cleaning tracker",
+  "summary": "MCP server for tracker workflows around house-cleaning",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "tracker",
+   "house-cleaning",
+   "mcp"
+  ]
+ },
+ {
+  "name": "house-cleaning-compare-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Compare",
+  "concept": "house-cleaning compare",
+  "summary": "MCP server for compare workflows around house-cleaning",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "compare",
+   "house-cleaning",
+   "mcp"
+  ]
+ },
+ {
+  "name": "house-cleaning-guide-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Guide",
+  "concept": "house-cleaning guide",
+  "summary": "MCP server for guide workflows around house-cleaning",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "guide",
+   "house-cleaning",
+   "mcp"
+  ]
+ },
+ {
+  "name": "house-cleaning-checklist-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Checklist",
+  "concept": "house-cleaning checklist",
+  "summary": "MCP server for checklist workflows around house-cleaning",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "checklist",
+   "house-cleaning",
+   "mcp"
+  ]
+ },
+ {
+  "name": "house-cleaning-audit-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Audit",
+  "concept": "house-cleaning audit",
+  "summary": "MCP server for audit workflows around house-cleaning",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "audit",
+   "house-cleaning",
+   "mcp"
+  ]
+ },
+ {
+  "name": "plumber-tracker-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Tracker",
+  "concept": "plumber tracker",
+  "summary": "MCP server for tracker workflows around plumber",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "tracker",
+   "plumber",
+   "mcp"
+  ]
+ },
+ {
+  "name": "plumber-compare-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Compare",
+  "concept": "plumber compare",
+  "summary": "MCP server for compare workflows around plumber",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "compare",
+   "plumber",
+   "mcp"
+  ]
+ },
+ {
+  "name": "plumber-guide-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Guide",
+  "concept": "plumber guide",
+  "summary": "MCP server for guide workflows around plumber",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "guide",
+   "plumber",
+   "mcp"
+  ]
+ },
+ {
+  "name": "plumber-checklist-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Checklist",
+  "concept": "plumber checklist",
+  "summary": "MCP server for checklist workflows around plumber",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "checklist",
+   "plumber",
+   "mcp"
+  ]
+ },
+ {
+  "name": "plumber-audit-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Audit",
+  "concept": "plumber audit",
+  "summary": "MCP server for audit workflows around plumber",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "audit",
+   "plumber",
+   "mcp"
+  ]
+ },
+ {
+  "name": "electrician-tracker-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Tracker",
+  "concept": "electrician tracker",
+  "summary": "MCP server for tracker workflows around electrician",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "tracker",
+   "electrician",
+   "mcp"
+  ]
+ },
+ {
+  "name": "electrician-compare-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Compare",
+  "concept": "electrician compare",
+  "summary": "MCP server for compare workflows around electrician",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "compare",
+   "electrician",
+   "mcp"
+  ]
+ },
+ {
+  "name": "electrician-guide-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Guide",
+  "concept": "electrician guide",
+  "summary": "MCP server for guide workflows around electrician",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "guide",
+   "electrician",
+   "mcp"
+  ]
+ },
+ {
+  "name": "electrician-checklist-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Checklist",
+  "concept": "electrician checklist",
+  "summary": "MCP server for checklist workflows around electrician",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "checklist",
+   "electrician",
+   "mcp"
+  ]
+ },
+ {
+  "name": "electrician-audit-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Audit",
+  "concept": "electrician audit",
+  "summary": "MCP server for audit workflows around electrician",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "audit",
+   "electrician",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hvac-repair-tracker-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Tracker",
+  "concept": "hvac-repair tracker",
+  "summary": "MCP server for tracker workflows around hvac-repair",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "tracker",
+   "hvac-repair",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hvac-repair-compare-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Compare",
+  "concept": "hvac-repair compare",
+  "summary": "MCP server for compare workflows around hvac-repair",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "compare",
+   "hvac-repair",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hvac-repair-guide-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Guide",
+  "concept": "hvac-repair guide",
+  "summary": "MCP server for guide workflows around hvac-repair",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "guide",
+   "hvac-repair",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hvac-repair-checklist-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Checklist",
+  "concept": "hvac-repair checklist",
+  "summary": "MCP server for checklist workflows around hvac-repair",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "checklist",
+   "hvac-repair",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hvac-repair-audit-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Audit",
+  "concept": "hvac-repair audit",
+  "summary": "MCP server for audit workflows around hvac-repair",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "audit",
+   "hvac-repair",
+   "mcp"
+  ]
+ },
+ {
+  "name": "locksmith-tracker-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Tracker",
+  "concept": "locksmith tracker",
+  "summary": "MCP server for tracker workflows around locksmith",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "tracker",
+   "locksmith",
+   "mcp"
+  ]
+ },
+ {
+  "name": "locksmith-compare-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Compare",
+  "concept": "locksmith compare",
+  "summary": "MCP server for compare workflows around locksmith",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "compare",
+   "locksmith",
+   "mcp"
+  ]
+ },
+ {
+  "name": "locksmith-guide-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Guide",
+  "concept": "locksmith guide",
+  "summary": "MCP server for guide workflows around locksmith",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "guide",
+   "locksmith",
+   "mcp"
+  ]
+ },
+ {
+  "name": "locksmith-checklist-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Checklist",
+  "concept": "locksmith checklist",
+  "summary": "MCP server for checklist workflows around locksmith",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "checklist",
+   "locksmith",
+   "mcp"
+  ]
+ },
+ {
+  "name": "locksmith-audit-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Audit",
+  "concept": "locksmith audit",
+  "summary": "MCP server for audit workflows around locksmith",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "audit",
+   "locksmith",
+   "mcp"
+  ]
+ },
+ {
+  "name": "appliance-repair-tracker-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Tracker",
+  "concept": "appliance-repair tracker",
+  "summary": "MCP server for tracker workflows around appliance-repair",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "tracker",
+   "appliance-repair",
+   "mcp"
+  ]
+ },
+ {
+  "name": "appliance-repair-compare-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Compare",
+  "concept": "appliance-repair compare",
+  "summary": "MCP server for compare workflows around appliance-repair",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "compare",
+   "appliance-repair",
+   "mcp"
+  ]
+ },
+ {
+  "name": "appliance-repair-guide-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Guide",
+  "concept": "appliance-repair guide",
+  "summary": "MCP server for guide workflows around appliance-repair",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "guide",
+   "appliance-repair",
+   "mcp"
+  ]
+ },
+ {
+  "name": "appliance-repair-checklist-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Checklist",
+  "concept": "appliance-repair checklist",
+  "summary": "MCP server for checklist workflows around appliance-repair",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "checklist",
+   "appliance-repair",
+   "mcp"
+  ]
+ },
+ {
+  "name": "appliance-repair-audit-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Audit",
+  "concept": "appliance-repair audit",
+  "summary": "MCP server for audit workflows around appliance-repair",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "audit",
+   "appliance-repair",
+   "mcp"
+  ]
+ },
+ {
+  "name": "window-cleaning-tracker-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Tracker",
+  "concept": "window-cleaning tracker",
+  "summary": "MCP server for tracker workflows around window-cleaning",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "tracker",
+   "window-cleaning",
+   "mcp"
+  ]
+ },
+ {
+  "name": "window-cleaning-compare-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Compare",
+  "concept": "window-cleaning compare",
+  "summary": "MCP server for compare workflows around window-cleaning",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "compare",
+   "window-cleaning",
+   "mcp"
+  ]
+ },
+ {
+  "name": "window-cleaning-guide-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Guide",
+  "concept": "window-cleaning guide",
+  "summary": "MCP server for guide workflows around window-cleaning",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "guide",
+   "window-cleaning",
+   "mcp"
+  ]
+ },
+ {
+  "name": "window-cleaning-checklist-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Checklist",
+  "concept": "window-cleaning checklist",
+  "summary": "MCP server for checklist workflows around window-cleaning",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "checklist",
+   "window-cleaning",
+   "mcp"
+  ]
+ },
+ {
+  "name": "window-cleaning-audit-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Audit",
+  "concept": "window-cleaning audit",
+  "summary": "MCP server for audit workflows around window-cleaning",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "audit",
+   "window-cleaning",
+   "mcp"
+  ]
+ },
+ {
+  "name": "interior-design-tracker-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Tracker",
+  "concept": "interior-design tracker",
+  "summary": "MCP server for tracker workflows around interior-design",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "tracker",
+   "interior-design",
+   "mcp"
+  ]
+ },
+ {
+  "name": "interior-design-compare-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Compare",
+  "concept": "interior-design compare",
+  "summary": "MCP server for compare workflows around interior-design",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "compare",
+   "interior-design",
+   "mcp"
+  ]
+ },
+ {
+  "name": "interior-design-guide-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Guide",
+  "concept": "interior-design guide",
+  "summary": "MCP server for guide workflows around interior-design",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "guide",
+   "interior-design",
+   "mcp"
+  ]
+ },
+ {
+  "name": "interior-design-checklist-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Checklist",
+  "concept": "interior-design checklist",
+  "summary": "MCP server for checklist workflows around interior-design",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "checklist",
+   "interior-design",
+   "mcp"
+  ]
+ },
+ {
+  "name": "interior-design-audit-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Audit",
+  "concept": "interior-design audit",
+  "summary": "MCP server for audit workflows around interior-design",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "audit",
+   "interior-design",
+   "mcp"
+  ]
+ },
+ {
+  "name": "home-staging-tracker-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Tracker",
+  "concept": "home-staging tracker",
+  "summary": "MCP server for tracker workflows around home-staging",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "tracker",
+   "home-staging",
+   "mcp"
+  ]
+ },
+ {
+  "name": "home-staging-compare-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Compare",
+  "concept": "home-staging compare",
+  "summary": "MCP server for compare workflows around home-staging",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "compare",
+   "home-staging",
+   "mcp"
+  ]
+ },
+ {
+  "name": "home-staging-guide-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Guide",
+  "concept": "home-staging guide",
+  "summary": "MCP server for guide workflows around home-staging",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "guide",
+   "home-staging",
+   "mcp"
+  ]
+ },
+ {
+  "name": "home-staging-checklist-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Checklist",
+  "concept": "home-staging checklist",
+  "summary": "MCP server for checklist workflows around home-staging",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "checklist",
+   "home-staging",
+   "mcp"
+  ]
+ },
+ {
+  "name": "home-staging-audit-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Audit",
+  "concept": "home-staging audit",
+  "summary": "MCP server for audit workflows around home-staging",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "audit",
+   "home-staging",
+   "mcp"
+  ]
+ },
+ {
+  "name": "landscaping-design-tracker-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Tracker",
+  "concept": "landscaping-design tracker",
+  "summary": "MCP server for tracker workflows around landscaping-design",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "tracker",
+   "landscaping-design",
+   "mcp"
+  ]
+ },
+ {
+  "name": "landscaping-design-compare-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Compare",
+  "concept": "landscaping-design compare",
+  "summary": "MCP server for compare workflows around landscaping-design",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "compare",
+   "landscaping-design",
+   "mcp"
+  ]
+ },
+ {
+  "name": "landscaping-design-guide-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Guide",
+  "concept": "landscaping-design guide",
+  "summary": "MCP server for guide workflows around landscaping-design",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "guide",
+   "landscaping-design",
+   "mcp"
+  ]
+ },
+ {
+  "name": "landscaping-design-checklist-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Checklist",
+  "concept": "landscaping-design checklist",
+  "summary": "MCP server for checklist workflows around landscaping-design",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "checklist",
+   "landscaping-design",
+   "mcp"
+  ]
+ },
+ {
+  "name": "landscaping-design-audit-mcp",
+  "lane": "Home Services & Moving",
+  "laneId": "homeservices",
+  "angle": "Audit",
+  "concept": "landscaping-design audit",
+  "summary": "MCP server for audit workflows around landscaping-design",
+  "source": "gap-lanes8",
+  "labels": [
+   "homeservices",
+   "audit",
+   "landscaping-design",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cd-ladder-tracker-mcp",
+  "lane": "Personal Finance",
+  "laneId": "finance",
+  "angle": "Tracker",
+  "concept": "cd ladder tracker",
+  "summary": "MCP server for tracker workflows around cd ladder",
+  "source": "gap-lanes8",
+  "labels": [
+   "finance",
+   "tracker",
+   "cd-ladder",
+   "mcp"
+  ]
+ }
+]

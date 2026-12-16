@@ -1,0 +1,4457 @@
+[
+ {
+  "name": "5k-training-plan-mcp",
+  "lane": "5k Training",
+  "laneId": "5k-training",
+  "angle": "Tracker",
+  "concept": "5k Training Plan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "aarp-benefits-guide-mcp",
+  "lane": "Aarp Benefits",
+  "laneId": "aarp-benefits",
+  "angle": "Audit",
+  "concept": "Aarp Benefits Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "act-prep-guide-mcp",
+  "lane": "Act Prep",
+  "laneId": "act-prep",
+  "angle": "Planner",
+  "concept": "Act Prep Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "administrative-day-guide-mcp",
+  "lane": "Administrative Day",
+  "laneId": "administrative-day",
+  "angle": "Matcher",
+  "concept": "Administrative Day Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "adoption-process-guide-mcp",
+  "lane": "Adoption Process",
+  "laneId": "adoption-process",
+  "angle": "Archive",
+  "concept": "Adoption Process Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "alaska-airlines-guide-mcp",
+  "lane": "Alaska Airlines",
+  "laneId": "alaska-airlines",
+  "angle": "Budget",
+  "concept": "Alaska Airlines Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "american-airlines-guide-mcp",
+  "lane": "American Airlines",
+  "laneId": "american-airlines",
+  "angle": "Simulator",
+  "concept": "American Airlines Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "amtrak-schedule-guide-mcp",
+  "lane": "Amtrak Schedule",
+  "laneId": "amtrak-schedule",
+  "angle": "Compare",
+  "concept": "Amtrak Schedule Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "angie-contractor-guide-mcp",
+  "lane": "Angie Contractor",
+  "laneId": "angie-contractor",
+  "angle": "Tracker",
+  "concept": "Angie Contractor Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "animal-shelter-finder-mcp",
+  "lane": "Animal Shelter",
+  "laneId": "animal-shelter",
+  "angle": "Audit",
+  "concept": "Animal Shelter Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "antique-shop-guide-mcp",
+  "lane": "Antique Shop",
+  "laneId": "antique-shop",
+  "angle": "Planner",
+  "concept": "Antique Shop Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "apple-orchard-finder-mcp",
+  "lane": "Apple Orchard",
+  "laneId": "apple-orchard",
+  "angle": "Matcher",
+  "concept": "Apple Orchard Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "appraisal-guide-mcp",
+  "lane": "Appraisal Guide",
+  "laneId": "appraisal-guide",
+  "angle": "Archive",
+  "concept": "Appraisal Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "aquarium-care-guide-mcp",
+  "lane": "Aquarium Care",
+  "laneId": "aquarium-care",
+  "angle": "Budget",
+  "concept": "Aquarium Care Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "aquarium-ticket-guide-mcp",
+  "lane": "Aquarium Ticket",
+  "laneId": "aquarium-ticket",
+  "angle": "Simulator",
+  "concept": "Aquarium Ticket Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "arbor-day-guide-mcp",
+  "lane": "Arbor Day",
+  "laneId": "arbor-day",
+  "angle": "Compare",
+  "concept": "Arbor Day Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "arcade-bar-finder-mcp",
+  "lane": "Arcade Bar",
+  "laneId": "arcade-bar",
+  "angle": "Tracker",
+  "concept": "Arcade Bar Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "auto-warranty-guide-mcp",
+  "lane": "Auto Warranty",
+  "laneId": "auto-warranty",
+  "angle": "Audit",
+  "concept": "Auto Warranty Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "axe-throwing-guide-mcp",
+  "lane": "Axe Throwing",
+  "laneId": "axe-throwing",
+  "angle": "Planner",
+  "concept": "Axe Throwing Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "baby-name-picker-mcp",
+  "lane": "Baby Name",
+  "laneId": "baby-name",
+  "angle": "Matcher",
+  "concept": "Baby Name Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "baby-shower-planner-mcp",
+  "lane": "Baby Shower",
+  "laneId": "baby-shower",
+  "angle": "Archive",
+  "concept": "Baby Shower Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "baptism-planning-guide-mcp",
+  "lane": "Baptism Planning",
+  "laneId": "baptism-planning",
+  "angle": "Budget",
+  "concept": "Baptism Planning Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bar-exam-prep-mcp",
+  "lane": "Bar Exam",
+  "laneId": "bar-exam",
+  "angle": "Simulator",
+  "concept": "Bar Exam Prep",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bar-mitzvah-guide-mcp",
+  "lane": "Bar Mitzvah",
+  "laneId": "bar-mitzvah",
+  "angle": "Compare",
+  "concept": "Bar Mitzvah Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "baseball-league-finder-mcp",
+  "lane": "Baseball League",
+  "laneId": "baseball-league",
+  "angle": "Tracker",
+  "concept": "Baseball League Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "basketball-league-finder-mcp",
+  "lane": "Basketball League",
+  "laneId": "basketball-league",
+  "angle": "Audit",
+  "concept": "Basketball League Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bbb-complaint-guide-mcp",
+  "lane": "Bbb Complaint",
+  "laneId": "bbb-complaint",
+  "angle": "Planner",
+  "concept": "Bbb Complaint Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "berry-picking-guide-mcp",
+  "lane": "Berry Picking",
+  "laneId": "berry-picking",
+  "angle": "Matcher",
+  "concept": "Berry Picking Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "big-brothers-guide-mcp",
+  "lane": "Big Brothers",
+  "laneId": "big-brothers",
+  "angle": "Archive",
+  "concept": "Big Brothers Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "birthday-party-guide-mcp",
+  "lane": "Birthday Party",
+  "laneId": "birthday-party",
+  "angle": "Budget",
+  "concept": "Birthday Party Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "board-game-cafe-finder-mcp",
+  "lane": "Board Game",
+  "laneId": "board-game",
+  "angle": "Simulator",
+  "concept": "Board Game Cafe",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "boat-license-guide-mcp",
+  "lane": "Boat License",
+  "laneId": "boat-license",
+  "angle": "Compare",
+  "concept": "Boat License Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "boat-registration-guide-mcp",
+  "lane": "Boat Registration",
+  "laneId": "boat-registration",
+  "angle": "Tracker",
+  "concept": "Boat Registration Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bookstore-finder-mcp",
+  "lane": "Bookstore Finder",
+  "laneId": "bookstore-finder",
+  "angle": "Audit",
+  "concept": "Bookstore Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bosses-day-guide-mcp",
+  "lane": "Bosses Day",
+  "laneId": "bosses-day",
+  "angle": "Planner",
+  "concept": "Bosses Day Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bowling-alley-finder-mcp",
+  "lane": "Bowling Alley",
+  "laneId": "bowling-alley",
+  "angle": "Matcher",
+  "concept": "Bowling Alley Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "boy-scouts-guide-mcp",
+  "lane": "Boy Scouts",
+  "laneId": "boy-scouts",
+  "angle": "Archive",
+  "concept": "Boy Scouts Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "brewery-tour-guide-mcp",
+  "lane": "Brewery Tour",
+  "laneId": "brewery-tour",
+  "angle": "Budget",
+  "concept": "Brewery Tour Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bridal-dress-guide-mcp",
+  "lane": "Bridal Dress",
+  "laneId": "bridal-dress",
+  "angle": "Simulator",
+  "concept": "Bridal Dress Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bridal-shower-guide-mcp",
+  "lane": "Bridal Shower",
+  "laneId": "bridal-shower",
+  "angle": "Compare",
+  "concept": "Bridal Shower Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "brunch-spot-finder-mcp",
+  "lane": "Brunch Spot",
+  "laneId": "brunch-spot",
+  "angle": "Tracker",
+  "concept": "Brunch Spot Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bungee-jump-guide-mcp",
+  "lane": "Bungee Jump",
+  "laneId": "bungee-jump",
+  "angle": "Audit",
+  "concept": "Bungee Jump Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "calorie-counter-guide-mcp",
+  "lane": "Calorie Counter",
+  "laneId": "calorie-counter",
+  "angle": "Planner",
+  "concept": "Calorie Counter Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "campground-finder-mcp",
+  "lane": "Campground Finder",
+  "laneId": "campground-finder",
+  "angle": "Matcher",
+  "concept": "Campground Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "car-seat-safety-mcp",
+  "lane": "Car Seat",
+  "laneId": "car-seat",
+  "angle": "Archive",
+  "concept": "Car Seat Safety",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cat-care-guide-mcp",
+  "lane": "Cat Care",
+  "laneId": "cat-care",
+  "angle": "Budget",
+  "concept": "Cat Care Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cdl-license-prep-mcp",
+  "lane": "Cdl License",
+  "laneId": "cdl-license",
+  "angle": "Simulator",
+  "concept": "Cdl License Prep",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "census-data-guide-mcp",
+  "lane": "Census Data",
+  "laneId": "census-data",
+  "angle": "Compare",
+  "concept": "Census Data Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cheese-tour-guide-mcp",
+  "lane": "Cheese Tour",
+  "laneId": "cheese-tour",
+  "angle": "Tracker",
+  "concept": "Cheese Tour Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "child-custody-guide-mcp",
+  "lane": "Child Custody",
+  "laneId": "child-custody",
+  "angle": "Audit",
+  "concept": "Child Custody Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "chocolate-tour-guide-mcp",
+  "lane": "Chocolate Tour",
+  "laneId": "chocolate-tour",
+  "angle": "Planner",
+  "concept": "Chocolate Tour Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "christmas-light-guide-mcp",
+  "lane": "Christmas Light",
+  "laneId": "christmas-light",
+  "angle": "Matcher",
+  "concept": "Christmas Light Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "christmas-tree-finder-mcp",
+  "lane": "Christmas Tree",
+  "laneId": "christmas-tree",
+  "angle": "Archive",
+  "concept": "Christmas Tree Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cinco-de-mayo-guide-mcp",
+  "lane": "Cinco De",
+  "laneId": "cinco-de",
+  "angle": "Budget",
+  "concept": "Cinco De Mayo",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "clear-airport-guide-mcp",
+  "lane": "Clear Airport",
+  "laneId": "clear-airport",
+  "angle": "Simulator",
+  "concept": "Clear Airport Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "coffee-roastery-guide-mcp",
+  "lane": "Coffee Roastery",
+  "laneId": "coffee-roastery",
+  "angle": "Compare",
+  "concept": "Coffee Roastery Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "columbus-day-guide-mcp",
+  "lane": "Columbus Day",
+  "laneId": "columbus-day",
+  "angle": "Tracker",
+  "concept": "Columbus Day Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "comedy-club-finder-mcp",
+  "lane": "Comedy Club",
+  "laneId": "comedy-club",
+  "angle": "Audit",
+  "concept": "Comedy Club Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "comic-shop-finder-mcp",
+  "lane": "Comic Shop",
+  "laneId": "comic-shop",
+  "angle": "Planner",
+  "concept": "Comic Shop Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "community-college-finder-mcp",
+  "lane": "Community College",
+  "laneId": "community-college",
+  "angle": "Matcher",
+  "concept": "Community College Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "concert-ticket-guide-mcp",
+  "lane": "Concert Ticket",
+  "laneId": "concert-ticket",
+  "angle": "Archive",
+  "concept": "Concert Ticket Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "confirmation-guide-mcp",
+  "lane": "Confirmation Guide",
+  "laneId": "confirmation-guide",
+  "angle": "Budget",
+  "concept": "Confirmation Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "congress-bill-tracker-mcp",
+  "lane": "Congress Bill",
+  "laneId": "congress-bill",
+  "angle": "Simulator",
+  "concept": "Congress Bill Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "consignment-shop-guide-mcp",
+  "lane": "Consignment Shop",
+  "laneId": "consignment-shop",
+  "angle": "Compare",
+  "concept": "Consignment Shop Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "corn-maze-finder-mcp",
+  "lane": "Corn Maze",
+  "laneId": "corn-maze",
+  "angle": "Tracker",
+  "concept": "Corn Maze Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cpa-exam-prep-mcp",
+  "lane": "Cpa Exam",
+  "laneId": "cpa-exam",
+  "angle": "Audit",
+  "concept": "Cpa Exam Prep",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "craft-fair-finder-mcp",
+  "lane": "Craft Fair",
+  "laneId": "craft-fair",
+  "angle": "Planner",
+  "concept": "Craft Fair Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "crossfit-wod-tracker-mcp",
+  "lane": "Crossfit Wod",
+  "laneId": "crossfit-wod",
+  "angle": "Matcher",
+  "concept": "Crossfit Wod Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dance-class-finder-mcp",
+  "lane": "Dance Class",
+  "laneId": "dance-class",
+  "angle": "Archive",
+  "concept": "Dance Class Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "daycare-finder-mcp",
+  "lane": "Daycare Finder",
+  "laneId": "daycare-finder",
+  "angle": "Budget",
+  "concept": "Daycare Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "delta-airlines-guide-mcp",
+  "lane": "Delta Airlines",
+  "laneId": "delta-airlines",
+  "angle": "Simulator",
+  "concept": "Delta Airlines Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "delta-skymiles-tracker-mcp",
+  "lane": "Delta Skymiles",
+  "laneId": "delta-skymiles",
+  "angle": "Compare",
+  "concept": "Delta Skymiles Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dhl-tracking-guide-mcp",
+  "lane": "Dhl Tracking",
+  "laneId": "dhl-tracking",
+  "angle": "Tracker",
+  "concept": "Dhl Tracking Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "distillery-tour-guide-mcp",
+  "lane": "Distillery Tour",
+  "laneId": "distillery-tour",
+  "angle": "Audit",
+  "concept": "Distillery Tour Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "divorce-process-guide-mcp",
+  "lane": "Divorce Process",
+  "laneId": "divorce-process",
+  "angle": "Planner",
+  "concept": "Divorce Process Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "diwali-celebration-guide-mcp",
+  "lane": "Diwali Celebration",
+  "laneId": "diwali-celebration",
+  "angle": "Matcher",
+  "concept": "Diwali Celebration Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dmv-appointment-guide-mcp",
+  "lane": "Dmv Appointment",
+  "laneId": "dmv-appointment",
+  "angle": "Archive",
+  "concept": "Dmv Appointment Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dog-park-finder-mcp",
+  "lane": "Dog Park",
+  "laneId": "dog-park",
+  "angle": "Budget",
+  "concept": "Dog Park Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dog-training-guide-mcp",
+  "lane": "Dog Training",
+  "laneId": "dog-training",
+  "angle": "Simulator",
+  "concept": "Dog Training Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "doordash-driver-guide-mcp",
+  "lane": "Doordash Driver",
+  "laneId": "doordash-driver",
+  "angle": "Compare",
+  "concept": "Doordash Driver Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "draftkings-lineup-guide-mcp",
+  "lane": "Draftkings Lineup",
+  "laneId": "draftkings-lineup",
+  "angle": "Tracker",
+  "concept": "Draftkings Lineup Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "drive-in-theater-finder-mcp",
+  "lane": "Drive In",
+  "laneId": "drive-in",
+  "angle": "Audit",
+  "concept": "Drive In Theater",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "earth-day-guide-mcp",
+  "lane": "Earth Day",
+  "laneId": "earth-day",
+  "angle": "Planner",
+  "concept": "Earth Day Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "earthquake-insurance-guide-mcp",
+  "lane": "Earthquake Insurance",
+  "laneId": "earthquake-insurance",
+  "angle": "Matcher",
+  "concept": "Earthquake Insurance Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "easter-egg-hunt-finder-mcp",
+  "lane": "Easter Egg",
+  "laneId": "easter-egg",
+  "angle": "Archive",
+  "concept": "Easter Egg Hunt",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "eid-celebration-guide-mcp",
+  "lane": "Eid Celebration",
+  "laneId": "eid-celebration",
+  "angle": "Budget",
+  "concept": "Eid Celebration Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "escape-room-finder-mcp",
+  "lane": "Escape Room",
+  "laneId": "escape-room",
+  "angle": "Simulator",
+  "concept": "Escape Room Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "espn-fantasy-guide-mcp",
+  "lane": "Espn Fantasy",
+  "laneId": "espn-fantasy",
+  "angle": "Compare",
+  "concept": "Espn Fantasy Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "estate-planning-guide-mcp",
+  "lane": "Estate Planning",
+  "laneId": "estate-planning",
+  "angle": "Tracker",
+  "concept": "Estate Planning Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "estate-sale-finder-mcp",
+  "lane": "Estate Sale",
+  "laneId": "estate-sale",
+  "angle": "Audit",
+  "concept": "Estate Sale Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "eviction-notice-guide-mcp",
+  "lane": "Eviction Notice",
+  "laneId": "eviction-notice",
+  "angle": "Planner",
+  "concept": "Eviction Notice Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "extended-warranty-guide-mcp",
+  "lane": "Extended Warranty",
+  "laneId": "extended-warranty",
+  "angle": "Matcher",
+  "concept": "Extended Warranty Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "faa-flight-status-mcp",
+  "lane": "Faa Flight",
+  "laneId": "faa-flight",
+  "angle": "Archive",
+  "concept": "Faa Flight Status",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fanduel-lineup-guide-mcp",
+  "lane": "Fanduel Lineup",
+  "laneId": "fanduel-lineup",
+  "angle": "Budget",
+  "concept": "Fanduel Lineup Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "farmers-market-finder-mcp",
+  "lane": "Farmers Market",
+  "laneId": "farmers-market",
+  "angle": "Simulator",
+  "concept": "Farmers Market Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fathers-day-guide-mcp",
+  "lane": "Fathers Day",
+  "laneId": "fathers-day",
+  "angle": "Compare",
+  "concept": "Fathers Day Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fedex-tracking-guide-mcp",
+  "lane": "Fedex Tracking",
+  "laneId": "fedex-tracking",
+  "angle": "Tracker",
+  "concept": "Fedex Tracking Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fema-disaster-guide-mcp",
+  "lane": "Fema Disaster",
+  "laneId": "fema-disaster",
+  "angle": "Audit",
+  "concept": "Fema Disaster Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fha-loan-guide-mcp",
+  "lane": "Fha Loan",
+  "laneId": "fha-loan",
+  "angle": "Planner",
+  "concept": "Fha Loan Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fire-prevention-week-mcp",
+  "lane": "Fire Prevention",
+  "laneId": "fire-prevention",
+  "angle": "Matcher",
+  "concept": "Fire Prevention Week",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fireworks-stand-guide-mcp",
+  "lane": "Fireworks Stand",
+  "laneId": "fireworks-stand",
+  "angle": "Archive",
+  "concept": "Fireworks Stand Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "first-communion-guide-mcp",
+  "lane": "First Communion",
+  "laneId": "first-communion",
+  "angle": "Budget",
+  "concept": "First Communion Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fishing-license-guide-mcp",
+  "lane": "Fishing License",
+  "laneId": "fishing-license",
+  "angle": "Simulator",
+  "concept": "Fishing License Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "flag-day-guide-mcp",
+  "lane": "Flag Day",
+  "laneId": "flag-day",
+  "angle": "Compare",
+  "concept": "Flag Day Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "flea-market-finder-mcp",
+  "lane": "Flea Market",
+  "laneId": "flea-market",
+  "angle": "Tracker",
+  "concept": "Flea Market Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "flood-insurance-guide-mcp",
+  "lane": "Flood Insurance",
+  "laneId": "flood-insurance",
+  "angle": "Audit",
+  "concept": "Flood Insurance Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "food-handler-card-guide-mcp",
+  "lane": "Food Handler",
+  "laneId": "food-handler",
+  "angle": "Planner",
+  "concept": "Food Handler Card",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "food-truck-finder-mcp",
+  "lane": "Food Truck",
+  "laneId": "food-truck",
+  "angle": "Matcher",
+  "concept": "Food Truck Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "frontier-bag-fee-guide-mcp",
+  "lane": "Frontier Bag",
+  "laneId": "frontier-bag",
+  "angle": "Archive",
+  "concept": "Frontier Bag Fee",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "funeral-planning-guide-mcp",
+  "lane": "Funeral Planning",
+  "laneId": "funeral-planning",
+  "angle": "Budget",
+  "concept": "Funeral Planning Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "garage-sale-guide-mcp",
+  "lane": "Garage Sale",
+  "laneId": "garage-sale",
+  "angle": "Simulator",
+  "concept": "Garage Sale Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "gender-reveal-guide-mcp",
+  "lane": "Gender Reveal",
+  "laneId": "gender-reveal",
+  "angle": "Compare",
+  "concept": "Gender Reveal Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "girl-scouts-cookie-mcp",
+  "lane": "Girl Scouts",
+  "laneId": "girl-scouts",
+  "angle": "Tracker",
+  "concept": "Girl Scouts Cookie",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "global-entry-guide-mcp",
+  "lane": "Global Entry",
+  "laneId": "global-entry",
+  "angle": "Audit",
+  "concept": "Global Entry Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "gmat-prep-guide-mcp",
+  "lane": "Gmat Prep",
+  "laneId": "gmat-prep",
+  "angle": "Planner",
+  "concept": "Gmat Prep Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "go-kart-track-finder-mcp",
+  "lane": "Go Kart",
+  "laneId": "go-kart",
+  "angle": "Matcher",
+  "concept": "Go Kart Track",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "golf-lesson-finder-mcp",
+  "lane": "Golf Lesson",
+  "laneId": "golf-lesson",
+  "angle": "Archive",
+  "concept": "Golf Lesson Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "goodwill-donation-guide-mcp",
+  "lane": "Goodwill Donation",
+  "laneId": "goodwill-donation",
+  "angle": "Budget",
+  "concept": "Goodwill Donation Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "google-review-guide-mcp",
+  "lane": "Google Review",
+  "laneId": "google-review",
+  "angle": "Simulator",
+  "concept": "Google Review Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "graduation-party-guide-mcp",
+  "lane": "Graduation Party",
+  "laneId": "graduation-party",
+  "angle": "Compare",
+  "concept": "Graduation Party Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "grandparents-day-guide-mcp",
+  "lane": "Grandparents Day",
+  "laneId": "grandparents-day",
+  "angle": "Tracker",
+  "concept": "Grandparents Day Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "gre-prep-guide-mcp",
+  "lane": "Gre Prep",
+  "laneId": "gre-prep",
+  "angle": "Audit",
+  "concept": "Gre Prep Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "greyhound-booking-guide-mcp",
+  "lane": "Greyhound Booking",
+  "laneId": "greyhound-booking",
+  "angle": "Planner",
+  "concept": "Greyhound Booking Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "grief-support-guide-mcp",
+  "lane": "Grief Support",
+  "laneId": "grief-support",
+  "angle": "Matcher",
+  "concept": "Grief Support Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "groundhog-day-guide-mcp",
+  "lane": "Groundhog Day",
+  "laneId": "groundhog-day",
+  "angle": "Archive",
+  "concept": "Groundhog Day Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "habitat-restore-guide-mcp",
+  "lane": "Habitat Restore",
+  "laneId": "habitat-restore",
+  "angle": "Budget",
+  "concept": "Habitat Restore Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hanukkah-guide-mcp",
+  "lane": "Hanukkah Guide",
+  "laneId": "hanukkah-guide",
+  "angle": "Simulator",
+  "concept": "Hanukkah Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "happy-hour-finder-mcp",
+  "lane": "Happy Hour",
+  "laneId": "happy-hour",
+  "angle": "Compare",
+  "concept": "Happy Hour Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "harvard-admissions-guide-mcp",
+  "lane": "Harvard Admissions",
+  "laneId": "harvard-admissions",
+  "angle": "Tracker",
+  "concept": "Harvard Admissions Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "haunted-house-finder-mcp",
+  "lane": "Haunted House",
+  "laneId": "haunted-house",
+  "angle": "Audit",
+  "concept": "Haunted House Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "helicopter-tour-guide-mcp",
+  "lane": "Helicopter Tour",
+  "laneId": "helicopter-tour",
+  "angle": "Planner",
+  "concept": "Helicopter Tour Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hiking-trail-finder-mcp",
+  "lane": "Hiking Trail",
+  "laneId": "hiking-trail",
+  "angle": "Matcher",
+  "concept": "Hiking Trail Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hoa-guide-mcp",
+  "lane": "Hoa Guide",
+  "laneId": "hoa-guide",
+  "angle": "Archive",
+  "concept": "Hoa Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "holiday-market-guide-mcp",
+  "lane": "Holiday Market",
+  "laneId": "holiday-market",
+  "angle": "Budget",
+  "concept": "Holiday Market Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "home-equity-guide-mcp",
+  "lane": "Home Equity",
+  "laneId": "home-equity",
+  "angle": "Simulator",
+  "concept": "Home Equity Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "home-inspection-checklist-mcp",
+  "lane": "Home Inspection",
+  "laneId": "home-inspection",
+  "angle": "Compare",
+  "concept": "Home Inspection Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "homeadvisor-pro-guide-mcp",
+  "lane": "Homeadvisor Pro",
+  "laneId": "homeadvisor-pro",
+  "angle": "Tracker",
+  "concept": "Homeadvisor Pro Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "honeymoon-planner-mcp",
+  "lane": "Honeymoon Planner",
+  "laneId": "honeymoon-planner",
+  "angle": "Audit",
+  "concept": "Honeymoon Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hot-air-balloon-guide-mcp",
+  "lane": "Hot Air",
+  "laneId": "hot-air",
+  "angle": "Planner",
+  "concept": "Hot Air Balloon",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "houseplant-care-guide-mcp",
+  "lane": "Houseplant Care",
+  "laneId": "houseplant-care",
+  "angle": "Matcher",
+  "concept": "Houseplant Care Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "housewarming-guide-mcp",
+  "lane": "Housewarming Guide",
+  "laneId": "housewarming-guide",
+  "angle": "Archive",
+  "concept": "Housewarming Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hunting-license-guide-mcp",
+  "lane": "Hunting License",
+  "laneId": "hunting-license",
+  "angle": "Budget",
+  "concept": "Hunting License Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hvac-cert-prep-mcp",
+  "lane": "Hvac Cert",
+  "laneId": "hvac-cert",
+  "angle": "Simulator",
+  "concept": "Hvac Cert Prep",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "instacart-shopper-guide-mcp",
+  "lane": "Instacart Shopper",
+  "laneId": "instacart-shopper",
+  "angle": "Compare",
+  "concept": "Instacart Shopper Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "intermittent-fasting-tracker-mcp",
+  "lane": "Intermittent Fasting",
+  "laneId": "intermittent-fasting",
+  "angle": "Tracker",
+  "concept": "Intermittent Fasting Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "irs-payment-plan-guide-mcp",
+  "lane": "Irs Payment",
+  "laneId": "irs-payment",
+  "angle": "Audit",
+  "concept": "Irs Payment Plan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "irs-refund-tracker-mcp",
+  "lane": "Irs Refund",
+  "laneId": "irs-refund",
+  "angle": "Planner",
+  "concept": "Irs Refund Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "jetblue-trueblue-guide-mcp",
+  "lane": "Jetblue Trueblue",
+  "laneId": "jetblue-trueblue",
+  "angle": "Matcher",
+  "concept": "Jetblue Trueblue Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "july-fourth-event-mcp",
+  "lane": "July Fourth",
+  "laneId": "july-fourth",
+  "angle": "Archive",
+  "concept": "July Fourth Event",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "juneteenth-guide-mcp",
+  "lane": "Juneteenth Guide",
+  "laneId": "juneteenth-guide",
+  "angle": "Budget",
+  "concept": "Juneteenth Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "jury-duty-guide-mcp",
+  "lane": "Jury Duty",
+  "laneId": "jury-duty",
+  "angle": "Simulator",
+  "concept": "Jury Duty Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "karaoke-bar-finder-mcp",
+  "lane": "Karaoke Bar",
+  "laneId": "karaoke-bar",
+  "angle": "Compare",
+  "concept": "Karaoke Bar Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "keto-meal-plan-mcp",
+  "lane": "Keto Meal",
+  "laneId": "keto-meal",
+  "angle": "Tracker",
+  "concept": "Keto Meal Plan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "kwanzaa-guide-mcp",
+  "lane": "Kwanzaa Guide",
+  "laneId": "kwanzaa-guide",
+  "angle": "Audit",
+  "concept": "Kwanzaa Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "la-fitness-class-guide-mcp",
+  "lane": "La Fitness",
+  "laneId": "la-fitness",
+  "angle": "Planner",
+  "concept": "La Fitness Class",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "labor-day-guide-mcp",
+  "lane": "Labor Day",
+  "laneId": "labor-day",
+  "angle": "Matcher",
+  "concept": "Labor Day Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "landlord-tenant-guide-mcp",
+  "lane": "Landlord Tenant",
+  "laneId": "landlord-tenant",
+  "angle": "Archive",
+  "concept": "Landlord Tenant Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "laser-tag-finder-mcp",
+  "lane": "Laser Tag",
+  "laneId": "laser-tag",
+  "angle": "Budget",
+  "concept": "Laser Tag Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lawn-care-schedule-mcp",
+  "lane": "Lawn Care",
+  "laneId": "lawn-care",
+  "angle": "Simulator",
+  "concept": "Lawn Care Schedule",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "legal-aid-finder-mcp",
+  "lane": "Legal Aid",
+  "laneId": "legal-aid",
+  "angle": "Compare",
+  "concept": "Legal Aid Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lemon-law-guide-mcp",
+  "lane": "Lemon Law",
+  "laneId": "lemon-law",
+  "angle": "Tracker",
+  "concept": "Lemon Law Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "library-card-guide-mcp",
+  "lane": "Library Card",
+  "laneId": "library-card",
+  "angle": "Audit",
+  "concept": "Library Card Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "little-league-guide-mcp",
+  "lane": "Little League",
+  "laneId": "little-league",
+  "angle": "Planner",
+  "concept": "Little League Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "living-will-guide-mcp",
+  "lane": "Living Will",
+  "laneId": "living-will",
+  "angle": "Matcher",
+  "concept": "Living Will Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lsat-prep-guide-mcp",
+  "lane": "Lsat Prep",
+  "laneId": "lsat-prep",
+  "angle": "Archive",
+  "concept": "Lsat Prep Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lunar-new-year-guide-mcp",
+  "lane": "Lunar New",
+  "laneId": "lunar-new",
+  "angle": "Budget",
+  "concept": "Lunar New Year",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "marathon-training-plan-mcp",
+  "lane": "Marathon Training",
+  "laneId": "marathon-training",
+  "angle": "Simulator",
+  "concept": "Marathon Training Plan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "march-madness-bracket-mcp",
+  "lane": "March Madness",
+  "laneId": "march-madness",
+  "angle": "Compare",
+  "concept": "March Madness Bracket",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mardi-gras-guide-mcp",
+  "lane": "Mardi Gras",
+  "laneId": "mardi-gras",
+  "angle": "Tracker",
+  "concept": "Mardi Gras Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "martial-arts-finder-mcp",
+  "lane": "Martial Arts",
+  "laneId": "martial-arts",
+  "angle": "Audit",
+  "concept": "Martial Arts Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mcat-prep-guide-mcp",
+  "lane": "Mcat Prep",
+  "laneId": "mcat-prep",
+  "angle": "Planner",
+  "concept": "Mcat Prep Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "meals-on-wheels-guide-mcp",
+  "lane": "Meals On",
+  "laneId": "meals-on",
+  "angle": "Matcher",
+  "concept": "Meals On Wheels",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "medicaid-eligibility-guide-mcp",
+  "lane": "Medicaid Eligibility",
+  "laneId": "medicaid-eligibility",
+  "angle": "Archive",
+  "concept": "Medicaid Eligibility Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "medicare-plan-compare-mcp",
+  "lane": "Medicare Plan",
+  "laneId": "medicare-plan",
+  "angle": "Budget",
+  "concept": "Medicare Plan Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mediterranean-diet-guide-mcp",
+  "lane": "Mediterranean Diet",
+  "laneId": "mediterranean-diet",
+  "angle": "Simulator",
+  "concept": "Mediterranean Diet Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "megabus-ticket-guide-mcp",
+  "lane": "Megabus Ticket",
+  "laneId": "megabus-ticket",
+  "angle": "Compare",
+  "concept": "Megabus Ticket Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "memorial-day-guide-mcp",
+  "lane": "Memorial Day",
+  "laneId": "memorial-day",
+  "angle": "Tracker",
+  "concept": "Memorial Day Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mini-golf-finder-mcp",
+  "lane": "Mini Golf",
+  "laneId": "mini-golf",
+  "angle": "Audit",
+  "concept": "Mini Golf Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mit-admissions-guide-mcp",
+  "lane": "Mit Admissions",
+  "laneId": "mit-admissions",
+  "angle": "Planner",
+  "concept": "Mit Admissions Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mlb-score-tracker-mcp",
+  "lane": "Mlb Score",
+  "laneId": "mlb-score",
+  "angle": "Matcher",
+  "concept": "Mlb Score Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mlk-day-guide-mcp",
+  "lane": "Mlk Day",
+  "laneId": "mlk-day",
+  "angle": "Archive",
+  "concept": "Mlk Day Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mls-score-tracker-mcp",
+  "lane": "Mls Score",
+  "laneId": "mls-score",
+  "angle": "Budget",
+  "concept": "Mls Score Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mold-removal-guide-mcp",
+  "lane": "Mold Removal",
+  "laneId": "mold-removal",
+  "angle": "Simulator",
+  "concept": "Mold Removal Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mortgage-refi-guide-mcp",
+  "lane": "Mortgage Refi",
+  "laneId": "mortgage-refi",
+  "angle": "Compare",
+  "concept": "Mortgage Refi Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mothers-day-guide-mcp",
+  "lane": "Mothers Day",
+  "laneId": "mothers-day",
+  "angle": "Tracker",
+  "concept": "Mothers Day Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "motorcycle-license-guide-mcp",
+  "lane": "Motorcycle License",
+  "laneId": "motorcycle-license",
+  "angle": "Audit",
+  "concept": "Motorcycle License Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "movie-theater-guide-mcp",
+  "lane": "Movie Theater",
+  "laneId": "movie-theater",
+  "angle": "Planner",
+  "concept": "Movie Theater Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "museum-pass-guide-mcp",
+  "lane": "Museum Pass",
+  "laneId": "museum-pass",
+  "angle": "Matcher",
+  "concept": "Museum Pass Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "music-lesson-finder-mcp",
+  "lane": "Music Lesson",
+  "laneId": "music-lesson",
+  "angle": "Archive",
+  "concept": "Music Lesson Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "name-change-guide-mcp",
+  "lane": "Name Change",
+  "laneId": "name-change",
+  "angle": "Budget",
+  "concept": "Name Change Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nanny-contract-guide-mcp",
+  "lane": "Nanny Contract",
+  "laneId": "nanny-contract",
+  "angle": "Simulator",
+  "concept": "Nanny Contract Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nascar-schedule-mcp",
+  "lane": "Nascar Schedule",
+  "laneId": "nascar-schedule",
+  "angle": "Compare",
+  "concept": "Nascar Schedule",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "national-park-passport-mcp",
+  "lane": "National Park",
+  "laneId": "national-park",
+  "angle": "Tracker",
+  "concept": "National Park Passport",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "national-parks-week-mcp",
+  "lane": "National Parks",
+  "laneId": "national-parks",
+  "angle": "Audit",
+  "concept": "National Parks Week",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nfl-score-tracker-mcp",
+  "lane": "Nfl Score",
+  "laneId": "nfl-score",
+  "angle": "Planner",
+  "concept": "Nfl Score Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "notary-public-guide-mcp",
+  "lane": "Notary Public",
+  "laneId": "notary-public",
+  "angle": "Matcher",
+  "concept": "Notary Public Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nurses-week-guide-mcp",
+  "lane": "Nurses Week",
+  "laneId": "nurses-week",
+  "angle": "Archive",
+  "concept": "Nurses Week Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nursing-nclex-prep-mcp",
+  "lane": "Nursing Nclex",
+  "laneId": "nursing-nclex",
+  "angle": "Budget",
+  "concept": "Nursing Nclex Prep",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "obituary-writer-mcp",
+  "lane": "Obituary Writer",
+  "laneId": "obituary-writer",
+  "angle": "Simulator",
+  "concept": "Obituary Writer",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "olympics-schedule-mcp",
+  "lane": "Olympics Schedule",
+  "laneId": "olympics-schedule",
+  "angle": "Compare",
+  "concept": "Olympics Schedule",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "orange-theory-booking-mcp",
+  "lane": "Orange Theory",
+  "laneId": "orange-theory",
+  "angle": "Tracker",
+  "concept": "Orange Theory Booking",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "osha-safety-guide-mcp",
+  "lane": "Osha Safety",
+  "laneId": "osha-safety",
+  "angle": "Audit",
+  "concept": "Osha Safety Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "paintball-field-finder-mcp",
+  "lane": "Paintball Field",
+  "laneId": "paintball-field",
+  "angle": "Planner",
+  "concept": "Paintball Field Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "paleo-meal-plan-mcp",
+  "lane": "Paleo Meal",
+  "laneId": "paleo-meal",
+  "angle": "Matcher",
+  "concept": "Paleo Meal Plan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "passport-photo-guide-mcp",
+  "lane": "Passport Photo",
+  "laneId": "passport-photo",
+  "angle": "Archive",
+  "concept": "Passport Photo Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "passport-renewal-guide-mcp",
+  "lane": "Passport Renewal",
+  "laneId": "passport-renewal",
+  "angle": "Budget",
+  "concept": "Passport Renewal Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pawn-shop-guide-mcp",
+  "lane": "Pawn Shop",
+  "laneId": "pawn-shop",
+  "angle": "Simulator",
+  "concept": "Pawn Shop Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pest-control-guide-mcp",
+  "lane": "Pest Control",
+  "laneId": "pest-control",
+  "angle": "Compare",
+  "concept": "Pest Control Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pet-adoption-guide-mcp",
+  "lane": "Pet Adoption",
+  "laneId": "pet-adoption",
+  "angle": "Tracker",
+  "concept": "Pet Adoption Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pet-insurance-compare-mcp",
+  "lane": "Pet Insurance",
+  "laneId": "pet-insurance",
+  "angle": "Audit",
+  "concept": "Pet Insurance Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pga-tour-schedule-mcp",
+  "lane": "Pga Tour",
+  "laneId": "pga-tour",
+  "angle": "Planner",
+  "concept": "Pga Tour Schedule",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pilates-workout-guide-mcp",
+  "lane": "Pilates Workout",
+  "laneId": "pilates-workout",
+  "angle": "Matcher",
+  "concept": "Pilates Workout Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "police-week-guide-mcp",
+  "lane": "Police Week",
+  "laneId": "police-week",
+  "angle": "Archive",
+  "concept": "Police Week Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pop-warner-guide-mcp",
+  "lane": "Pop Warner",
+  "laneId": "pop-warner",
+  "angle": "Budget",
+  "concept": "Pop Warner Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "porch-contractor-guide-mcp",
+  "lane": "Porch Contractor",
+  "laneId": "porch-contractor",
+  "angle": "Simulator",
+  "concept": "Porch Contractor Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "power-of-attorney-guide-mcp",
+  "lane": "Power Of",
+  "laneId": "power-of",
+  "angle": "Compare",
+  "concept": "Power Of Attorney",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "preschool-finder-mcp",
+  "lane": "Preschool Finder",
+  "laneId": "preschool-finder",
+  "angle": "Tracker",
+  "concept": "Preschool Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "presidents-day-guide-mcp",
+  "lane": "Presidents Day",
+  "laneId": "presidents-day",
+  "angle": "Audit",
+  "concept": "Presidents Day Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "probate-guide-mcp",
+  "lane": "Probate Guide",
+  "laneId": "probate-guide",
+  "angle": "Planner",
+  "concept": "Probate Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "property-tax-appeal-mcp",
+  "lane": "Property Tax",
+  "laneId": "property-tax",
+  "angle": "Matcher",
+  "concept": "Property Tax Appeal",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pumpkin-patch-finder-mcp",
+  "lane": "Pumpkin Patch",
+  "laneId": "pumpkin-patch",
+  "angle": "Archive",
+  "concept": "Pumpkin Patch Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "quinceanera-guide-mcp",
+  "lane": "Quinceanera Guide",
+  "laneId": "quinceanera-guide",
+  "angle": "Budget",
+  "concept": "Quinceanera Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "radon-test-guide-mcp",
+  "lane": "Radon Test",
+  "laneId": "radon-test",
+  "angle": "Simulator",
+  "concept": "Radon Test Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "real-estate-license-prep-mcp",
+  "lane": "Real Estate",
+  "laneId": "real-estate",
+  "angle": "Compare",
+  "concept": "Real Estate License",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "record-store-finder-mcp",
+  "lane": "Record Store",
+  "laneId": "record-store",
+  "angle": "Tracker",
+  "concept": "Record Store Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "red-cross-blood-drive-mcp",
+  "lane": "Red Cross",
+  "laneId": "red-cross",
+  "angle": "Audit",
+  "concept": "Red Cross Blood",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "renters-insurance-guide-mcp",
+  "lane": "Renters Insurance",
+  "laneId": "renters-insurance",
+  "angle": "Planner",
+  "concept": "Renters Insurance Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "retirement-party-guide-mcp",
+  "lane": "Retirement Party",
+  "laneId": "retirement-party",
+  "angle": "Matcher",
+  "concept": "Retirement Party Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "reverse-mortgage-guide-mcp",
+  "lane": "Reverse Mortgage",
+  "laneId": "reverse-mortgage",
+  "angle": "Archive",
+  "concept": "Reverse Mortgage Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "rv-driving-guide-mcp",
+  "lane": "Rv Driving",
+  "laneId": "rv-driving",
+  "angle": "Budget",
+  "concept": "Rv Driving Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "rv-park-finder-mcp",
+  "lane": "Rv Park",
+  "laneId": "rv-park",
+  "angle": "Simulator",
+  "concept": "Rv Park Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "salvation-army-pickup-mcp",
+  "lane": "Salvation Army",
+  "laneId": "salvation-army",
+  "angle": "Compare",
+  "concept": "Salvation Army Pickup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sat-prep-guide-mcp",
+  "lane": "Sat Prep",
+  "laneId": "sat-prep",
+  "angle": "Tracker",
+  "concept": "Sat Prep Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "scuba-cert-guide-mcp",
+  "lane": "Scuba Cert",
+  "laneId": "scuba-cert",
+  "angle": "Audit",
+  "concept": "Scuba Cert Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "security-deposit-guide-mcp",
+  "lane": "Security Deposit",
+  "laneId": "security-deposit",
+  "angle": "Planner",
+  "concept": "Security Deposit Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "senior-driver-guide-mcp",
+  "lane": "Senior Driver",
+  "laneId": "senior-driver",
+  "angle": "Matcher",
+  "concept": "Senior Driver Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "skating-rink-finder-mcp",
+  "lane": "Skating Rink",
+  "laneId": "skating-rink",
+  "angle": "Archive",
+  "concept": "Skating Rink Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ski-lesson-finder-mcp",
+  "lane": "Ski Lesson",
+  "laneId": "ski-lesson",
+  "angle": "Budget",
+  "concept": "Ski Lesson Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "skydiving-guide-mcp",
+  "lane": "Skydiving Guide",
+  "laneId": "skydiving-guide",
+  "angle": "Simulator",
+  "concept": "Skydiving Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "small-business-week-mcp",
+  "lane": "Small Business",
+  "laneId": "small-business",
+  "angle": "Compare",
+  "concept": "Small Business Week",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "small-claims-guide-mcp",
+  "lane": "Small Claims",
+  "laneId": "small-claims",
+  "angle": "Tracker",
+  "concept": "Small Claims Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "snowboard-guide-mcp",
+  "lane": "Snowboard Guide",
+  "laneId": "snowboard-guide",
+  "angle": "Audit",
+  "concept": "Snowboard Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "soccer-league-finder-mcp",
+  "lane": "Soccer League",
+  "laneId": "soccer-league",
+  "angle": "Planner",
+  "concept": "Soccer League Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "social-security-benefits-mcp",
+  "lane": "Social Security",
+  "laneId": "social-security",
+  "angle": "Matcher",
+  "concept": "Social Security Benefits",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "southwest-boarding-guide-mcp",
+  "lane": "Southwest Boarding",
+  "laneId": "southwest-boarding",
+  "angle": "Archive",
+  "concept": "Southwest Boarding Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "spirit-baggage-guide-mcp",
+  "lane": "Spirit Baggage",
+  "laneId": "spirit-baggage",
+  "angle": "Budget",
+  "concept": "Spirit Baggage Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "st-patricks-guide-mcp",
+  "lane": "St Patricks",
+  "laneId": "st-patricks",
+  "angle": "Simulator",
+  "concept": "St Patricks Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "stanford-admissions-guide-mcp",
+  "lane": "Stanford Admissions",
+  "laneId": "stanford-admissions",
+  "angle": "Compare",
+  "concept": "Stanford Admissions Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "state-dept-travel-advisory-mcp",
+  "lane": "State Dept",
+  "laneId": "state-dept",
+  "angle": "Tracker",
+  "concept": "State Dept Travel",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "state-park-pass-guide-mcp",
+  "lane": "State Park",
+  "laneId": "state-park",
+  "angle": "Audit",
+  "concept": "State Park Pass",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "super-bowl-party-guide-mcp",
+  "lane": "Super Bowl",
+  "laneId": "super-bowl",
+  "angle": "Planner",
+  "concept": "Super Bowl Party",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "supreme-court-docket-mcp",
+  "lane": "Supreme Court",
+  "laneId": "supreme-court",
+  "angle": "Matcher",
+  "concept": "Supreme Court Docket",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "surf-lesson-finder-mcp",
+  "lane": "Surf Lesson",
+  "laneId": "surf-lesson",
+  "angle": "Archive",
+  "concept": "Surf Lesson Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "swim-lesson-finder-mcp",
+  "lane": "Swim Lesson",
+  "laneId": "swim-lesson",
+  "angle": "Budget",
+  "concept": "Swim Lesson Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "taskrabbit-task-guide-mcp",
+  "lane": "Taskrabbit Task",
+  "laneId": "taskrabbit-task",
+  "angle": "Simulator",
+  "concept": "Taskrabbit Task Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "teachers-week-guide-mcp",
+  "lane": "Teachers Week",
+  "laneId": "teachers-week",
+  "angle": "Compare",
+  "concept": "Teachers Week Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "teen-driver-guide-mcp",
+  "lane": "Teen Driver",
+  "laneId": "teen-driver",
+  "angle": "Tracker",
+  "concept": "Teen Driver Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tennis-lesson-finder-mcp",
+  "lane": "Tennis Lesson",
+  "laneId": "tennis-lesson",
+  "angle": "Audit",
+  "concept": "Tennis Lesson Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "termite-inspection-guide-mcp",
+  "lane": "Termite Inspection",
+  "laneId": "termite-inspection",
+  "angle": "Planner",
+  "concept": "Termite Inspection Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "thanksgiving-dinner-guide-mcp",
+  "lane": "Thanksgiving Dinner",
+  "laneId": "thanksgiving-dinner",
+  "angle": "Matcher",
+  "concept": "Thanksgiving Dinner Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "theme-park-ticket-mcp",
+  "lane": "Theme Park",
+  "laneId": "theme-park",
+  "angle": "Archive",
+  "concept": "Theme Park Ticket",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "thrift-store-finder-mcp",
+  "lane": "Thrift Store",
+  "laneId": "thrift-store",
+  "angle": "Budget",
+  "concept": "Thrift Store Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "trampoline-park-guide-mcp",
+  "lane": "Trampoline Park",
+  "laneId": "trampoline-park",
+  "angle": "Simulator",
+  "concept": "Trampoline Park Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "truck-driver-guide-mcp",
+  "lane": "Truck Driver",
+  "laneId": "truck-driver",
+  "angle": "Compare",
+  "concept": "Truck Driver Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tsa-precheck-guide-mcp",
+  "lane": "Tsa Precheck",
+  "laneId": "tsa-precheck",
+  "angle": "Tracker",
+  "concept": "Tsa Precheck Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tsa-wait-time-guide-mcp",
+  "lane": "Tsa Wait",
+  "laneId": "tsa-wait",
+  "angle": "Audit",
+  "concept": "Tsa Wait Time",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tutor-finder-mcp",
+  "lane": "Tutor Finder",
+  "laneId": "tutor-finder",
+  "angle": "Planner",
+  "concept": "Tutor Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tuxedo-rental-guide-mcp",
+  "lane": "Tuxedo Rental",
+  "laneId": "tuxedo-rental",
+  "angle": "Matcher",
+  "concept": "Tuxedo Rental Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "uber-driver-guide-mcp",
+  "lane": "Uber Driver",
+  "laneId": "uber-driver",
+  "angle": "Archive",
+  "concept": "Uber Driver Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ufc-result-tracker-mcp",
+  "lane": "Ufc Result",
+  "laneId": "ufc-result",
+  "angle": "Budget",
+  "concept": "Ufc Result Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "united-airlines-guide-mcp",
+  "lane": "United Airlines",
+  "laneId": "united-airlines",
+  "angle": "Simulator",
+  "concept": "United Airlines Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "united-mileageplus-tracker-mcp",
+  "lane": "United Mileageplus",
+  "laneId": "united-mileageplus",
+  "angle": "Compare",
+  "concept": "United Mileageplus Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ups-tracking-guide-mcp",
+  "lane": "Ups Tracking",
+  "laneId": "ups-tracking",
+  "angle": "Tracker",
+  "concept": "Ups Tracking Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "usda-loan-guide-mcp",
+  "lane": "Usda Loan",
+  "laneId": "usda-loan",
+  "angle": "Audit",
+  "concept": "Usda Loan Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "usps-po-box-finder-mcp",
+  "lane": "Usps Po",
+  "laneId": "usps-po",
+  "angle": "Planner",
+  "concept": "Usps Po Box",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "usps-rate-finder-mcp",
+  "lane": "Usps Rate",
+  "laneId": "usps-rate",
+  "angle": "Matcher",
+  "concept": "Usps Rate Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "usps-tracking-guide-mcp",
+  "lane": "Usps Tracking",
+  "laneId": "usps-tracking",
+  "angle": "Archive",
+  "concept": "Usps Tracking Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "va-benefits-guide-mcp",
+  "lane": "Va Benefits",
+  "laneId": "va-benefits",
+  "angle": "Budget",
+  "concept": "Va Benefits Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "va-loan-guide-mcp",
+  "lane": "Va Loan",
+  "laneId": "va-loan",
+  "angle": "Simulator",
+  "concept": "Va Loan Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "valentines-day-guide-mcp",
+  "lane": "Valentines Day",
+  "laneId": "valentines-day",
+  "angle": "Compare",
+  "concept": "Valentines Day Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "vegan-meal-plan-mcp",
+  "lane": "Vegan Meal",
+  "laneId": "vegan-meal",
+  "angle": "Tracker",
+  "concept": "Vegan Meal Plan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "vet-cost-guide-mcp",
+  "lane": "Vet Cost",
+  "laneId": "vet-cost",
+  "angle": "Audit",
+  "concept": "Vet Cost Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "veterans-day-guide-mcp",
+  "lane": "Veterans Day",
+  "laneId": "veterans-day",
+  "angle": "Planner",
+  "concept": "Veterans Day Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "voter-registration-guide-mcp",
+  "lane": "Voter Registration",
+  "laneId": "voter-registration",
+  "angle": "Matcher",
+  "concept": "Voter Registration Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wag-dog-walker-guide-mcp",
+  "lane": "Wag Dog",
+  "laneId": "wag-dog",
+  "angle": "Archive",
+  "concept": "Wag Dog Walker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "water-park-guide-mcp",
+  "lane": "Water Park",
+  "laneId": "water-park",
+  "angle": "Budget",
+  "concept": "Water Park Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "weather-gov-alerts-mcp",
+  "lane": "Weather Gov",
+  "laneId": "weather-gov",
+  "angle": "Simulator",
+  "concept": "Weather Gov Alerts",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wedding-budget-guide-mcp",
+  "lane": "Wedding Budget",
+  "laneId": "wedding-budget",
+  "angle": "Compare",
+  "concept": "Wedding Budget Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wedding-venue-finder-mcp",
+  "lane": "Wedding Venue",
+  "laneId": "wedding-venue",
+  "angle": "Tracker",
+  "concept": "Wedding Venue Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "white-house-briefing-mcp",
+  "lane": "White House",
+  "laneId": "white-house",
+  "angle": "Audit",
+  "concept": "White House Briefing",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wine-tour-guide-mcp",
+  "lane": "Wine Tour",
+  "laneId": "wine-tour",
+  "angle": "Planner",
+  "concept": "Wine Tour Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "world-cup-schedule-mcp",
+  "lane": "World Cup",
+  "laneId": "world-cup",
+  "angle": "Matcher",
+  "concept": "World Cup Schedule",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "yahoo-fantasy-guide-mcp",
+  "lane": "Yahoo Fantasy",
+  "laneId": "yahoo-fantasy",
+  "angle": "Archive",
+  "concept": "Yahoo Fantasy Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "yale-admissions-guide-mcp",
+  "lane": "Yale Admissions",
+  "laneId": "yale-admissions",
+  "angle": "Budget",
+  "concept": "Yale Admissions Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ymca-class-schedule-mcp",
+  "lane": "Ymca Class",
+  "laneId": "ymca-class",
+  "angle": "Simulator",
+  "concept": "Ymca Class Schedule",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "yoga-pose-guide-mcp",
+  "lane": "Yoga Pose",
+  "laneId": "yoga-pose",
+  "angle": "Compare",
+  "concept": "Yoga Pose Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "zoo-ticket-guide-mcp",
+  "lane": "Zoo Ticket",
+  "laneId": "zoo-ticket",
+  "angle": "Tracker",
+  "concept": "Zoo Ticket Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ }
+]

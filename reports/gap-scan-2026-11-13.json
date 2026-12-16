@@ -1,0 +1,1691 @@
+{
+  "scannedAt": "2026-11-13",
+  "results": [
+    {
+      "id": "amf",
+      "q": "amf 3d printing",
+      "tokens": [
+        "amf"
+      ],
+      "domain": "3D print",
+      "ext": ".amf",
+      "note": "additive manufacturing",
+      "npmMatches": 6,
+      "npmParsers": [
+        "@jscad/amf-serializer",
+        "@jscad/amf-deserializer",
+        "@astronautlabs/amf"
+      ],
+      "npmTop": [
+        "online-3d-viewer",
+        "amf-client-js",
+        "three",
+        "@meshy-ai/meshy-mcp-server",
+        "d3-force-3d",
+        "@api-components/amf-helper-mixin"
+      ],
+      "probes": [
+        "amf",
+        "amfjs",
+        "node-amf"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "a2l",
+      "q": "a2l",
+      "tokens": [
+        "a2l",
+        "asap2"
+      ],
+      "domain": "Automotive",
+      "ext": ".a2l",
+      "note": "ECU calibration description",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "candied",
+        "omni-viewer-core",
+        "dbc-can",
+        "agent2linear",
+        "a2l-ui-component",
+        "@hyydev/3d-printagent"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "fibex",
+      "q": "fibex",
+      "tokens": [
+        "fibex"
+      ],
+      "domain": "Automotive",
+      "ext": ".fibex",
+      "note": "vehicle network description",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "jermsoft-wirelesscore",
+        "fba-cli"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "lin-ldf",
+      "q": "ldf lin description",
+      "tokens": [
+        "ldf"
+      ],
+      "domain": "Automotive",
+      "ext": ".ldf",
+      "note": "LIN description file",
+      "npmMatches": 6,
+      "npmParsers": [
+        "lin-ldf"
+      ],
+      "npmTop": [
+        "rdf-test-suite-ldf",
+        "@jbr-hook/sparql-endpoint-ldf",
+        "@linear/cli",
+        "@lowdefy/e2e-utils",
+        "@types/hammerjs",
+        "get-symbol-description"
+      ],
+      "probes": [
+        "ldf"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "mrc",
+      "q": "mrc cryo-em",
+      "tokens": [
+        "mrc"
+      ],
+      "domain": "Bioimaging",
+      "ext": ".mrc",
+      "note": "cryo-EM volumes",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "cryonic",
+        "@mrfentmen/emdb-mcp",
+        "cryo",
+        "xcraft-core-cryo",
+        "ajv-formats",
+        "prettier"
+      ],
+      "probes": [
+        "mrc",
+        "mrcjs"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ome-tiff",
+      "q": "ome-tiff",
+      "tokens": [
+        "ome-tiff"
+      ],
+      "domain": "Bioimaging",
+      "ext": ".ome.tif",
+      "note": "microscopy images",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "@niivue/nv-ext-tile",
+        "@cytario/web",
+        "@niivue/nv-ext-wsi",
+        "@vitessce/ome-tiff",
+        "@fideus-labs/fiff",
+        "utif2"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "dgn",
+      "q": "dgn",
+      "tokens": [
+        "dgn"
+      ],
+      "domain": "CAD",
+      "ext": ".dgn",
+      "note": "MicroStation",
+      "npmMatches": 5,
+      "npmParsers": [],
+      "npmTop": [
+        "cadkit-wasm",
+        "dgn-contexts",
+        "aspose-cad",
+        "@rasterex/viewer",
+        "dungeon-snap",
+        "@bentley/dgn-connector-schema"
+      ],
+      "probes": [],
+      "mcpNames": [
+        "io.github.musadgn/codereach-mcp"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "iges",
+      "q": "iges",
+      "tokens": [
+        "iges"
+      ],
+      "domain": "CAD",
+      "ext": ".igs",
+      "note": "CAD exchange",
+      "npmMatches": 3,
+      "npmParsers": [
+        "three-iges-loader",
+        "@thi.ng/iges"
+      ],
+      "npmTop": [
+        "@plasius/gpu-model-iges",
+        "@tx-code/occt-js",
+        "@file-viewer/geometry-engine",
+        "three-iges-loader",
+        "@thi.ng/iges",
+        "@meshioplusplus/wasm"
+      ],
+      "probes": [],
+      "mcpNames": [
+        "app.openkrill/school-digest",
+        "cc.aiones/x-news-digest",
+        "co.kymac.feeds/feed-digest",
+        "com.apished/hash-digest-tool",
+        "com.footdigest/footdigest",
+        "com.metaltakip/digest"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "jt",
+      "q": "jt",
+      "tokens": [
+        "jt"
+      ],
+      "domain": "CAD",
+      "ext": ".jt",
+      "note": "Siemens JT",
+      "npmMatches": 29,
+      "npmParsers": [],
+      "npmTop": [
+        "jt",
+        "cz-jt",
+        "@leevan/jtui",
+        "jtui3.0",
+        "@jt-icons/icon-vue-components",
+        "jt-mailer"
+      ],
+      "probes": [
+        "jt"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": "HTTP 422"
+    },
+    {
+      "id": "cml",
+      "q": "chemical markup language",
+      "tokens": [
+        "cml"
+      ],
+      "domain": "Chemistry",
+      "ext": ".cml",
+      "note": "chemical markup",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "htm",
+        "@loaders.gl/xml",
+        "language-map",
+        "language-subtag-registry",
+        "chemical-elements",
+        "@deepseek-ai/dsh-util-code-language"
+      ],
+      "probes": [
+        "cml"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "inchi",
+      "q": "inchi",
+      "tokens": [
+        "inchi"
+      ],
+      "domain": "Chemistry",
+      "ext": ".inchi",
+      "note": "chemical identifiers",
+      "npmMatches": 5,
+      "npmParsers": [
+        "inchi-js",
+        "inchi-server"
+      ],
+      "npmTop": [
+        "inchi",
+        "inchi-js",
+        "@manufac-analytics/inchi",
+        "inchi-server",
+        "chemical-mixtures",
+        "@haybarn/ext-ducksmiles-h1-5-6"
+      ],
+      "probes": [
+        "inchi"
+      ],
+      "mcpNames": [
+        "com.finchiefs/research",
+        "com.massageinchina/mcp",
+        "io.github.garyyang-finchip/foga",
+        "uz.birinchishop/partner"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "mol2",
+      "q": "mol2",
+      "tokens": [
+        "mol2"
+      ],
+      "domain": "Chemistry",
+      "ext": ".mol2",
+      "note": "molecular structures",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "struct-preview-react",
+        "3dmol",
+        "megane-viewer",
+        "@kent-tokyo/chematic",
+        "@nice2dev/ui-science",
+        "oplgen"
+      ],
+      "probes": [],
+      "mcpNames": [
+        "io.github.amol21p/interactive-terminal"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "def",
+      "q": "def",
+      "tokens": [
+        "def"
+      ],
+      "domain": "EDA",
+      "ext": ".def",
+      "note": "placement data",
+      "npmMatches": 33,
+      "npmParsers": [
+        "@shanzhai/convert-svg-document-to-def-step",
+        "@rederly/webwork-def-parser"
+      ],
+      "npmTop": [
+        "def",
+        "@manycore/def-next-cli",
+        "@aws/fully-qualified-names",
+        "@line/abc-def-react",
+        "def-prop",
+        "obj-def"
+      ],
+      "probes": [
+        "def",
+        "defjs",
+        "node-def"
+      ],
+      "mcpNames": [
+        "com.apidefects/errata",
+        "com.australiawidefirstaid/courses",
+        "com.australiawidefirstaid/docs",
+        "com.brainonbnb/defi-agent",
+        "com.claudeforcompliance/mortgage-regs",
+        "com.confidance-defi/mcp"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "lef",
+      "q": "lef",
+      "tokens": [
+        "lef"
+      ],
+      "domain": "EDA",
+      "ext": ".lef",
+      "note": "cell abstracts",
+      "npmMatches": 4,
+      "npmParsers": [
+        "@saidake/lef-install"
+      ],
+      "npmTop": [
+        "lef",
+        "@canner/antd-array-tab_left",
+        "@saidake/lef-install",
+        "@saidake/lef-react-typescript",
+        "@groundline/gl-antd-collection-tab_left",
+        "@saidake/lef-react-default"
+      ],
+      "probes": [
+        "lef"
+      ],
+      "mcpNames": [
+        "ai.candlefeed/candlefeed-mcp",
+        "app.leftblank/office",
+        "ch.1820/telefonbuch",
+        "click.findyourrolefirst/jobfeed",
+        "com.agentlefs/agentlefs"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "liberty",
+      "q": "liberty",
+      "tokens": [
+        "liberty"
+      ],
+      "domain": "EDA",
+      "ext": ".lib",
+      "note": "cell timing",
+      "npmMatches": 20,
+      "npmParsers": [
+        "@liberty-rider/flexpolyline"
+      ],
+      "npmTop": [
+        "liberty",
+        "@libertyti/ai",
+        "livre-liberty",
+        "lcx-liberty-sdk",
+        "strong-liberty-pm",
+        "apiconnect-collective-unpack-cli"
+      ],
+      "probes": [
+        "liberty"
+      ],
+      "mcpNames": [
+        "io.github.LCX-AG/lcx-liberty-dex",
+        "io.github.usliberty/joint-genesis-mcp",
+        "net.libertycity/mods",
+        "org.nhliberty/liberty-ratings",
+        "win.liberty/liberty-win"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "saif",
+      "q": "saif",
+      "tokens": [
+        "saif"
+      ],
+      "domain": "EDA",
+      "ext": ".saif",
+      "note": "switching activity",
+      "npmMatches": 29,
+      "npmParsers": [
+        "@blackice27/saif-skills",
+        "dowload_ebok_letters_to_a_young_muslim_by_omar_saif_ghobash_igv11",
+        "mnaf-saif-cagu",
+        "saif-rn-a11y",
+        "mnaf-saif-cuagu",
+        "munafa-saif-cagus"
+      ],
+      "npmTop": [
+        "saif",
+        "saif-components-library",
+        "@blackice27/saif-skills",
+        "saifshines",
+        "@kazishariar/dua-saif-al-sagheer-data",
+        "dowload_ebok_letters_to_a_young_muslim_by_omar_saif_ghobash_igv11"
+      ],
+      "probes": [
+        "saif"
+      ],
+      "mcpNames": [
+        "ai.saifs/assessment-intelligence",
+        "ai.saifs/code-execution",
+        "ai.saifs/collections-optimizer",
+        "ai.saifs/customer-intelligence",
+        "ai.saifs/demand-forecasting",
+        "ai.saifs/hiring-fairness"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "spef",
+      "q": "spef",
+      "tokens": [
+        "spef"
+      ],
+      "domain": "EDA",
+      "ext": ".spef",
+      "note": "parasitics",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "fix",
+      "q": "fix protocol",
+      "tokens": [
+        "fixprotocol",
+        "fix-parser"
+      ],
+      "domain": "Finance",
+      "ext": ".fix",
+      "note": "trading session protocol",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "fix",
+        "fixio",
+        "fixjs",
+        "parse-fix",
+        "@homaiohq/napi-quickfix",
+        "@boarteam/fix"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "fpml",
+      "q": "fpml",
+      "tokens": [
+        "fpml"
+      ],
+      "domain": "Finance",
+      "ext": ".xml",
+      "note": "derivatives contracts",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@stratasql/strata-sql",
+        "@app4you/xsd2zod"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "iso20022",
+      "q": "iso20022",
+      "tokens": [
+        "iso20022",
+        "camt",
+        "pain"
+      ],
+      "domain": "Finance",
+      "ext": ".xml",
+      "note": "payments messages",
+      "npmMatches": 19,
+      "npmParsers": [
+        "iso20022",
+        "camt-parser",
+        "pain-001-001-03",
+        "@beneficial-strategies/iso20022-validate",
+        "@beneficial-strategies/iso20022-react",
+        "@beneficial-strategies/iso20022-serialize"
+      ],
+      "npmTop": [
+        "iso20022",
+        "iso20022.js",
+        "@taprsvp/iso20022_external_codes",
+        "camt-parser",
+        "@ekhineo/iso20022.js",
+        "pain-001-001-03"
+      ],
+      "probes": [
+        "iso20022",
+        "camt",
+        "camt-parser",
+        "camtjs",
+        "node-camt",
+        "pain",
+        "painjs"
+      ],
+      "mcpNames": [
+        "com.iso20022generator/mcp",
+        "io.github.CSOAI-ORG/iso20022-bridge-mcp",
+        "io.github.kreativeManish/iso20022-navigator",
+        "io.github.sebastienrousseau/ap2-iso20022",
+        "io.github.sebastienrousseau/iso20022-bank-profile-mcp",
+        "io.github.sebastienrousseau/iso20022-evidence-pack-mcp"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "mt940",
+      "q": "mt940",
+      "tokens": [
+        "mt940"
+      ],
+      "domain": "Finance",
+      "ext": ".940",
+      "note": "bank statement",
+      "npmMatches": 8,
+      "npmParsers": [
+        "mt940-js",
+        "@fin.cx/mt940",
+        "node-mt940",
+        "mt940-nodejs",
+        "@jewell-lgtm/mt940-js",
+        "mt940-ts"
+      ],
+      "npmTop": [
+        "mt940-js",
+        "mt940js",
+        "@centrapay/swift-parser",
+        "swiftmessageparser",
+        "dsh-bankrec",
+        "mt940js-bank"
+      ],
+      "probes": [
+        "mt940js",
+        "node-mt940"
+      ],
+      "mcpNames": [
+        "io.github.theluckystrike/mt940-converter"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "las-welllog",
+      "q": "las well log",
+      "tokens": [
+        "las"
+      ],
+      "domain": "Geoscience",
+      "ext": ".las",
+      "note": "well logs",
+      "npmMatches": 4,
+      "npmParsers": [
+        "las-js",
+        "@loaders.gl/las",
+        "las-laz-js",
+        "las-header"
+      ],
+      "npmTop": [
+        "las-js",
+        "w3c-xmlserializer",
+        "log-driver",
+        "wellio",
+        "roarr",
+        "@loaders.gl/las"
+      ],
+      "probes": [
+        "las",
+        "las-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "seg-y",
+      "q": "segy",
+      "tokens": [
+        "segy",
+        "seg-y"
+      ],
+      "domain": "Geoscience",
+      "ext": ".sgy",
+      "note": "seismic traces",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "segy-js"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "citygml",
+      "q": "citygml",
+      "tokens": [
+        "citygml"
+      ],
+      "domain": "Geospatial",
+      "ext": ".gml",
+      "note": "3D city models",
+      "npmMatches": 11,
+      "npmParsers": [
+        "@dtcv/citygml",
+        "citygml-validate-shell",
+        "citygml-validate-file",
+        "citygml-validate-polygon",
+        "citygml-validate-ring"
+      ],
+      "npmTop": [
+        "cadkit-wasm",
+        "citygml-to-3dtiles",
+        "@dtcv/citygml",
+        "citygml-validate-shell",
+        "citygml-validate-file",
+        "citygml-to-obj"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "indoorgml",
+      "q": "indoorgml",
+      "tokens": [
+        "indoorgml"
+      ],
+      "domain": "Geospatial",
+      "ext": ".gml",
+      "note": "indoor maps",
+      "npmMatches": 1,
+      "npmParsers": [
+        "indoorgml-to-imdf"
+      ],
+      "npmTop": [
+        "indoorgml-to-imdf",
+        "ogc-schemas",
+        "@ogc-schemas/ogc-schemas",
+        "@mangosystem/ogc-schemas",
+        "@terrestris/ogc-schemas"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "tei",
+      "q": "tei xml",
+      "tokens": [
+        "tei"
+      ],
+      "domain": "Humanities",
+      "ext": ".xml",
+      "note": "text encoding",
+      "npmMatches": 2,
+      "npmParsers": [
+        "tei-xml-fmt"
+      ],
+      "npmTop": [
+        "CETEIcean",
+        "tei-xml-fmt",
+        "@recogito/standoff-converter",
+        "mondrian-entries",
+        "gatsby-transformer-ceteicean",
+        "@cu-mkp/editioncrafter-cli"
+      ],
+      "probes": [
+        "tei",
+        "tei-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "automationml",
+      "q": "automationml",
+      "tokens": [
+        "automationml",
+        "aml"
+      ],
+      "domain": "Industrial",
+      "ext": ".aml",
+      "note": "plant engineering exchange",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "amlengine-js",
+        "fpbjs",
+        "nodeset-js"
+      ],
+      "probes": [
+        "aml"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "canopen-eds",
+      "q": "canopen eds",
+      "tokens": [
+        "canopen"
+      ],
+      "domain": "Industrial",
+      "ext": ".eds",
+      "note": "CANopen object dictionary",
+      "npmMatches": 3,
+      "npmParsers": [
+        "canopen-eds",
+        "bufferstack-canopen-core"
+      ],
+      "npmTop": [
+        "canopen-eds",
+        "@equinor/eds-tokens",
+        "@equinor/eds-utils",
+        "canopen",
+        "@equinor/eds-core-react",
+        "@equinor/eds-icons"
+      ],
+      "probes": [
+        "canopen"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "dnp3",
+      "q": "dnp3",
+      "tokens": [
+        "dnp3"
+      ],
+      "domain": "Industrial",
+      "ext": "-",
+      "note": "utility SCADA protocol",
+      "npmMatches": 4,
+      "npmParsers": [],
+      "npmTop": [
+        "dnp3",
+        "industriagents-dnp3-mcp",
+        "node-red-contrib-dnp",
+        "iobroker.dnp3",
+        "dnp3-crc",
+        "@netkitty/codec"
+      ],
+      "probes": [
+        "dnp3"
+      ],
+      "mcpNames": [
+        "io.github.Evozim/dnp3-protocol-analyzer-mcp"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ethercat-esi",
+      "q": "ethercat esi",
+      "tokens": [
+        "ethercat"
+      ],
+      "domain": "Industrial",
+      "ext": ".xml",
+      "note": "EtherCAT device description",
+      "npmMatches": 2,
+      "npmParsers": [],
+      "npmTop": [
+        "ecatmod",
+        "nodesi",
+        "ecatgen",
+        "vite-plugin-esi",
+        "@fastly/esi",
+        "@cap-ts/esi"
+      ],
+      "probes": [
+        "node-ethercat"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "gsdml",
+      "q": "gsdml",
+      "tokens": [
+        "gsdml"
+      ],
+      "domain": "Industrial",
+      "ext": ".xml",
+      "note": "PROFINET device description",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@tanglibo/node-red-contrib-pnet"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "opcua-nodeset",
+      "q": "opcua nodeset",
+      "tokens": [
+        "opcua",
+        "nodeset"
+      ],
+      "domain": "Industrial",
+      "ext": ".xml",
+      "note": "OPC UA information model",
+      "npmMatches": 40,
+      "npmParsers": [
+        "node-opcua-json"
+      ],
+      "npmTop": [
+        "node-opcua-nodeset-ua",
+        "node-opcua-nodeset-di",
+        "node-opcua-nodeset-machinery",
+        "node-opcua-nodeset-gds",
+        "node-opcua-nodeset-auto-id",
+        "node-opcua-nodeset-ia"
+      ],
+      "probes": [
+        "opcua",
+        "node-opcua",
+        "nodeset"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ledes",
+      "q": "ledes",
+      "tokens": [
+        "ledes"
+      ],
+      "domain": "Legal",
+      "ext": ".txt",
+      "note": "legal e-billing",
+      "npmMatches": 2,
+      "npmParsers": [],
+      "npmTop": [
+        "@ledes/jsoncrush",
+        "@ledes/typeorm",
+        "@flowmatrix-ai/brand",
+        "pi-prose"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "marc",
+      "q": "marc21",
+      "tokens": [
+        "marc"
+      ],
+      "domain": "Library",
+      "ext": ".mrc/.xml",
+      "note": "library records",
+      "npmMatches": 3,
+      "npmParsers": [
+        "marc-store-ts",
+        "@biblioteksentralen/marc"
+      ],
+      "npmTop": [
+        "@haybarn/ext-marc21-h2-0-0-linux-x64",
+        "@haybarn/ext-marc21-h2-0-0-win32-x64",
+        "@haybarn/ext-marc21-h2-0-0-darwin-arm64",
+        "@haybarn/ext-marc21-h2-0-0-linux-arm64",
+        "marc-ts",
+        "@haybarn/ext-marc21-h2-0-0-wasm-threads"
+      ],
+      "probes": [
+        "marc",
+        "marcjs"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ebu-stl",
+      "q": "ebu stl subtitle",
+      "tokens": [
+        "ebu-stl"
+      ],
+      "domain": "Media",
+      "ext": ".stl",
+      "note": "broadcast subtitles",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "smart-subtitle-converter-mcp",
+        "@js-sdsl/ordered-map",
+        "@jscad/stl-serializer",
+        "subtitle",
+        "display-notification",
+        "@reaatech/media-pipeline-mcp-video-gen"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "mxf",
+      "q": "mxf",
+      "tokens": [
+        "mxf"
+      ],
+      "domain": "Media",
+      "ext": ".mxf",
+      "note": "broadcast container",
+      "npmMatches": 17,
+      "npmParsers": [],
+      "npmTop": [
+        "mxf",
+        "kelvinadon",
+        "mxfuse",
+        "@mxf-dev/sdk",
+        "@mxf-dev/core",
+        "@mxf-dev/dashboard"
+      ],
+      "probes": [
+        "mxf"
+      ],
+      "mcpNames": [
+        "io.github.b-shields/cmxflow"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ttml",
+      "q": "ttml",
+      "tokens": [
+        "ttml"
+      ],
+      "domain": "Media",
+      "ext": ".ttml",
+      "note": "timed text",
+      "npmMatches": 9,
+      "npmParsers": [
+        "ttml",
+        "@music-lyric-kit/plugin-format-ttml",
+        "@syncfm/ttml",
+        "@ioris/parser-ttml"
+      ],
+      "npmTop": [
+        "ttml",
+        "@applemusic-like-lyrics/ttml",
+        "@braccato/parsers",
+        "@byomakase/omakase-ttconv-ts",
+        "@braccato/highlight",
+        "ttml2srt"
+      ],
+      "probes": [
+        "ttml"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "mei",
+      "q": "mei music encoding",
+      "tokens": [
+        "mei"
+      ],
+      "domain": "Music",
+      "ext": ".mei",
+      "note": "music encoding",
+      "npmMatches": 1,
+      "npmParsers": [
+        "@musikisum/educandu-plugin-mei-studio"
+      ],
+      "npmTop": [
+        "@musikisum/educandu-plugin-mei-studio",
+        "music-metadata",
+        "verovio",
+        "html-encoding-sniffer",
+        "@music-i18n/verovio",
+        "@zxing/text-encoding"
+      ],
+      "probes": [
+        "mei",
+        "meijs"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ipc2581",
+      "q": "ipc2581",
+      "tokens": [
+        "ipc2581"
+      ],
+      "domain": "PCB",
+      "ext": ".xml",
+      "note": "PCB data",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [],
+      "probes": [
+        "ipc2581js"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "odbpp",
+      "q": "odb++",
+      "tokens": [
+        "odbpp",
+        "odb"
+      ],
+      "domain": "PCB",
+      "ext": ".tgz",
+      "note": "PCB fabrication",
+      "npmMatches": 24,
+      "npmParsers": [],
+      "npmTop": [
+        "@aws-sdk/client-odb",
+        "document-mcp",
+        "document-cli",
+        "doculi",
+        "@pineliner/odb-client",
+        "document-rest"
+      ],
+      "probes": [
+        "odb"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "iec61850-scl",
+      "q": "iec61850",
+      "tokens": [
+        "iec61850",
+        "scl"
+      ],
+      "domain": "Power",
+      "ext": ".scd/.icd",
+      "note": "substation configuration",
+      "npmMatches": 6,
+      "npmParsers": [],
+      "npmTop": [
+        "iec61850",
+        "iobroker.iec61850",
+        "@amigo9090/ih-libiec61850-node",
+        "@omicronenergy/oscd-shell",
+        "@openenergytools/ocl-validator",
+        "@openenergytools/open-scd-core"
+      ],
+      "probes": [
+        "iec61850",
+        "scl",
+        "scl-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "iec61970-cim",
+      "q": "iec61970 cim",
+      "tokens": [
+        "iec61970",
+        "cim"
+      ],
+      "domain": "Power",
+      "ext": ".xml",
+      "note": "grid model exchange",
+      "npmMatches": 12,
+      "npmParsers": [
+        "@gisktzh/cim-symbol-to-svg",
+        "@justai/cim",
+        "@lu.musuhi/cim.ts"
+      ],
+      "npmTop": [
+        "@cdxgen/cdx-hbom",
+        "auth-net-cim",
+        "@openshift-assisted/ui-lib",
+        "@gisktzh/cim-symbol-to-svg",
+        "@openge/forge-process-control-node",
+        "cim"
+      ],
+      "probes": [
+        "cim"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "jats",
+      "q": "jats xml",
+      "tokens": [
+        "jats"
+      ],
+      "domain": "Publishing",
+      "ext": ".xml",
+      "note": "journal articles",
+      "npmMatches": 8,
+      "npmParsers": [
+        "texture-plugin-jats",
+        "@ncbijs/jats",
+        "paperchase-jats-to-json",
+        "jats-fetch",
+        "jats-viewer",
+        "@enscribejs/jats-import"
+      ],
+      "npmTop": [
+        "jats-xml",
+        "@amermathsoc/texml-to-html",
+        "texture-plugin-jats",
+        "@ncukondo/academic-fulltext",
+        "@ncbijs/jats",
+        "ooxast-util-to-jast"
+      ],
+      "probes": [
+        "jats"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "onix",
+      "q": "onix xml",
+      "tokens": [
+        "onix"
+      ],
+      "domain": "Publishing",
+      "ext": ".xml",
+      "note": "book trade metadata",
+      "npmMatches": 3,
+      "npmParsers": [
+        "node-onix",
+        "onix",
+        "onix-vidatec"
+      ],
+      "npmTop": [
+        "node-onix",
+        "onix",
+        "onix-vidatec",
+        "fast-xml-parser",
+        "xml-naming",
+        "fast-xml-builder"
+      ],
+      "probes": [
+        "onix",
+        "onix-parser",
+        "node-onix"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "evtx",
+      "q": "evtx",
+      "tokens": [
+        "evtx"
+      ],
+      "domain": "Security",
+      "ext": ".evtx",
+      "note": "Windows event logs",
+      "npmMatches": 6,
+      "npmParsers": [
+        "@ts-evtx/core",
+        "evtx-parser"
+      ],
+      "npmTop": [
+        "evtx",
+        "@ts-evtx/core",
+        "@ts-evtx/messages",
+        "evtx-parser",
+        "@dbmx/evtx",
+        "winevtx"
+      ],
+      "probes": [
+        "evtx",
+        "evtx-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "oval",
+      "q": "oval",
+      "tokens": [
+        "oval"
+      ],
+      "domain": "Security",
+      "ext": ".xml",
+      "note": "vulnerability checks",
+      "npmMatches": 18,
+      "npmParsers": [
+        "oval",
+        "@oval-vote/oval",
+        "@compai/font-nova-oval"
+      ],
+      "npmTop": [
+        "oval",
+        "@oval-vote/oval",
+        "@oval-vote/oval-schema",
+        "@fontsource/nova-oval",
+        "typeface-nova-oval",
+        "stylelint-config-oval"
+      ],
+      "probes": [
+        "oval"
+      ],
+      "mcpNames": [
+        "com.clauxel.aistudioworkspaceapproval/aistudioworkspaceapproval-mcp",
+        "com.clauxel.autobrowserapproval/autobrowserapproval-mcp",
+        "com.kurodalab/quote-proof-approval",
+        "com.madebydevx.approvals/approvals",
+        "com.textforagents/approval-durability-census",
+        "com.textforagents/hosted-approval-queue-for-agents"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "sigma",
+      "q": "sigma rules",
+      "tokens": [
+        "sigma"
+      ],
+      "domain": "Security",
+      "ext": ".yml",
+      "note": "detection rules",
+      "npmMatches": 24,
+      "npmParsers": [],
+      "npmTop": [
+        "retrohound",
+        "sigma",
+        "@react-sigma/core",
+        "@kernelforge/triage",
+        "@react-sigma/layout-core",
+        "@react-sigma/layout-force"
+      ],
+      "probes": [
+        "sigma"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "stix",
+      "q": "stix",
+      "tokens": [
+        "stix"
+      ],
+      "domain": "Security",
+      "ext": ".json",
+      "note": "threat intel",
+      "npmMatches": 32,
+      "npmParsers": [
+        "@octavelaventure/stix",
+        "stix-schema",
+        "stix-gates",
+        "@stix-rust/node",
+        "python-stix",
+        "@stix-rust/wasm"
+      ],
+      "npmTop": [
+        "stix",
+        "@fontsource/stix-two-text",
+        "@fontsource/stix-two-math",
+        "@security-alliance/stix",
+        "@fontsource-variable/stix-two-text",
+        "@expo-google-fonts/stix-two-text"
+      ],
+      "probes": [
+        "stix"
+      ],
+      "mcpNames": [
+        "io.github.VibeTensor/attestix"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "yara",
+      "q": "yara",
+      "tokens": [
+        "yara"
+      ],
+      "domain": "Security",
+      "ext": ".yar",
+      "note": "pattern rules",
+      "npmMatches": 25,
+      "npmParsers": [],
+      "npmTop": [
+        "yara",
+        "@litko/yara-x",
+        "@litko/yara-x-linux-x64-gnu",
+        "@virustotal/yara-x",
+        "@litko/yara-x-linux-arm64-gnu",
+        "@litko/yara-x-darwin-arm64"
+      ],
+      "probes": [
+        "yara"
+      ],
+      "mcpNames": [
+        "io.github.Adityarajtiwari880/verisight",
+        "io.github.Lakshmi-Chakradhar-Vijayarao/credence",
+        "io.github.justadityaraj/amazon-in-mcp-server",
+        "io.github.justadityaraj/slack-lists-mcp",
+        "io.github.mrfentmen/yara-mcp",
+        "io.github.saeedfaai/taminyaran-engineering"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "epcis",
+      "q": "epcis",
+      "tokens": [
+        "epcis"
+      ],
+      "domain": "Supply chain",
+      "ext": ".xml",
+      "note": "supply-chain events",
+      "npmMatches": 6,
+      "npmParsers": [
+        "epcis-js",
+        "epcis-validator-node",
+        "epcis.dev"
+      ],
+      "npmTop": [
+        "@tracepass/dpp-epcis",
+        "epcis2.js",
+        "n8n-nodes-tracepass",
+        "tracepass-mcp-server",
+        "@operato/ops-contract",
+        "epcis-signing"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ubl",
+      "q": "ubl invoice",
+      "tokens": [
+        "ubl"
+      ],
+      "domain": "Supply chain",
+      "ext": ".xml",
+      "note": "universal business language",
+      "npmMatches": 7,
+      "npmParsers": [
+        "@financica/ubl",
+        "@financica/react-ubl-renderer",
+        "@financica/stripe-ubl",
+        "@erennyuksell/ubl-tr"
+      ],
+      "npmTop": [
+        "@e-invoice-eu/core",
+        "@attestwire/en16931",
+        "@ekwo-ai/peppol-ubl",
+        "@financica/ubl",
+        "ubl-builder",
+        "@florinszilagyi/anaf-ts-sdk"
+      ],
+      "probes": [
+        "ubl"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "kgml",
+      "q": "kgml",
+      "tokens": [
+        "kgml"
+      ],
+      "domain": "Systems bio",
+      "ext": ".xml",
+      "note": "KEGG pathways",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "sbml",
+      "q": "sbml",
+      "tokens": [
+        "sbml"
+      ],
+      "domain": "Systems bio",
+      "ext": ".sbml",
+      "note": "biological models",
+      "npmMatches": 2,
+      "npmParsers": [],
+      "npmTop": [
+        "libsbmljs_stable",
+        "@pipeworx/mcp-biomodels",
+        "libsbmljs_experimental",
+        "sbml_websim",
+        "@dsh-bio/dsh-bio-gem",
+        "pyvipr"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "stdf",
+      "q": "stdf",
+      "tokens": [
+        "stdf"
+      ],
+      "domain": "Test",
+      "ext": ".stdf",
+      "note": "ATE results",
+      "npmMatches": 6,
+      "npmParsers": [
+        "stdf-analyser",
+        "stdf-parser"
+      ],
+      "npmTop": [
+        "stdf",
+        "create-stdf",
+        "@wafertools/testdata-parser",
+        "stdf-analyser",
+        "rollup-plugin-stdf-icon",
+        "create-any-tdf"
+      ],
+      "probes": [
+        "stdf",
+        "stdf-parser",
+        "stdfjs"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "aidx",
+      "q": "aidx",
+      "tokens": [
+        "aidx"
+      ],
+      "domain": "Travel",
+      "ext": ".xml",
+      "note": "airline data exchange",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "aidx"
+      ],
+      "probes": [
+        "aidx"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "iata-ndc",
+      "q": "iata ndc",
+      "tokens": [
+        "ndc"
+      ],
+      "domain": "Travel",
+      "ext": ".xml",
+      "note": "airline offers",
+      "npmMatches": 6,
+      "npmParsers": [
+        "ndc-xml2json",
+        "ndc-json2xml"
+      ],
+      "npmTop": [
+        "ndc-client",
+        "json-eyes",
+        "iata-location",
+        "airport-iata-codes",
+        "aircodes",
+        "@adaptivelink/iata"
+      ],
+      "probes": [
+        "ndc",
+        "ndc-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ssim",
+      "q": "ssim airline",
+      "tokens": [
+        "ssim"
+      ],
+      "domain": "Travel",
+      "ext": ".ssim",
+      "note": "airline schedules",
+      "npmMatches": 9,
+      "npmParsers": [
+        "@blazediff/ssim",
+        "@4bitlabs/ssim",
+        "iata-ssim"
+      ],
+      "npmTop": [
+        "image-ssim",
+        "ssim.js",
+        "@blazediff/ssim",
+        "globe.gl",
+        "react-globe.gl",
+        "airline-codes"
+      ],
+      "probes": [
+        "ssim",
+        "ssim-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "bufr",
+      "q": "bufr",
+      "tokens": [
+        "bufr"
+      ],
+      "domain": "Weather",
+      "ext": ".bufr",
+      "note": "weather observations",
+      "npmMatches": 2,
+      "npmParsers": [
+        "eccodes-data-bufr"
+      ],
+      "npmTop": [
+        "bufr",
+        "@meri-imperiumi/eccodes-wasm",
+        "eccodes-data-bufr",
+        "knmi-mcp",
+        "eccodes-lib",
+        "earthframe-codec"
+      ],
+      "probes": [
+        "bufr"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "grib2",
+      "q": "grib2",
+      "tokens": [
+        "grib2",
+        "grib"
+      ],
+      "domain": "Weather",
+      "ext": ".grib2",
+      "note": "weather grids",
+      "npmMatches": 9,
+      "npmParsers": [
+        "grib2-simple",
+        "grib-js",
+        "eccodes-data-grib2",
+        "@azohra/meteo.grib",
+        "@djabry/grib.js",
+        "signalk-grib-weather-provider"
+      ],
+      "npmTop": [
+        "grib2",
+        "grib2-simple",
+        "@mattnucc/gribberish",
+        "grib-js",
+        "@mattnucc/gribberish-linux-x64-gnu",
+        "grib2class"
+      ],
+      "probes": [
+        "grib2",
+        "grib2js",
+        "grib"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    }
+  ]
+}

@@ -1,0 +1,5251 @@
+{
+ "1C Enterprise": [],
+ "4D": [],
+ "ABAP": [],
+ "ABAP CDS": [],
+ "AGS Script": [],
+ "AIDL": [],
+ "AL": [],
+ "ALGOL": [],
+ "AMPL": [],
+ "ANTLR": [],
+ "APL": [
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "co.axiom/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "ASL": [
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.autosecurelogin/ai-hub",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.autosecurelogin/colorado-complaint-access",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.autosecurelogin/doctor-search",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.autosecurelogin/policy-lens",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.autosecurelogin/rbroker",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "ASP.NET": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "magna-nz/aspnetcore-debugger-mcp",
+   "url": "https://github.com/magna-nz/aspnetcore-debugger-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "ATS": [
+  {
+   "score": 17,
+   "source": "mcpHQ",
+   "name": "ats-jobs-mcp",
+   "url": "https://github.com/benkrasin/ats-jobs-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.cybernative/ats-jobs-watch",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "mcpHQ",
+   "name": "ATS Zero-Browser Gateway",
+   "url": "https://github.com/ginugokz/ats-zero-browser-gateway",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "benmonopoli/open-greenhouse-mcp",
+   "url": "https://github.com/benmonopoli/open-greenhouse-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "com.apideck/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "foundrole/jobs-mcp-proxy",
+   "url": "https://github.com/foundrole/jobs-mcp-proxy",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "godikemahesh/smart-job-apply-mcp",
+   "url": "https://github.com/godikemahesh/smart-job-apply-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "mambalabsdev/mcp-gtm-hiring-signal-scraper",
+   "url": "https://github.com/mambalabsdev/mcp-gtm-hiring-signal-scraper",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "ActionScript": [],
+ "Ada": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "adacreativeco/ada-turbo-ai-mcp",
+   "url": "https://github.com/adacreativeco/ada-turbo-ai-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "com.adadiamonds/ada-diamonds",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.thrain/spotlight",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.edgethirteen.www/accessproof",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Agda": [],
+ "Aiken": [],
+ "Aleo": [],
+ "Alloy": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.usealloy/alloy",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Alpine Abuild": [],
+ "AngelScript": [],
+ "Answer Set Programming": [],
+ "Apex": [
+  {
+   "score": 19,
+   "source": "MCP Registry",
+   "name": "com.drip-apex/mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "academy.apexai/apex-ai-academy",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Apollo Guidance Computer": [],
+ "AppleScript": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "ailenshen/apple-notes-mcp",
+   "url": "https://github.com/ailenshen/apple-notes-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "ByAxe/keynote-mcp",
+   "url": "https://github.com/ByAxe/keynote-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "dockndevai/mcp-mac-control",
+   "url": "https://github.com/dockndevai/mcp-mac-control",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "dockndevai/mcp-macos",
+   "url": "https://github.com/dockndevai/mcp-macos",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "MrGo2/icloud-mcp",
+   "url": "https://github.com/MrGo2/icloud-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Arc": [
+  {
+   "score": 19,
+   "source": "punkpeye",
+   "name": "9hannahnine-jpg/arc-gate-mcp",
+   "url": "https://github.com/9hannahnine-jpg/arc-gate-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "MCP Registry",
+   "name": "com.arc-relay/mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 16,
+   "source": "MCP Registry",
+   "name": "com.arcself/arc-security",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 16,
+   "source": "MCP Registry",
+   "name": "com.getarcresearch/arc-research",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.megastructure/arc",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "cc.registrai/arc-data",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "Sofiia7/ARC",
+   "url": "https://github.com/Sofiia7/ARC",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.arcreport/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "ArkTS": [
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "aiulms/codelattice",
+   "url": "https://github.com/aiulms/codelattice",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "AspectJ": [],
+ "Assembly": [
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.multi-turn/enacta",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "co.pentatrail/ctem",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "Monyeah777/NinFenz",
+   "url": "https://github.com/Monyeah777/NinFenz",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "s60yucca/mnemos",
+   "url": "https://github.com/s60yucca/mnemos",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "V0v1kkk/DotNetMetadataMcpServer",
+   "url": "https://github.com/V0v1kkk/DotNetMetadataMcpServer",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Asymptote": [],
+ "Augeas": [],
+ "AutoHotkey": [],
+ "AutoIt": [],
+ "AviSynth": [],
+ "Awk": [],
+ "B": [],
+ "B (Formal Method)": [],
+ "B4X": [],
+ "BAML": [],
+ "BASIC": [
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "basicmachines-co/basic-memory",
+   "url": "https://github.com/basicmachines-co/basic-memory",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "MCP Registry",
+   "name": "com.extensiondownloader/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "awwaiid/mcp-server-taskwarrior",
+   "url": "https://github.com/awwaiid/mcp-server-taskwarrior",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "com.flyaigh/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "louiscklaw/hko-mcp",
+   "url": "https://github.com/louiscklaw/hko-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "saurav61091/mcp-openapi",
+   "url": "https://github.com/saurav61091/mcp-openapi",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "MCP Registry",
+   "name": "com.allthepossibles/preflight",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "MCP Registry",
+   "name": "com.allthepossibles/verdict",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "BQN": [],
+ "Ballerina": [],
+ "Batchfile": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "com.bonissystems/compliance-batch",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "avisangle/jenkins-mcp-server",
+   "url": "https://github.com/avisangle/jenkins-mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "StacklokLabs/osv-mcp",
+   "url": "https://github.com/StacklokLabs/osv-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "arbengine/mailbox-mcp",
+   "url": "https://github.com/arbengine/mailbox-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "artemchuikin/youtube-mcp",
+   "url": "https://github.com/artemchuikin/youtube-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "bitbonsai/mcp-obsidian",
+   "url": "https://github.com/bitbonsai/mcp-obsidian",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "co.pepys/pepys-mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "copperline-labs/rendex-mcp",
+   "url": "https://github.com/copperline-labs/rendex-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Beef": [],
+ "Befunge": [],
+ "Bend": [],
+ "Berry": [],
+ "BibTeX Style": [],
+ "Bicep": [],
+ "Bison": [],
+ "BitBake": [],
+ "BlitzBasic": [],
+ "BlitzMax": [],
+ "Bluespec": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "BSVKey/inference-mcp",
+   "url": "https://github.com/BSVKey/inference-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.entangleit/agentpay",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Bluespec BH": [],
+ "Boo": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "boo.artifacts/artifacts",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Boogie": [],
+ "Brainfuck": [],
+ "BrighterScript": [],
+ "Brightscript": [
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "paramount-engineering/roku-dev-studio",
+   "url": "https://github.com/paramount-engineering/roku-dev-studio",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "C": [
+  {
+   "score": 6,
+   "source": "MCP Registry",
+   "name": "ai.nebelus/construction",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.gccbrokers/market-data",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.gccdomestic/gccdomestic",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "C#": [
+  {
+   "score": 4,
+   "source": "mcpHQ",
+   "name": "ContextManager",
+   "url": "https://github.com/nushey/ContextManager",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "C++": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "eviscerations/whisper-windows-mcp",
+   "url": "https://github.com/eviscerations/whisper-windows-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "punkpeye",
+   "name": "parasxos/cpp26-adapter",
+   "url": "https://github.com/parasxos/cpp26-adapter",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ca.freelancertax/freelancertax",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.cinderfi/retirement-planning",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "HighlyLoadedEgo/ClefMCP",
+   "url": "https://github.com/HighlyLoadedEgo/ClefMCP",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "mohitbadwal/ringback",
+   "url": "https://github.com/mohitbadwal/ringback",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "phonology024/babelscribe",
+   "url": "https://github.com/phonology024/babelscribe",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "C2hs Haskell": [],
+ "C3": [],
+ "CAP CDS": [],
+ "CLIPS": [
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "apancyborg/appsgolem-mcp",
+   "url": "https://github.com/apancyborg/appsgolem-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.clevera/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.tellers.mcp/tellers-mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "quietnotion/barevalue-mcp",
+   "url": "https://github.com/quietnotion/barevalue-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "realcrabcut/crabcut-mcp-server",
+   "url": "https://github.com/realcrabcut/crabcut-mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.audiomap/audiomap",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.bithuman/characters",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.boqo/boqo",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "CMake": [],
+ "COBOL": [],
+ "CQL": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "KS-GEN-AI/confluence-mcp-server",
+   "url": "https://github.com/KS-GEN-AI/confluence-mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "CUE": [
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.doseedo/film-score",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "CWeb": [],
+ "Cadence": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "com.cadencercs/cadence",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "rajanshxrma/cadence",
+   "url": "https://github.com/rajanshxrma/cadence",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "slaat/garmin-connect-workouts-mcp",
+   "url": "https://github.com/slaat/garmin-connect-workouts-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "mambalabsdev/mcp-public-company-reporting-window-finder",
+   "url": "https://github.com/mambalabsdev/mcp-public-company-reporting-window-finder",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "app.openkrill/outreach-desk",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Cairo": [],
+ "Cairo Zero": [],
+ "CameLIGO": [],
+ "Cangjie": [
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "aiulms/codelattice",
+   "url": "https://github.com/aiulms/codelattice",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Cap'n Proto": [],
+ "Carbon": [
+  {
+   "score": 19,
+   "source": "MCP Registry",
+   "name": "com.carbondesignsystem.mcp/carbon-mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "awesome-servers",
+   "name": "@mrfentmen/carbon-intensity-mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "awesome-servers",
+   "name": "@mrfentmen/grid-carbon-mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "mcpHQ",
+   "name": "Carbon",
+   "url": "https://github.com/CarbonDataSolutions/carbon-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "greencalculus/greencalculus-mcp",
+   "url": "https://github.com/greencalculus/greencalculus-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "HasData/google-flights-mcp",
+   "url": "https://github.com/HasData/google-flights-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "jagan-shanmugam/climatiq-mcp-server",
+   "url": "https://github.com/jagan-shanmugam/climatiq-mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "PhononX/cv-mcp-server",
+   "url": "https://github.com/PhononX/cv-mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "CartoCSS": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "com.carto/carto",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Ceylon": [],
+ "Chapel": [],
+ "Charity": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "com.giveradar/charity-registry",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.getstorra/brands",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.getstorra/creators",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.givewithlegacy/donate",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "ChucK": [
+  {
+   "score": 17,
+   "source": "awesome-servers",
+   "name": "@mrfentmen/chuck-norris-mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Circom": [],
+ "Cirru": [],
+ "Clarion": [],
+ "Clarity": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "thehealthai/clarity-mcp",
+   "url": "https://github.com/thehealthai/clarity-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "AutomateLab-tech/seo-performance-mcp",
+   "url": "https://github.com/AutomateLab-tech/seo-performance-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.claritypropertyinvestments/property",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.digitalgemology/gemology-glossary",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.finawaken/portfolio",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Classic ASP": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "magna-nz/aspnetcore-debugger-mcp",
+   "url": "https://github.com/magna-nz/aspnetcore-debugger-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Clean": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "app.cleannotes/clean-notes",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "AgentiLoop/pagewire-mcp",
+   "url": "https://github.com/AgentiLoop/pagewire-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.smithery/pinkpixel-dev-web-scout-mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "alfonsograziano/node-code-sandbox-mcp",
+   "url": "https://github.com/alfonsograziano/node-code-sandbox-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "aparajithn/agent-scraper-mcp",
+   "url": "https://github.com/aparajithn/agent-scraper-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "bighippoman/intercept-mcp",
+   "url": "https://github.com/bighippoman/intercept-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "com.argosor/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "com.geo402/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Click": [
+  {
+   "score": 19,
+   "source": "MCP Registry",
+   "name": "click.lickity/mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 19,
+   "source": "MCP Registry",
+   "name": "click.tabula.www/tabula-mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "MCP Registry",
+   "name": "click.picale/picale-mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "MCP Registry",
+   "name": "click.vivento365/vivento-mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "au.com.sysconaustralia/click-to-frame",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "click.appdesigns/screenshots",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "click.ciromaciel/tools",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "click.findyourrolefirst/jobfeed",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Clojure": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "Bigsy/Clojars-MCP-Server",
+   "url": "https://github.com/Bigsy/Clojars-MCP-Server",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Clue": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "com.clue-forge/clueforge",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "CodeQL": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "Skyrxin/sast-mcp-server",
+   "url": "https://github.com/Skyrxin/sast-mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "CoffeeScript": [
+  {
+   "score": 17,
+   "source": "awesome-servers",
+   "name": "coffee-mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "MCP Registry",
+   "name": "coffee.402/mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "coffee.pwned/pwned-coffee",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "MCP Registry",
+   "name": "coffee.bag/catalog",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "bguillow-rgb/percolate-mcp",
+   "url": "https://github.com/bguillow-rgb/percolate-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "MCP Registry",
+   "name": "com.buildyourwolfpack/wolfpack",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.agenticshelf/graffeo",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.atly/places",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "ColdFusion": [],
+ "ColdFusion CFC": [],
+ "Common Lisp": [],
+ "Common Workflow Language": [],
+ "Component Pascal": [],
+ "Cool": [
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "casa.find-me.sub1/send-email-mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Crystal": [
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.enscon/circuit-sim",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Csound": [],
+ "Csound Document": [],
+ "Csound Score": [],
+ "Cuda": [
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "phonology024/babelscribe",
+   "url": "https://github.com/phonology024/babelscribe",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Curry": [],
+ "Cycript": [],
+ "Cypher": [
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "ArcadeData/arcadedb",
+   "url": "https://github.com/ArcadeData/arcadedb",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.cypheresim/esim",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Cython": [],
+ "D": [
+  {
+   "score": 6,
+   "source": "MCP Registry",
+   "name": "com.doublevoix/doublevoix",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.ai-translators.www/ai-translators",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "DIGITAL Command Language": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "com.fronesislabs/dcl-trust-oracle",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "Fronesis-Labs/dcl-webhook",
+   "url": "https://github.com/Fronesis-Labs/dcl-webhook",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "DM": [],
+ "DTrace": [],
+ "Dafny": [],
+ "Dart": [
+  {
+   "score": 16,
+   "source": "MCP Registry",
+   "name": "com.dartai/dart",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "com.aikstockdata/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.0si/disclosures",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.faceabot/rail-ireland",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "whdrnr2583-cmd/koreanpulse",
+   "url": "https://github.com/whdrnr2583-cmd/koreanpulse",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Daslang": [],
+ "DataWeave": [],
+ "DenizenScript": [],
+ "Dhall": [],
+ "Dockerfile": [
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.dataecho/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "co-browser/browser-use-mcp-server",
+   "url": "https://github.com/co-browser/browser-use-mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "com.antideploy/antideploy-mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Dogescript": [],
+ "Dune": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "kukapay/dune-analytics-mcp",
+   "url": "https://github.com/kukapay/dune-analytics-mcp",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Dylan": [],
+ "E": [],
+ "ECL": [],
+ "ECLiPSe": [
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "JannLeo/telinksdk-builder-mcp",
+   "url": "https://github.com/JannLeo/telinksdk-builder-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "pzalutski-pixel/javalens-mcp",
+   "url": "https://github.com/pzalutski-pixel/javalens-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.eclipsemission/eclipsemission",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "SegfaultSorcerer/heap-seance",
+   "url": "https://github.com/SegfaultSorcerer/heap-seance",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "EQ": [],
+ "Earthly": [],
+ "EasyCrypt": [],
+ "EdgeQL": [],
+ "Eiffel": [],
+ "Elixir": [
+  {
+   "score": 6,
+   "source": "punkpeye",
+   "name": "RepoAssay/repo-test-architect",
+   "url": "https://github.com/RepoAssay/repo-test-architect",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "DROOdotFOO/raxol",
+   "url": "https://github.com/DROOdotFOO/raxol/tree/master/packages/raxol_mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "wende/cicada",
+   "url": "https://github.com/wende/cicada",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Elm": [],
+ "Elvish": [],
+ "Elvish Transcript": [],
+ "Emacs Lisp": [],
+ "EmberScript": [],
+ "Erlang": [],
+ "Euphoria": [],
+ "F#": [],
+ "F*": [],
+ "FIRRTL": [],
+ "FLUX": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "awkoy/replicate-flux-mcp",
+   "url": "https://github.com/awkoy/replicate-flux-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.vidofy/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "apinetwork/piapi-mcp-server",
+   "url": "https://github.com/apinetwork/piapi-mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "doctorm333/promptpilot-mcp-server",
+   "url": "https://github.com/doctorm333/promptpilot-mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "Lulu-The-Narwhal/dali-mcp",
+   "url": "https://github.com/Lulu-The-Narwhal/dali-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "puspoaditya/cloudflare-workers-ai-mcp",
+   "url": "https://github.com/puspoaditya/cloudflare-workers-ai-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "raveenb/fal-mcp-server",
+   "url": "https://github.com/raveenb/fal-mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "vicseeai/vicsee-mcp-server",
+   "url": "https://github.com/vicseeai/vicsee-mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "FPP": [],
+ "Factor": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "com.brainonbnb/health-factor",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "club.atlasyield/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "gveshk/atlasyield-mcp",
+   "url": "https://github.com/gveshk/atlasyield-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "QuantToGo/quanttogo-mcp",
+   "url": "https://github.com/QuantToGo/quanttogo-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "punkpeye",
+   "name": "BlueWaterCorp/RiskModels_API",
+   "url": "https://github.com/BlueWaterCorp/RiskModels_API",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "app.fundingtracker/fundingtracker",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "bobbyrgoldsmith/quarterback",
+   "url": "https://github.com/bobbyrgoldsmith/quarterback",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Fancy": [
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.bigballi/serialhunt",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.fontglitch/zalgo-text",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Fantom": [],
+ "Faust": [],
+ "Fennel": [],
+ "Filebench WML": [],
+ "Filterscript": [],
+ "Flix": [],
+ "Fluent": [],
+ "Forth": [],
+ "Fortran": [],
+ "Fortran Free Form": [],
+ "FreeBASIC": [],
+ "FreeMarker": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "warpfreight/warp-agent-mcp",
+   "url": "https://github.com/warpfreight/warp-agent-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "mcpHQ",
+   "name": "Mothership",
+   "url": "https://github.com/mothership/agent-plugins",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Frege": [],
+ "Futhark": [],
+ "G-code": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "zackpeters93/ugs-mcp",
+   "url": "https://github.com/zackpeters93/ugs-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.bastionhelix/fab-quote",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "SEOSiri-Official/biorobotics",
+   "url": "https://github.com/SEOSiri-Official/biorobotics",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "GAML": [],
+ "GAMS": [],
+ "GAP": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "com.dropwatchhq/patent-gap",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.markethq/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "noblabs/lit-forge-mcp",
+   "url": "https://github.com/noblabs/lit-forge-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "omniologynow-rgb/scout-intel-mcp",
+   "url": "https://github.com/omniologynow-rgb/scout-intel-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "pucilpet/crawlgraph-mcp",
+   "url": "https://github.com/pucilpet/crawlgraph-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "SelfPy/science-ai-mcp-server",
+   "url": "https://github.com/SelfPy/science-ai-mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "app.milanaura/authority-check",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "co.finalpeace/estate-planning",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "GCC Machine Description": [],
+ "GDB": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "Zeraissh/stm32-gdb-mcp",
+   "url": "https://github.com/Zeraissh/stm32-gdb-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "magnusmalm/smolmux",
+   "url": "https://github.com/magnusmalm/smolmux",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "GDScript": [
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "beckettlab/beckett-godot-mcp",
+   "url": "https://github.com/beckettlab/beckett-godot-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "Erodenn/godot-mcp-runtime",
+   "url": "https://github.com/Erodenn/godot-mcp-runtime",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "pzalutski-pixel/godotlens-mcp",
+   "url": "https://github.com/pzalutski-pixel/godotlens-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "buildepicshit/Wick",
+   "url": "https://github.com/buildepicshit/Wick",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "mcpHQ",
+   "name": "GodotMCP",
+   "url": "https://github.com/vberai/godot-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "GDShader": [],
+ "GLSL": [],
+ "GSC": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "AKzar1el/mcp-gsc",
+   "url": "https://github.com/AKzar1el/mcp-gsc",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "brodesigns/gsc-readonly-mcp",
+   "url": "https://github.com/brodesigns/gsc-readonly-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "conorbronsdon/gsc-mcp",
+   "url": "https://github.com/conorbronsdon/gsc-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "mikusnuz/gsc-mcp",
+   "url": "https://github.com/mikusnuz/gsc-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 16,
+   "source": "MCP Registry",
+   "name": "ai.askwatch/gsc",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.seomatic/seomatic",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.crakseo/search-console",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "davidmosiah/agent-seo-engine",
+   "url": "https://github.com/davidmosiah/agent-seo-engine",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Game Maker Language": [],
+ "Genero 4gl": [],
+ "Genie": [
+  {
+   "score": 19,
+   "source": "punkpeye",
+   "name": "yashshingvi/databricks-genie-MCP",
+   "url": "https://github.com/yashshingvi/databricks-genie-MCP",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "longevity-genie/biothings-mcp",
+   "url": "https://github.com/longevity-genie/biothings-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "longevity-genie/gget-mcp",
+   "url": "https://github.com/longevity-genie/gget-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "longevity-genie/opengenes-mcp",
+   "url": "https://github.com/longevity-genie/opengenes-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "longevity-genie/synergy-age-mcp",
+   "url": "https://github.com/longevity-genie/synergy-age-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "app.melodygenie/melody-genie",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Genshi": [],
+ "Gentoo Ebuild": [],
+ "Gentoo Eclass": [],
+ "Gherkin": [
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "eyaushev/swagger-testcase-mcp",
+   "url": "https://github.com/eyaushev/swagger-testcase-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Gleam": [],
+ "Glimmer JS": [],
+ "Glimmer TS": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "Focus-GTS/eds-mcp-server",
+   "url": "https://github.com/Focus-GTS/eds-mcp-server",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Glyph": [],
+ "Gno": [],
+ "Gnuplot": [],
+ "Go": [
+  {
+   "score": 19,
+   "source": "punkpeye",
+   "name": "hloiseaufcms/mcp-gopls",
+   "url": "https://github.com/hloiseaufcms/mcp-gopls",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "com.a2awire/data-go-vulnerability-golang-security",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Golo": [],
+ "Gosu": [],
+ "Grace": [],
+ "Grammatical Framework": [],
+ "Groovy": [],
+ "Groovy Server Pages": [
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "app.wishpool/india-invoice-mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "HCL": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "hashicorp/terraform-mcp-server",
+   "url": "https://github.com/hashicorp/terraform-mcp-server",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "RajeevSirohi/mcp-server-terraform",
+   "url": "https://github.com/RajeevSirohi/mcp-server-terraform",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "mcpHQ",
+   "name": "Terraform MCP Server",
+   "url": "https://github.com/hashicorp/terraform-mcp-server",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "awesome-servers",
+   "name": "terraform-registry-mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "rdanieli/tentra-mcp",
+   "url": "https://github.com/rdanieli/tentra-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "dockndevai/mcp-oci",
+   "url": "https://github.com/dockndevai/mcp-oci",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "RedHold/diagrams-mcp-app-core",
+   "url": "https://github.com/RedHold/diagrams-mcp-app-core",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.synlake/synlake",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "HIP": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "Liquidiction/liquidiction-mcp",
+   "url": "https://github.com/Liquidiction/liquidiction-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "namixai/funding-mcp",
+   "url": "https://github.com/namixai/funding-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "HLSL": [],
+ "Hack": [],
+ "Harbour": [],
+ "Hare": [],
+ "Haskell": [],
+ "Haxe": [],
+ "HiveQL": [],
+ "HolyC": [],
+ "Hurl": [],
+ "Hy": [],
+ "HyPhy": [],
+ "IDL": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "adeptus-innovatio/solvitor-mcp",
+   "url": "https://github.com/Adeptus-Innovatio/solvitor-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "IGOR Pro": [],
+ "IL Assembly": [],
+ "ISPC": [],
+ "Idris": [],
+ "ImHex Pattern Language": [],
+ "ImageJ Macro": [],
+ "Imba": [
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "IMBAwallet/agent-mcp",
+   "url": "https://github.com/IMBAwallet/agent-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Inform 7": [],
+ "Ink": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "jshelley/briefing-mcp",
+   "url": "https://github.com/jshelley/briefing-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "Nodeflare-app/nodeflare-mcp",
+   "url": "https://github.com/Nodeflare-app/nodeflare-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "punkpeye",
+   "name": "chaoz23/inkcheck",
+   "url": "https://github.com/chaoz23/inkcheck",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "co.verygoodletter/letters",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.connective-labs/sg-buying-desk",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "gregario/lorcana-oracle",
+   "url": "https://github.com/gregario/lorcana-oracle",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Inno Setup": [],
+ "Io": [],
+ "Ioke": [],
+ "Isabelle": [],
+ "Isabelle ROOT": [],
+ "J": [],
+ "JASS": [
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ch.jassverband/jasswiki",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "JCL": [],
+ "JFlex": [],
+ "JSONiq": [],
+ "Jac": [],
+ "Jai": [],
+ "Janet": [],
+ "Jasmin": [],
+ "Java": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "log-logn/langfuse-mcp-java",
+   "url": "https://github.com/Log-LogN/langfuse-mcp-java",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "pzalutski-pixel/javalens-mcp",
+   "url": "https://github.com/pzalutski-pixel/javalens-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "seleniumboot/selenium-mcp",
+   "url": "https://github.com/seleniumboot/selenium-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "punkpeye",
+   "name": "coffeecoproject/layermap",
+   "url": "https://github.com/coffeecoproject/layermap",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.example4/xmp4",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.anvilcalc/anvilcalc",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "SegfaultSorcerer/heap-seance",
+   "url": "https://github.com/SegfaultSorcerer/heap-seance",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "SimplyLiz/CodeMCP",
+   "url": "https://github.com/SimplyLiz/CodeMCP",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Java Server Pages": [],
+ "Java Template Engine": [],
+ "JavaScript": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "alfonsograziano/node-code-sandbox-mcp",
+   "url": "https://github.com/alfonsograziano/node-code-sandbox-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "davidan90/time-node-mcp",
+   "url": "https://github.com/davidan90/time-node-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "juan-sibbo/gam-seller-mcp-node",
+   "url": "https://github.com/juan-sibbo/gam-seller-mcp-node",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "node-man/dechonet-mcp",
+   "url": "https://github.com/node-man/dechonet-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 16,
+   "source": "MCP Registry",
+   "name": "com.a2awire/data-npm-release-node-package-javascript-dependency",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "mcpHQ",
+   "name": "Agent Payment Node",
+   "url": "https://github.com/nuanu-ai/agent-payment-node",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.reclypse.csv/utility-node",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "krovacloud/krova-node",
+   "url": "https://github.com/krovacloud/krova-node",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "JavaScript+ERB": [],
+ "JetBrains MPS": [],
+ "Jison": [],
+ "Jison Lex": [],
+ "Jolie": [],
+ "Jsonnet": [],
+ "Julia": [],
+ "Julia REPL": [],
+ "Just": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "just-every/mcp-read-website-fast",
+   "url": "https://github.com/just-every/mcp-read-website-fast",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "just-every/mcp-screenshot-website-fast",
+   "url": "https://github.com/just-every/mcp-screenshot-website-fast",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "promptexecution/just-mcp",
+   "url": "https://github.com/promptexecution/just-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.justdomain/just-domain",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.justpublish/just-publish",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.justsayit/just-say-it",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "MCP Registry",
+   "name": "ai.neopress/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "MCP Registry",
+   "name": "app.safeship/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "KCL": [],
+ "KFramework": [],
+ "KRL": [],
+ "Kaitai Struct": [
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.kinsy/mcp-server",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "KakouneScript": [],
+ "KerboScript": [],
+ "KoLmafia ASH": [],
+ "Koka": [],
+ "Kotlin": [
+  {
+   "score": 9,
+   "source": "MCP Registry",
+   "name": "com.exoquery/mcp-server",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "punkpeye",
+   "name": "MikhailHal/ariadne",
+   "url": "https://github.com/MikhailHal/ariadne",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "punkpeye",
+   "name": "RepoAssay/repo-test-architect",
+   "url": "https://github.com/RepoAssay/repo-test-architect",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "srinivasan-sundaresan95/orihime",
+   "url": "https://github.com/srinivasan-sundaresan95/orihime",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "LFE": [],
+ "LLVM": [],
+ "LLVM TableGen": [],
+ "LOLCODE": [],
+ "LSL": [],
+ "LabVIEW": [],
+ "Lambdapi": [],
+ "Langium": [],
+ "Lasso": [
+  {
+   "score": 14,
+   "source": "mcpHQ",
+   "name": "Lasso",
+   "url": "https://getlasso.co/mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "co.getlasso/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Lean": [
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "Wuesteon/lean-memory",
+   "url": "https://github.com/Wuesteon/lean-memory",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "newsagentdata/newsagent-mcp",
+   "url": "https://github.com/newsagentdata/newsagent-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "punkpeye",
+   "name": "rafapra3008/cervellaswarm",
+   "url": "https://github.com/rafapra3008/cervellaswarm/tree/main/packages/mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.last-price/pricing",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "Archerkattri/mathlas",
+   "url": "https://github.com/Archerkattri/mathlas",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.axiomatic-ai/prover",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.cairn-commons/cairn-commons",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Lean 4": [
+  {
+   "score": 6,
+   "source": "punkpeye",
+   "name": "rafapra3008/cervellaswarm",
+   "url": "https://github.com/rafapra3008/cervellaswarm/tree/main/packages/mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.axiomatic-ai/prover",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Leo": [],
+ "Lex": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "Lex-API/lexapi-mcp",
+   "url": "https://github.com/Lex-API/lexapi-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "SFHAJJI/lex",
+   "url": "https://github.com/SFHAJJI/lex",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "com.flexonthejob/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.acquislaw/acquis",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "LigoLANG": [],
+ "LilyPond": [],
+ "Limbo": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "razz-games/razz-mcp",
+   "url": "https://github.com/razz-games/razz-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Linear Programming": [],
+ "Linker Script": [],
+ "Liquidsoap": [],
+ "Literate Agda": [],
+ "Literate CoffeeScript": [],
+ "Literate Haskell": [],
+ "LiveCode Script": [],
+ "LiveScript": [],
+ "Lobster": [],
+ "Logos": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "ejwhite7/brandkit-mcp",
+   "url": "https://github.com/ejwhite7/brandkit-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "imnoo-team/drawing-anonymizer-mcp",
+   "url": "https://github.com/imnoo-team/drawing-anonymizer-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "MCP Registry",
+   "name": "ai.cleanvector/cleanvector",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.veltake/design",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "au.com.vyndigital/pencil",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "co.anymark/anymark",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "mcpHQ",
+   "name": "LogoAPI.sh",
+   "url": "https://logoapi.sh/docs/mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "MohamedAbdallah-14/prompt-to-asset",
+   "url": "https://github.com/MohamedAbdallah-14/prompt-to-asset",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Logtalk": [],
+ "LookML": [],
+ "LoomScript": [],
+ "Lua": [],
+ "Luau": [],
+ "M": [],
+ "M4": [],
+ "M4Sugar": [],
+ "MATLAB": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "HanSur94/matlab-mcp-server-python",
+   "url": "https://github.com/HanSur94/matlab-mcp-server-python",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "MAXScript": [],
+ "METAFONT": [],
+ "MLIR": [],
+ "MQL4": [],
+ "MQL5": [],
+ "MUF": [],
+ "Macaulay2": [],
+ "Makefile": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "integromat/make-mcp-server",
+   "url": "https://github.com/integromat/make-mcp-server",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "make-software/cspr-trade-mcp",
+   "url": "https://github.com/make-software/cspr-trade-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "app.makefx/make-effects",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "JannLeo/telinksdk-builder-mcp",
+   "url": "https://github.com/JannLeo/telinksdk-builder-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "juehang/vscode-mcp-server",
+   "url": "https://github.com/juehang/vscode-mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.clevera/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.idphoto/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.oceantoken/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Mako": [
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "denyn1/aifeed-protocol",
+   "url": "https://github.com/denyn1/aifeed-protocol",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Mathematical Programming System": [],
+ "Max": [
+  {
+   "score": 19,
+   "source": "punkpeye",
+   "name": "tiianhk/MaxMSP-MCP-Server",
+   "url": "https://github.com/tiianhk/MaxMSP-MCP-Server",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "max-ramas/rms-memory-mcp",
+   "url": "https://github.com/max-ramas/rms-memory-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "williamblakecunningham-max/screenverity-mcp",
+   "url": "https://github.com/williamblakecunningham-max/screenverity-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.monsterdata/max-data-value-check",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "ak10082247-max/canaryguard-402",
+   "url": "https://github.com/ak10082247-max/canaryguard-402",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "ak10082247-max/stealthguard-402",
+   "url": "https://github.com/ak10082247-max/stealthguard-402",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "ArtBreguez/greeks-mcp",
+   "url": "https://github.com/ArtBreguez/greeks-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "zwznco/camberstack-mcp",
+   "url": "https://github.com/zwznco/camberstack-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "MeTTa": [],
+ "Mercury": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "dkaleganov/mercury-multiorg-mcp",
+   "url": "https://github.com/dkaleganov/mercury-multiorg-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "awesome-servers",
+   "name": "mercury-mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Meson": [],
+ "MetaPost": [],
+ "Metal": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "Nodeflare-app/nodeflare-mcp",
+   "url": "https://github.com/Nodeflare-app/nodeflare-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.visuary/actuarial-value-calculator",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "au.kerf/kerf",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.bolotstudio/store",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.exactmelt/exactmelt-com",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.forevenza.services/chamfer",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "phonology024/babelscribe",
+   "url": "https://github.com/phonology024/babelscribe",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "MiniD": [],
+ "MiniScript": [],
+ "MiniZinc": [],
+ "Mint": [
+  {
+   "score": 19,
+   "source": "punkpeye",
+   "name": "FoundryNet/mint-mcp",
+   "url": "https://github.com/FoundryNet/mint-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "com.dzgapp/mint",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.oddsockets/remote-mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "autonsol/sol-mcp",
+   "url": "https://github.com/autonsol/sol-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ca.swiftsign/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "com.dnsmint/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "kukapay/token-minter-mcp",
+   "url": "https://github.com/kukapay/token-minter-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "layervai/qurl-mcp",
+   "url": "https://github.com/layervai/qurl-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Mirah": [],
+ "Modelica": [],
+ "Modula-2": [],
+ "Modula-3": [],
+ "Module Management System": [],
+ "Mojo": [],
+ "Monkey": [],
+ "Monkey C": [],
+ "Moocode": [],
+ "MoonBit": [],
+ "MoonScript": [],
+ "Motoko": [],
+ "Motorola 68K Assembly": [],
+ "Move": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "ArtBreguez/greeks-mcp",
+   "url": "https://github.com/ArtBreguez/greeks-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "ChristianHinge/dicom-mcp",
+   "url": "https://github.com/ChristianHinge/dicom-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "fbossiere/proton-safe-mcp",
+   "url": "https://github.com/fbossiere/proton-safe-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "fstandhartinger/sandbox-as-a-service-mcp",
+   "url": "https://github.com/fstandhartinger/sandbox-as-a-service-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "LincolnBurrows2017/filesystem-mcp",
+   "url": "https://github.com/LincolnBurrows2017/filesystem-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "ma2no4413/outlook-mcp",
+   "url": "https://github.com/ma2no4413/outlook-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "mobymedia/polymarket-news-mcp",
+   "url": "https://github.com/mobymedia/polymarket-news-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "partymola/ticktick-mcp",
+   "url": "https://github.com/partymola/ticktick-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Myghty": [],
+ "NASL": [],
+ "NCL": [],
+ "NMODL": [],
+ "NSIS": [],
+ "NWScript": [],
+ "Nasal": [],
+ "Nearley": [],
+ "Nemerle": [],
+ "NetLinx": [],
+ "NetLinx+ERB": [],
+ "NetLogo": [],
+ "NewLisp": [],
+ "Nextflow": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "ajibadedapo/flowproof-mcp",
+   "url": "https://github.com/ajibadedapo/flowproof-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Nickel": [],
+ "Nim": [
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "carrasquelalex1/hipocampo",
+   "url": "https://github.com/carrasquelalex1/hipocampo",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Nit": [
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "co.radicadouno/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Nix": [
+  {
+   "score": 17,
+   "source": "awesome-servers",
+   "name": "nix-packages-mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "utensils/mcp-nixos",
+   "url": "https://github.com/utensils/mcp-nixos",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Noir": [],
+ "Nu": [],
+ "NumPy": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "abhiphile/fermat-mcp",
+   "url": "https://github.com/abhiphile/fermat-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "kleinicke/ply-visualizer",
+   "url": "https://github.com/kleinicke/ply-visualizer",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Nushell": [],
+ "OCaml": [],
+ "OMNeT++ MSG": [],
+ "OMNeT++ NED": [],
+ "Oberon": [],
+ "ObjectScript": [],
+ "Objective-C": [],
+ "Objective-C++": [],
+ "Objective-J": [],
+ "Odin": [],
+ "Omgrofl": [],
+ "Opa": [
+  {
+   "score": 19,
+   "source": "punkpeye",
+   "name": "OrygnsCode/opa-mcp-server",
+   "url": "https://github.com/OrygnsCode/opa-mcp-server",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Opal": [],
+ "Open Policy Agent": [],
+ "OpenCL": [],
+ "OpenEdge ABL": [
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "yusong652/yade-mcp",
+   "url": "https://github.com/yusong652/yade-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.povver/mcp-server",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.smithery/fitaf-ai-fitaf-ai-mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "arnavranjan005/mcp-telemetry",
+   "url": "https://github.com/arnavranjan005/mcp-telemetry",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "Chunkydotdev/bldbl-mcp",
+   "url": "https://github.com/chunkydotdev/bldbl-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "com.f1laps/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "FabianIMV/voice-coach-mcp",
+   "url": "https://github.com/FabianIMV/voice-coach-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "fgbytes/sansfiction-mcp",
+   "url": "https://github.com/fgbytes/sansfiction-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "OpenQASM": [],
+ "OpenRC runscript": [],
+ "OpenSCAD": [],
+ "OverPy": [],
+ "OverpassQL": [],
+ "Ox": [],
+ "Oxygene": [],
+ "Oz": [],
+ "P4": [],
+ "PDDL": [
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "SPL-BGU/PlanningCopilot",
+   "url": "https://github.com/SPL-BGU/PlanningCopilot",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "PEG.js": [],
+ "PHP": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "scalekit-inc/scalekit-mcp-server",
+   "url": "https://github.com/scalekit-inc/scalekit-mcp-server",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "searchcraft-inc/searchcraft-mcp-server",
+   "url": "https://github.com/searchcraft-inc/searchcraft-mcp-server",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "VOYAGER-Inc/excel-vision-mcp",
+   "url": "https://github.com/VOYAGER-Inc/excel-vision-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "aitit-inc/leadace",
+   "url": "https://github.com/aitit-inc/leadace",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "BetterDB-inc/monitor",
+   "url": "https://github.com/BetterDB-inc/monitor",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "boy-offi9-inc/hexforge-gateway",
+   "url": "https://github.com/boy-offi9-inc/hexforge-gateway",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "com.fortrabbit/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "MCP Registry",
+   "name": "com.byjg/docs",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "PLSQL": [],
+ "PLpgSQL": [],
+ "POV-Ray SDL": [],
+ "Pact": [],
+ "Pan": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "AbhijatSaxena/blink-camera-mcp",
+   "url": "https://github.com/AbhijatSaxena/blink-camera-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "com.avnester.mcp/property-intelligence",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "lxman/obsbot-mcp",
+   "url": "https://github.com/lxman/obsbot-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "shyshlakov/pci-dss-mcp",
+   "url": "https://github.com/shyshlakov/pci-dss-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.eurc402/eu-compliance",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Papyrus": [],
+ "Parrot": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.dataparrot/data-parrot",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Parrot Assembly": [],
+ "Parrot Internal Representation": [],
+ "Pascal": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "app.pascal/editor",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Pawn": [],
+ "Pep8": [],
+ "Perl": [],
+ "PicoLisp": [],
+ "PigLatin": [],
+ "Pike": [],
+ "Pkl": [],
+ "PogoScript": [],
+ "Polar": [
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "app.wishpool/digital-goods-mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "app.chartsy/chartsy",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Pony": [],
+ "Portugol": [],
+ "Power Query": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "sbroenne/mcp-server-excel",
+   "url": "https://github.com/sbroenne/mcp-server-excel",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "PowerBuilder": [],
+ "PowerShell": [
+  {
+   "score": 17,
+   "source": "MCP Registry",
+   "name": "ai.smithery/DynamicEndpoints-powershell-exec-mcp-server",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "mcpHQ",
+   "name": "POSH",
+   "url": "https://github.com/skatkov/posh-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "20000419/fauxnix",
+   "url": "https://github.com/20000419/fauxnix",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Praat": [],
+ "Pro*C": [],
+ "Processing": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.filegraph/document-processing",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.pictomancer/image-processing",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "ajmessina/smarterdeck-mcp-connector",
+   "url": "https://github.com/ajmessina/smarterdeck-mcp-connector",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "setheerwagen/mcp-ollama-vllm",
+   "url": "https://github.com/setheerwagen/local-ai-mcp-servers",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "video-edit-mcp",
+   "url": "https://github.com/Aditya2755/video-edit-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "Adityaaery20/media-mcp",
+   "url": "https://github.com/Adityaaery20/media-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "copperline-labs/rendex-mcp",
+   "url": "https://github.com/copperline-labs/rendex-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "eviscerations/whisper-windows-mcp",
+   "url": "https://github.com/eviscerations/whisper-windows-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Procfile": [],
+ "Prolog": [
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "rikarazome/prolog-reasoner",
+   "url": "https://github.com/rikarazome/prolog-reasoner",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Promela": [],
+ "Propeller Spin": [],
+ "Puppet": [],
+ "PureBasic": [],
+ "PureScript": [],
+ "Pyret": [],
+ "Python": [
+  {
+   "score": 19,
+   "source": "punkpeye",
+   "name": "ayhammouda/python-docs-mcp-server",
+   "url": "https://github.com/ayhammouda/python-docs-mcp-server",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "blackwhite084/playwright-plus-python-mcp",
+   "url": "https://github.com/blackwhite084/playwright-plus-python-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "MCP Registry",
+   "name": "com.files/python-mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "denismaggior8/enigma-python-mcp",
+   "url": "https://github.com/denismaggior8/enigma-python-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "HanSur94/matlab-mcp-server-python",
+   "url": "https://github.com/HanSur94/matlab-mcp-server-python",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 16,
+   "source": "MCP Registry",
+   "name": "ai.statemind/python-code-validator",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 16,
+   "source": "MCP Registry",
+   "name": "com.a2awire/data-pypi-release-package-release-python-dependency",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 16,
+   "source": "punkpeye",
+   "name": "maxim-saplin/mcp_safe_local_python_executor",
+   "url": "https://github.com/maxim-saplin/mcp_safe_local_python_executor",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Python console": [],
+ "Q#": [],
+ "QML": [],
+ "QMake": [],
+ "Qt Script": [],
+ "Quake": [],
+ "QuakeC": [],
+ "QuickBASIC": [],
+ "Quint": [
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "dearlordylord/5e-quint",
+   "url": "https://github.com/dearlordylord/5e-quint",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "R": [],
+ "RAScript": [],
+ "REALbasic": [],
+ "REXX": [],
+ "RPC": [
+  {
+   "score": 16,
+   "source": "MCP Registry",
+   "name": "com.blockreq/rpc",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "app.netlify.x402-preflight-grokbot/usdc-rpc-reference",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "com.aex402/rpc",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "MCP Registry",
+   "name": "ai.gessa/mcp-server",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "paulburgess1357/nvim-mcp",
+   "url": "https://github.com/paulburgess1357/nvim-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.spala/public-mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "app.opendealer/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "blazephoenixxyz-crypto/blazephoenix-mcp",
+   "url": "https://github.com/blazephoenixxyz-crypto/blazephoenix-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "RPGLE": [],
+ "Racket": [
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "app.turnale/turnale",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Ragel": [],
+ "Raku": [],
+ "Rascal": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "rascal-3/chainanalyzer-mcp",
+   "url": "https://github.com/rascal-3/chainanalyzer-mcp",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "ReScript": [],
+ "Reason": [
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "tobee89/mcp-paperless-ngx",
+   "url": "https://github.com/tobee89/mcp-paperless-ngx",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "AutomateLab-tech/seo-performance-mcp",
+   "url": "https://github.com/AutomateLab-tech/seo-performance-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "com.bouncelayer/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "77777R7/Octocrawl",
+   "url": "https://github.com/77777R7/Octocrawl",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.ambix/ambix",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "andrewchmr/mxprobe",
+   "url": "https://github.com/andrewchmr/mxprobe",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "Blackman99/postsleuth",
+   "url": "https://github.com/Blackman99/postsleuth",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "hellob1889/Pandaone-AI-Agent",
+   "url": "https://github.com/hellob1889/Pandaone-AI-Agent",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "ReasonLIGO": [],
+ "Rebol": [],
+ "Red": [
+  {
+   "score": 16,
+   "source": "MCP Registry",
+   "name": "com.atlas-red/mind-map",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "com.dolmion/capacidad-red",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.smithery/rfdez-pvpc-mcp-server",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "bluetieroperations-create/blackwall-mcp",
+   "url": "https://github.com/bluetieroperations-create/blackwall-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "com.ablakunio/nyilaszaro-mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "echelongraph/echelongraph-mcp",
+   "url": "https://github.com/echelongraph/echelongraph-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "MCP Registry",
+   "name": "app.nothingbutalpha/backtest-auditor",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "app.openkrill/cryptodd",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Redcode": [],
+ "Redscript": [],
+ "Ren'Py": [],
+ "RenderScript": [],
+ "Rez": [],
+ "Rhai": [],
+ "Ring": [
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "I4cTime/quantum_ring",
+   "url": "https://github.com/I4cTime/quantum_ring",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.smithery/eliu243-oura-mcp-server",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.smithery/eliu243-oura-mcp-server-2",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.smithery/eliu243-oura-mcp-server-eliu",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "proscar87/oura-mcp",
+   "url": "https://github.com/proscar87/oura-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "Rajskij/oura-mcp",
+   "url": "https://github.com/Rajskij/oura-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "at.schitterhof.www/camping",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.adadiamonds/ada-diamonds",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "RobotFramework": [],
+ "Roc": [
+  {
+   "score": 17,
+   "source": "MCP Registry",
+   "name": "ai.roc/mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Rocq Prover": [],
+ "Rouge": [],
+ "RouterOS Script": [],
+ "Ruby": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "app.vercel.groundtruth-ruby/groundtruth",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "punkpeye",
+   "name": "RepoAssay/repo-test-architect",
+   "url": "https://github.com/RepoAssay/repo-test-architect",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.abmeter/abmeter",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "inth3shadows/runecho",
+   "url": "https://github.com/inth3shadows/runecho",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "mcpHQ",
+   "name": "POSH",
+   "url": "https://github.com/skatkov/posh-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "subelsky/bundler_mcp",
+   "url": "https://github.com/subelsky/bundler_mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Rust": [
+  {
+   "score": 19,
+   "source": "punkpeye",
+   "name": "Govcraft/rust-docs-mcp-server",
+   "url": "https://github.com/Govcraft/rust-docs-mcp-server",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 16,
+   "source": "MCP Registry",
+   "name": "com.a2awire/data-rust-crate-release-cargo-package",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "com.a2awire/data-rust-security-crate-vulnerability",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "rust-works/omni-dev",
+   "url": "https://github.com/rust-works/omni-dev",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "mcpHQ",
+   "name": "Coding Tools MCP",
+   "url": "https://github.com/mybolide/coding-tools-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.dinglebear/yarr-mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "edouard-claude/whatsapp-mcp",
+   "url": "https://github.com/edouard-claude/whatsapp-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "singhpratech/crimson-crab-mcp-template",
+   "url": "https://github.com/singhpratech/crimson-crab-mcp-template",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "SAS": [],
+ "SIP": [
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "com.didlogic/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "gerkensm/callcenter.js-mcp",
+   "url": "https://github.com/gerkensm/callcenter.js-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "ictinnovations/pbx-mcp",
+   "url": "https://github.com/ictinnovations/pbx-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.financegenius/financegenius",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "mohitbadwal/ringback",
+   "url": "https://github.com/mohitbadwal/ringback",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "userad/didlogic_mcp",
+   "url": "https://github.com/UserAd/didlogic_mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "SMT": [
+  {
+   "score": 6,
+   "source": "punkpeye",
+   "name": "Sowiedu/Edict",
+   "url": "https://github.com/Sowiedu/Edict",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "The-40-Thieves/codecalc",
+   "url": "https://github.com/The-40-Thieves/codecalc",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "SQF": [],
+ "SQLPL": [],
+ "SWIG": [],
+ "Sage": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.stoicsage/stoic-sage",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.superglue/sage-intacct",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "l33tdawg/sage",
+   "url": "https://github.com/l33tdawg/sage",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "PsYcGoD/sage",
+   "url": "https://github.com/PsYcGoD/sage",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.sageteacher/learning-printables",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Sail": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "co.sailrides/sail",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Salt": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.saltapp/salt",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "mcpHQ",
+   "name": "Model Salt",
+   "url": "https://modelsalt.com",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "app.vercel.pass-through-tax-rules/pass-through-tax-rules",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.foundforai/goldsberry-orthodontics",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Scala": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "Alessandro114/scala-mcp-server",
+   "url": "https://github.com/Alessandro114/scala-mcp-server",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Scenic": [
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "Flightmussy/trainrouter-atlas",
+   "url": "https://github.com/Flightmussy/trainrouter-atlas",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Scheme": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "Hiroshi-Ichiyanagi/obolpay-x402-mcp",
+   "url": "https://github.com/Hiroshi-Ichiyanagi/obolpay-x402-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "jimfilippou/things-mcp",
+   "url": "https://github.com/jimfilippou/things-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "app.housefile/licensing",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.emitd/emitd",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Scilab": [],
+ "Self": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "openMF/mcp-mifosx-self-service",
+   "url": "https://github.com/openMF/mcp-mifosx-self-service",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "Self-hosted-MCP/Selfhost-Remote-Mail-MCP",
+   "url": "https://github.com/Self-hosted-MCP/Selfhost-Remote-Mail-MCP",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "Thecimal/quantified-self-mcp",
+   "url": "https://github.com/Thecimal/quantified-self-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "MCP Registry",
+   "name": "ai.provian/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "MCP Registry",
+   "name": "com.correctover/mcp-server",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "Couchbase-Ecosystem/mcp-server-couchbase",
+   "url": "https://github.com/Couchbase-Ecosystem/mcp-server-couchbase",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "frndchagas/coolify-mcp",
+   "url": "https://github.com/frndchagas/coolify-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "guillaumehussong/standard-vocal-mcp",
+   "url": "https://github.com/guillaumehussong/standard-vocal-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "ShaderLab": [],
+ "Shell": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "sonirico/mcp-shell",
+   "url": "https://github.com/sonirico/mcp-shell",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "tumf/mcp-shell-server",
+   "url": "https://github.com/tumf/mcp-shell-server",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "sf-shenfeng/learn-shell",
+   "url": "https://github.com/sf-shenfeng/learn-shell",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "Neem2004/android-mcp-server",
+   "url": "https://github.com/Neem2004/android-mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "dockndevai/mcp-mac-control",
+   "url": "https://github.com/dockndevai/mcp-mac-control",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "dockndevai/mcp-macos",
+   "url": "https://github.com/dockndevai/mcp-macos",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "HasanJahidul/terminal-history-mcp",
+   "url": "https://github.com/HasanJahidul/terminal-history-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "mcpHQ",
+   "name": "remotify-mcp",
+   "url": "https://github.com/onlsol/relay.remotify.run",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "ShellSession": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "A1-x-Tech/mcp-google-search-console",
+   "url": "https://github.com/A1-x-Tech/mcp-google-search-console",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "acamolese/google-search-console-mcp",
+   "url": "https://github.com/acamolese/google-search-console-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "mcpHQ",
+   "name": "app-console-mcp",
+   "url": "https://github.com/Alekla0126/app-console-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "mcpHQ",
+   "name": "CrakSEO Search Console MCP",
+   "url": "https://docs.crakseo.com/mcp-servers/search-console",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "ni-c/google-search-console-mcp",
+   "url": "https://github.com/ni-c/google-search-console-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "ooples/mcp-console-automation",
+   "url": "https://github.com/ooples/mcp-console-automation",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "saurabhsharma2u/search-console-mcp",
+   "url": "https://github.com/saurabhsharma2u/search-console-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.b77/google-search-console",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Shen": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "alexsu1212/freebazi-mcp",
+   "url": "https://github.com/alexsu1212/freebazi-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Sieve": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "gautam-u/sieve-mcp",
+   "url": "https://github.com/gautam-u/sieve-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "lmwharton/sieve-mcp",
+   "url": "https://github.com/lmwharton/sieve-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "Oluwatunmise-olat/mcp-server-logs-sieve",
+   "url": "https://github.com/Oluwatunmise-olat/mcp-server-logs-sieve",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "awesome-servers",
+   "name": "schema-sieve-mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "punkpeye",
+   "name": "AntonG87/codearia-sieve",
+   "url": "https://github.com/AntonG87/codearia-sieve",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "Rheopyrin/ox-mcp",
+   "url": "https://github.com/Rheopyrin/ox-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Singularity": [],
+ "Slang": [
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.emojidig/emoji-search",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Slash": [
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "AIStorageDepot/aistoragedepot-mcp",
+   "url": "https://github.com/AIStorageDepot/aistoragedepot-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "ant-dev-lab/nightmarquee-mcp",
+   "url": "https://github.com/ant-dev-lab/nightmarquee-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "iprashantraj/mcp-discord-bridge",
+   "url": "https://github.com/iprashantraj/mcp-discord-bridge",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Slice": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "MaxEllis/orcaslicer-mcp",
+   "url": "https://github.com/MaxEllis/orcaslicer-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "codeofaxel/Kiln",
+   "url": "https://github.com/codeofaxel/Kiln",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "kimimgo/viznoir",
+   "url": "https://github.com/kimimgo/viznoir",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "SmPL": [],
+ "Smali": [],
+ "Smalltalk": [
+  {
+   "score": 19,
+   "source": "punkpeye",
+   "name": "mumez/pharo-smalltalk-interop-mcp-server",
+   "url": "https://github.com/mumez/pharo-smalltalk-interop-mcp-server",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Smarty": [],
+ "Smithy": [],
+ "Snakemake": [],
+ "Solidity": [
+  {
+   "score": 6,
+   "source": "mcpHQ",
+   "name": "Tanod",
+   "url": "https://tanod.dev",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ai.tokenos/contract-audit",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "SourcePawn": [],
+ "Squirrel": [],
+ "Stan": [],
+ "Standard ML": [],
+ "Starlark": [
+  {
+   "score": 6,
+   "source": "punkpeye",
+   "name": "gavelcode/gavel",
+   "url": "https://github.com/gavelcode/gavel",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Stata": [],
+ "SuperCollider": [],
+ "SurrealQL": [],
+ "Sway": [],
+ "Swift": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "efremidze/swift-patterns-mcp",
+   "url": "https://github.com/efremidze/swift-patterns-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "NakaokaRei/swift-mcp-gui",
+   "url": "https://github.com/NakaokaRei/swift-mcp-gui.git",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "awesome-servers",
+   "name": "swift-bic-mcp",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "mcpHQ",
+   "name": "Apple Docs 2.0 MCP",
+   "url": "https://github.com/mishafyi/Apple-Docs-2.0-MCP",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "sebastienrousseau/pacs008-mcp",
+   "url": "https://github.com/sebastienrousseau/pacs008-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "MCP Registry",
+   "name": "com.devdocs10/docs",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "punkpeye",
+   "name": "RepoAssay/repo-test-architect",
+   "url": "https://github.com/RepoAssay/repo-test-architect",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "agenticempire/axint",
+   "url": "https://github.com/agenticempire/axint",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "SystemVerilog": [
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "najaeda/naja-scope",
+   "url": "https://github.com/najaeda/naja-scope",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "TI Program": [],
+ "TL-Verilog": [],
+ "TLA": [],
+ "TSQL": [],
+ "TSRX": [],
+ "TSX": [
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.varg/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "TXL": [],
+ "Tact": [],
+ "Talon": [],
+ "Tape": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.cleartape/clear-tape",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "Agaveis/hiberden-mcp",
+   "url": "https://github.com/Agaveis/hiberden-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "art.maddegen.agent/synapse-pump",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.0dteconfluence/confluence",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.augur-trade/foresight-pump",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.backquant/backquant",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Tcl": [],
+ "Tcsh": [],
+ "Teal": [],
+ "Terra": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.terra-lab/terralab",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Thrift": [],
+ "Toit": [],
+ "Tolk": [
+  {
+   "score": 6,
+   "source": "punkpeye",
+   "name": "izzzzzi/izTolkMcp",
+   "url": "https://github.com/izzzzzi/izTolkMcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Turing": [],
+ "TypeScript": [
+  {
+   "score": 17,
+   "source": "MCP Registry",
+   "name": "ai.smithery/devbrother2024-typescript-mcp-server-boilerplate",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "mcpHQ",
+   "name": "MCP TypeScript SDK",
+   "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "mcpHQ",
+   "name": "mcp-trellis",
+   "url": "https://github.com/amir1824/mcp-trellis",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "Nishant-Chaudhary5338/mcp-toolkit",
+   "url": "https://github.com/Nishant-Chaudhary5338/mcp-toolkit",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "ai.smithery/slhad-aha-mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "Eltortilla1/synapse-code-mcp",
+   "url": "https://github.com/Eltortilla1/synapse-code-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "JeongSeongMok/tossinvest-openapi-mcp",
+   "url": "https://github.com/JeongSeongMok/tossinvest-openapi-mcp",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "mcpHQ",
+   "name": "MCP Production Kit",
+   "url": "https://github.com/A7mdMe/mcp-production-kit",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "TypeSpec": [],
+ "Typst": [
+  {
+   "score": 19,
+   "source": "punkpeye",
+   "name": "johannesbrandenburger/typst-mcp",
+   "url": "https://github.com/johannesbrandenburger/typst-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "MCP Registry",
+   "name": "build.pdfs/pdfs-build",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "vitofico/galley",
+   "url": "https://github.com/vitofico/galley/blob/main/docs/mcp.md",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Uiua": [],
+ "Unified Parallel C": [],
+ "Unix Assembly": [
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ai.tokenos/gas-tracker",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 14,
+   "source": "MCP Registry",
+   "name": "ca.gasquebec/quebec-gas-prices",
+   "url": "",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "app.divekit/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "azmartone67/dchub-mcp-server",
+   "url": "https://github.com/azmartone67/dchub-mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "cloud.dchub/mcp-server",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "com.1inch.business/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "com.engscript/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "GeiserX/pumperly-mcp",
+   "url": "https://github.com/GeiserX/pumperly-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Uno": [
+  {
+   "score": 7,
+   "source": "MCP Registry",
+   "name": "co.radicadouno/mcp",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "UnrealScript": [],
+ "Untyped Plutus Core": [],
+ "UrWeb": [],
+ "V": [],
+ "VBA": [
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "sbroenne/mcp-server-excel",
+   "url": "https://github.com/sbroenne/mcp-server-excel",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "punkpeye",
+   "name": "WilliamSmithEdward/xlide_mcp",
+   "url": "https://github.com/WilliamSmithEdward/xlide_mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "VBScript": [],
+ "VCL": [],
+ "VHDL": [],
+ "Vala": [],
+ "Verilog": [
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "najaeda/naja-scope",
+   "url": "https://github.com/najaeda/naja-scope",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Verse": [
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "app.john11/john11",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Vim script": [
+  {
+   "score": 19,
+   "source": "punkpeye",
+   "name": "paulburgess1357/nvim-mcp",
+   "url": "https://github.com/paulburgess1357/nvim-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "impossiblecode/overseer-nvim-mcp",
+   "url": "https://github.com/impossiblecode/overseer-nvim-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "linw1995/nvim-mcp",
+   "url": "https://github.com/linw1995/nvim-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "dwgx/SmartCLI",
+   "url": "https://github.com/dwgx/SmartCLI",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Visual Basic .NET": [],
+ "Visual Basic 6.0": [],
+ "Volt": [],
+ "Vyper": [],
+ "WDL": [],
+ "WESL": [],
+ "WGSL": [
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "getopenscreen/openscreen",
+   "url": "https://github.com/getopenscreen/openscreen",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "WebAssembly": [
+  {
+   "score": 9,
+   "source": "punkpeye",
+   "name": "telleroutlook/agentkit-js/mcp-server",
+   "url": "https://github.com/telleroutlook/agentkit-js/tree/main/packages/mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "mavdol/capsule/mcp-server",
+   "url": "https://github.com/mavdol/capsule/tree/main/integrations/mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 6,
+   "source": "punkpeye",
+   "name": "Sowiedu/Edict",
+   "url": "https://github.com/Sowiedu/Edict",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "WebIDL": [],
+ "Whiley": [],
+ "Witcher Script": [],
+ "Wolfram Language": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "SecretiveShell/MCP-wolfram-alpha",
+   "url": "https://github.com/SecretiveShell/MCP-wolfram-alpha",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "lacausecrypto/mcp-sports-hub",
+   "url": "https://github.com/lacausecrypto/mcp-sports-hub",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "ricocf/mcp-wolframalpha",
+   "url": "https://github.com/ricocf/mcp-wolframalpha",
+   "name_hit": false,
+   "text_hit": true
+  },
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.bankrollszn/bankrollszn",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Wollok": [],
+ "Wren": [],
+ "X10": [],
+ "XC": [],
+ "XProc": [],
+ "XQuery": [],
+ "XS": [],
+ "XSLT": [],
+ "Xmake": [],
+ "Xojo": [],
+ "Xonsh": [],
+ "Xtend": [],
+ "YARA": [],
+ "Yacc": [],
+ "Yul": [],
+ "ZAP": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "dtkmn/mcp-zap-server",
+   "url": "https://github.com/dtkmn/mcp-zap-server",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "Skyrxin/sast-mcp-server",
+   "url": "https://github.com/Skyrxin/sast-mcp-server",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "ZIL": [],
+ "Zeek": [
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.brofindai/brofindai",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "ZenScript": [],
+ "Zephir": [],
+ "Zig": [],
+ "Zimpl": [],
+ "eC": [],
+ "fish": [
+  {
+   "score": 17,
+   "source": "punkpeye",
+   "name": "MakeaMouse/fish-bridge-mcp",
+   "url": "https://github.com/MakeaMouse/fish-bridge-mcp",
+   "name_hit": true,
+   "text_hit": true
+  },
+  {
+   "score": 7,
+   "source": "punkpeye",
+   "name": "HasanJahidul/terminal-history-mcp",
+   "url": "https://github.com/HasanJahidul/terminal-history-mcp",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "hoon": [],
+ "jq": [],
+ "mIRC Script": [],
+ "mcfunction": [],
+ "mupad": [],
+ "nesC": [],
+ "ooc": [],
+ "q": [],
+ "sed": [
+  {
+   "score": 4,
+   "source": "punkpeye",
+   "name": "ckanthony/Chisel",
+   "url": "https://github.com/ckanthony/Chisel",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "ucode": [],
+ "wisp": [],
+ "xBase": [
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "com.cutshed/cutshed",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ],
+ "Goose": [],
+ "Pharo": [
+  {
+   "score": 19,
+   "source": "punkpeye",
+   "name": "mumez/pharo-smalltalk-interop-mcp-server",
+   "url": "https://github.com/mumez/pharo-smalltalk-interop-mcp-server",
+   "name_hit": true,
+   "text_hit": true
+  }
+ ],
+ "Grain": [
+  {
+   "score": 4,
+   "source": "MCP Registry",
+   "name": "ar.pampaia/pampaia",
+   "url": "",
+   "name_hit": false,
+   "text_hit": true
+  }
+ ]
+}

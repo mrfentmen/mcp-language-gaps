@@ -1,0 +1,4502 @@
+[
+ {
+  "name": "job-search-tracker-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Tracker",
+  "concept": "job search tracker",
+  "summary": "MCP server for tracking status and progress around job search tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "tracker",
+   "job-search",
+   "mcp"
+  ]
+ },
+ {
+  "name": "job-search-compare-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Compare",
+  "concept": "job search compare",
+  "summary": "MCP server for comparing options side by side around job search compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "compare",
+   "job-search",
+   "mcp"
+  ]
+ },
+ {
+  "name": "job-search-guide-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Guide",
+  "concept": "job search guide",
+  "summary": "MCP server for step-by-step guidance around job search guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "guide",
+   "job-search",
+   "mcp"
+  ]
+ },
+ {
+  "name": "job-search-checklist-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Checklist",
+  "concept": "job search checklist",
+  "summary": "MCP server for checklists for getting it right around job search checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "checklist",
+   "job-search",
+   "mcp"
+  ]
+ },
+ {
+  "name": "job-search-audit-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Audit",
+  "concept": "job search audit",
+  "summary": "MCP server for auditing readiness and compliance around job search audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "audit",
+   "job-search",
+   "mcp"
+  ]
+ },
+ {
+  "name": "resume-review-tracker-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Tracker",
+  "concept": "resume review tracker",
+  "summary": "MCP server for tracking status and progress around resume review tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "tracker",
+   "resume-review",
+   "mcp"
+  ]
+ },
+ {
+  "name": "resume-review-compare-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Compare",
+  "concept": "resume review compare",
+  "summary": "MCP server for comparing options side by side around resume review compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "compare",
+   "resume-review",
+   "mcp"
+  ]
+ },
+ {
+  "name": "resume-review-guide-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Guide",
+  "concept": "resume review guide",
+  "summary": "MCP server for step-by-step guidance around resume review guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "guide",
+   "resume-review",
+   "mcp"
+  ]
+ },
+ {
+  "name": "resume-review-checklist-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Checklist",
+  "concept": "resume review checklist",
+  "summary": "MCP server for checklists for getting it right around resume review checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "checklist",
+   "resume-review",
+   "mcp"
+  ]
+ },
+ {
+  "name": "resume-review-audit-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Audit",
+  "concept": "resume review audit",
+  "summary": "MCP server for auditing readiness and compliance around resume review audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "audit",
+   "resume-review",
+   "mcp"
+  ]
+ },
+ {
+  "name": "interview-prep-tracker-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Tracker",
+  "concept": "interview prep tracker",
+  "summary": "MCP server for tracking status and progress around interview prep tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "tracker",
+   "interview-prep",
+   "mcp"
+  ]
+ },
+ {
+  "name": "interview-prep-compare-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Compare",
+  "concept": "interview prep compare",
+  "summary": "MCP server for comparing options side by side around interview prep compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "compare",
+   "interview-prep",
+   "mcp"
+  ]
+ },
+ {
+  "name": "interview-prep-guide-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Guide",
+  "concept": "interview prep guide",
+  "summary": "MCP server for step-by-step guidance around interview prep guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "guide",
+   "interview-prep",
+   "mcp"
+  ]
+ },
+ {
+  "name": "interview-prep-checklist-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Checklist",
+  "concept": "interview prep checklist",
+  "summary": "MCP server for checklists for getting it right around interview prep checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "checklist",
+   "interview-prep",
+   "mcp"
+  ]
+ },
+ {
+  "name": "interview-prep-audit-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Audit",
+  "concept": "interview prep audit",
+  "summary": "MCP server for auditing readiness and compliance around interview prep audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "audit",
+   "interview-prep",
+   "mcp"
+  ]
+ },
+ {
+  "name": "shift-schedule-tracker-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Tracker",
+  "concept": "shift schedule tracker",
+  "summary": "MCP server for tracking status and progress around shift schedule tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "tracker",
+   "shift-schedule",
+   "mcp"
+  ]
+ },
+ {
+  "name": "shift-schedule-compare-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Compare",
+  "concept": "shift schedule compare",
+  "summary": "MCP server for comparing options side by side around shift schedule compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "compare",
+   "shift-schedule",
+   "mcp"
+  ]
+ },
+ {
+  "name": "shift-schedule-guide-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Guide",
+  "concept": "shift schedule guide",
+  "summary": "MCP server for step-by-step guidance around shift schedule guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "guide",
+   "shift-schedule",
+   "mcp"
+  ]
+ },
+ {
+  "name": "shift-schedule-checklist-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Checklist",
+  "concept": "shift schedule checklist",
+  "summary": "MCP server for checklists for getting it right around shift schedule checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "checklist",
+   "shift-schedule",
+   "mcp"
+  ]
+ },
+ {
+  "name": "shift-schedule-audit-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Audit",
+  "concept": "shift schedule audit",
+  "summary": "MCP server for auditing readiness and compliance around shift schedule audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "audit",
+   "shift-schedule",
+   "mcp"
+  ]
+ },
+ {
+  "name": "paycheck-track-tracker-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Tracker",
+  "concept": "paycheck track tracker",
+  "summary": "MCP server for tracking status and progress around paycheck track tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "tracker",
+   "paycheck-track",
+   "mcp"
+  ]
+ },
+ {
+  "name": "paycheck-track-compare-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Compare",
+  "concept": "paycheck track compare",
+  "summary": "MCP server for comparing options side by side around paycheck track compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "compare",
+   "paycheck-track",
+   "mcp"
+  ]
+ },
+ {
+  "name": "paycheck-track-guide-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Guide",
+  "concept": "paycheck track guide",
+  "summary": "MCP server for step-by-step guidance around paycheck track guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "guide",
+   "paycheck-track",
+   "mcp"
+  ]
+ },
+ {
+  "name": "paycheck-track-checklist-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Checklist",
+  "concept": "paycheck track checklist",
+  "summary": "MCP server for checklists for getting it right around paycheck track checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "checklist",
+   "paycheck-track",
+   "mcp"
+  ]
+ },
+ {
+  "name": "paycheck-track-audit-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Audit",
+  "concept": "paycheck track audit",
+  "summary": "MCP server for auditing readiness and compliance around paycheck track audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "audit",
+   "paycheck-track",
+   "mcp"
+  ]
+ },
+ {
+  "name": "freelance-gig-tracker-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Tracker",
+  "concept": "freelance gig tracker",
+  "summary": "MCP server for tracking status and progress around freelance gig tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "tracker",
+   "freelance-gig",
+   "mcp"
+  ]
+ },
+ {
+  "name": "freelance-gig-compare-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Compare",
+  "concept": "freelance gig compare",
+  "summary": "MCP server for comparing options side by side around freelance gig compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "compare",
+   "freelance-gig",
+   "mcp"
+  ]
+ },
+ {
+  "name": "freelance-gig-guide-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Guide",
+  "concept": "freelance gig guide",
+  "summary": "MCP server for step-by-step guidance around freelance gig guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "guide",
+   "freelance-gig",
+   "mcp"
+  ]
+ },
+ {
+  "name": "freelance-gig-checklist-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Checklist",
+  "concept": "freelance gig checklist",
+  "summary": "MCP server for checklists for getting it right around freelance gig checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "checklist",
+   "freelance-gig",
+   "mcp"
+  ]
+ },
+ {
+  "name": "freelance-gig-audit-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Audit",
+  "concept": "freelance gig audit",
+  "summary": "MCP server for auditing readiness and compliance around freelance gig audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "audit",
+   "freelance-gig",
+   "mcp"
+  ]
+ },
+ {
+  "name": "apprenticeship-tracker-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Tracker",
+  "concept": "apprenticeship tracker",
+  "summary": "MCP server for tracking status and progress around apprenticeship tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "tracker",
+   "apprenticeship",
+   "mcp"
+  ]
+ },
+ {
+  "name": "apprenticeship-compare-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Compare",
+  "concept": "apprenticeship compare",
+  "summary": "MCP server for comparing options side by side around apprenticeship compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "compare",
+   "apprenticeship",
+   "mcp"
+  ]
+ },
+ {
+  "name": "apprenticeship-guide-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Guide",
+  "concept": "apprenticeship guide",
+  "summary": "MCP server for step-by-step guidance around apprenticeship guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "guide",
+   "apprenticeship",
+   "mcp"
+  ]
+ },
+ {
+  "name": "apprenticeship-checklist-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Checklist",
+  "concept": "apprenticeship checklist",
+  "summary": "MCP server for checklists for getting it right around apprenticeship checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "checklist",
+   "apprenticeship",
+   "mcp"
+  ]
+ },
+ {
+  "name": "apprenticeship-audit-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Audit",
+  "concept": "apprenticeship audit",
+  "summary": "MCP server for auditing readiness and compliance around apprenticeship audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "audit",
+   "apprenticeship",
+   "mcp"
+  ]
+ },
+ {
+  "name": "welding-shop-tracker-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Tracker",
+  "concept": "welding shop tracker",
+  "summary": "MCP server for tracking status and progress around welding shop tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "tracker",
+   "welding-shop",
+   "mcp"
+  ]
+ },
+ {
+  "name": "welding-shop-compare-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Compare",
+  "concept": "welding shop compare",
+  "summary": "MCP server for comparing options side by side around welding shop compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "compare",
+   "welding-shop",
+   "mcp"
+  ]
+ },
+ {
+  "name": "welding-shop-guide-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Guide",
+  "concept": "welding shop guide",
+  "summary": "MCP server for step-by-step guidance around welding shop guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "guide",
+   "welding-shop",
+   "mcp"
+  ]
+ },
+ {
+  "name": "welding-shop-checklist-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Checklist",
+  "concept": "welding shop checklist",
+  "summary": "MCP server for checklists for getting it right around welding shop checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "checklist",
+   "welding-shop",
+   "mcp"
+  ]
+ },
+ {
+  "name": "welding-shop-audit-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Audit",
+  "concept": "welding shop audit",
+  "summary": "MCP server for auditing readiness and compliance around welding shop audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "audit",
+   "welding-shop",
+   "mcp"
+  ]
+ },
+ {
+  "name": "plumbing-job-tracker-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Tracker",
+  "concept": "plumbing job tracker",
+  "summary": "MCP server for tracking status and progress around plumbing job tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "tracker",
+   "plumbing-job",
+   "mcp"
+  ]
+ },
+ {
+  "name": "plumbing-job-compare-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Compare",
+  "concept": "plumbing job compare",
+  "summary": "MCP server for comparing options side by side around plumbing job compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "compare",
+   "plumbing-job",
+   "mcp"
+  ]
+ },
+ {
+  "name": "plumbing-job-guide-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Guide",
+  "concept": "plumbing job guide",
+  "summary": "MCP server for step-by-step guidance around plumbing job guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "guide",
+   "plumbing-job",
+   "mcp"
+  ]
+ },
+ {
+  "name": "plumbing-job-checklist-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Checklist",
+  "concept": "plumbing job checklist",
+  "summary": "MCP server for checklists for getting it right around plumbing job checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "checklist",
+   "plumbing-job",
+   "mcp"
+  ]
+ },
+ {
+  "name": "plumbing-job-audit-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Audit",
+  "concept": "plumbing job audit",
+  "summary": "MCP server for auditing readiness and compliance around plumbing job audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "audit",
+   "plumbing-job",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trucking-route-tracker-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Tracker",
+  "concept": "trucking route tracker",
+  "summary": "MCP server for tracking status and progress around trucking route tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "tracker",
+   "trucking-route",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trucking-route-compare-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Compare",
+  "concept": "trucking route compare",
+  "summary": "MCP server for comparing options side by side around trucking route compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "compare",
+   "trucking-route",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trucking-route-guide-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Guide",
+  "concept": "trucking route guide",
+  "summary": "MCP server for step-by-step guidance around trucking route guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "guide",
+   "trucking-route",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trucking-route-checklist-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Checklist",
+  "concept": "trucking route checklist",
+  "summary": "MCP server for checklists for getting it right around trucking route checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "checklist",
+   "trucking-route",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trucking-route-audit-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Audit",
+  "concept": "trucking route audit",
+  "summary": "MCP server for auditing readiness and compliance around trucking route audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "audit",
+   "trucking-route",
+   "mcp"
+  ]
+ },
+ {
+  "name": "warehouse-shift-tracker-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Tracker",
+  "concept": "warehouse shift tracker",
+  "summary": "MCP server for tracking status and progress around warehouse shift tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "tracker",
+   "warehouse-shift",
+   "mcp"
+  ]
+ },
+ {
+  "name": "warehouse-shift-compare-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Compare",
+  "concept": "warehouse shift compare",
+  "summary": "MCP server for comparing options side by side around warehouse shift compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "compare",
+   "warehouse-shift",
+   "mcp"
+  ]
+ },
+ {
+  "name": "warehouse-shift-guide-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Guide",
+  "concept": "warehouse shift guide",
+  "summary": "MCP server for step-by-step guidance around warehouse shift guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "guide",
+   "warehouse-shift",
+   "mcp"
+  ]
+ },
+ {
+  "name": "warehouse-shift-checklist-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Checklist",
+  "concept": "warehouse shift checklist",
+  "summary": "MCP server for checklists for getting it right around warehouse shift checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "checklist",
+   "warehouse-shift",
+   "mcp"
+  ]
+ },
+ {
+  "name": "warehouse-shift-audit-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Audit",
+  "concept": "warehouse shift audit",
+  "summary": "MCP server for auditing readiness and compliance around warehouse shift audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "audit",
+   "warehouse-shift",
+   "mcp"
+  ]
+ },
+ {
+  "name": "contractor-bid-tracker-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Tracker",
+  "concept": "contractor bid tracker",
+  "summary": "MCP server for tracking status and progress around contractor bid tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "tracker",
+   "contractor-bid",
+   "mcp"
+  ]
+ },
+ {
+  "name": "contractor-bid-compare-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Compare",
+  "concept": "contractor bid compare",
+  "summary": "MCP server for comparing options side by side around contractor bid compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "compare",
+   "contractor-bid",
+   "mcp"
+  ]
+ },
+ {
+  "name": "contractor-bid-guide-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Guide",
+  "concept": "contractor bid guide",
+  "summary": "MCP server for step-by-step guidance around contractor bid guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "guide",
+   "contractor-bid",
+   "mcp"
+  ]
+ },
+ {
+  "name": "contractor-bid-checklist-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Checklist",
+  "concept": "contractor bid checklist",
+  "summary": "MCP server for checklists for getting it right around contractor bid checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "checklist",
+   "contractor-bid",
+   "mcp"
+  ]
+ },
+ {
+  "name": "contractor-bid-audit-mcp",
+  "lane": "Work & Trades",
+  "laneId": "work",
+  "angle": "Audit",
+  "concept": "contractor bid audit",
+  "summary": "MCP server for auditing readiness and compliance around contractor bid audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "work",
+   "audit",
+   "contractor-bid",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lease-dispute-tracker-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Tracker",
+  "concept": "lease dispute tracker",
+  "summary": "MCP server for tracking status and progress around lease dispute tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "tracker",
+   "lease-dispute",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lease-dispute-compare-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Compare",
+  "concept": "lease dispute compare",
+  "summary": "MCP server for comparing options side by side around lease dispute compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "compare",
+   "lease-dispute",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lease-dispute-guide-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Guide",
+  "concept": "lease dispute guide",
+  "summary": "MCP server for step-by-step guidance around lease dispute guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "guide",
+   "lease-dispute",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lease-dispute-checklist-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Checklist",
+  "concept": "lease dispute checklist",
+  "summary": "MCP server for checklists for getting it right around lease dispute checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "checklist",
+   "lease-dispute",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lease-dispute-audit-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Audit",
+  "concept": "lease dispute audit",
+  "summary": "MCP server for auditing readiness and compliance around lease dispute audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "audit",
+   "lease-dispute",
+   "mcp"
+  ]
+ },
+ {
+  "name": "traffic-ticket-tracker-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Tracker",
+  "concept": "traffic ticket tracker",
+  "summary": "MCP server for tracking status and progress around traffic ticket tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "tracker",
+   "traffic-ticket",
+   "mcp"
+  ]
+ },
+ {
+  "name": "traffic-ticket-compare-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Compare",
+  "concept": "traffic ticket compare",
+  "summary": "MCP server for comparing options side by side around traffic ticket compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "compare",
+   "traffic-ticket",
+   "mcp"
+  ]
+ },
+ {
+  "name": "traffic-ticket-guide-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Guide",
+  "concept": "traffic ticket guide",
+  "summary": "MCP server for step-by-step guidance around traffic ticket guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "guide",
+   "traffic-ticket",
+   "mcp"
+  ]
+ },
+ {
+  "name": "traffic-ticket-checklist-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Checklist",
+  "concept": "traffic ticket checklist",
+  "summary": "MCP server for checklists for getting it right around traffic ticket checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "checklist",
+   "traffic-ticket",
+   "mcp"
+  ]
+ },
+ {
+  "name": "traffic-ticket-audit-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Audit",
+  "concept": "traffic ticket audit",
+  "summary": "MCP server for auditing readiness and compliance around traffic ticket audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "audit",
+   "traffic-ticket",
+   "mcp"
+  ]
+ },
+ {
+  "name": "small-claims-tracker-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Tracker",
+  "concept": "small claims tracker",
+  "summary": "MCP server for tracking status and progress around small claims tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "tracker",
+   "small-claims",
+   "mcp"
+  ]
+ },
+ {
+  "name": "small-claims-compare-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Compare",
+  "concept": "small claims compare",
+  "summary": "MCP server for comparing options side by side around small claims compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "compare",
+   "small-claims",
+   "mcp"
+  ]
+ },
+ {
+  "name": "small-claims-checklist-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Checklist",
+  "concept": "small claims checklist",
+  "summary": "MCP server for checklists for getting it right around small claims checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "checklist",
+   "small-claims",
+   "mcp"
+  ]
+ },
+ {
+  "name": "small-claims-audit-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Audit",
+  "concept": "small claims audit",
+  "summary": "MCP server for auditing readiness and compliance around small claims audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "audit",
+   "small-claims",
+   "mcp"
+  ]
+ },
+ {
+  "name": "will-estate-tracker-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Tracker",
+  "concept": "will estate tracker",
+  "summary": "MCP server for tracking status and progress around will estate tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "tracker",
+   "will-estate",
+   "mcp"
+  ]
+ },
+ {
+  "name": "will-estate-compare-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Compare",
+  "concept": "will estate compare",
+  "summary": "MCP server for comparing options side by side around will estate compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "compare",
+   "will-estate",
+   "mcp"
+  ]
+ },
+ {
+  "name": "will-estate-guide-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Guide",
+  "concept": "will estate guide",
+  "summary": "MCP server for step-by-step guidance around will estate guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "guide",
+   "will-estate",
+   "mcp"
+  ]
+ },
+ {
+  "name": "will-estate-checklist-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Checklist",
+  "concept": "will estate checklist",
+  "summary": "MCP server for checklists for getting it right around will estate checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "checklist",
+   "will-estate",
+   "mcp"
+  ]
+ },
+ {
+  "name": "will-estate-audit-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Audit",
+  "concept": "will estate audit",
+  "summary": "MCP server for auditing readiness and compliance around will estate audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "audit",
+   "will-estate",
+   "mcp"
+  ]
+ },
+ {
+  "name": "power-attorney-tracker-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Tracker",
+  "concept": "power attorney tracker",
+  "summary": "MCP server for tracking status and progress around power attorney tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "tracker",
+   "power-attorney",
+   "mcp"
+  ]
+ },
+ {
+  "name": "power-attorney-compare-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Compare",
+  "concept": "power attorney compare",
+  "summary": "MCP server for comparing options side by side around power attorney compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "compare",
+   "power-attorney",
+   "mcp"
+  ]
+ },
+ {
+  "name": "power-attorney-guide-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Guide",
+  "concept": "power attorney guide",
+  "summary": "MCP server for step-by-step guidance around power attorney guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "guide",
+   "power-attorney",
+   "mcp"
+  ]
+ },
+ {
+  "name": "power-attorney-checklist-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Checklist",
+  "concept": "power attorney checklist",
+  "summary": "MCP server for checklists for getting it right around power attorney checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "checklist",
+   "power-attorney",
+   "mcp"
+  ]
+ },
+ {
+  "name": "power-attorney-audit-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Audit",
+  "concept": "power attorney audit",
+  "summary": "MCP server for auditing readiness and compliance around power attorney audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "audit",
+   "power-attorney",
+   "mcp"
+  ]
+ },
+ {
+  "name": "immigration-form-tracker-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Tracker",
+  "concept": "immigration form tracker",
+  "summary": "MCP server for tracking status and progress around immigration form tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "tracker",
+   "immigration-form",
+   "mcp"
+  ]
+ },
+ {
+  "name": "immigration-form-compare-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Compare",
+  "concept": "immigration form compare",
+  "summary": "MCP server for comparing options side by side around immigration form compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "compare",
+   "immigration-form",
+   "mcp"
+  ]
+ },
+ {
+  "name": "immigration-form-guide-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Guide",
+  "concept": "immigration form guide",
+  "summary": "MCP server for step-by-step guidance around immigration form guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "guide",
+   "immigration-form",
+   "mcp"
+  ]
+ },
+ {
+  "name": "immigration-form-checklist-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Checklist",
+  "concept": "immigration form checklist",
+  "summary": "MCP server for checklists for getting it right around immigration form checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "checklist",
+   "immigration-form",
+   "mcp"
+  ]
+ },
+ {
+  "name": "immigration-form-audit-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Audit",
+  "concept": "immigration form audit",
+  "summary": "MCP server for auditing readiness and compliance around immigration form audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "audit",
+   "immigration-form",
+   "mcp"
+  ]
+ },
+ {
+  "name": "llc-setup-tracker-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Tracker",
+  "concept": "llc setup tracker",
+  "summary": "MCP server for tracking status and progress around llc setup tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "tracker",
+   "llc-setup",
+   "mcp"
+  ]
+ },
+ {
+  "name": "llc-setup-compare-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Compare",
+  "concept": "llc setup compare",
+  "summary": "MCP server for comparing options side by side around llc setup compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "compare",
+   "llc-setup",
+   "mcp"
+  ]
+ },
+ {
+  "name": "llc-setup-guide-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Guide",
+  "concept": "llc setup guide",
+  "summary": "MCP server for step-by-step guidance around llc setup guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "guide",
+   "llc-setup",
+   "mcp"
+  ]
+ },
+ {
+  "name": "llc-setup-checklist-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Checklist",
+  "concept": "llc setup checklist",
+  "summary": "MCP server for checklists for getting it right around llc setup checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "checklist",
+   "llc-setup",
+   "mcp"
+  ]
+ },
+ {
+  "name": "llc-setup-audit-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Audit",
+  "concept": "llc setup audit",
+  "summary": "MCP server for auditing readiness and compliance around llc setup audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "audit",
+   "llc-setup",
+   "mcp"
+  ]
+ },
+ {
+  "name": "permit-application-tracker-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Tracker",
+  "concept": "permit application tracker",
+  "summary": "MCP server for tracking status and progress around permit application tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "tracker",
+   "permit-application",
+   "mcp"
+  ]
+ },
+ {
+  "name": "permit-application-compare-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Compare",
+  "concept": "permit application compare",
+  "summary": "MCP server for comparing options side by side around permit application compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "compare",
+   "permit-application",
+   "mcp"
+  ]
+ },
+ {
+  "name": "permit-application-guide-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Guide",
+  "concept": "permit application guide",
+  "summary": "MCP server for step-by-step guidance around permit application guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "guide",
+   "permit-application",
+   "mcp"
+  ]
+ },
+ {
+  "name": "permit-application-checklist-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Checklist",
+  "concept": "permit application checklist",
+  "summary": "MCP server for checklists for getting it right around permit application checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "checklist",
+   "permit-application",
+   "mcp"
+  ]
+ },
+ {
+  "name": "permit-application-audit-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Audit",
+  "concept": "permit application audit",
+  "summary": "MCP server for auditing readiness and compliance around permit application audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "audit",
+   "permit-application",
+   "mcp"
+  ]
+ },
+ {
+  "name": "insurance-claim-tracker-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Tracker",
+  "concept": "insurance claim tracker",
+  "summary": "MCP server for tracking status and progress around insurance claim tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "tracker",
+   "insurance-claim",
+   "mcp"
+  ]
+ },
+ {
+  "name": "insurance-claim-compare-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Compare",
+  "concept": "insurance claim compare",
+  "summary": "MCP server for comparing options side by side around insurance claim compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "compare",
+   "insurance-claim",
+   "mcp"
+  ]
+ },
+ {
+  "name": "insurance-claim-guide-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Guide",
+  "concept": "insurance claim guide",
+  "summary": "MCP server for step-by-step guidance around insurance claim guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "guide",
+   "insurance-claim",
+   "mcp"
+  ]
+ },
+ {
+  "name": "insurance-claim-checklist-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Checklist",
+  "concept": "insurance claim checklist",
+  "summary": "MCP server for checklists for getting it right around insurance claim checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "checklist",
+   "insurance-claim",
+   "mcp"
+  ]
+ },
+ {
+  "name": "insurance-claim-audit-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Audit",
+  "concept": "insurance claim audit",
+  "summary": "MCP server for auditing readiness and compliance around insurance claim audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "audit",
+   "insurance-claim",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tenant-rights-tracker-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Tracker",
+  "concept": "tenant rights tracker",
+  "summary": "MCP server for tracking status and progress around tenant rights tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "tracker",
+   "tenant-rights",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tenant-rights-compare-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Compare",
+  "concept": "tenant rights compare",
+  "summary": "MCP server for comparing options side by side around tenant rights compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "compare",
+   "tenant-rights",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tenant-rights-guide-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Guide",
+  "concept": "tenant rights guide",
+  "summary": "MCP server for step-by-step guidance around tenant rights guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "guide",
+   "tenant-rights",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tenant-rights-checklist-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Checklist",
+  "concept": "tenant rights checklist",
+  "summary": "MCP server for checklists for getting it right around tenant rights checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "checklist",
+   "tenant-rights",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tenant-rights-audit-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Audit",
+  "concept": "tenant rights audit",
+  "summary": "MCP server for auditing readiness and compliance around tenant rights audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "audit",
+   "tenant-rights",
+   "mcp"
+  ]
+ },
+ {
+  "name": "contract-review-tracker-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Tracker",
+  "concept": "contract review tracker",
+  "summary": "MCP server for tracking status and progress around contract review tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "tracker",
+   "contract-review",
+   "mcp"
+  ]
+ },
+ {
+  "name": "contract-review-compare-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Compare",
+  "concept": "contract review compare",
+  "summary": "MCP server for comparing options side by side around contract review compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "compare",
+   "contract-review",
+   "mcp"
+  ]
+ },
+ {
+  "name": "contract-review-guide-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Guide",
+  "concept": "contract review guide",
+  "summary": "MCP server for step-by-step guidance around contract review guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "guide",
+   "contract-review",
+   "mcp"
+  ]
+ },
+ {
+  "name": "contract-review-checklist-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Checklist",
+  "concept": "contract review checklist",
+  "summary": "MCP server for checklists for getting it right around contract review checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "checklist",
+   "contract-review",
+   "mcp"
+  ]
+ },
+ {
+  "name": "contract-review-audit-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Audit",
+  "concept": "contract review audit",
+  "summary": "MCP server for auditing readiness and compliance around contract review audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "audit",
+   "contract-review",
+   "mcp"
+  ]
+ },
+ {
+  "name": "court-date-tracker-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Tracker",
+  "concept": "court date tracker",
+  "summary": "MCP server for tracking status and progress around court date tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "tracker",
+   "court-date",
+   "mcp"
+  ]
+ },
+ {
+  "name": "court-date-compare-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Compare",
+  "concept": "court date compare",
+  "summary": "MCP server for comparing options side by side around court date compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "compare",
+   "court-date",
+   "mcp"
+  ]
+ },
+ {
+  "name": "court-date-guide-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Guide",
+  "concept": "court date guide",
+  "summary": "MCP server for step-by-step guidance around court date guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "guide",
+   "court-date",
+   "mcp"
+  ]
+ },
+ {
+  "name": "court-date-checklist-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Checklist",
+  "concept": "court date checklist",
+  "summary": "MCP server for checklists for getting it right around court date checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "checklist",
+   "court-date",
+   "mcp"
+  ]
+ },
+ {
+  "name": "court-date-audit-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Audit",
+  "concept": "court date audit",
+  "summary": "MCP server for auditing readiness and compliance around court date audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "audit",
+   "court-date",
+   "mcp"
+  ]
+ },
+ {
+  "name": "meal-plan-tracker-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Tracker",
+  "concept": "meal plan tracker",
+  "summary": "MCP server for tracking status and progress around meal plan tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "tracker",
+   "meal-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "meal-plan-compare-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Compare",
+  "concept": "meal plan compare",
+  "summary": "MCP server for comparing options side by side around meal plan compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "compare",
+   "meal-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "meal-plan-guide-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Guide",
+  "concept": "meal plan guide",
+  "summary": "MCP server for step-by-step guidance around meal plan guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "guide",
+   "meal-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "meal-plan-checklist-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Checklist",
+  "concept": "meal plan checklist",
+  "summary": "MCP server for checklists for getting it right around meal plan checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "checklist",
+   "meal-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "meal-plan-audit-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Audit",
+  "concept": "meal plan audit",
+  "summary": "MCP server for auditing readiness and compliance around meal plan audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "audit",
+   "meal-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "grocery-list-tracker-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Tracker",
+  "concept": "grocery list tracker",
+  "summary": "MCP server for tracking status and progress around grocery list tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "tracker",
+   "grocery-list",
+   "mcp"
+  ]
+ },
+ {
+  "name": "grocery-list-compare-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Compare",
+  "concept": "grocery list compare",
+  "summary": "MCP server for comparing options side by side around grocery list compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "compare",
+   "grocery-list",
+   "mcp"
+  ]
+ },
+ {
+  "name": "grocery-list-guide-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Guide",
+  "concept": "grocery list guide",
+  "summary": "MCP server for step-by-step guidance around grocery list guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "guide",
+   "grocery-list",
+   "mcp"
+  ]
+ },
+ {
+  "name": "grocery-list-checklist-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Checklist",
+  "concept": "grocery list checklist",
+  "summary": "MCP server for checklists for getting it right around grocery list checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "checklist",
+   "grocery-list",
+   "mcp"
+  ]
+ },
+ {
+  "name": "grocery-list-audit-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Audit",
+  "concept": "grocery list audit",
+  "summary": "MCP server for auditing readiness and compliance around grocery list audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "audit",
+   "grocery-list",
+   "mcp"
+  ]
+ },
+ {
+  "name": "restaurant-health-tracker-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Tracker",
+  "concept": "restaurant health tracker",
+  "summary": "MCP server for tracking status and progress around restaurant health tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "tracker",
+   "restaurant-health",
+   "mcp"
+  ]
+ },
+ {
+  "name": "restaurant-health-compare-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Compare",
+  "concept": "restaurant health compare",
+  "summary": "MCP server for comparing options side by side around restaurant health compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "compare",
+   "restaurant-health",
+   "mcp"
+  ]
+ },
+ {
+  "name": "restaurant-health-guide-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Guide",
+  "concept": "restaurant health guide",
+  "summary": "MCP server for step-by-step guidance around restaurant health guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "guide",
+   "restaurant-health",
+   "mcp"
+  ]
+ },
+ {
+  "name": "restaurant-health-checklist-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Checklist",
+  "concept": "restaurant health checklist",
+  "summary": "MCP server for checklists for getting it right around restaurant health checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "checklist",
+   "restaurant-health",
+   "mcp"
+  ]
+ },
+ {
+  "name": "restaurant-health-audit-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Audit",
+  "concept": "restaurant health audit",
+  "summary": "MCP server for auditing readiness and compliance around restaurant health audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "audit",
+   "restaurant-health",
+   "mcp"
+  ]
+ },
+ {
+  "name": "food-truck-tracker-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Tracker",
+  "concept": "food truck tracker",
+  "summary": "MCP server for tracking status and progress around food truck tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "tracker",
+   "food-truck",
+   "mcp"
+  ]
+ },
+ {
+  "name": "food-truck-compare-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Compare",
+  "concept": "food truck compare",
+  "summary": "MCP server for comparing options side by side around food truck compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "compare",
+   "food-truck",
+   "mcp"
+  ]
+ },
+ {
+  "name": "food-truck-guide-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Guide",
+  "concept": "food truck guide",
+  "summary": "MCP server for step-by-step guidance around food truck guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "guide",
+   "food-truck",
+   "mcp"
+  ]
+ },
+ {
+  "name": "food-truck-checklist-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Checklist",
+  "concept": "food truck checklist",
+  "summary": "MCP server for checklists for getting it right around food truck checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "checklist",
+   "food-truck",
+   "mcp"
+  ]
+ },
+ {
+  "name": "food-truck-audit-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Audit",
+  "concept": "food truck audit",
+  "summary": "MCP server for auditing readiness and compliance around food truck audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "audit",
+   "food-truck",
+   "mcp"
+  ]
+ },
+ {
+  "name": "catering-order-tracker-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Tracker",
+  "concept": "catering order tracker",
+  "summary": "MCP server for tracking status and progress around catering order tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "tracker",
+   "catering-order",
+   "mcp"
+  ]
+ },
+ {
+  "name": "catering-order-compare-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Compare",
+  "concept": "catering order compare",
+  "summary": "MCP server for comparing options side by side around catering order compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "compare",
+   "catering-order",
+   "mcp"
+  ]
+ },
+ {
+  "name": "catering-order-guide-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Guide",
+  "concept": "catering order guide",
+  "summary": "MCP server for step-by-step guidance around catering order guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "guide",
+   "catering-order",
+   "mcp"
+  ]
+ },
+ {
+  "name": "catering-order-checklist-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Checklist",
+  "concept": "catering order checklist",
+  "summary": "MCP server for checklists for getting it right around catering order checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "checklist",
+   "catering-order",
+   "mcp"
+  ]
+ },
+ {
+  "name": "catering-order-audit-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Audit",
+  "concept": "catering order audit",
+  "summary": "MCP server for auditing readiness and compliance around catering order audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "audit",
+   "catering-order",
+   "mcp"
+  ]
+ },
+ {
+  "name": "rooftop-garden-tracker-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Tracker",
+  "concept": "rooftop garden tracker",
+  "summary": "MCP server for tracking status and progress around rooftop garden tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "tracker",
+   "rooftop-garden",
+   "mcp"
+  ]
+ },
+ {
+  "name": "rooftop-garden-compare-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Compare",
+  "concept": "rooftop garden compare",
+  "summary": "MCP server for comparing options side by side around rooftop garden compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "compare",
+   "rooftop-garden",
+   "mcp"
+  ]
+ },
+ {
+  "name": "rooftop-garden-guide-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Guide",
+  "concept": "rooftop garden guide",
+  "summary": "MCP server for step-by-step guidance around rooftop garden guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "guide",
+   "rooftop-garden",
+   "mcp"
+  ]
+ },
+ {
+  "name": "rooftop-garden-checklist-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Checklist",
+  "concept": "rooftop garden checklist",
+  "summary": "MCP server for checklists for getting it right around rooftop garden checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "checklist",
+   "rooftop-garden",
+   "mcp"
+  ]
+ },
+ {
+  "name": "rooftop-garden-audit-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Audit",
+  "concept": "rooftop garden audit",
+  "summary": "MCP server for auditing readiness and compliance around rooftop garden audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "audit",
+   "rooftop-garden",
+   "mcp"
+  ]
+ },
+ {
+  "name": "crop-plan-tracker-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Tracker",
+  "concept": "crop plan tracker",
+  "summary": "MCP server for tracking status and progress around crop plan tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "tracker",
+   "crop-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "crop-plan-compare-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Compare",
+  "concept": "crop plan compare",
+  "summary": "MCP server for comparing options side by side around crop plan compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "compare",
+   "crop-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "crop-plan-guide-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Guide",
+  "concept": "crop plan guide",
+  "summary": "MCP server for step-by-step guidance around crop plan guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "guide",
+   "crop-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "crop-plan-checklist-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Checklist",
+  "concept": "crop plan checklist",
+  "summary": "MCP server for checklists for getting it right around crop plan checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "checklist",
+   "crop-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "crop-plan-audit-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Audit",
+  "concept": "crop plan audit",
+  "summary": "MCP server for auditing readiness and compliance around crop plan audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "audit",
+   "crop-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "livestock-care-tracker-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Tracker",
+  "concept": "livestock care tracker",
+  "summary": "MCP server for tracking status and progress around livestock care tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "tracker",
+   "livestock-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "livestock-care-compare-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Compare",
+  "concept": "livestock care compare",
+  "summary": "MCP server for comparing options side by side around livestock care compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "compare",
+   "livestock-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "livestock-care-guide-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Guide",
+  "concept": "livestock care guide",
+  "summary": "MCP server for step-by-step guidance around livestock care guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "guide",
+   "livestock-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "livestock-care-checklist-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Checklist",
+  "concept": "livestock care checklist",
+  "summary": "MCP server for checklists for getting it right around livestock care checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "checklist",
+   "livestock-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "livestock-care-audit-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Audit",
+  "concept": "livestock care audit",
+  "summary": "MCP server for auditing readiness and compliance around livestock care audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "audit",
+   "livestock-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "farmers-market-tracker-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Tracker",
+  "concept": "farmers market tracker",
+  "summary": "MCP server for tracking status and progress around farmers market tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "tracker",
+   "farmers-market",
+   "mcp"
+  ]
+ },
+ {
+  "name": "farmers-market-compare-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Compare",
+  "concept": "farmers market compare",
+  "summary": "MCP server for comparing options side by side around farmers market compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "compare",
+   "farmers-market",
+   "mcp"
+  ]
+ },
+ {
+  "name": "farmers-market-guide-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Guide",
+  "concept": "farmers market guide",
+  "summary": "MCP server for step-by-step guidance around farmers market guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "guide",
+   "farmers-market",
+   "mcp"
+  ]
+ },
+ {
+  "name": "farmers-market-checklist-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Checklist",
+  "concept": "farmers market checklist",
+  "summary": "MCP server for checklists for getting it right around farmers market checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "checklist",
+   "farmers-market",
+   "mcp"
+  ]
+ },
+ {
+  "name": "farmers-market-audit-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Audit",
+  "concept": "farmers market audit",
+  "summary": "MCP server for auditing readiness and compliance around farmers market audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "audit",
+   "farmers-market",
+   "mcp"
+  ]
+ },
+ {
+  "name": "soup-kitchen-tracker-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Tracker",
+  "concept": "soup kitchen tracker",
+  "summary": "MCP server for tracking status and progress around soup kitchen tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "tracker",
+   "soup-kitchen",
+   "mcp"
+  ]
+ },
+ {
+  "name": "soup-kitchen-compare-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Compare",
+  "concept": "soup kitchen compare",
+  "summary": "MCP server for comparing options side by side around soup kitchen compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "compare",
+   "soup-kitchen",
+   "mcp"
+  ]
+ },
+ {
+  "name": "soup-kitchen-guide-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Guide",
+  "concept": "soup kitchen guide",
+  "summary": "MCP server for step-by-step guidance around soup kitchen guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "guide",
+   "soup-kitchen",
+   "mcp"
+  ]
+ },
+ {
+  "name": "soup-kitchen-checklist-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Checklist",
+  "concept": "soup kitchen checklist",
+  "summary": "MCP server for checklists for getting it right around soup kitchen checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "checklist",
+   "soup-kitchen",
+   "mcp"
+  ]
+ },
+ {
+  "name": "soup-kitchen-audit-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Audit",
+  "concept": "soup kitchen audit",
+  "summary": "MCP server for auditing readiness and compliance around soup kitchen audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "audit",
+   "soup-kitchen",
+   "mcp"
+  ]
+ },
+ {
+  "name": "compost-program-tracker-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Tracker",
+  "concept": "compost program tracker",
+  "summary": "MCP server for tracking status and progress around compost program tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "tracker",
+   "compost-program",
+   "mcp"
+  ]
+ },
+ {
+  "name": "compost-program-compare-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Compare",
+  "concept": "compost program compare",
+  "summary": "MCP server for comparing options side by side around compost program compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "compare",
+   "compost-program",
+   "mcp"
+  ]
+ },
+ {
+  "name": "compost-program-guide-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Guide",
+  "concept": "compost program guide",
+  "summary": "MCP server for step-by-step guidance around compost program guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "guide",
+   "compost-program",
+   "mcp"
+  ]
+ },
+ {
+  "name": "compost-program-checklist-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Checklist",
+  "concept": "compost program checklist",
+  "summary": "MCP server for checklists for getting it right around compost program checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "checklist",
+   "compost-program",
+   "mcp"
+  ]
+ },
+ {
+  "name": "compost-program-audit-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Audit",
+  "concept": "compost program audit",
+  "summary": "MCP server for auditing readiness and compliance around compost program audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "audit",
+   "compost-program",
+   "mcp"
+  ]
+ },
+ {
+  "name": "food-waste-tracker-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Tracker",
+  "concept": "food waste tracker",
+  "summary": "MCP server for tracking status and progress around food waste tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "tracker",
+   "food-waste",
+   "mcp"
+  ]
+ },
+ {
+  "name": "food-waste-compare-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Compare",
+  "concept": "food waste compare",
+  "summary": "MCP server for comparing options side by side around food waste compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "compare",
+   "food-waste",
+   "mcp"
+  ]
+ },
+ {
+  "name": "food-waste-guide-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Guide",
+  "concept": "food waste guide",
+  "summary": "MCP server for step-by-step guidance around food waste guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "guide",
+   "food-waste",
+   "mcp"
+  ]
+ },
+ {
+  "name": "food-waste-checklist-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Checklist",
+  "concept": "food waste checklist",
+  "summary": "MCP server for checklists for getting it right around food waste checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "checklist",
+   "food-waste",
+   "mcp"
+  ]
+ },
+ {
+  "name": "food-waste-audit-mcp",
+  "lane": "Food & Farm",
+  "laneId": "food",
+  "angle": "Audit",
+  "concept": "food waste audit",
+  "summary": "MCP server for auditing readiness and compliance around food waste audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "food",
+   "audit",
+   "food-waste",
+   "mcp"
+  ]
+ },
+ {
+  "name": "solar-panel-tracker-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Tracker",
+  "concept": "solar panel tracker",
+  "summary": "MCP server for tracking status and progress around solar panel tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "tracker",
+   "solar-panel",
+   "mcp"
+  ]
+ },
+ {
+  "name": "solar-panel-compare-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Compare",
+  "concept": "solar panel compare",
+  "summary": "MCP server for comparing options side by side around solar panel compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "compare",
+   "solar-panel",
+   "mcp"
+  ]
+ },
+ {
+  "name": "solar-panel-guide-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Guide",
+  "concept": "solar panel guide",
+  "summary": "MCP server for step-by-step guidance around solar panel guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "guide",
+   "solar-panel",
+   "mcp"
+  ]
+ },
+ {
+  "name": "solar-panel-checklist-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Checklist",
+  "concept": "solar panel checklist",
+  "summary": "MCP server for checklists for getting it right around solar panel checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "checklist",
+   "solar-panel",
+   "mcp"
+  ]
+ },
+ {
+  "name": "solar-panel-audit-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Audit",
+  "concept": "solar panel audit",
+  "summary": "MCP server for auditing readiness and compliance around solar panel audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "audit",
+   "solar-panel",
+   "mcp"
+  ]
+ },
+ {
+  "name": "home-battery-tracker-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Tracker",
+  "concept": "home battery tracker",
+  "summary": "MCP server for tracking status and progress around home battery tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "tracker",
+   "home-battery",
+   "mcp"
+  ]
+ },
+ {
+  "name": "home-battery-compare-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Compare",
+  "concept": "home battery compare",
+  "summary": "MCP server for comparing options side by side around home battery compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "compare",
+   "home-battery",
+   "mcp"
+  ]
+ },
+ {
+  "name": "home-battery-guide-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Guide",
+  "concept": "home battery guide",
+  "summary": "MCP server for step-by-step guidance around home battery guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "guide",
+   "home-battery",
+   "mcp"
+  ]
+ },
+ {
+  "name": "home-battery-checklist-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Checklist",
+  "concept": "home battery checklist",
+  "summary": "MCP server for checklists for getting it right around home battery checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "checklist",
+   "home-battery",
+   "mcp"
+  ]
+ },
+ {
+  "name": "home-battery-audit-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Audit",
+  "concept": "home battery audit",
+  "summary": "MCP server for auditing readiness and compliance around home battery audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "audit",
+   "home-battery",
+   "mcp"
+  ]
+ },
+ {
+  "name": "utility-bill-tracker-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Tracker",
+  "concept": "utility bill tracker",
+  "summary": "MCP server for tracking status and progress around utility bill tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "tracker",
+   "utility-bill",
+   "mcp"
+  ]
+ },
+ {
+  "name": "utility-bill-guide-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Guide",
+  "concept": "utility bill guide",
+  "summary": "MCP server for step-by-step guidance around utility bill guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "guide",
+   "utility-bill",
+   "mcp"
+  ]
+ },
+ {
+  "name": "utility-bill-checklist-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Checklist",
+  "concept": "utility bill checklist",
+  "summary": "MCP server for checklists for getting it right around utility bill checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "checklist",
+   "utility-bill",
+   "mcp"
+  ]
+ },
+ {
+  "name": "utility-bill-audit-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Audit",
+  "concept": "utility bill audit",
+  "summary": "MCP server for auditing readiness and compliance around utility bill audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "audit",
+   "utility-bill",
+   "mcp"
+  ]
+ },
+ {
+  "name": "ev-charger-tracker-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Tracker",
+  "concept": "ev charger tracker",
+  "summary": "MCP server for tracking status and progress around ev charger tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "tracker",
+   "ev-charger",
+   "mcp"
+  ]
+ },
+ {
+  "name": "ev-charger-compare-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Compare",
+  "concept": "ev charger compare",
+  "summary": "MCP server for comparing options side by side around ev charger compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "compare",
+   "ev-charger",
+   "mcp"
+  ]
+ },
+ {
+  "name": "ev-charger-guide-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Guide",
+  "concept": "ev charger guide",
+  "summary": "MCP server for step-by-step guidance around ev charger guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "guide",
+   "ev-charger",
+   "mcp"
+  ]
+ },
+ {
+  "name": "ev-charger-checklist-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Checklist",
+  "concept": "ev charger checklist",
+  "summary": "MCP server for checklists for getting it right around ev charger checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "checklist",
+   "ev-charger",
+   "mcp"
+  ]
+ },
+ {
+  "name": "ev-charger-audit-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Audit",
+  "concept": "ev charger audit",
+  "summary": "MCP server for auditing readiness and compliance around ev charger audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "audit",
+   "ev-charger",
+   "mcp"
+  ]
+ },
+ {
+  "name": "water-use-tracker-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Tracker",
+  "concept": "water use tracker",
+  "summary": "MCP server for tracking status and progress around water use tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "tracker",
+   "water-use",
+   "mcp"
+  ]
+ },
+ {
+  "name": "water-use-compare-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Compare",
+  "concept": "water use compare",
+  "summary": "MCP server for comparing options side by side around water use compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "compare",
+   "water-use",
+   "mcp"
+  ]
+ },
+ {
+  "name": "water-use-guide-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Guide",
+  "concept": "water use guide",
+  "summary": "MCP server for step-by-step guidance around water use guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "guide",
+   "water-use",
+   "mcp"
+  ]
+ },
+ {
+  "name": "water-use-checklist-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Checklist",
+  "concept": "water use checklist",
+  "summary": "MCP server for checklists for getting it right around water use checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "checklist",
+   "water-use",
+   "mcp"
+  ]
+ },
+ {
+  "name": "water-use-audit-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Audit",
+  "concept": "water use audit",
+  "summary": "MCP server for auditing readiness and compliance around water use audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "audit",
+   "water-use",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trash-recycle-tracker-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Tracker",
+  "concept": "trash recycle tracker",
+  "summary": "MCP server for tracking status and progress around trash recycle tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "tracker",
+   "trash-recycle",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trash-recycle-compare-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Compare",
+  "concept": "trash recycle compare",
+  "summary": "MCP server for comparing options side by side around trash recycle compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "compare",
+   "trash-recycle",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trash-recycle-guide-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Guide",
+  "concept": "trash recycle guide",
+  "summary": "MCP server for step-by-step guidance around trash recycle guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "guide",
+   "trash-recycle",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trash-recycle-checklist-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Checklist",
+  "concept": "trash recycle checklist",
+  "summary": "MCP server for checklists for getting it right around trash recycle checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "checklist",
+   "trash-recycle",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trash-recycle-audit-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Audit",
+  "concept": "trash recycle audit",
+  "summary": "MCP server for auditing readiness and compliance around trash recycle audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "audit",
+   "trash-recycle",
+   "mcp"
+  ]
+ },
+ {
+  "name": "air-quality-tracker-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Tracker",
+  "concept": "air quality tracker",
+  "summary": "MCP server for tracking status and progress around air quality tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "tracker",
+   "air-quality",
+   "mcp"
+  ]
+ },
+ {
+  "name": "air-quality-compare-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Compare",
+  "concept": "air quality compare",
+  "summary": "MCP server for comparing options side by side around air quality compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "compare",
+   "air-quality",
+   "mcp"
+  ]
+ },
+ {
+  "name": "air-quality-guide-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Guide",
+  "concept": "air quality guide",
+  "summary": "MCP server for step-by-step guidance around air quality guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "guide",
+   "air-quality",
+   "mcp"
+  ]
+ },
+ {
+  "name": "air-quality-checklist-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Checklist",
+  "concept": "air quality checklist",
+  "summary": "MCP server for checklists for getting it right around air quality checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "checklist",
+   "air-quality",
+   "mcp"
+  ]
+ },
+ {
+  "name": "air-quality-audit-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Audit",
+  "concept": "air quality audit",
+  "summary": "MCP server for auditing readiness and compliance around air quality audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "audit",
+   "air-quality",
+   "mcp"
+  ]
+ },
+ {
+  "name": "storm-prep-tracker-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Tracker",
+  "concept": "storm prep tracker",
+  "summary": "MCP server for tracking status and progress around storm prep tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "tracker",
+   "storm-prep",
+   "mcp"
+  ]
+ },
+ {
+  "name": "storm-prep-compare-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Compare",
+  "concept": "storm prep compare",
+  "summary": "MCP server for comparing options side by side around storm prep compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "compare",
+   "storm-prep",
+   "mcp"
+  ]
+ },
+ {
+  "name": "storm-prep-guide-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Guide",
+  "concept": "storm prep guide",
+  "summary": "MCP server for step-by-step guidance around storm prep guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "guide",
+   "storm-prep",
+   "mcp"
+  ]
+ },
+ {
+  "name": "storm-prep-checklist-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Checklist",
+  "concept": "storm prep checklist",
+  "summary": "MCP server for checklists for getting it right around storm prep checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "checklist",
+   "storm-prep",
+   "mcp"
+  ]
+ },
+ {
+  "name": "storm-prep-audit-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Audit",
+  "concept": "storm prep audit",
+  "summary": "MCP server for auditing readiness and compliance around storm prep audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "audit",
+   "storm-prep",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flood-risk-tracker-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Tracker",
+  "concept": "flood risk tracker",
+  "summary": "MCP server for tracking status and progress around flood risk tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "tracker",
+   "flood-risk",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flood-risk-compare-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Compare",
+  "concept": "flood risk compare",
+  "summary": "MCP server for comparing options side by side around flood risk compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "compare",
+   "flood-risk",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flood-risk-guide-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Guide",
+  "concept": "flood risk guide",
+  "summary": "MCP server for step-by-step guidance around flood risk guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "guide",
+   "flood-risk",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flood-risk-checklist-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Checklist",
+  "concept": "flood risk checklist",
+  "summary": "MCP server for checklists for getting it right around flood risk checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "checklist",
+   "flood-risk",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flood-risk-audit-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Audit",
+  "concept": "flood risk audit",
+  "summary": "MCP server for auditing readiness and compliance around flood risk audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "audit",
+   "flood-risk",
+   "mcp"
+  ]
+ },
+ {
+  "name": "wildfire-smoke-tracker-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Tracker",
+  "concept": "wildfire smoke tracker",
+  "summary": "MCP server for tracking status and progress around wildfire smoke tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "tracker",
+   "wildfire-smoke",
+   "mcp"
+  ]
+ },
+ {
+  "name": "wildfire-smoke-compare-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Compare",
+  "concept": "wildfire smoke compare",
+  "summary": "MCP server for comparing options side by side around wildfire smoke compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "compare",
+   "wildfire-smoke",
+   "mcp"
+  ]
+ },
+ {
+  "name": "wildfire-smoke-guide-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Guide",
+  "concept": "wildfire smoke guide",
+  "summary": "MCP server for step-by-step guidance around wildfire smoke guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "guide",
+   "wildfire-smoke",
+   "mcp"
+  ]
+ },
+ {
+  "name": "wildfire-smoke-checklist-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Checklist",
+  "concept": "wildfire smoke checklist",
+  "summary": "MCP server for checklists for getting it right around wildfire smoke checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "checklist",
+   "wildfire-smoke",
+   "mcp"
+  ]
+ },
+ {
+  "name": "wildfire-smoke-audit-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Audit",
+  "concept": "wildfire smoke audit",
+  "summary": "MCP server for auditing readiness and compliance around wildfire smoke audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "audit",
+   "wildfire-smoke",
+   "mcp"
+  ]
+ },
+ {
+  "name": "home-weather-tracker-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Tracker",
+  "concept": "home weather tracker",
+  "summary": "MCP server for tracking status and progress around home weather tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "tracker",
+   "home-weather",
+   "mcp"
+  ]
+ },
+ {
+  "name": "home-weather-compare-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Compare",
+  "concept": "home weather compare",
+  "summary": "MCP server for comparing options side by side around home weather compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "compare",
+   "home-weather",
+   "mcp"
+  ]
+ },
+ {
+  "name": "home-weather-guide-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Guide",
+  "concept": "home weather guide",
+  "summary": "MCP server for step-by-step guidance around home weather guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "guide",
+   "home-weather",
+   "mcp"
+  ]
+ },
+ {
+  "name": "home-weather-checklist-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Checklist",
+  "concept": "home weather checklist",
+  "summary": "MCP server for checklists for getting it right around home weather checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "checklist",
+   "home-weather",
+   "mcp"
+  ]
+ },
+ {
+  "name": "home-weather-audit-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Audit",
+  "concept": "home weather audit",
+  "summary": "MCP server for auditing readiness and compliance around home weather audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "audit",
+   "home-weather",
+   "mcp"
+  ]
+ },
+ {
+  "name": "carbon-footprint-tracker-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Tracker",
+  "concept": "carbon footprint tracker",
+  "summary": "MCP server for tracking status and progress around carbon footprint tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "tracker",
+   "carbon-footprint",
+   "mcp"
+  ]
+ },
+ {
+  "name": "carbon-footprint-compare-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Compare",
+  "concept": "carbon footprint compare",
+  "summary": "MCP server for comparing options side by side around carbon footprint compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "compare",
+   "carbon-footprint",
+   "mcp"
+  ]
+ },
+ {
+  "name": "carbon-footprint-guide-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Guide",
+  "concept": "carbon footprint guide",
+  "summary": "MCP server for step-by-step guidance around carbon footprint guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "guide",
+   "carbon-footprint",
+   "mcp"
+  ]
+ },
+ {
+  "name": "carbon-footprint-checklist-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Checklist",
+  "concept": "carbon footprint checklist",
+  "summary": "MCP server for checklists for getting it right around carbon footprint checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "checklist",
+   "carbon-footprint",
+   "mcp"
+  ]
+ },
+ {
+  "name": "carbon-footprint-audit-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Audit",
+  "concept": "carbon footprint audit",
+  "summary": "MCP server for auditing readiness and compliance around carbon footprint audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "audit",
+   "carbon-footprint",
+   "mcp"
+  ]
+ },
+ {
+  "name": "prompt-test-tracker-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Tracker",
+  "concept": "prompt test tracker",
+  "summary": "MCP server for tracking status and progress around prompt test tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "tracker",
+   "prompt-test",
+   "mcp"
+  ]
+ },
+ {
+  "name": "prompt-test-compare-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Compare",
+  "concept": "prompt test compare",
+  "summary": "MCP server for comparing options side by side around prompt test compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "compare",
+   "prompt-test",
+   "mcp"
+  ]
+ },
+ {
+  "name": "prompt-test-guide-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Guide",
+  "concept": "prompt test guide",
+  "summary": "MCP server for step-by-step guidance around prompt test guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "guide",
+   "prompt-test",
+   "mcp"
+  ]
+ },
+ {
+  "name": "prompt-test-checklist-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Checklist",
+  "concept": "prompt test checklist",
+  "summary": "MCP server for checklists for getting it right around prompt test checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "checklist",
+   "prompt-test",
+   "mcp"
+  ]
+ },
+ {
+  "name": "prompt-test-audit-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Audit",
+  "concept": "prompt test audit",
+  "summary": "MCP server for auditing readiness and compliance around prompt test audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "audit",
+   "prompt-test",
+   "mcp"
+  ]
+ },
+ {
+  "name": "agent-eval-tracker-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Tracker",
+  "concept": "agent eval tracker",
+  "summary": "MCP server for tracking status and progress around agent eval tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "tracker",
+   "agent-eval",
+   "mcp"
+  ]
+ },
+ {
+  "name": "agent-eval-compare-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Compare",
+  "concept": "agent eval compare",
+  "summary": "MCP server for comparing options side by side around agent eval compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "compare",
+   "agent-eval",
+   "mcp"
+  ]
+ },
+ {
+  "name": "agent-eval-guide-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Guide",
+  "concept": "agent eval guide",
+  "summary": "MCP server for step-by-step guidance around agent eval guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "guide",
+   "agent-eval",
+   "mcp"
+  ]
+ },
+ {
+  "name": "agent-eval-checklist-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Checklist",
+  "concept": "agent eval checklist",
+  "summary": "MCP server for checklists for getting it right around agent eval checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "checklist",
+   "agent-eval",
+   "mcp"
+  ]
+ },
+ {
+  "name": "agent-eval-audit-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Audit",
+  "concept": "agent eval audit",
+  "summary": "MCP server for auditing readiness and compliance around agent eval audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "audit",
+   "agent-eval",
+   "mcp"
+  ]
+ },
+ {
+  "name": "rag-check-tracker-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Tracker",
+  "concept": "rag check tracker",
+  "summary": "MCP server for tracking status and progress around rag check tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "tracker",
+   "rag-check",
+   "mcp"
+  ]
+ },
+ {
+  "name": "rag-check-compare-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Compare",
+  "concept": "rag check compare",
+  "summary": "MCP server for comparing options side by side around rag check compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "compare",
+   "rag-check",
+   "mcp"
+  ]
+ },
+ {
+  "name": "rag-check-guide-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Guide",
+  "concept": "rag check guide",
+  "summary": "MCP server for step-by-step guidance around rag check guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "guide",
+   "rag-check",
+   "mcp"
+  ]
+ },
+ {
+  "name": "rag-check-checklist-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Checklist",
+  "concept": "rag check checklist",
+  "summary": "MCP server for checklists for getting it right around rag check checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "checklist",
+   "rag-check",
+   "mcp"
+  ]
+ },
+ {
+  "name": "rag-check-audit-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Audit",
+  "concept": "rag check audit",
+  "summary": "MCP server for auditing readiness and compliance around rag check audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "audit",
+   "rag-check",
+   "mcp"
+  ]
+ },
+ {
+  "name": "model-compare-tracker-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Tracker",
+  "concept": "model compare tracker",
+  "summary": "MCP server for tracking status and progress around model compare tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "tracker",
+   "model-compare",
+   "mcp"
+  ]
+ },
+ {
+  "name": "model-compare-compare-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Compare",
+  "concept": "model compare compare",
+  "summary": "MCP server for comparing options side by side around model compare compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "compare",
+   "model-compare",
+   "mcp"
+  ]
+ },
+ {
+  "name": "model-compare-guide-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Guide",
+  "concept": "model compare guide",
+  "summary": "MCP server for step-by-step guidance around model compare guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "guide",
+   "model-compare",
+   "mcp"
+  ]
+ },
+ {
+  "name": "model-compare-checklist-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Checklist",
+  "concept": "model compare checklist",
+  "summary": "MCP server for checklists for getting it right around model compare checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "checklist",
+   "model-compare",
+   "mcp"
+  ]
+ },
+ {
+  "name": "model-compare-audit-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Audit",
+  "concept": "model compare audit",
+  "summary": "MCP server for auditing readiness and compliance around model compare audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "audit",
+   "model-compare",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hallucination-check-tracker-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Tracker",
+  "concept": "hallucination check tracker",
+  "summary": "MCP server for tracking status and progress around hallucination check tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "tracker",
+   "hallucination-check",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hallucination-check-compare-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Compare",
+  "concept": "hallucination check compare",
+  "summary": "MCP server for comparing options side by side around hallucination check compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "compare",
+   "hallucination-check",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hallucination-check-guide-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Guide",
+  "concept": "hallucination check guide",
+  "summary": "MCP server for step-by-step guidance around hallucination check guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "guide",
+   "hallucination-check",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hallucination-check-checklist-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Checklist",
+  "concept": "hallucination check checklist",
+  "summary": "MCP server for checklists for getting it right around hallucination check checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "checklist",
+   "hallucination-check",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hallucination-check-audit-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Audit",
+  "concept": "hallucination check audit",
+  "summary": "MCP server for auditing readiness and compliance around hallucination check audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "audit",
+   "hallucination-check",
+   "mcp"
+  ]
+ },
+ {
+  "name": "safety-redteam-tracker-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Tracker",
+  "concept": "safety redteam tracker",
+  "summary": "MCP server for tracking status and progress around safety redteam tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "tracker",
+   "safety-redteam",
+   "mcp"
+  ]
+ },
+ {
+  "name": "safety-redteam-compare-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Compare",
+  "concept": "safety redteam compare",
+  "summary": "MCP server for comparing options side by side around safety redteam compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "compare",
+   "safety-redteam",
+   "mcp"
+  ]
+ },
+ {
+  "name": "safety-redteam-guide-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Guide",
+  "concept": "safety redteam guide",
+  "summary": "MCP server for step-by-step guidance around safety redteam guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "guide",
+   "safety-redteam",
+   "mcp"
+  ]
+ },
+ {
+  "name": "safety-redteam-checklist-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Checklist",
+  "concept": "safety redteam checklist",
+  "summary": "MCP server for checklists for getting it right around safety redteam checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "checklist",
+   "safety-redteam",
+   "mcp"
+  ]
+ },
+ {
+  "name": "safety-redteam-audit-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Audit",
+  "concept": "safety redteam audit",
+  "summary": "MCP server for auditing readiness and compliance around safety redteam audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "audit",
+   "safety-redteam",
+   "mcp"
+  ]
+ },
+ {
+  "name": "data-label-tracker-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Tracker",
+  "concept": "data label tracker",
+  "summary": "MCP server for tracking status and progress around data label tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "tracker",
+   "data-label",
+   "mcp"
+  ]
+ },
+ {
+  "name": "data-label-compare-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Compare",
+  "concept": "data label compare",
+  "summary": "MCP server for comparing options side by side around data label compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "compare",
+   "data-label",
+   "mcp"
+  ]
+ },
+ {
+  "name": "data-label-guide-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Guide",
+  "concept": "data label guide",
+  "summary": "MCP server for step-by-step guidance around data label guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "guide",
+   "data-label",
+   "mcp"
+  ]
+ },
+ {
+  "name": "data-label-checklist-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Checklist",
+  "concept": "data label checklist",
+  "summary": "MCP server for checklists for getting it right around data label checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "checklist",
+   "data-label",
+   "mcp"
+  ]
+ },
+ {
+  "name": "data-label-audit-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Audit",
+  "concept": "data label audit",
+  "summary": "MCP server for auditing readiness and compliance around data label audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "audit",
+   "data-label",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dataset-audit-tracker-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Tracker",
+  "concept": "dataset audit tracker",
+  "summary": "MCP server for tracking status and progress around dataset audit tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "tracker",
+   "dataset-audit",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dataset-audit-compare-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Compare",
+  "concept": "dataset audit compare",
+  "summary": "MCP server for comparing options side by side around dataset audit compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "compare",
+   "dataset-audit",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dataset-audit-guide-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Guide",
+  "concept": "dataset audit guide",
+  "summary": "MCP server for step-by-step guidance around dataset audit guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "guide",
+   "dataset-audit",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dataset-audit-checklist-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Checklist",
+  "concept": "dataset audit checklist",
+  "summary": "MCP server for checklists for getting it right around dataset audit checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "checklist",
+   "dataset-audit",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dataset-audit-audit-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Audit",
+  "concept": "dataset audit audit",
+  "summary": "MCP server for auditing readiness and compliance around dataset audit audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "audit",
+   "dataset-audit",
+   "mcp"
+  ]
+ },
+ {
+  "name": "inference-cost-tracker-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Tracker",
+  "concept": "inference cost tracker",
+  "summary": "MCP server for tracking status and progress around inference cost tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "tracker",
+   "inference-cost",
+   "mcp"
+  ]
+ },
+ {
+  "name": "inference-cost-compare-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Compare",
+  "concept": "inference cost compare",
+  "summary": "MCP server for comparing options side by side around inference cost compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "compare",
+   "inference-cost",
+   "mcp"
+  ]
+ },
+ {
+  "name": "inference-cost-guide-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Guide",
+  "concept": "inference cost guide",
+  "summary": "MCP server for step-by-step guidance around inference cost guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "guide",
+   "inference-cost",
+   "mcp"
+  ]
+ },
+ {
+  "name": "inference-cost-checklist-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Checklist",
+  "concept": "inference cost checklist",
+  "summary": "MCP server for checklists for getting it right around inference cost checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "checklist",
+   "inference-cost",
+   "mcp"
+  ]
+ },
+ {
+  "name": "inference-cost-audit-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Audit",
+  "concept": "inference cost audit",
+  "summary": "MCP server for auditing readiness and compliance around inference cost audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "audit",
+   "inference-cost",
+   "mcp"
+  ]
+ },
+ {
+  "name": "latency-bench-tracker-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Tracker",
+  "concept": "latency bench tracker",
+  "summary": "MCP server for tracking status and progress around latency bench tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "tracker",
+   "latency-bench",
+   "mcp"
+  ]
+ },
+ {
+  "name": "latency-bench-compare-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Compare",
+  "concept": "latency bench compare",
+  "summary": "MCP server for comparing options side by side around latency bench compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "compare",
+   "latency-bench",
+   "mcp"
+  ]
+ },
+ {
+  "name": "latency-bench-guide-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Guide",
+  "concept": "latency bench guide",
+  "summary": "MCP server for step-by-step guidance around latency bench guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "guide",
+   "latency-bench",
+   "mcp"
+  ]
+ },
+ {
+  "name": "latency-bench-checklist-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Checklist",
+  "concept": "latency bench checklist",
+  "summary": "MCP server for checklists for getting it right around latency bench checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "checklist",
+   "latency-bench",
+   "mcp"
+  ]
+ },
+ {
+  "name": "latency-bench-audit-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Audit",
+  "concept": "latency bench audit",
+  "summary": "MCP server for auditing readiness and compliance around latency bench audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "audit",
+   "latency-bench",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tool-call-tracker-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Tracker",
+  "concept": "tool call tracker",
+  "summary": "MCP server for tracking status and progress around tool call tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "tracker",
+   "tool-call",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tool-call-compare-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Compare",
+  "concept": "tool call compare",
+  "summary": "MCP server for comparing options side by side around tool call compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "compare",
+   "tool-call",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tool-call-guide-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Guide",
+  "concept": "tool call guide",
+  "summary": "MCP server for step-by-step guidance around tool call guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "guide",
+   "tool-call",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tool-call-checklist-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Checklist",
+  "concept": "tool call checklist",
+  "summary": "MCP server for checklists for getting it right around tool call checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "checklist",
+   "tool-call",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tool-call-audit-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Audit",
+  "concept": "tool call audit",
+  "summary": "MCP server for auditing readiness and compliance around tool call audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "audit",
+   "tool-call",
+   "mcp"
+  ]
+ },
+ {
+  "name": "human-feedback-tracker-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Tracker",
+  "concept": "human feedback tracker",
+  "summary": "MCP server for tracking status and progress around human feedback tracker",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "tracker",
+   "human-feedback",
+   "mcp"
+  ]
+ },
+ {
+  "name": "human-feedback-compare-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Compare",
+  "concept": "human feedback compare",
+  "summary": "MCP server for comparing options side by side around human feedback compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "compare",
+   "human-feedback",
+   "mcp"
+  ]
+ },
+ {
+  "name": "human-feedback-guide-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Guide",
+  "concept": "human feedback guide",
+  "summary": "MCP server for step-by-step guidance around human feedback guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "guide",
+   "human-feedback",
+   "mcp"
+  ]
+ },
+ {
+  "name": "human-feedback-checklist-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Checklist",
+  "concept": "human feedback checklist",
+  "summary": "MCP server for checklists for getting it right around human feedback checklist",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "checklist",
+   "human-feedback",
+   "mcp"
+  ]
+ },
+ {
+  "name": "human-feedback-audit-mcp",
+  "lane": "AI Test Tools",
+  "laneId": "aitest",
+  "angle": "Audit",
+  "concept": "human feedback audit",
+  "summary": "MCP server for auditing readiness and compliance around human feedback audit",
+  "source": "gap-lanes9",
+  "labels": [
+   "aitest",
+   "audit",
+   "human-feedback",
+   "mcp"
+  ]
+ },
+ {
+  "name": "small-claims-court-guide-mcp",
+  "lane": "Law & Paperwork",
+  "laneId": "law",
+  "angle": "Guide",
+  "concept": "small claims court guide",
+  "summary": "MCP server for step-by-step guidance around small claims court guide",
+  "source": "gap-lanes9",
+  "labels": [
+   "law",
+   "guide",
+   "small-claims-court",
+   "mcp"
+  ]
+ },
+ {
+  "name": "utility-bill-help-compare-mcp",
+  "lane": "Energy & Planet",
+  "laneId": "planet",
+  "angle": "Compare",
+  "concept": "utility bill help compare",
+  "summary": "MCP server for comparing options side by side around utility bill help compare",
+  "source": "gap-lanes9",
+  "labels": [
+   "planet",
+   "compare",
+   "utility-bill-help",
+   "mcp"
+  ]
+ }
+]

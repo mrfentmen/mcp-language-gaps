@@ -1,0 +1,4502 @@
+[
+ {
+  "name": "lesson-plan-planner-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Planner",
+  "concept": "lesson plan planner",
+  "summary": "MCP server for planning schedules and workflows around lesson plan planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "planner",
+   "lesson-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lesson-plan-tracker-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Tracker",
+  "concept": "lesson plan tracker",
+  "summary": "MCP server for tracking status and progress around lesson plan tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "tracker",
+   "lesson-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lesson-plan-compare-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Compare",
+  "concept": "lesson plan compare",
+  "summary": "MCP server for comparing options side by side around lesson plan compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "compare",
+   "lesson-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lesson-plan-guide-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Guide",
+  "concept": "lesson plan guide",
+  "summary": "MCP server for step-by-step guidance around lesson plan guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "guide",
+   "lesson-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lesson-plan-checklist-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Checklist",
+  "concept": "lesson plan checklist",
+  "summary": "MCP server for checklists for getting it right around lesson plan checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "checklist",
+   "lesson-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lesson-plan-audit-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Audit",
+  "concept": "lesson plan audit",
+  "summary": "MCP server for auditing readiness and compliance around lesson plan audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "audit",
+   "lesson-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "grade-book-planner-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Planner",
+  "concept": "grade book planner",
+  "summary": "MCP server for planning schedules and workflows around grade book planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "planner",
+   "grade-book",
+   "mcp"
+  ]
+ },
+ {
+  "name": "grade-book-tracker-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Tracker",
+  "concept": "grade book tracker",
+  "summary": "MCP server for tracking status and progress around grade book tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "tracker",
+   "grade-book",
+   "mcp"
+  ]
+ },
+ {
+  "name": "grade-book-compare-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Compare",
+  "concept": "grade book compare",
+  "summary": "MCP server for comparing options side by side around grade book compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "compare",
+   "grade-book",
+   "mcp"
+  ]
+ },
+ {
+  "name": "grade-book-guide-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Guide",
+  "concept": "grade book guide",
+  "summary": "MCP server for step-by-step guidance around grade book guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "guide",
+   "grade-book",
+   "mcp"
+  ]
+ },
+ {
+  "name": "grade-book-checklist-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Checklist",
+  "concept": "grade book checklist",
+  "summary": "MCP server for checklists for getting it right around grade book checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "checklist",
+   "grade-book",
+   "mcp"
+  ]
+ },
+ {
+  "name": "grade-book-audit-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Audit",
+  "concept": "grade book audit",
+  "summary": "MCP server for auditing readiness and compliance around grade book audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "audit",
+   "grade-book",
+   "mcp"
+  ]
+ },
+ {
+  "name": "iep-tracker-planner-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Planner",
+  "concept": "iep tracker planner",
+  "summary": "MCP server for planning schedules and workflows around iep tracker planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "planner",
+   "iep-tracker",
+   "mcp"
+  ]
+ },
+ {
+  "name": "iep-tracker-tracker-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Tracker",
+  "concept": "iep tracker tracker",
+  "summary": "MCP server for tracking status and progress around iep tracker tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "tracker",
+   "iep-tracker",
+   "mcp"
+  ]
+ },
+ {
+  "name": "iep-tracker-compare-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Compare",
+  "concept": "iep tracker compare",
+  "summary": "MCP server for comparing options side by side around iep tracker compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "compare",
+   "iep-tracker",
+   "mcp"
+  ]
+ },
+ {
+  "name": "iep-tracker-guide-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Guide",
+  "concept": "iep tracker guide",
+  "summary": "MCP server for step-by-step guidance around iep tracker guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "guide",
+   "iep-tracker",
+   "mcp"
+  ]
+ },
+ {
+  "name": "iep-tracker-checklist-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Checklist",
+  "concept": "iep tracker checklist",
+  "summary": "MCP server for checklists for getting it right around iep tracker checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "checklist",
+   "iep-tracker",
+   "mcp"
+  ]
+ },
+ {
+  "name": "iep-tracker-audit-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Audit",
+  "concept": "iep tracker audit",
+  "summary": "MCP server for auditing readiness and compliance around iep tracker audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "audit",
+   "iep-tracker",
+   "mcp"
+  ]
+ },
+ {
+  "name": "parent-comms-planner-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Planner",
+  "concept": "parent comms planner",
+  "summary": "MCP server for planning schedules and workflows around parent comms planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "planner",
+   "parent-comms",
+   "mcp"
+  ]
+ },
+ {
+  "name": "parent-comms-tracker-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Tracker",
+  "concept": "parent comms tracker",
+  "summary": "MCP server for tracking status and progress around parent comms tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "tracker",
+   "parent-comms",
+   "mcp"
+  ]
+ },
+ {
+  "name": "parent-comms-compare-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Compare",
+  "concept": "parent comms compare",
+  "summary": "MCP server for comparing options side by side around parent comms compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "compare",
+   "parent-comms",
+   "mcp"
+  ]
+ },
+ {
+  "name": "parent-comms-guide-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Guide",
+  "concept": "parent comms guide",
+  "summary": "MCP server for step-by-step guidance around parent comms guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "guide",
+   "parent-comms",
+   "mcp"
+  ]
+ },
+ {
+  "name": "parent-comms-checklist-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Checklist",
+  "concept": "parent comms checklist",
+  "summary": "MCP server for checklists for getting it right around parent comms checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "checklist",
+   "parent-comms",
+   "mcp"
+  ]
+ },
+ {
+  "name": "parent-comms-audit-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Audit",
+  "concept": "parent comms audit",
+  "summary": "MCP server for auditing readiness and compliance around parent comms audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "audit",
+   "parent-comms",
+   "mcp"
+  ]
+ },
+ {
+  "name": "bus-route-planner-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Planner",
+  "concept": "bus route planner",
+  "summary": "MCP server for planning schedules and workflows around bus route planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "planner",
+   "bus-route",
+   "mcp"
+  ]
+ },
+ {
+  "name": "bus-route-tracker-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Tracker",
+  "concept": "bus route tracker",
+  "summary": "MCP server for tracking status and progress around bus route tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "tracker",
+   "bus-route",
+   "mcp"
+  ]
+ },
+ {
+  "name": "bus-route-compare-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Compare",
+  "concept": "bus route compare",
+  "summary": "MCP server for comparing options side by side around bus route compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "compare",
+   "bus-route",
+   "mcp"
+  ]
+ },
+ {
+  "name": "bus-route-guide-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Guide",
+  "concept": "bus route guide",
+  "summary": "MCP server for step-by-step guidance around bus route guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "guide",
+   "bus-route",
+   "mcp"
+  ]
+ },
+ {
+  "name": "bus-route-checklist-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Checklist",
+  "concept": "bus route checklist",
+  "summary": "MCP server for checklists for getting it right around bus route checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "checklist",
+   "bus-route",
+   "mcp"
+  ]
+ },
+ {
+  "name": "bus-route-audit-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Audit",
+  "concept": "bus route audit",
+  "summary": "MCP server for auditing readiness and compliance around bus route audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "audit",
+   "bus-route",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cafeteria-menu-planner-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Planner",
+  "concept": "cafeteria menu planner",
+  "summary": "MCP server for planning schedules and workflows around cafeteria menu planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "planner",
+   "cafeteria-menu",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cafeteria-menu-tracker-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Tracker",
+  "concept": "cafeteria menu tracker",
+  "summary": "MCP server for tracking status and progress around cafeteria menu tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "tracker",
+   "cafeteria-menu",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cafeteria-menu-compare-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Compare",
+  "concept": "cafeteria menu compare",
+  "summary": "MCP server for comparing options side by side around cafeteria menu compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "compare",
+   "cafeteria-menu",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cafeteria-menu-guide-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Guide",
+  "concept": "cafeteria menu guide",
+  "summary": "MCP server for step-by-step guidance around cafeteria menu guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "guide",
+   "cafeteria-menu",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cafeteria-menu-checklist-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Checklist",
+  "concept": "cafeteria menu checklist",
+  "summary": "MCP server for checklists for getting it right around cafeteria menu checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "checklist",
+   "cafeteria-menu",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cafeteria-menu-audit-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Audit",
+  "concept": "cafeteria menu audit",
+  "summary": "MCP server for auditing readiness and compliance around cafeteria menu audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "audit",
+   "cafeteria-menu",
+   "mcp"
+  ]
+ },
+ {
+  "name": "attendance-planner-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Planner",
+  "concept": "attendance planner",
+  "summary": "MCP server for planning schedules and workflows around attendance planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "planner",
+   "attendance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "attendance-tracker-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Tracker",
+  "concept": "attendance tracker",
+  "summary": "MCP server for tracking status and progress around attendance tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "tracker",
+   "attendance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "attendance-compare-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Compare",
+  "concept": "attendance compare",
+  "summary": "MCP server for comparing options side by side around attendance compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "compare",
+   "attendance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "attendance-guide-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Guide",
+  "concept": "attendance guide",
+  "summary": "MCP server for step-by-step guidance around attendance guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "guide",
+   "attendance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "attendance-checklist-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Checklist",
+  "concept": "attendance checklist",
+  "summary": "MCP server for checklists for getting it right around attendance checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "checklist",
+   "attendance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "attendance-audit-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Audit",
+  "concept": "attendance audit",
+  "summary": "MCP server for auditing readiness and compliance around attendance audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "audit",
+   "attendance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "field-trip-planner-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Planner",
+  "concept": "field trip planner",
+  "summary": "MCP server for planning schedules and workflows around field trip planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "planner",
+   "field-trip",
+   "mcp"
+  ]
+ },
+ {
+  "name": "field-trip-tracker-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Tracker",
+  "concept": "field trip tracker",
+  "summary": "MCP server for tracking status and progress around field trip tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "tracker",
+   "field-trip",
+   "mcp"
+  ]
+ },
+ {
+  "name": "field-trip-compare-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Compare",
+  "concept": "field trip compare",
+  "summary": "MCP server for comparing options side by side around field trip compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "compare",
+   "field-trip",
+   "mcp"
+  ]
+ },
+ {
+  "name": "field-trip-guide-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Guide",
+  "concept": "field trip guide",
+  "summary": "MCP server for step-by-step guidance around field trip guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "guide",
+   "field-trip",
+   "mcp"
+  ]
+ },
+ {
+  "name": "field-trip-checklist-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Checklist",
+  "concept": "field trip checklist",
+  "summary": "MCP server for checklists for getting it right around field trip checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "checklist",
+   "field-trip",
+   "mcp"
+  ]
+ },
+ {
+  "name": "field-trip-audit-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Audit",
+  "concept": "field trip audit",
+  "summary": "MCP server for auditing readiness and compliance around field trip audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "audit",
+   "field-trip",
+   "mcp"
+  ]
+ },
+ {
+  "name": "school-safety-drill-planner-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Planner",
+  "concept": "school safety drill planner",
+  "summary": "MCP server for planning schedules and workflows around school safety drill planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "planner",
+   "school-safety-drill",
+   "mcp"
+  ]
+ },
+ {
+  "name": "school-safety-drill-tracker-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Tracker",
+  "concept": "school safety drill tracker",
+  "summary": "MCP server for tracking status and progress around school safety drill tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "tracker",
+   "school-safety-drill",
+   "mcp"
+  ]
+ },
+ {
+  "name": "school-safety-drill-compare-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Compare",
+  "concept": "school safety drill compare",
+  "summary": "MCP server for comparing options side by side around school safety drill compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "compare",
+   "school-safety-drill",
+   "mcp"
+  ]
+ },
+ {
+  "name": "school-safety-drill-guide-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Guide",
+  "concept": "school safety drill guide",
+  "summary": "MCP server for step-by-step guidance around school safety drill guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "guide",
+   "school-safety-drill",
+   "mcp"
+  ]
+ },
+ {
+  "name": "school-safety-drill-checklist-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Checklist",
+  "concept": "school safety drill checklist",
+  "summary": "MCP server for checklists for getting it right around school safety drill checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "checklist",
+   "school-safety-drill",
+   "mcp"
+  ]
+ },
+ {
+  "name": "school-safety-drill-audit-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Audit",
+  "concept": "school safety drill audit",
+  "summary": "MCP server for auditing readiness and compliance around school safety drill audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "audit",
+   "school-safety-drill",
+   "mcp"
+  ]
+ },
+ {
+  "name": "substitute-plan-planner-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Planner",
+  "concept": "substitute plan planner",
+  "summary": "MCP server for planning schedules and workflows around substitute plan planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "planner",
+   "substitute-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "substitute-plan-tracker-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Tracker",
+  "concept": "substitute plan tracker",
+  "summary": "MCP server for tracking status and progress around substitute plan tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "tracker",
+   "substitute-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "substitute-plan-compare-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Compare",
+  "concept": "substitute plan compare",
+  "summary": "MCP server for comparing options side by side around substitute plan compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "compare",
+   "substitute-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "substitute-plan-guide-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Guide",
+  "concept": "substitute plan guide",
+  "summary": "MCP server for step-by-step guidance around substitute plan guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "guide",
+   "substitute-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "substitute-plan-checklist-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Checklist",
+  "concept": "substitute plan checklist",
+  "summary": "MCP server for checklists for getting it right around substitute plan checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "checklist",
+   "substitute-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "substitute-plan-audit-mcp",
+  "lane": "K-12 Schools",
+  "laneId": "k12",
+  "angle": "Audit",
+  "concept": "substitute plan audit",
+  "summary": "MCP server for auditing readiness and compliance around substitute plan audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "k12",
+   "audit",
+   "substitute-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "course-catalog-planner-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Planner",
+  "concept": "course catalog planner",
+  "summary": "MCP server for planning schedules and workflows around course catalog planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "planner",
+   "course-catalog",
+   "mcp"
+  ]
+ },
+ {
+  "name": "course-catalog-tracker-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Tracker",
+  "concept": "course catalog tracker",
+  "summary": "MCP server for tracking status and progress around course catalog tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "tracker",
+   "course-catalog",
+   "mcp"
+  ]
+ },
+ {
+  "name": "course-catalog-compare-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Compare",
+  "concept": "course catalog compare",
+  "summary": "MCP server for comparing options side by side around course catalog compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "compare",
+   "course-catalog",
+   "mcp"
+  ]
+ },
+ {
+  "name": "course-catalog-guide-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Guide",
+  "concept": "course catalog guide",
+  "summary": "MCP server for step-by-step guidance around course catalog guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "guide",
+   "course-catalog",
+   "mcp"
+  ]
+ },
+ {
+  "name": "course-catalog-checklist-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Checklist",
+  "concept": "course catalog checklist",
+  "summary": "MCP server for checklists for getting it right around course catalog checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "checklist",
+   "course-catalog",
+   "mcp"
+  ]
+ },
+ {
+  "name": "course-catalog-audit-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Audit",
+  "concept": "course catalog audit",
+  "summary": "MCP server for auditing readiness and compliance around course catalog audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "audit",
+   "course-catalog",
+   "mcp"
+  ]
+ },
+ {
+  "name": "admissions-planner-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Planner",
+  "concept": "admissions planner",
+  "summary": "MCP server for planning schedules and workflows around admissions planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "planner",
+   "admissions",
+   "mcp"
+  ]
+ },
+ {
+  "name": "admissions-tracker-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Tracker",
+  "concept": "admissions tracker",
+  "summary": "MCP server for tracking status and progress around admissions tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "tracker",
+   "admissions",
+   "mcp"
+  ]
+ },
+ {
+  "name": "admissions-compare-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Compare",
+  "concept": "admissions compare",
+  "summary": "MCP server for comparing options side by side around admissions compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "compare",
+   "admissions",
+   "mcp"
+  ]
+ },
+ {
+  "name": "admissions-guide-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Guide",
+  "concept": "admissions guide",
+  "summary": "MCP server for step-by-step guidance around admissions guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "guide",
+   "admissions",
+   "mcp"
+  ]
+ },
+ {
+  "name": "admissions-checklist-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Checklist",
+  "concept": "admissions checklist",
+  "summary": "MCP server for checklists for getting it right around admissions checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "checklist",
+   "admissions",
+   "mcp"
+  ]
+ },
+ {
+  "name": "admissions-audit-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Audit",
+  "concept": "admissions audit",
+  "summary": "MCP server for auditing readiness and compliance around admissions audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "audit",
+   "admissions",
+   "mcp"
+  ]
+ },
+ {
+  "name": "financial-aid-planner-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Planner",
+  "concept": "financial aid planner",
+  "summary": "MCP server for planning schedules and workflows around financial aid planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "planner",
+   "financial-aid",
+   "mcp"
+  ]
+ },
+ {
+  "name": "financial-aid-tracker-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Tracker",
+  "concept": "financial aid tracker",
+  "summary": "MCP server for tracking status and progress around financial aid tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "tracker",
+   "financial-aid",
+   "mcp"
+  ]
+ },
+ {
+  "name": "financial-aid-compare-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Compare",
+  "concept": "financial aid compare",
+  "summary": "MCP server for comparing options side by side around financial aid compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "compare",
+   "financial-aid",
+   "mcp"
+  ]
+ },
+ {
+  "name": "financial-aid-guide-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Guide",
+  "concept": "financial aid guide",
+  "summary": "MCP server for step-by-step guidance around financial aid guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "guide",
+   "financial-aid",
+   "mcp"
+  ]
+ },
+ {
+  "name": "financial-aid-checklist-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Checklist",
+  "concept": "financial aid checklist",
+  "summary": "MCP server for checklists for getting it right around financial aid checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "checklist",
+   "financial-aid",
+   "mcp"
+  ]
+ },
+ {
+  "name": "financial-aid-audit-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Audit",
+  "concept": "financial aid audit",
+  "summary": "MCP server for auditing readiness and compliance around financial aid audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "audit",
+   "financial-aid",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dorm-life-planner-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Planner",
+  "concept": "dorm life planner",
+  "summary": "MCP server for planning schedules and workflows around dorm life planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "planner",
+   "dorm-life",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dorm-life-tracker-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Tracker",
+  "concept": "dorm life tracker",
+  "summary": "MCP server for tracking status and progress around dorm life tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "tracker",
+   "dorm-life",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dorm-life-compare-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Compare",
+  "concept": "dorm life compare",
+  "summary": "MCP server for comparing options side by side around dorm life compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "compare",
+   "dorm-life",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dorm-life-guide-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Guide",
+  "concept": "dorm life guide",
+  "summary": "MCP server for step-by-step guidance around dorm life guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "guide",
+   "dorm-life",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dorm-life-checklist-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Checklist",
+  "concept": "dorm life checklist",
+  "summary": "MCP server for checklists for getting it right around dorm life checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "checklist",
+   "dorm-life",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dorm-life-audit-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Audit",
+  "concept": "dorm life audit",
+  "summary": "MCP server for auditing readiness and compliance around dorm life audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "audit",
+   "dorm-life",
+   "mcp"
+  ]
+ },
+ {
+  "name": "registrar-planner-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Planner",
+  "concept": "registrar planner",
+  "summary": "MCP server for planning schedules and workflows around registrar planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "planner",
+   "registrar",
+   "mcp"
+  ]
+ },
+ {
+  "name": "registrar-tracker-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Tracker",
+  "concept": "registrar tracker",
+  "summary": "MCP server for tracking status and progress around registrar tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "tracker",
+   "registrar",
+   "mcp"
+  ]
+ },
+ {
+  "name": "registrar-compare-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Compare",
+  "concept": "registrar compare",
+  "summary": "MCP server for comparing options side by side around registrar compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "compare",
+   "registrar",
+   "mcp"
+  ]
+ },
+ {
+  "name": "registrar-guide-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Guide",
+  "concept": "registrar guide",
+  "summary": "MCP server for step-by-step guidance around registrar guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "guide",
+   "registrar",
+   "mcp"
+  ]
+ },
+ {
+  "name": "registrar-checklist-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Checklist",
+  "concept": "registrar checklist",
+  "summary": "MCP server for checklists for getting it right around registrar checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "checklist",
+   "registrar",
+   "mcp"
+  ]
+ },
+ {
+  "name": "registrar-audit-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Audit",
+  "concept": "registrar audit",
+  "summary": "MCP server for auditing readiness and compliance around registrar audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "audit",
+   "registrar",
+   "mcp"
+  ]
+ },
+ {
+  "name": "alumni-network-planner-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Planner",
+  "concept": "alumni network planner",
+  "summary": "MCP server for planning schedules and workflows around alumni network planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "planner",
+   "alumni-network",
+   "mcp"
+  ]
+ },
+ {
+  "name": "alumni-network-tracker-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Tracker",
+  "concept": "alumni network tracker",
+  "summary": "MCP server for tracking status and progress around alumni network tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "tracker",
+   "alumni-network",
+   "mcp"
+  ]
+ },
+ {
+  "name": "alumni-network-compare-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Compare",
+  "concept": "alumni network compare",
+  "summary": "MCP server for comparing options side by side around alumni network compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "compare",
+   "alumni-network",
+   "mcp"
+  ]
+ },
+ {
+  "name": "alumni-network-guide-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Guide",
+  "concept": "alumni network guide",
+  "summary": "MCP server for step-by-step guidance around alumni network guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "guide",
+   "alumni-network",
+   "mcp"
+  ]
+ },
+ {
+  "name": "alumni-network-checklist-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Checklist",
+  "concept": "alumni network checklist",
+  "summary": "MCP server for checklists for getting it right around alumni network checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "checklist",
+   "alumni-network",
+   "mcp"
+  ]
+ },
+ {
+  "name": "alumni-network-audit-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Audit",
+  "concept": "alumni network audit",
+  "summary": "MCP server for auditing readiness and compliance around alumni network audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "audit",
+   "alumni-network",
+   "mcp"
+  ]
+ },
+ {
+  "name": "research-grant-planner-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Planner",
+  "concept": "research grant planner",
+  "summary": "MCP server for planning schedules and workflows around research grant planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "planner",
+   "research-grant",
+   "mcp"
+  ]
+ },
+ {
+  "name": "research-grant-tracker-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Tracker",
+  "concept": "research grant tracker",
+  "summary": "MCP server for tracking status and progress around research grant tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "tracker",
+   "research-grant",
+   "mcp"
+  ]
+ },
+ {
+  "name": "research-grant-compare-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Compare",
+  "concept": "research grant compare",
+  "summary": "MCP server for comparing options side by side around research grant compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "compare",
+   "research-grant",
+   "mcp"
+  ]
+ },
+ {
+  "name": "research-grant-guide-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Guide",
+  "concept": "research grant guide",
+  "summary": "MCP server for step-by-step guidance around research grant guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "guide",
+   "research-grant",
+   "mcp"
+  ]
+ },
+ {
+  "name": "research-grant-checklist-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Checklist",
+  "concept": "research grant checklist",
+  "summary": "MCP server for checklists for getting it right around research grant checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "checklist",
+   "research-grant",
+   "mcp"
+  ]
+ },
+ {
+  "name": "research-grant-audit-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Audit",
+  "concept": "research grant audit",
+  "summary": "MCP server for auditing readiness and compliance around research grant audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "audit",
+   "research-grant",
+   "mcp"
+  ]
+ },
+ {
+  "name": "campus-safety-planner-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Planner",
+  "concept": "campus safety planner",
+  "summary": "MCP server for planning schedules and workflows around campus safety planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "planner",
+   "campus-safety",
+   "mcp"
+  ]
+ },
+ {
+  "name": "campus-safety-tracker-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Tracker",
+  "concept": "campus safety tracker",
+  "summary": "MCP server for tracking status and progress around campus safety tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "tracker",
+   "campus-safety",
+   "mcp"
+  ]
+ },
+ {
+  "name": "campus-safety-compare-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Compare",
+  "concept": "campus safety compare",
+  "summary": "MCP server for comparing options side by side around campus safety compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "compare",
+   "campus-safety",
+   "mcp"
+  ]
+ },
+ {
+  "name": "campus-safety-guide-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Guide",
+  "concept": "campus safety guide",
+  "summary": "MCP server for step-by-step guidance around campus safety guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "guide",
+   "campus-safety",
+   "mcp"
+  ]
+ },
+ {
+  "name": "campus-safety-checklist-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Checklist",
+  "concept": "campus safety checklist",
+  "summary": "MCP server for checklists for getting it right around campus safety checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "checklist",
+   "campus-safety",
+   "mcp"
+  ]
+ },
+ {
+  "name": "campus-safety-audit-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Audit",
+  "concept": "campus safety audit",
+  "summary": "MCP server for auditing readiness and compliance around campus safety audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "audit",
+   "campus-safety",
+   "mcp"
+  ]
+ },
+ {
+  "name": "thesis-planner-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Planner",
+  "concept": "thesis planner",
+  "summary": "MCP server for planning schedules and workflows around thesis planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "planner",
+   "thesis",
+   "mcp"
+  ]
+ },
+ {
+  "name": "thesis-tracker-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Tracker",
+  "concept": "thesis tracker",
+  "summary": "MCP server for tracking status and progress around thesis tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "tracker",
+   "thesis",
+   "mcp"
+  ]
+ },
+ {
+  "name": "thesis-compare-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Compare",
+  "concept": "thesis compare",
+  "summary": "MCP server for comparing options side by side around thesis compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "compare",
+   "thesis",
+   "mcp"
+  ]
+ },
+ {
+  "name": "thesis-guide-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Guide",
+  "concept": "thesis guide",
+  "summary": "MCP server for step-by-step guidance around thesis guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "guide",
+   "thesis",
+   "mcp"
+  ]
+ },
+ {
+  "name": "thesis-checklist-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Checklist",
+  "concept": "thesis checklist",
+  "summary": "MCP server for checklists for getting it right around thesis checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "checklist",
+   "thesis",
+   "mcp"
+  ]
+ },
+ {
+  "name": "thesis-audit-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Audit",
+  "concept": "thesis audit",
+  "summary": "MCP server for auditing readiness and compliance around thesis audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "audit",
+   "thesis",
+   "mcp"
+  ]
+ },
+ {
+  "name": "orientation-planner-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Planner",
+  "concept": "orientation planner",
+  "summary": "MCP server for planning schedules and workflows around orientation planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "planner",
+   "orientation",
+   "mcp"
+  ]
+ },
+ {
+  "name": "orientation-tracker-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Tracker",
+  "concept": "orientation tracker",
+  "summary": "MCP server for tracking status and progress around orientation tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "tracker",
+   "orientation",
+   "mcp"
+  ]
+ },
+ {
+  "name": "orientation-compare-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Compare",
+  "concept": "orientation compare",
+  "summary": "MCP server for comparing options side by side around orientation compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "compare",
+   "orientation",
+   "mcp"
+  ]
+ },
+ {
+  "name": "orientation-guide-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Guide",
+  "concept": "orientation guide",
+  "summary": "MCP server for step-by-step guidance around orientation guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "guide",
+   "orientation",
+   "mcp"
+  ]
+ },
+ {
+  "name": "orientation-checklist-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Checklist",
+  "concept": "orientation checklist",
+  "summary": "MCP server for checklists for getting it right around orientation checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "checklist",
+   "orientation",
+   "mcp"
+  ]
+ },
+ {
+  "name": "orientation-audit-mcp",
+  "lane": "Universities",
+  "laneId": "highered",
+  "angle": "Audit",
+  "concept": "orientation audit",
+  "summary": "MCP server for auditing readiness and compliance around orientation audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "highered",
+   "audit",
+   "orientation",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flashcard-planner-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Planner",
+  "concept": "flashcard planner",
+  "summary": "MCP server for planning schedules and workflows around flashcard planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "planner",
+   "flashcard",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flashcard-tracker-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Tracker",
+  "concept": "flashcard tracker",
+  "summary": "MCP server for tracking status and progress around flashcard tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "tracker",
+   "flashcard",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flashcard-compare-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Compare",
+  "concept": "flashcard compare",
+  "summary": "MCP server for comparing options side by side around flashcard compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "compare",
+   "flashcard",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flashcard-guide-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Guide",
+  "concept": "flashcard guide",
+  "summary": "MCP server for step-by-step guidance around flashcard guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "guide",
+   "flashcard",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flashcard-checklist-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Checklist",
+  "concept": "flashcard checklist",
+  "summary": "MCP server for checklists for getting it right around flashcard checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "checklist",
+   "flashcard",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flashcard-audit-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Audit",
+  "concept": "flashcard audit",
+  "summary": "MCP server for auditing readiness and compliance around flashcard audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "audit",
+   "flashcard",
+   "mcp"
+  ]
+ },
+ {
+  "name": "test-prep-sat-planner-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Planner",
+  "concept": "test prep sat planner",
+  "summary": "MCP server for planning schedules and workflows around test prep sat planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "planner",
+   "test-prep-sat",
+   "mcp"
+  ]
+ },
+ {
+  "name": "test-prep-sat-tracker-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Tracker",
+  "concept": "test prep sat tracker",
+  "summary": "MCP server for tracking status and progress around test prep sat tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "tracker",
+   "test-prep-sat",
+   "mcp"
+  ]
+ },
+ {
+  "name": "test-prep-sat-compare-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Compare",
+  "concept": "test prep sat compare",
+  "summary": "MCP server for comparing options side by side around test prep sat compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "compare",
+   "test-prep-sat",
+   "mcp"
+  ]
+ },
+ {
+  "name": "test-prep-sat-guide-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Guide",
+  "concept": "test prep sat guide",
+  "summary": "MCP server for step-by-step guidance around test prep sat guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "guide",
+   "test-prep-sat",
+   "mcp"
+  ]
+ },
+ {
+  "name": "test-prep-sat-checklist-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Checklist",
+  "concept": "test prep sat checklist",
+  "summary": "MCP server for checklists for getting it right around test prep sat checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "checklist",
+   "test-prep-sat",
+   "mcp"
+  ]
+ },
+ {
+  "name": "test-prep-sat-audit-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Audit",
+  "concept": "test prep sat audit",
+  "summary": "MCP server for auditing readiness and compliance around test prep sat audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "audit",
+   "test-prep-sat",
+   "mcp"
+  ]
+ },
+ {
+  "name": "test-prep-gre-planner-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Planner",
+  "concept": "test prep gre planner",
+  "summary": "MCP server for planning schedules and workflows around test prep gre planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "planner",
+   "test-prep-gre",
+   "mcp"
+  ]
+ },
+ {
+  "name": "test-prep-gre-tracker-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Tracker",
+  "concept": "test prep gre tracker",
+  "summary": "MCP server for tracking status and progress around test prep gre tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "tracker",
+   "test-prep-gre",
+   "mcp"
+  ]
+ },
+ {
+  "name": "test-prep-gre-compare-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Compare",
+  "concept": "test prep gre compare",
+  "summary": "MCP server for comparing options side by side around test prep gre compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "compare",
+   "test-prep-gre",
+   "mcp"
+  ]
+ },
+ {
+  "name": "test-prep-gre-guide-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Guide",
+  "concept": "test prep gre guide",
+  "summary": "MCP server for step-by-step guidance around test prep gre guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "guide",
+   "test-prep-gre",
+   "mcp"
+  ]
+ },
+ {
+  "name": "test-prep-gre-checklist-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Checklist",
+  "concept": "test prep gre checklist",
+  "summary": "MCP server for checklists for getting it right around test prep gre checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "checklist",
+   "test-prep-gre",
+   "mcp"
+  ]
+ },
+ {
+  "name": "test-prep-gre-audit-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Audit",
+  "concept": "test prep gre audit",
+  "summary": "MCP server for auditing readiness and compliance around test prep gre audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "audit",
+   "test-prep-gre",
+   "mcp"
+  ]
+ },
+ {
+  "name": "homeschool-planner-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Planner",
+  "concept": "homeschool planner",
+  "summary": "MCP server for planning schedules and workflows around homeschool planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "planner",
+   "homeschool",
+   "mcp"
+  ]
+ },
+ {
+  "name": "homeschool-tracker-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Tracker",
+  "concept": "homeschool tracker",
+  "summary": "MCP server for tracking status and progress around homeschool tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "tracker",
+   "homeschool",
+   "mcp"
+  ]
+ },
+ {
+  "name": "homeschool-compare-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Compare",
+  "concept": "homeschool compare",
+  "summary": "MCP server for comparing options side by side around homeschool compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "compare",
+   "homeschool",
+   "mcp"
+  ]
+ },
+ {
+  "name": "homeschool-guide-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Guide",
+  "concept": "homeschool guide",
+  "summary": "MCP server for step-by-step guidance around homeschool guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "guide",
+   "homeschool",
+   "mcp"
+  ]
+ },
+ {
+  "name": "homeschool-checklist-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Checklist",
+  "concept": "homeschool checklist",
+  "summary": "MCP server for checklists for getting it right around homeschool checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "checklist",
+   "homeschool",
+   "mcp"
+  ]
+ },
+ {
+  "name": "homeschool-audit-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Audit",
+  "concept": "homeschool audit",
+  "summary": "MCP server for auditing readiness and compliance around homeschool audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "audit",
+   "homeschool",
+   "mcp"
+  ]
+ },
+ {
+  "name": "coding-bootcamp-planner-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Planner",
+  "concept": "coding bootcamp planner",
+  "summary": "MCP server for planning schedules and workflows around coding bootcamp planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "planner",
+   "coding-bootcamp",
+   "mcp"
+  ]
+ },
+ {
+  "name": "coding-bootcamp-tracker-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Tracker",
+  "concept": "coding bootcamp tracker",
+  "summary": "MCP server for tracking status and progress around coding bootcamp tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "tracker",
+   "coding-bootcamp",
+   "mcp"
+  ]
+ },
+ {
+  "name": "coding-bootcamp-compare-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Compare",
+  "concept": "coding bootcamp compare",
+  "summary": "MCP server for comparing options side by side around coding bootcamp compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "compare",
+   "coding-bootcamp",
+   "mcp"
+  ]
+ },
+ {
+  "name": "coding-bootcamp-guide-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Guide",
+  "concept": "coding bootcamp guide",
+  "summary": "MCP server for step-by-step guidance around coding bootcamp guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "guide",
+   "coding-bootcamp",
+   "mcp"
+  ]
+ },
+ {
+  "name": "coding-bootcamp-checklist-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Checklist",
+  "concept": "coding bootcamp checklist",
+  "summary": "MCP server for checklists for getting it right around coding bootcamp checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "checklist",
+   "coding-bootcamp",
+   "mcp"
+  ]
+ },
+ {
+  "name": "coding-bootcamp-audit-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Audit",
+  "concept": "coding bootcamp audit",
+  "summary": "MCP server for auditing readiness and compliance around coding bootcamp audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "audit",
+   "coding-bootcamp",
+   "mcp"
+  ]
+ },
+ {
+  "name": "music-lesson-planner-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Planner",
+  "concept": "music lesson planner",
+  "summary": "MCP server for planning schedules and workflows around music lesson planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "planner",
+   "music-lesson",
+   "mcp"
+  ]
+ },
+ {
+  "name": "music-lesson-tracker-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Tracker",
+  "concept": "music lesson tracker",
+  "summary": "MCP server for tracking status and progress around music lesson tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "tracker",
+   "music-lesson",
+   "mcp"
+  ]
+ },
+ {
+  "name": "music-lesson-compare-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Compare",
+  "concept": "music lesson compare",
+  "summary": "MCP server for comparing options side by side around music lesson compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "compare",
+   "music-lesson",
+   "mcp"
+  ]
+ },
+ {
+  "name": "music-lesson-guide-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Guide",
+  "concept": "music lesson guide",
+  "summary": "MCP server for step-by-step guidance around music lesson guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "guide",
+   "music-lesson",
+   "mcp"
+  ]
+ },
+ {
+  "name": "music-lesson-checklist-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Checklist",
+  "concept": "music lesson checklist",
+  "summary": "MCP server for checklists for getting it right around music lesson checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "checklist",
+   "music-lesson",
+   "mcp"
+  ]
+ },
+ {
+  "name": "music-lesson-audit-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Audit",
+  "concept": "music lesson audit",
+  "summary": "MCP server for auditing readiness and compliance around music lesson audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "audit",
+   "music-lesson",
+   "mcp"
+  ]
+ },
+ {
+  "name": "study-group-planner-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Planner",
+  "concept": "study group planner",
+  "summary": "MCP server for planning schedules and workflows around study group planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "planner",
+   "study-group",
+   "mcp"
+  ]
+ },
+ {
+  "name": "study-group-tracker-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Tracker",
+  "concept": "study group tracker",
+  "summary": "MCP server for tracking status and progress around study group tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "tracker",
+   "study-group",
+   "mcp"
+  ]
+ },
+ {
+  "name": "study-group-compare-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Compare",
+  "concept": "study group compare",
+  "summary": "MCP server for comparing options side by side around study group compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "compare",
+   "study-group",
+   "mcp"
+  ]
+ },
+ {
+  "name": "study-group-guide-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Guide",
+  "concept": "study group guide",
+  "summary": "MCP server for step-by-step guidance around study group guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "guide",
+   "study-group",
+   "mcp"
+  ]
+ },
+ {
+  "name": "study-group-checklist-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Checklist",
+  "concept": "study group checklist",
+  "summary": "MCP server for checklists for getting it right around study group checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "checklist",
+   "study-group",
+   "mcp"
+  ]
+ },
+ {
+  "name": "study-group-audit-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Audit",
+  "concept": "study group audit",
+  "summary": "MCP server for auditing readiness and compliance around study group audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "audit",
+   "study-group",
+   "mcp"
+  ]
+ },
+ {
+  "name": "certification-planner-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Planner",
+  "concept": "certification planner",
+  "summary": "MCP server for planning schedules and workflows around certification planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "planner",
+   "certification",
+   "mcp"
+  ]
+ },
+ {
+  "name": "certification-tracker-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Tracker",
+  "concept": "certification tracker",
+  "summary": "MCP server for tracking status and progress around certification tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "tracker",
+   "certification",
+   "mcp"
+  ]
+ },
+ {
+  "name": "certification-compare-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Compare",
+  "concept": "certification compare",
+  "summary": "MCP server for comparing options side by side around certification compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "compare",
+   "certification",
+   "mcp"
+  ]
+ },
+ {
+  "name": "certification-guide-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Guide",
+  "concept": "certification guide",
+  "summary": "MCP server for step-by-step guidance around certification guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "guide",
+   "certification",
+   "mcp"
+  ]
+ },
+ {
+  "name": "certification-checklist-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Checklist",
+  "concept": "certification checklist",
+  "summary": "MCP server for checklists for getting it right around certification checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "checklist",
+   "certification",
+   "mcp"
+  ]
+ },
+ {
+  "name": "certification-audit-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Audit",
+  "concept": "certification audit",
+  "summary": "MCP server for auditing readiness and compliance around certification audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "audit",
+   "certification",
+   "mcp"
+  ]
+ },
+ {
+  "name": "mooc-planner-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Planner",
+  "concept": "mooc planner",
+  "summary": "MCP server for planning schedules and workflows around mooc planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "planner",
+   "mooc",
+   "mcp"
+  ]
+ },
+ {
+  "name": "mooc-tracker-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Tracker",
+  "concept": "mooc tracker",
+  "summary": "MCP server for tracking status and progress around mooc tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "tracker",
+   "mooc",
+   "mcp"
+  ]
+ },
+ {
+  "name": "mooc-compare-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Compare",
+  "concept": "mooc compare",
+  "summary": "MCP server for comparing options side by side around mooc compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "compare",
+   "mooc",
+   "mcp"
+  ]
+ },
+ {
+  "name": "mooc-guide-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Guide",
+  "concept": "mooc guide",
+  "summary": "MCP server for step-by-step guidance around mooc guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "guide",
+   "mooc",
+   "mcp"
+  ]
+ },
+ {
+  "name": "mooc-checklist-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Checklist",
+  "concept": "mooc checklist",
+  "summary": "MCP server for checklists for getting it right around mooc checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "checklist",
+   "mooc",
+   "mcp"
+  ]
+ },
+ {
+  "name": "mooc-audit-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Audit",
+  "concept": "mooc audit",
+  "summary": "MCP server for auditing readiness and compliance around mooc audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "audit",
+   "mooc",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tutor-booking-planner-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Planner",
+  "concept": "tutor booking planner",
+  "summary": "MCP server for planning schedules and workflows around tutor booking planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "planner",
+   "tutor-booking",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tutor-booking-tracker-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Tracker",
+  "concept": "tutor booking tracker",
+  "summary": "MCP server for tracking status and progress around tutor booking tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "tracker",
+   "tutor-booking",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tutor-booking-compare-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Compare",
+  "concept": "tutor booking compare",
+  "summary": "MCP server for comparing options side by side around tutor booking compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "compare",
+   "tutor-booking",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tutor-booking-guide-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Guide",
+  "concept": "tutor booking guide",
+  "summary": "MCP server for step-by-step guidance around tutor booking guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "guide",
+   "tutor-booking",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tutor-booking-checklist-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Checklist",
+  "concept": "tutor booking checklist",
+  "summary": "MCP server for checklists for getting it right around tutor booking checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "checklist",
+   "tutor-booking",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tutor-booking-audit-mcp",
+  "lane": "Tutoring & Online Learning",
+  "laneId": "edtech",
+  "angle": "Audit",
+  "concept": "tutor booking audit",
+  "summary": "MCP server for auditing readiness and compliance around tutor booking audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "edtech",
+   "audit",
+   "tutor-booking",
+   "mcp"
+  ]
+ },
+ {
+  "name": "building-permit-planner-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Planner",
+  "concept": "building permit planner",
+  "summary": "MCP server for planning schedules and workflows around building permit planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "planner",
+   "building-permit",
+   "mcp"
+  ]
+ },
+ {
+  "name": "building-permit-tracker-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Tracker",
+  "concept": "building permit tracker",
+  "summary": "MCP server for tracking status and progress around building permit tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "tracker",
+   "building-permit",
+   "mcp"
+  ]
+ },
+ {
+  "name": "building-permit-compare-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Compare",
+  "concept": "building permit compare",
+  "summary": "MCP server for comparing options side by side around building permit compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "compare",
+   "building-permit",
+   "mcp"
+  ]
+ },
+ {
+  "name": "building-permit-guide-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Guide",
+  "concept": "building permit guide",
+  "summary": "MCP server for step-by-step guidance around building permit guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "guide",
+   "building-permit",
+   "mcp"
+  ]
+ },
+ {
+  "name": "building-permit-checklist-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Checklist",
+  "concept": "building permit checklist",
+  "summary": "MCP server for checklists for getting it right around building permit checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "checklist",
+   "building-permit",
+   "mcp"
+  ]
+ },
+ {
+  "name": "building-permit-audit-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Audit",
+  "concept": "building permit audit",
+  "summary": "MCP server for auditing readiness and compliance around building permit audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "audit",
+   "building-permit",
+   "mcp"
+  ]
+ },
+ {
+  "name": "request-311-planner-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Planner",
+  "concept": "request 311 planner",
+  "summary": "MCP server for planning schedules and workflows around request 311 planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "planner",
+   "request-311",
+   "mcp"
+  ]
+ },
+ {
+  "name": "request-311-tracker-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Tracker",
+  "concept": "request 311 tracker",
+  "summary": "MCP server for tracking status and progress around request 311 tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "tracker",
+   "request-311",
+   "mcp"
+  ]
+ },
+ {
+  "name": "request-311-compare-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Compare",
+  "concept": "request 311 compare",
+  "summary": "MCP server for comparing options side by side around request 311 compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "compare",
+   "request-311",
+   "mcp"
+  ]
+ },
+ {
+  "name": "request-311-guide-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Guide",
+  "concept": "request 311 guide",
+  "summary": "MCP server for step-by-step guidance around request 311 guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "guide",
+   "request-311",
+   "mcp"
+  ]
+ },
+ {
+  "name": "request-311-checklist-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Checklist",
+  "concept": "request 311 checklist",
+  "summary": "MCP server for checklists for getting it right around request 311 checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "checklist",
+   "request-311",
+   "mcp"
+  ]
+ },
+ {
+  "name": "request-311-audit-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Audit",
+  "concept": "request 311 audit",
+  "summary": "MCP server for auditing readiness and compliance around request 311 audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "audit",
+   "request-311",
+   "mcp"
+  ]
+ },
+ {
+  "name": "property-tax-planner-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Planner",
+  "concept": "property tax planner",
+  "summary": "MCP server for planning schedules and workflows around property tax planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "planner",
+   "property-tax",
+   "mcp"
+  ]
+ },
+ {
+  "name": "property-tax-tracker-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Tracker",
+  "concept": "property tax tracker",
+  "summary": "MCP server for tracking status and progress around property tax tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "tracker",
+   "property-tax",
+   "mcp"
+  ]
+ },
+ {
+  "name": "property-tax-compare-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Compare",
+  "concept": "property tax compare",
+  "summary": "MCP server for comparing options side by side around property tax compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "compare",
+   "property-tax",
+   "mcp"
+  ]
+ },
+ {
+  "name": "property-tax-guide-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Guide",
+  "concept": "property tax guide",
+  "summary": "MCP server for step-by-step guidance around property tax guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "guide",
+   "property-tax",
+   "mcp"
+  ]
+ },
+ {
+  "name": "property-tax-checklist-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Checklist",
+  "concept": "property tax checklist",
+  "summary": "MCP server for checklists for getting it right around property tax checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "checklist",
+   "property-tax",
+   "mcp"
+  ]
+ },
+ {
+  "name": "property-tax-audit-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Audit",
+  "concept": "property tax audit",
+  "summary": "MCP server for auditing readiness and compliance around property tax audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "audit",
+   "property-tax",
+   "mcp"
+  ]
+ },
+ {
+  "name": "voter-info-planner-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Planner",
+  "concept": "voter info planner",
+  "summary": "MCP server for planning schedules and workflows around voter info planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "planner",
+   "voter-info",
+   "mcp"
+  ]
+ },
+ {
+  "name": "voter-info-tracker-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Tracker",
+  "concept": "voter info tracker",
+  "summary": "MCP server for tracking status and progress around voter info tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "tracker",
+   "voter-info",
+   "mcp"
+  ]
+ },
+ {
+  "name": "voter-info-compare-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Compare",
+  "concept": "voter info compare",
+  "summary": "MCP server for comparing options side by side around voter info compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "compare",
+   "voter-info",
+   "mcp"
+  ]
+ },
+ {
+  "name": "voter-info-guide-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Guide",
+  "concept": "voter info guide",
+  "summary": "MCP server for step-by-step guidance around voter info guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "guide",
+   "voter-info",
+   "mcp"
+  ]
+ },
+ {
+  "name": "voter-info-checklist-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Checklist",
+  "concept": "voter info checklist",
+  "summary": "MCP server for checklists for getting it right around voter info checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "checklist",
+   "voter-info",
+   "mcp"
+  ]
+ },
+ {
+  "name": "voter-info-audit-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Audit",
+  "concept": "voter info audit",
+  "summary": "MCP server for auditing readiness and compliance around voter info audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "audit",
+   "voter-info",
+   "mcp"
+  ]
+ },
+ {
+  "name": "town-hall-planner-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Planner",
+  "concept": "town hall planner",
+  "summary": "MCP server for planning schedules and workflows around town hall planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "planner",
+   "town-hall",
+   "mcp"
+  ]
+ },
+ {
+  "name": "town-hall-tracker-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Tracker",
+  "concept": "town hall tracker",
+  "summary": "MCP server for tracking status and progress around town hall tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "tracker",
+   "town-hall",
+   "mcp"
+  ]
+ },
+ {
+  "name": "town-hall-compare-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Compare",
+  "concept": "town hall compare",
+  "summary": "MCP server for comparing options side by side around town hall compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "compare",
+   "town-hall",
+   "mcp"
+  ]
+ },
+ {
+  "name": "town-hall-guide-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Guide",
+  "concept": "town hall guide",
+  "summary": "MCP server for step-by-step guidance around town hall guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "guide",
+   "town-hall",
+   "mcp"
+  ]
+ },
+ {
+  "name": "town-hall-checklist-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Checklist",
+  "concept": "town hall checklist",
+  "summary": "MCP server for checklists for getting it right around town hall checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "checklist",
+   "town-hall",
+   "mcp"
+  ]
+ },
+ {
+  "name": "town-hall-audit-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Audit",
+  "concept": "town hall audit",
+  "summary": "MCP server for auditing readiness and compliance around town hall audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "audit",
+   "town-hall",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trash-recycling-planner-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Planner",
+  "concept": "trash recycling planner",
+  "summary": "MCP server for planning schedules and workflows around trash recycling planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "planner",
+   "trash-recycling",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trash-recycling-tracker-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Tracker",
+  "concept": "trash recycling tracker",
+  "summary": "MCP server for tracking status and progress around trash recycling tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "tracker",
+   "trash-recycling",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trash-recycling-compare-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Compare",
+  "concept": "trash recycling compare",
+  "summary": "MCP server for comparing options side by side around trash recycling compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "compare",
+   "trash-recycling",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trash-recycling-guide-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Guide",
+  "concept": "trash recycling guide",
+  "summary": "MCP server for step-by-step guidance around trash recycling guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "guide",
+   "trash-recycling",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trash-recycling-checklist-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Checklist",
+  "concept": "trash recycling checklist",
+  "summary": "MCP server for checklists for getting it right around trash recycling checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "checklist",
+   "trash-recycling",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trash-recycling-audit-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Audit",
+  "concept": "trash recycling audit",
+  "summary": "MCP server for auditing readiness and compliance around trash recycling audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "audit",
+   "trash-recycling",
+   "mcp"
+  ]
+ },
+ {
+  "name": "transit-pass-planner-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Planner",
+  "concept": "transit pass planner",
+  "summary": "MCP server for planning schedules and workflows around transit pass planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "planner",
+   "transit-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "transit-pass-tracker-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Tracker",
+  "concept": "transit pass tracker",
+  "summary": "MCP server for tracking status and progress around transit pass tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "tracker",
+   "transit-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "transit-pass-compare-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Compare",
+  "concept": "transit pass compare",
+  "summary": "MCP server for comparing options side by side around transit pass compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "compare",
+   "transit-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "transit-pass-guide-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Guide",
+  "concept": "transit pass guide",
+  "summary": "MCP server for step-by-step guidance around transit pass guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "guide",
+   "transit-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "transit-pass-checklist-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Checklist",
+  "concept": "transit pass checklist",
+  "summary": "MCP server for checklists for getting it right around transit pass checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "checklist",
+   "transit-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "transit-pass-audit-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Audit",
+  "concept": "transit pass audit",
+  "summary": "MCP server for auditing readiness and compliance around transit pass audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "audit",
+   "transit-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "parks-program-planner-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Planner",
+  "concept": "parks program planner",
+  "summary": "MCP server for planning schedules and workflows around parks program planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "planner",
+   "parks-program",
+   "mcp"
+  ]
+ },
+ {
+  "name": "parks-program-tracker-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Tracker",
+  "concept": "parks program tracker",
+  "summary": "MCP server for tracking status and progress around parks program tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "tracker",
+   "parks-program",
+   "mcp"
+  ]
+ },
+ {
+  "name": "parks-program-compare-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Compare",
+  "concept": "parks program compare",
+  "summary": "MCP server for comparing options side by side around parks program compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "compare",
+   "parks-program",
+   "mcp"
+  ]
+ },
+ {
+  "name": "parks-program-guide-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Guide",
+  "concept": "parks program guide",
+  "summary": "MCP server for step-by-step guidance around parks program guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "guide",
+   "parks-program",
+   "mcp"
+  ]
+ },
+ {
+  "name": "parks-program-checklist-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Checklist",
+  "concept": "parks program checklist",
+  "summary": "MCP server for checklists for getting it right around parks program checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "checklist",
+   "parks-program",
+   "mcp"
+  ]
+ },
+ {
+  "name": "parks-program-audit-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Audit",
+  "concept": "parks program audit",
+  "summary": "MCP server for auditing readiness and compliance around parks program audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "audit",
+   "parks-program",
+   "mcp"
+  ]
+ },
+ {
+  "name": "business-license-planner-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Planner",
+  "concept": "business license planner",
+  "summary": "MCP server for planning schedules and workflows around business license planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "planner",
+   "business-license",
+   "mcp"
+  ]
+ },
+ {
+  "name": "business-license-tracker-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Tracker",
+  "concept": "business license tracker",
+  "summary": "MCP server for tracking status and progress around business license tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "tracker",
+   "business-license",
+   "mcp"
+  ]
+ },
+ {
+  "name": "business-license-compare-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Compare",
+  "concept": "business license compare",
+  "summary": "MCP server for comparing options side by side around business license compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "compare",
+   "business-license",
+   "mcp"
+  ]
+ },
+ {
+  "name": "business-license-guide-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Guide",
+  "concept": "business license guide",
+  "summary": "MCP server for step-by-step guidance around business license guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "guide",
+   "business-license",
+   "mcp"
+  ]
+ },
+ {
+  "name": "business-license-checklist-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Checklist",
+  "concept": "business license checklist",
+  "summary": "MCP server for checklists for getting it right around business license checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "checklist",
+   "business-license",
+   "mcp"
+  ]
+ },
+ {
+  "name": "business-license-audit-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Audit",
+  "concept": "business license audit",
+  "summary": "MCP server for auditing readiness and compliance around business license audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "audit",
+   "business-license",
+   "mcp"
+  ]
+ },
+ {
+  "name": "public-record-planner-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Planner",
+  "concept": "public record planner",
+  "summary": "MCP server for planning schedules and workflows around public record planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "planner",
+   "public-record",
+   "mcp"
+  ]
+ },
+ {
+  "name": "public-record-tracker-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Tracker",
+  "concept": "public record tracker",
+  "summary": "MCP server for tracking status and progress around public record tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "tracker",
+   "public-record",
+   "mcp"
+  ]
+ },
+ {
+  "name": "public-record-compare-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Compare",
+  "concept": "public record compare",
+  "summary": "MCP server for comparing options side by side around public record compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "compare",
+   "public-record",
+   "mcp"
+  ]
+ },
+ {
+  "name": "public-record-guide-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Guide",
+  "concept": "public record guide",
+  "summary": "MCP server for step-by-step guidance around public record guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "guide",
+   "public-record",
+   "mcp"
+  ]
+ },
+ {
+  "name": "public-record-checklist-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Checklist",
+  "concept": "public record checklist",
+  "summary": "MCP server for checklists for getting it right around public record checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "checklist",
+   "public-record",
+   "mcp"
+  ]
+ },
+ {
+  "name": "public-record-audit-mcp",
+  "lane": "Local Government",
+  "laneId": "civic",
+  "angle": "Audit",
+  "concept": "public record audit",
+  "summary": "MCP server for auditing readiness and compliance around public record audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "civic",
+   "audit",
+   "public-record",
+   "mcp"
+  ]
+ },
+ {
+  "name": "volunteer-shift-planner-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Planner",
+  "concept": "volunteer shift planner",
+  "summary": "MCP server for planning schedules and workflows around volunteer shift planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "planner",
+   "volunteer-shift",
+   "mcp"
+  ]
+ },
+ {
+  "name": "volunteer-shift-tracker-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Tracker",
+  "concept": "volunteer shift tracker",
+  "summary": "MCP server for tracking status and progress around volunteer shift tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "tracker",
+   "volunteer-shift",
+   "mcp"
+  ]
+ },
+ {
+  "name": "volunteer-shift-compare-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Compare",
+  "concept": "volunteer shift compare",
+  "summary": "MCP server for comparing options side by side around volunteer shift compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "compare",
+   "volunteer-shift",
+   "mcp"
+  ]
+ },
+ {
+  "name": "volunteer-shift-guide-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Guide",
+  "concept": "volunteer shift guide",
+  "summary": "MCP server for step-by-step guidance around volunteer shift guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "guide",
+   "volunteer-shift",
+   "mcp"
+  ]
+ },
+ {
+  "name": "volunteer-shift-checklist-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Checklist",
+  "concept": "volunteer shift checklist",
+  "summary": "MCP server for checklists for getting it right around volunteer shift checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "checklist",
+   "volunteer-shift",
+   "mcp"
+  ]
+ },
+ {
+  "name": "volunteer-shift-audit-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Audit",
+  "concept": "volunteer shift audit",
+  "summary": "MCP server for auditing readiness and compliance around volunteer shift audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "audit",
+   "volunteer-shift",
+   "mcp"
+  ]
+ },
+ {
+  "name": "donation-planner-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Planner",
+  "concept": "donation planner",
+  "summary": "MCP server for planning schedules and workflows around donation planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "planner",
+   "donation",
+   "mcp"
+  ]
+ },
+ {
+  "name": "donation-tracker-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Tracker",
+  "concept": "donation tracker",
+  "summary": "MCP server for tracking status and progress around donation tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "tracker",
+   "donation",
+   "mcp"
+  ]
+ },
+ {
+  "name": "donation-compare-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Compare",
+  "concept": "donation compare",
+  "summary": "MCP server for comparing options side by side around donation compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "compare",
+   "donation",
+   "mcp"
+  ]
+ },
+ {
+  "name": "donation-guide-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Guide",
+  "concept": "donation guide",
+  "summary": "MCP server for step-by-step guidance around donation guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "guide",
+   "donation",
+   "mcp"
+  ]
+ },
+ {
+  "name": "donation-checklist-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Checklist",
+  "concept": "donation checklist",
+  "summary": "MCP server for checklists for getting it right around donation checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "checklist",
+   "donation",
+   "mcp"
+  ]
+ },
+ {
+  "name": "donation-audit-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Audit",
+  "concept": "donation audit",
+  "summary": "MCP server for auditing readiness and compliance around donation audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "audit",
+   "donation",
+   "mcp"
+  ]
+ },
+ {
+  "name": "food-bank-planner-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Planner",
+  "concept": "food bank planner",
+  "summary": "MCP server for planning schedules and workflows around food bank planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "planner",
+   "food-bank",
+   "mcp"
+  ]
+ },
+ {
+  "name": "food-bank-tracker-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Tracker",
+  "concept": "food bank tracker",
+  "summary": "MCP server for tracking status and progress around food bank tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "tracker",
+   "food-bank",
+   "mcp"
+  ]
+ },
+ {
+  "name": "food-bank-compare-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Compare",
+  "concept": "food bank compare",
+  "summary": "MCP server for comparing options side by side around food bank compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "compare",
+   "food-bank",
+   "mcp"
+  ]
+ },
+ {
+  "name": "food-bank-guide-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Guide",
+  "concept": "food bank guide",
+  "summary": "MCP server for step-by-step guidance around food bank guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "guide",
+   "food-bank",
+   "mcp"
+  ]
+ },
+ {
+  "name": "food-bank-checklist-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Checklist",
+  "concept": "food bank checklist",
+  "summary": "MCP server for checklists for getting it right around food bank checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "checklist",
+   "food-bank",
+   "mcp"
+  ]
+ },
+ {
+  "name": "food-bank-audit-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Audit",
+  "concept": "food bank audit",
+  "summary": "MCP server for auditing readiness and compliance around food bank audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "audit",
+   "food-bank",
+   "mcp"
+  ]
+ },
+ {
+  "name": "animal-shelter-planner-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Planner",
+  "concept": "animal shelter planner",
+  "summary": "MCP server for planning schedules and workflows around animal shelter planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "planner",
+   "animal-shelter",
+   "mcp"
+  ]
+ },
+ {
+  "name": "animal-shelter-tracker-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Tracker",
+  "concept": "animal shelter tracker",
+  "summary": "MCP server for tracking status and progress around animal shelter tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "tracker",
+   "animal-shelter",
+   "mcp"
+  ]
+ },
+ {
+  "name": "animal-shelter-compare-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Compare",
+  "concept": "animal shelter compare",
+  "summary": "MCP server for comparing options side by side around animal shelter compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "compare",
+   "animal-shelter",
+   "mcp"
+  ]
+ },
+ {
+  "name": "animal-shelter-guide-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Guide",
+  "concept": "animal shelter guide",
+  "summary": "MCP server for step-by-step guidance around animal shelter guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "guide",
+   "animal-shelter",
+   "mcp"
+  ]
+ },
+ {
+  "name": "animal-shelter-checklist-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Checklist",
+  "concept": "animal shelter checklist",
+  "summary": "MCP server for checklists for getting it right around animal shelter checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "checklist",
+   "animal-shelter",
+   "mcp"
+  ]
+ },
+ {
+  "name": "animal-shelter-audit-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Audit",
+  "concept": "animal shelter audit",
+  "summary": "MCP server for auditing readiness and compliance around animal shelter audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "audit",
+   "animal-shelter",
+   "mcp"
+  ]
+ },
+ {
+  "name": "community-garden-planner-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Planner",
+  "concept": "community garden planner",
+  "summary": "MCP server for planning schedules and workflows around community garden planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "planner",
+   "community-garden",
+   "mcp"
+  ]
+ },
+ {
+  "name": "community-garden-tracker-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Tracker",
+  "concept": "community garden tracker",
+  "summary": "MCP server for tracking status and progress around community garden tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "tracker",
+   "community-garden",
+   "mcp"
+  ]
+ },
+ {
+  "name": "community-garden-compare-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Compare",
+  "concept": "community garden compare",
+  "summary": "MCP server for comparing options side by side around community garden compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "compare",
+   "community-garden",
+   "mcp"
+  ]
+ },
+ {
+  "name": "community-garden-guide-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Guide",
+  "concept": "community garden guide",
+  "summary": "MCP server for step-by-step guidance around community garden guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "guide",
+   "community-garden",
+   "mcp"
+  ]
+ },
+ {
+  "name": "community-garden-checklist-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Checklist",
+  "concept": "community garden checklist",
+  "summary": "MCP server for checklists for getting it right around community garden checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "checklist",
+   "community-garden",
+   "mcp"
+  ]
+ },
+ {
+  "name": "community-garden-audit-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Audit",
+  "concept": "community garden audit",
+  "summary": "MCP server for auditing readiness and compliance around community garden audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "audit",
+   "community-garden",
+   "mcp"
+  ]
+ },
+ {
+  "name": "blood-drive-planner-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Planner",
+  "concept": "blood drive planner",
+  "summary": "MCP server for planning schedules and workflows around blood drive planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "planner",
+   "blood-drive",
+   "mcp"
+  ]
+ },
+ {
+  "name": "blood-drive-tracker-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Tracker",
+  "concept": "blood drive tracker",
+  "summary": "MCP server for tracking status and progress around blood drive tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "tracker",
+   "blood-drive",
+   "mcp"
+  ]
+ },
+ {
+  "name": "blood-drive-compare-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Compare",
+  "concept": "blood drive compare",
+  "summary": "MCP server for comparing options side by side around blood drive compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "compare",
+   "blood-drive",
+   "mcp"
+  ]
+ },
+ {
+  "name": "blood-drive-guide-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Guide",
+  "concept": "blood drive guide",
+  "summary": "MCP server for step-by-step guidance around blood drive guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "guide",
+   "blood-drive",
+   "mcp"
+  ]
+ },
+ {
+  "name": "blood-drive-checklist-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Checklist",
+  "concept": "blood drive checklist",
+  "summary": "MCP server for checklists for getting it right around blood drive checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "checklist",
+   "blood-drive",
+   "mcp"
+  ]
+ },
+ {
+  "name": "blood-drive-audit-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Audit",
+  "concept": "blood drive audit",
+  "summary": "MCP server for auditing readiness and compliance around blood drive audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "audit",
+   "blood-drive",
+   "mcp"
+  ]
+ },
+ {
+  "name": "mentorship-planner-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Planner",
+  "concept": "mentorship planner",
+  "summary": "MCP server for planning schedules and workflows around mentorship planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "planner",
+   "mentorship",
+   "mcp"
+  ]
+ },
+ {
+  "name": "mentorship-tracker-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Tracker",
+  "concept": "mentorship tracker",
+  "summary": "MCP server for tracking status and progress around mentorship tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "tracker",
+   "mentorship",
+   "mcp"
+  ]
+ },
+ {
+  "name": "mentorship-compare-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Compare",
+  "concept": "mentorship compare",
+  "summary": "MCP server for comparing options side by side around mentorship compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "compare",
+   "mentorship",
+   "mcp"
+  ]
+ },
+ {
+  "name": "mentorship-guide-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Guide",
+  "concept": "mentorship guide",
+  "summary": "MCP server for step-by-step guidance around mentorship guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "guide",
+   "mentorship",
+   "mcp"
+  ]
+ },
+ {
+  "name": "mentorship-checklist-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Checklist",
+  "concept": "mentorship checklist",
+  "summary": "MCP server for checklists for getting it right around mentorship checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "checklist",
+   "mentorship",
+   "mcp"
+  ]
+ },
+ {
+  "name": "mentorship-audit-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Audit",
+  "concept": "mentorship audit",
+  "summary": "MCP server for auditing readiness and compliance around mentorship audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "audit",
+   "mentorship",
+   "mcp"
+  ]
+ },
+ {
+  "name": "disaster-relief-planner-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Planner",
+  "concept": "disaster relief planner",
+  "summary": "MCP server for planning schedules and workflows around disaster relief planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "planner",
+   "disaster-relief",
+   "mcp"
+  ]
+ },
+ {
+  "name": "disaster-relief-tracker-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Tracker",
+  "concept": "disaster relief tracker",
+  "summary": "MCP server for tracking status and progress around disaster relief tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "tracker",
+   "disaster-relief",
+   "mcp"
+  ]
+ },
+ {
+  "name": "disaster-relief-compare-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Compare",
+  "concept": "disaster relief compare",
+  "summary": "MCP server for comparing options side by side around disaster relief compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "compare",
+   "disaster-relief",
+   "mcp"
+  ]
+ },
+ {
+  "name": "disaster-relief-guide-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Guide",
+  "concept": "disaster relief guide",
+  "summary": "MCP server for step-by-step guidance around disaster relief guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "guide",
+   "disaster-relief",
+   "mcp"
+  ]
+ },
+ {
+  "name": "disaster-relief-checklist-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Checklist",
+  "concept": "disaster relief checklist",
+  "summary": "MCP server for checklists for getting it right around disaster relief checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "checklist",
+   "disaster-relief",
+   "mcp"
+  ]
+ },
+ {
+  "name": "disaster-relief-audit-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Audit",
+  "concept": "disaster relief audit",
+  "summary": "MCP server for auditing readiness and compliance around disaster relief audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "audit",
+   "disaster-relief",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fundraiser-planner-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Planner",
+  "concept": "fundraiser planner",
+  "summary": "MCP server for planning schedules and workflows around fundraiser planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "planner",
+   "fundraiser",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fundraiser-tracker-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Tracker",
+  "concept": "fundraiser tracker",
+  "summary": "MCP server for tracking status and progress around fundraiser tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "tracker",
+   "fundraiser",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fundraiser-compare-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Compare",
+  "concept": "fundraiser compare",
+  "summary": "MCP server for comparing options side by side around fundraiser compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "compare",
+   "fundraiser",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fundraiser-guide-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Guide",
+  "concept": "fundraiser guide",
+  "summary": "MCP server for step-by-step guidance around fundraiser guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "guide",
+   "fundraiser",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fundraiser-checklist-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Checklist",
+  "concept": "fundraiser checklist",
+  "summary": "MCP server for checklists for getting it right around fundraiser checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "checklist",
+   "fundraiser",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fundraiser-audit-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Audit",
+  "concept": "fundraiser audit",
+  "summary": "MCP server for auditing readiness and compliance around fundraiser audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "audit",
+   "fundraiser",
+   "mcp"
+  ]
+ },
+ {
+  "name": "neighborhood-watch-planner-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Planner",
+  "concept": "neighborhood watch planner",
+  "summary": "MCP server for planning schedules and workflows around neighborhood watch planner",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "planner",
+   "neighborhood-watch",
+   "mcp"
+  ]
+ },
+ {
+  "name": "neighborhood-watch-tracker-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Tracker",
+  "concept": "neighborhood watch tracker",
+  "summary": "MCP server for tracking status and progress around neighborhood watch tracker",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "tracker",
+   "neighborhood-watch",
+   "mcp"
+  ]
+ },
+ {
+  "name": "neighborhood-watch-compare-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Compare",
+  "concept": "neighborhood watch compare",
+  "summary": "MCP server for comparing options side by side around neighborhood watch compare",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "compare",
+   "neighborhood-watch",
+   "mcp"
+  ]
+ },
+ {
+  "name": "neighborhood-watch-guide-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Guide",
+  "concept": "neighborhood watch guide",
+  "summary": "MCP server for step-by-step guidance around neighborhood watch guide",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "guide",
+   "neighborhood-watch",
+   "mcp"
+  ]
+ },
+ {
+  "name": "neighborhood-watch-checklist-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Checklist",
+  "concept": "neighborhood watch checklist",
+  "summary": "MCP server for checklists for getting it right around neighborhood watch checklist",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "checklist",
+   "neighborhood-watch",
+   "mcp"
+  ]
+ },
+ {
+  "name": "neighborhood-watch-audit-mcp",
+  "lane": "Nonprofits & Community",
+  "laneId": "nonprofit",
+  "angle": "Audit",
+  "concept": "neighborhood watch audit",
+  "summary": "MCP server for auditing readiness and compliance around neighborhood watch audit",
+  "source": "gap-lanes6",
+  "labels": [
+   "nonprofit",
+   "audit",
+   "neighborhood-watch",
+   "mcp"
+  ]
+ }
+]

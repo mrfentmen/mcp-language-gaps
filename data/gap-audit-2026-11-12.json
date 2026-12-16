@@ -1,0 +1,4252 @@
+{
+  "summary": {
+    "checked": 155,
+    "missing": 58,
+    "ownOnly": 0,
+    "covered": 97,
+    "githubErrors": 0,
+    "checkedAt": "2026-11-13T03:45:20.371Z"
+  },
+  "results": [
+    {
+      "name": "IBM i (AS/400) DDS",
+      "type": "legacy",
+      "query": "IBM i AS400",
+      "slug": "ibm-i-dds",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 2,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 2
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "@ibm/ibmi-mcp-server",
+            "description": "A production-grade MCP server for IBM i",
+            "own": false
+          },
+          {
+            "name": "mcp-server-db2i",
+            "description": "Read-only MCP server that lets AI assistants query IBM Db2 for i, with per-user sign-in, a library allowlist and an audit log",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "CICS",
+      "type": "legacy",
+      "query": "CICS",
+      "slug": "cics",
+      "status": "covered",
+      "counts": {
+        "registry": 1,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 2
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.CSOAI-ORG/cics-bridge-mcp",
+            "description": "Bridge IBM CICS mainframe transactions to ONE OS — parse, map, govern (SOX / PCI-DSS / DORA).",
+            "own": false
+          }
+        ],
+        "npm": [
+          {
+            "name": "mainframekit-mcp",
+            "description": "MainframeKit for AI assistants: check JCL, explain DFSORT, look up abends, SQLCODEs, CICS and MQ codes, and lay out COBOL copybooks. The server runs on your PC ",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "VSAM",
+      "type": "legacy",
+      "query": "VSAM",
+      "slug": "vsam",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "IMS DB",
+      "type": "legacy",
+      "query": "IMS DB mainframe",
+      "slug": "ims-db",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Adabas Natural",
+      "type": "legacy",
+      "query": "Adabas Natural",
+      "slug": "adabas-natural",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "COBOL copybook",
+      "type": "legacy",
+      "query": "COBOL copybook",
+      "slug": "cobol-copybook",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "mainframekit-mcp",
+            "description": "MainframeKit for AI assistants: check JCL, explain DFSORT, look up abends, SQLCODEs, CICS and MQ codes, and lay out COBOL copybooks. The server runs on your PC ",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Teradata BTEQ",
+      "type": "legacy",
+      "query": "BTEQ Teradata",
+      "slug": "teradata-bteq",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "Teradata/teradata-mcp-server"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "Informatica PowerCenter",
+      "type": "legacy",
+      "query": "Informatica PowerCenter",
+      "slug": "informatica-powercenter",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "jpeckjr/informatica-mcp"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "Ab Initio",
+      "type": "legacy",
+      "query": "Ab Initio ETL",
+      "slug": "ab-initio",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "SSIS (dtsx)",
+      "type": "legacy",
+      "query": "SSIS dtsx",
+      "slug": "ssis-dtsx",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Oracle Forms",
+      "type": "legacy",
+      "query": "Oracle Forms",
+      "slug": "oracle-forms",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 1,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "aoreshkov/oracle-forms-mcp",
+            "description": "MCP server that exposes Oracle Forms modules (.fmb/.mmb/.pll/.olb) — blocks, triggers, PL/SQL, object XML — to AI assistants for legacy modernization and code r",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "Oracle Reports",
+      "type": "legacy",
+      "query": "Oracle Reports",
+      "slug": "oracle-reports",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "PeopleSoft",
+      "type": "legacy",
+      "query": "PeopleSoft",
+      "slug": "peoplesoft",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 3,
+        "own": 0,
+        "thirdParty": 3
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "iflow-mcp/rgrz-peoplesoft-mcp",
+            "description": "A Model Context Protocol (MCP) server that enables AI assistants to query and understand PeopleSoft databases (HCM). This server provides semantic tools for HR,",
+            "own": false
+          },
+          {
+            "name": "CGSOG-JumpStarts/Peoplesoft-MCP",
+            "description": "A Model Context Protocol (MCP) server that enables AI assistants to query and understand PeopleSoft databases (HCM). This server provides semantic tools for HR,",
+            "own": false
+          },
+          {
+            "name": "wonderboom-1/peoplesoft-mcp-fin",
+            "description": "Peoplesoft MCP server for Finance Module",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "JD Edwards",
+      "type": "legacy",
+      "query": "JD Edwards",
+      "slug": "jd-edwards",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Siebel",
+      "type": "legacy",
+      "query": "Siebel CRM",
+      "slug": "siebel",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "yanivshoval0104/siebel-mcp-gateway"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "Guidewire",
+      "type": "legacy",
+      "query": "Guidewire insurance",
+      "slug": "guidewire",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "jeremylongshore/guidewire-mcp-for-claude"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "Duck Creek",
+      "type": "legacy",
+      "query": "Duck Creek insurance",
+      "slug": "duck-creek",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Temenos T24",
+      "type": "legacy",
+      "query": "Temenos T24",
+      "slug": "temenos-t24",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Murex",
+      "type": "legacy",
+      "query": "Murex trading",
+      "slug": "murex",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Calypso trading",
+      "type": "legacy",
+      "query": "Calypso trading",
+      "slug": "calypso-trading",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Unisys ClearPath",
+      "type": "legacy",
+      "query": "Unisys ClearPath",
+      "slug": "unisys-clearpath",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 1,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "AdolfoCl/BUFFERLIB",
+            "description": "ALGOL library for temporary value storage on Unisys ClearPath MCP.",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "HP NonStop TAL",
+      "type": "legacy",
+      "query": "NonStop TAL",
+      "slug": "nonstop-tal",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Progress OpenEdge ABL",
+      "type": "legacy",
+      "query": "OpenEdge ABL",
+      "slug": "openedge-abl",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Visual FoxPro",
+      "type": "legacy",
+      "query": "Visual FoxPro",
+      "slug": "visual-foxpro",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 1,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "pcharbon70/vfp_mcp",
+            "description": "Visual FoxPro MCP server",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "UniBasic / Pick",
+      "type": "legacy",
+      "query": "UniBasic Pick",
+      "slug": "unibasic-pick",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "HL7 v2",
+      "type": "health",
+      "query": "HL7 v2",
+      "slug": "hl7-v2",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "NCPDP pharmacy",
+      "type": "health",
+      "query": "NCPDP",
+      "slug": "ncpdp",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "X12 EDI",
+      "type": "finance",
+      "query": "X12 EDI",
+      "slug": "x12-edi",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "@tediware/tedi",
+            "description": "Official command-line client for the Tediware platform. Thin client over the Tediware API: X12 reference lookup, scrubbing and inspecting your own EDI files, yo",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "EDIFACT",
+      "type": "finance",
+      "query": "EDIFACT",
+      "slug": "edifact",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 2,
+        "own": 0,
+        "thirdParty": 2
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "Macaldente/edifact-mcp-server",
+            "description": "MCP server for UN/EDIFACT & X12 schema validation using StAEDI (xlate/staedi)",
+            "own": false
+          },
+          {
+            "name": "XtremeAlex/xtr-edifact-mcp",
+            "description": "",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "SWIFT MT",
+      "type": "finance",
+      "query": "SWIFT MT message",
+      "slug": "swift-mt",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "ISO 20022",
+      "type": "finance",
+      "query": "ISO 20022",
+      "slug": "iso-20022",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "payment-intelligence-mcp",
+            "description": "Offline ISO 20022 payment tools for AI assistants: explain pacs/camt messages in plain language, scrub customer data before sharing, check CBPR+ readiness, vali",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "NACHA ACH",
+      "type": "finance",
+      "query": "NACHA ACH",
+      "slug": "nacha-ach",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "msuresh007/nacha-mcp"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "FIX protocol",
+      "type": "finance",
+      "query": "FIX protocol",
+      "slug": "fix-protocol",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 1,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "slenderongithub/fix-protocol-mcp",
+            "description": "MCP server for parsing, validating, building and explaining FIX protocol trading messages offline, no API keys.",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "BAI2",
+      "type": "finance",
+      "query": "BAI2",
+      "slug": "bai2",
+      "status": "covered",
+      "counts": {
+        "registry": 1,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.Geornaden/bai2-bank-statement-parser-mcp",
+            "description": "Parse corporate BAI2 cash-management bank statements (01/02/03/16/88/49/98/99) into clean ERP JSON",
+            "own": false
+          }
+        ],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "OFX / QFX",
+      "type": "finance",
+      "query": "OFX QFX",
+      "slug": "ofx-qfx",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "bankconv-mcp",
+            "description": "MCP server for BankConv: convert PDF bank statements into transactions, CSV, OFX, QFX, QBO or Xero CSV from Claude, Cursor and other AI assistants.",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "QIF",
+      "type": "finance",
+      "query": "QIF",
+      "slug": "qif",
+      "status": "covered",
+      "counts": {
+        "registry": 2,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 2
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.TZ24cloud/tradingview-mcp-thaqif",
+            "description": "TradingView Desktop bridge for Pine Script, FCPO futures & Wyckoff multi-timeframe analysis.",
+            "own": false
+          },
+          {
+            "name": "io.github.daqifi/daqifi-mcp",
+            "description": "Discover, configure and read DAQiFi Nyquist data-acquisition hardware from an AI agent",
+            "own": false
+          }
+        ],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "CAMT.053",
+      "type": "finance",
+      "query": "CAMT.053",
+      "slug": "camt-053",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "sepa-validator-mcp",
+            "description": "MCP server: validate SEPA pain.001 and camt.053/054 files with the free checksepa.com API.",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "SEPA pain.001",
+      "type": "finance",
+      "query": "SEPA pain.001",
+      "slug": "sepa-pain-001",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "sepa-validator-mcp",
+            "description": "MCP server: validate SEPA pain.001 and camt.053/054 files with the free checksepa.com API.",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "PCAP",
+      "type": "network",
+      "query": "PCAP packet capture",
+      "slug": "pcap",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 2,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 2
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "@reneturcios/pcapport",
+            "description": "Analyze PCAP capture files locally: DNS, DHCP, ICMP, TCP connections, anomalies, retransmissions, traffic flow, SIP, and capture info. One bin serves a small CL",
+            "own": false
+          },
+          {
+            "name": "wirebuddy",
+            "description": "A lightweight Wireshark-style packet viewer for the browser, with live capture and MCP tools so an AI agent can look at the same capture as you",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "NetFlow",
+      "type": "network",
+      "query": "NetFlow",
+      "slug": "netflow",
+      "status": "covered",
+      "counts": {
+        "registry": 1,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.sadri-dridi/netflow-ok",
+            "description": "NetFlow version nibble, bytes discarded",
+            "own": false
+          }
+        ],
+        "npm": [],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "syslog RFC5424",
+      "type": "network",
+      "query": "syslog RFC5424",
+      "slug": "syslog-rfc5424",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "SNMP MIB",
+      "type": "network",
+      "query": "SNMP MIB",
+      "slug": "snmp-mib",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "sdempsay/snmp-mcp"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "ASN.1",
+      "type": "network",
+      "query": "ASN.1",
+      "slug": "asn-1",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Cisco IOS config",
+      "type": "network",
+      "query": "Cisco IOS config",
+      "slug": "cisco-ios-config",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "very99/cisco-mcp"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "Junos config",
+      "type": "network",
+      "query": "Junos config",
+      "slug": "junos-config",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "Juniper/junos-mcp-server"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "nftables rules",
+      "type": "network",
+      "query": "nftables",
+      "slug": "nftables",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "systemd unit",
+      "type": "network",
+      "query": "systemd unit",
+      "slug": "systemd-unit",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "@agentproto/sandbox-box",
+            "description": "@agentproto/sandbox-box — ascii.dev Box `SandboxProvider` for @agentproto/sandbox. Boots a Box cloud computer, installs an always-on systemd unit for the agentp",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "CAN DBC",
+      "type": "embedded",
+      "query": "CAN DBC",
+      "slug": "can-dbc",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "ARINC 429",
+      "type": "embedded",
+      "query": "ARINC 429",
+      "slug": "arinc-429",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "MIL-STD-1553",
+      "type": "embedded",
+      "query": "MIL-STD-1553",
+      "slug": "mil-std-1553",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Modbus",
+      "type": "embedded",
+      "query": "Modbus",
+      "slug": "modbus",
+      "status": "covered",
+      "counts": {
+        "registry": 1,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.K-Dense-AI/labmcp-modbus",
+            "description": "MCP server for Modbus TCP and Modbus RTU devices (temperature controllers, chillers, PLCs, sensors, ",
+            "own": false
+          }
+        ],
+        "npm": [],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "OPC UA",
+      "type": "embedded",
+      "query": "OPC UA",
+      "slug": "opc-ua",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 5,
+        "own": 0,
+        "thirdParty": 5
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "mwieczorkiewicz/opcua-mcp",
+            "description": "An OPC-UA MCP Server - talk to your robots and PLCs",
+            "own": false
+          },
+          {
+            "name": "biero-el-corridor/OPC-UA_MCP_scene_example",
+            "description": "This is a sample scene for testing the OPC UA control and monitoring via an s7-1200 siemens PLC  (real or simulated). ",
+            "own": false
+          },
+          {
+            "name": "vthatte0/opc-ua-mcp-server",
+            "description": "MCP Server for OPC-UA",
+            "own": false
+          },
+          {
+            "name": "HackInvent/scada-webmcp",
+            "description": "Reusable Play Java SCADA core with OPC UA, MCP server and native WebMCP HMI integration",
+            "own": false
+          },
+          {
+            "name": "vompa/OPCAgentSample",
+            "description": "OPC UA → MCP-Server → Claude: Maschinendaten einer simulierten Schleifmittel-Halle in natürlicher Sprache abfragen (.NET 10, PostgreSQL, Redis)",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "BACnet",
+      "type": "embedded",
+      "query": "BACnet",
+      "slug": "bacnet",
+      "status": "covered",
+      "counts": {
+        "registry": 2,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 2
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.Evozim/bacnet-ip-discovery-mcp",
+            "description": "Premium agentic endpoint for bacnet-ip-discovery-mcp.",
+            "own": false
+          },
+          {
+            "name": "io.github.Yveshby27/brick-bacnet-mcp",
+            "description": "Read-only BACnet/IP MCP gateway with Brick + Haystack semantic tagging at ingest",
+            "own": false
+          }
+        ],
+        "npm": [],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "KNX",
+      "type": "embedded",
+      "query": "KNX building",
+      "slug": "knx",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "io.github.NickoScope/nickol-knx-mcp"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "Z-Wave",
+      "type": "embedded",
+      "query": "Z-Wave",
+      "slug": "z-wave",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Zigbee",
+      "type": "embedded",
+      "query": "Zigbee",
+      "slug": "zigbee",
+      "status": "covered",
+      "counts": {
+        "registry": 1,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.alexpfau/zigbee2mqtt-mcp",
+            "description": "Administer a Zigbee2MQTT estate: health, mesh diagnostics, OTA, pairing, device management.",
+            "own": false
+          }
+        ],
+        "npm": [],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "IEC 61850",
+      "type": "embedded",
+      "query": "IEC 61850",
+      "slug": "iec-61850",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 1,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "warmstr3/iec61850-mcp-server",
+            "description": "AI-powered IEC 61850 tooling: automate GOOSE/SV configuration from SCD files to RTAC .EXP and CODESYS ST code",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "DNP3",
+      "type": "embedded",
+      "query": "DNP3",
+      "slug": "dnp3",
+      "status": "covered",
+      "counts": {
+        "registry": 1,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 2
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.Evozim/dnp3-protocol-analyzer-mcp",
+            "description": "Premium agentic endpoint for dnp3-protocol-analyzer-mcp.",
+            "own": false
+          }
+        ],
+        "npm": [
+          {
+            "name": "industriagents-dnp3-mcp",
+            "description": "Independent DNP3 MCP server; versioned Python wheel launcher (requires uv).",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "EtherCAT",
+      "type": "embedded",
+      "query": "EtherCAT",
+      "slug": "ethercat",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "industriagents-ethercat-mcp",
+            "description": "Independent EtherCAT MCP server; versioned Python wheel launcher (requires uv).",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "Ladder logic (PLC)",
+      "type": "embedded",
+      "query": "ladder logic PLC",
+      "slug": "ladder-logic",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "schematex",
+            "description": "Every diagram a doctor, engineer, lawyer, or production crew would actually use. 52 industry-standard diagrams from a text DSL, with open-source React editing, ",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Altium",
+      "type": "embedded",
+      "query": "Altium",
+      "slug": "altium",
+      "status": "covered",
+      "counts": {
+        "registry": 1,
+        "npm": 2,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 3
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.embedded-society/altium-designer-mcp",
+            "description": "Lets an AI read, write and edit Altium Designer .PcbLib/.SchLib component libraries byte-exactly.",
+            "own": false
+          }
+        ],
+        "npm": [
+          {
+            "name": "@intelligentelectron/universal-netlist",
+            "description": "MCP server for netlist parsing and circuit analysis",
+            "own": false
+          },
+          {
+            "name": "forge-altium-mcp",
+            "description": "Forge MCP server for Altium Designer — backwards intelligence for PCB design. Surfaces certifications, DFM constraints, costs, and manufacturer matches before d",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "EAGLE CAD",
+      "type": "embedded",
+      "query": "EAGLE CAD",
+      "slug": "eagle-cad",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "STM32 CubeMX",
+      "type": "embedded",
+      "query": "STM32 CubeMX",
+      "slug": "stm32-cubemx",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "cubeone-mcp",
+            "description": "STM32 CubeMX generation verifier (G1 gate) and safe .ioc read/write tools as an MCP stdio server. Thin Node wrapper around the battle-tested stdlib-only Python ",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Device tree (DTS)",
+      "type": "embedded",
+      "query": "device tree dts",
+      "slug": "device-tree-dts",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "U-Boot",
+      "type": "embedded",
+      "query": "U-Boot",
+      "slug": "u-boot",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 1,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "AravindPosina/u-boot-mcph",
+            "description": "",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "Yocto recipe",
+      "type": "embedded",
+      "query": "Yocto recipe",
+      "slug": "yocto-recipe",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "FreeRTOS config",
+      "type": "embedded",
+      "query": "FreeRTOS",
+      "slug": "freertos",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 2,
+        "own": 0,
+        "thirdParty": 2
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "IntergatedCircuits/freertos-mcpp",
+            "description": "Wrapping FreeRTOS in modern C++ classes",
+            "own": false
+          },
+          {
+            "name": "aitersmam888/freertos_mcp",
+            "description": "专为文心快码设计的嵌入式FreeRTOS开发MCP扩展，支持BK7252等芯片的自动项目生成。提供完整的嵌入式开发工作流，从项目创建到代码生成的一站式解决方案。",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "GROMACS",
+      "type": "science",
+      "query": "GROMACS",
+      "slug": "gromacs",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 3,
+        "own": 0,
+        "thirdParty": 3
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "MacromNex/gromacs_mcp",
+            "description": "GROMACS MCP server for molecular dynamics simulations",
+            "own": false
+          },
+          {
+            "name": "Alierkn/gromacs-mcp",
+            "description": "MCP server driving local GROMACS workflows for molecular dynamics setup, runs, and analysis.",
+            "own": false
+          },
+          {
+            "name": "layfield-lab/gromacs-mcp",
+            "description": "An MCP tool to run gromacs simulations. ",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "AMBER MD",
+      "type": "science",
+      "query": "AMBER molecular dynamics",
+      "slug": "amber-md",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "tcaceresm/AmberMCPBHelper"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "NAMD",
+      "type": "science",
+      "query": "NAMD",
+      "slug": "namd",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Quantum ESPRESSO",
+      "type": "science",
+      "query": "Quantum ESPRESSO",
+      "slug": "quantum-espresso",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "VASP",
+      "type": "science",
+      "query": "VASP INCAR",
+      "slug": "vasp",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "NabKh/vasp-mcp"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "Gaussian",
+      "type": "science",
+      "query": "Gaussian quantum chemistry",
+      "slug": "gaussian-qc",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "babygirldontcry/Gaussian-MCP"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "ORCA quantum chemistry",
+      "type": "science",
+      "query": "ORCA quantum chemistry",
+      "slug": "orca-qc",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "NWChem",
+      "type": "science",
+      "query": "NWChem",
+      "slug": "nwchem",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "SBML",
+      "type": "science",
+      "query": "SBML",
+      "slug": "sbml",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "@pipeworx/mcp-biomodels",
+            "description": "BioModels — the public repository of curated, executable mathematical models of biological systems (SBML, CellML, BioPAX and more), searchable by pathway, disea",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "CellML",
+      "type": "science",
+      "query": "CellML",
+      "slug": "cellml",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "NeuroML",
+      "type": "science",
+      "query": "NeuroML",
+      "slug": "neuroml",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "OpenFOAM",
+      "type": "science",
+      "query": "OpenFOAM",
+      "slug": "openfoam",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 7,
+        "own": 0,
+        "thirdParty": 7
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "webworn/openfoam-mcp-server",
+            "description": "LLM-powered OpenFOAM MCP server for intelligent CFD education with Socratic questioning and expert error resolution",
+            "own": false
+          },
+          {
+            "name": "ymg2007/openfoam-mcp",
+            "description": "OpenFOAM MCP Server - Read and modify OpenFOAM configuration files via Model Context Protocol. Supports Windows, Linux, and macOS. Includes wind-driven rain sim",
+            "own": false
+          },
+          {
+            "name": "milsonson/openfoam-mcp",
+            "description": "",
+            "own": false
+          },
+          {
+            "name": "SciMate-AI/openfoam-mcp",
+            "description": "",
+            "own": false
+          },
+          {
+            "name": "Monishkumarvr/openfoam-mcp",
+            "description": "",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "ANSYS APDL",
+      "type": "science",
+      "query": "ANSYS APDL",
+      "slug": "ansys-apdl",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "knewnothing-git/ansys-mcp-server"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "COMSOL",
+      "type": "science",
+      "query": "COMSOL",
+      "slug": "comsol",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 17,
+        "own": 0,
+        "thirdParty": 17
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "777gegewu/comsol-mcp",
+            "description": "非官方 COMSOL MCP 学习项目：通过 Java Shell 控制已打开的 COMSOL Desktop GUI",
+            "own": false
+          },
+          {
+            "name": "Ching-Chiang/comsol-mcp",
+            "description": "",
+            "own": false
+          },
+          {
+            "name": "yushi-zhou/COMSOL-MCP-verifier",
+            "description": "Verification-first COMSOL MCP workflows with bounded contracts, model inspection, provenance, and deterministic verification.",
+            "own": false
+          },
+          {
+            "name": "Qwup2112/comsol-mcp",
+            "description": "",
+            "own": false
+          },
+          {
+            "name": "a1286906834-spec/comsol-MCP",
+            "description": "",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "Abaqus input",
+      "type": "science",
+      "query": "Abaqus input",
+      "slug": "abaqus",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "dsh-cae-agent",
+            "description": "DSH (DeepSeek Harness) Cordis plugin that operates a live Abaqus/CAE session through its local socket bridge. Native abaqus_* tools (Tier-1 read / Tier-2 contro",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "LS-DYNA",
+      "type": "science",
+      "query": "LS-DYNA",
+      "slug": "ls-dyna",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Nastran BDF",
+      "type": "science",
+      "query": "Nastran BDF",
+      "slug": "nastran-bdf",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "CIF crystallography",
+      "type": "science",
+      "query": "CIF crystallography",
+      "slug": "cif-crystallography",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "mmCIF",
+      "type": "science",
+      "query": "mmCIF",
+      "slug": "mmcif",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "FASTQ",
+      "type": "science",
+      "query": "FASTQ",
+      "slug": "fastq",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 1,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "agenticbioinfo/fastqc-mcp",
+            "description": "Natural language interface for NGS sequence  quality control with Fastqc through MCP",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "SAM / BAM",
+      "type": "science",
+      "query": "SAM BAM alignment",
+      "slug": "sam-bam",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "VCF variants",
+      "type": "science",
+      "query": "VCF variants",
+      "slug": "vcf-variants",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Newick tree",
+      "type": "science",
+      "query": "Newick tree",
+      "slug": "newick",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "NEXUS phylogenetics",
+      "type": "science",
+      "query": "NEXUS phylogenetics",
+      "slug": "nexus-phylo",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "CMX3600 EDL",
+      "type": "media",
+      "query": "CMX3600 EDL",
+      "slug": "cmx3600-edl",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "AAF media",
+      "type": "media",
+      "query": "AAF media",
+      "slug": "aaf-media",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Final Cut Pro XML",
+      "type": "media",
+      "query": "Final Cut Pro XML",
+      "slug": "final-cut-xml",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "elliotttate/finalcutpro-mcp"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "Nuke .nk script",
+      "type": "media",
+      "query": "Nuke script",
+      "slug": "nuke-nk",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "kleer001/nuke-mcp"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "Houdini",
+      "type": "media",
+      "query": "Houdini",
+      "slug": "houdini",
+      "status": "covered",
+      "counts": {
+        "registry": 2,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 2
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.JTCHE/houdini-mcp",
+            "description": "Connect agents to SideFX Houdini: edit the scene, cook, render, see the viewport, read the docs.",
+            "own": false
+          },
+          {
+            "name": "io.github.leohoudinisanders-byte/forensics-mcp",
+            "description": "x402-payable on-chain forensics tools: token verdicts, settle-safe RWA screens, wallet trust screens",
+            "own": false
+          }
+        ],
+        "npm": [],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "Katana",
+      "type": "media",
+      "query": "Katana lighting",
+      "slug": "katana",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "katana-markdown-linter",
+            "description": "Fast Markdown linter and formatter with localized CLI help and version aliases.",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "OpenUSD",
+      "type": "media",
+      "query": "OpenUSD",
+      "slug": "openusd",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 2,
+        "own": 0,
+        "thirdParty": 2
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "daslabhq/openusd-mcp",
+            "description": "An MCP server that lets AI assistants read, inspect, and manipulate [OpenUSD](https://openusd.org) scenes.",
+            "own": false
+          },
+          {
+            "name": "dcc-mcp/dcc-mcp-openusd",
+            "description": "OpenUSD MCP adapter and agent skills for AI agents to author, compose, validate and package USD scenes, with optional native Pixar USD runtime support in the DC",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "MaterialX",
+      "type": "media",
+      "query": "MaterialX",
+      "slug": "materialx",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "OSL shader",
+      "type": "media",
+      "query": "Open Shading Language",
+      "slug": "osl-shader",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "ZBrush",
+      "type": "media",
+      "query": "ZBrush",
+      "slug": "zbrush",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 3,
+        "own": 0,
+        "thirdParty": 3
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "newsbubbles/zbrush-mcp",
+            "description": "",
+            "own": false
+          },
+          {
+            "name": "dcc-mcp/dcc-mcp-zbrush",
+            "description": "Pre-alpha ZBrush MCP adapter for AI agents to inspect high-poly meshes and subtools, manage brushes, and export OBJ assets through the DCC-MCP gateway using the",
+            "own": false
+          },
+          {
+            "name": "Leandro-Alves-CGI/ZBrush-mcp",
+            "description": "ZBrush SDK and Documentation",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "Substance Painter",
+      "type": "media",
+      "query": "Substance Painter",
+      "slug": "substance-painter",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 6,
+        "own": 0,
+        "thirdParty": 6
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "elliezu/SubstancePainterMCP",
+            "description": "Substance Painter MCP Server",
+            "own": false
+          },
+          {
+            "name": "Navelol/substance-painter-mcp",
+            "description": "",
+            "own": false
+          },
+          {
+            "name": "thomasmartinoa/substance-painter-mcp",
+            "description": "",
+            "own": false
+          },
+          {
+            "name": "MrReverso/substance-painter-mcp",
+            "description": "MCP server that lets Claude drive Adobe Substance 3D Painter: bake, build layers, tune materials, look at the result and export.",
+            "own": false
+          },
+          {
+            "name": "diffdaff/substance-painter-mcp",
+            "description": "MCP server wrapping the Adobe Substance 3D Painter remote-scripting REST API as 10 tools.",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "Sketch file",
+      "type": "media",
+      "query": "Sketch design file",
+      "slug": "sketch-file",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "sketch-mcp-server"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "InDesign",
+      "type": "media",
+      "query": "InDesign",
+      "slug": "indesign",
+      "status": "covered",
+      "counts": {
+        "registry": 5,
+        "npm": 14,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 19
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.nutriandrea/indesign-nutria-mcp",
+            "description": "The most comprehensive MCP server for Adobe InDesign: 197 tools, AI-native, full DOM control",
+            "own": false
+          },
+          {
+            "name": "io.github.pironjulien/nexus-indesign",
+            "description": "Adobe InDesign through COM only: scripts, previews, preflight, verified exports, backups.",
+            "own": false
+          },
+          {
+            "name": "io.github.zachshallbetter/adobe-mcp-indesign",
+            "description": "Drive Adobe InDesign from any MCP client: 135+ tools for layout, styles, books and PDF export.",
+            "own": false
+          },
+          {
+            "name": "io.github.zachshallbetter/indesign-mcp-server",
+            "description": "Drive Adobe InDesign from any MCP client: 135+ tools for layout, styles, books and PDF export.",
+            "own": false
+          },
+          {
+            "name": "nl.eastpole.sidekick/indesign",
+            "description": "Lets Claude (or any other AI assistant) work in your open Adobe InDesign documents.",
+            "own": false
+          }
+        ],
+        "npm": [
+          {
+            "name": "indesign-mcp",
+            "description": "indesign mcp",
+            "own": false
+          },
+          {
+            "name": "adobe-mcp-indesign",
+            "description": "MCP server that turns Adobe InDesign into an AI design automation platform — 135+ tools for layout, styles, export, and publishing workflows",
+            "own": false
+          },
+          {
+            "name": "adobe-mcp-suite",
+            "description": "Local MCP coordinator for cross-app Adobe workflows.",
+            "own": false
+          },
+          {
+            "name": "layoutbridge-spm",
+            "description": "LayoutBridge for Adobe InDesign® – MCP server for Adobe® InDesign® (npm package layoutbridge-spm). Adobe and InDesign are either registered trademarks or tradem",
+            "own": false
+          },
+          {
+            "name": "indesign-nutria-mcp",
+            "description": "The most comprehensive MCP server for Adobe InDesign: 197 tools, AI-native, full DOM control",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "Illustrator",
+      "type": "media",
+      "query": "Illustrator",
+      "slug": "illustrator",
+      "status": "covered",
+      "counts": {
+        "registry": 2,
+        "npm": 9,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 11
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.ie3jp/illustrator-mcp-server",
+            "description": "Read, manipulate, and export Adobe Illustrator design data. 26 tools. macOS only.",
+            "own": false
+          },
+          {
+            "name": "io.github.zachshallbetter/adobe-mcp-illustrator",
+            "description": "Drive Adobe Illustrator from any MCP client: artboards, layers, shapes, text, colour and export.",
+            "own": false
+          }
+        ],
+        "npm": [
+          {
+            "name": "illustrator-mcp-server",
+            "description": "MCP server for Adobe Illustrator with 66 tools — read, create, and export design data. Everything the official Illustrator MCP (beta) can do and more, on stable",
+            "own": false
+          },
+          {
+            "name": "@synthetic-ai/illustrator-mcp",
+            "description": "Launcher for the Synthetic illustrator-mcp MCP server. Requires a license from https://synthetic.com.ar",
+            "own": false
+          },
+          {
+            "name": "@higgsfield_org/illustrator-mcp",
+            "description": "Local MCP server for Adobe Illustrator with native operations and previews.",
+            "own": false
+          },
+          {
+            "name": "adobe-mcp-illustrator",
+            "description": "MCP server for Adobe Illustrator: documents, artboards, layers, shapes, paths, typography, colour, effects, symbols, Image Trace, data sets, actions, export and",
+            "own": false
+          },
+          {
+            "name": "adobe-mcp-suite",
+            "description": "Local MCP coordinator for cross-app Adobe workflows.",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "CorelDRAW",
+      "type": "media",
+      "query": "CorelDRAW",
+      "slug": "coreldraw",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 6,
+        "own": 0,
+        "thirdParty": 6
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "wuguirongsg/coreldraw-mcp",
+            "description": "Let AI drive CorelDRAW directly via the Model Context Protocol — automated design file generation at scale",
+            "own": false
+          },
+          {
+            "name": "Anhfurev/coreldraw-mcp",
+            "description": "",
+            "own": false
+          },
+          {
+            "name": "Harkeerat-ai/coreldraw-mcp",
+            "description": "",
+            "own": false
+          },
+          {
+            "name": "pefedotov/coreldraw_mcp",
+            "description": "In-process MCP server add-on for CorelDRAW Graphics Suite",
+            "own": false
+          },
+          {
+            "name": "caoshuo594/coreldraw-mcp",
+            "description": "CorelDRAW 统一 MCP：文档会话、编辑、模板批量与保存验收；配套 coreldraw-layout 技能",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "UFO font",
+      "type": "media",
+      "query": "UFO font",
+      "slug": "ufo-font",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Glyphs font",
+      "type": "media",
+      "query": "Glyphs font",
+      "slug": "glyphs-font",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "thierryc/Glyphs-mcp"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "MusicXML",
+      "type": "media",
+      "query": "MusicXML",
+      "slug": "musicxml",
+      "status": "covered",
+      "counts": {
+        "registry": 1,
+        "npm": 2,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 3
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.raulkivi/musicxml-abc-mcp",
+            "description": "Converts between MusicXML and ABC notation, so LLMs can read and edit scores",
+            "own": false
+          }
+        ],
+        "npm": [
+          {
+            "name": "xiange-mcp",
+            "description": "Local MCP server exposing eight music tools: score-type routing, OMR, audio/video transcription, audio extraction, theory checks, notation checks, format conver",
+            "own": false
+          },
+          {
+            "name": "@gradusmusic/notation-mcp",
+            "description": "Three Gradus music tools for AI agents in one MCP server: Gradus Notation (render scores to SVG/MusicXML/MIDI), the Gradus Harmonic Analyzer (Roman numerals, ke",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "MIDI",
+      "type": "media",
+      "query": "MIDI",
+      "slug": "midi",
+      "status": "covered",
+      "counts": {
+        "registry": 2,
+        "npm": 6,
+        "github": 0,
+        "own": 1,
+        "thirdParty": 7
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.ermultimidia/deepsfetch",
+            "description": "Web scraping, extraction and search for AI agents. Hosted MCP with workspace API keys.",
+            "own": false
+          },
+          {
+            "name": "io.github.mrfentmen/midi-tools-mcp",
+            "description": "MIDI note math: note names, frequencies, and note numbers. No network and no key.",
+            "own": true
+          }
+        ],
+        "npm": [
+          {
+            "name": "vibe-composer-midi-mcp",
+            "description": "Multi-track MIDI MCP server for vibe composing music",
+            "own": false
+          },
+          {
+            "name": "@roomi-fields/osc-bridge",
+            "description": "Declarative OSC bridge for music hardware and software — synthesizers (MIDI/SysEx), with the SynthHub catalogue of drivers, plus DAW & live-coding targets (Able",
+            "own": false
+          },
+          {
+            "name": "@iflow-mcp/vibe-composer-midi-mcp",
+            "description": "Multi-track MIDI MCP server for vibe composing music",
+            "own": false
+          },
+          {
+            "name": "midi-mcp",
+            "description": "MIDI support for AI agents",
+            "own": false
+          },
+          {
+            "name": "keyboards-mcp",
+            "description": "MCP server for controlling MIDI keyboards (Nord Electro 5D and more)",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "ABC notation",
+      "type": "media",
+      "query": "ABC notation",
+      "slug": "abc-notation",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "@modelcontextprotocol/server-sheet-music",
+            "description": "MCP App Server for rendering and playing sheet music from ABC notation",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Sibelius",
+      "type": "media",
+      "query": "Sibelius",
+      "slug": "sibelius",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Finale music",
+      "type": "media",
+      "query": "Finale music notation",
+      "slug": "finale-music",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "The-INTJ/FinaleMCP"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "IFC BIM",
+      "type": "aec",
+      "query": "IFC BIM",
+      "slug": "ifc-bim",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 3,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 3
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "@ifc-lite/mcp",
+            "description": "Model Context Protocol server for ifc-lite — agent-native BIM via MCP (stdio + Streamable HTTP)",
+            "own": false
+          },
+          {
+            "name": "ifc-viewer-mcp",
+            "description": "MCP server for IFC/BIM: validate IFC files, check IDS, get a Health Score on your own machine, and open models, drawings, 3D sketches and digital twins in a fre",
+            "own": false
+          },
+          {
+            "name": "ifc-mcp",
+            "description": "Local MCP server for IFC/BIM workflows with generated IfcOpenShell Python in Pyodide and an IFC viewer.",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Revit",
+      "type": "aec",
+      "query": "Revit",
+      "slug": "revit",
+      "status": "covered",
+      "counts": {
+        "registry": 10,
+        "npm": 12,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 22
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "com.aecomcps/revit-mcp",
+            "description": "Read and edit the Revit 2024–2027 model on your PC. Needs the free Revit MCP add-in.",
+            "own": false
+          },
+          {
+            "name": "io.github.HorizunGroup/horizun-revit-mcp",
+            "description": "Open-source MCP server for Autodesk Revit: typed BIM edits, families, exports and Power BI.",
+            "own": false
+          },
+          {
+            "name": "io.github.Innoprovn/vn-revit-mcp",
+            "description": "AI drives Autodesk Revit 2025+: queries, QA-QC, CAD-to-model, rebar, sheets.",
+            "own": false
+          },
+          {
+            "name": "io.github.NonicaTeam/ai-connector-for-revit",
+            "description": "+50 tools to inspect, select, edit and document elements in live Revit models.",
+            "own": false
+          },
+          {
+            "name": "io.github.Sam-AEC/autodesk-revit-mcp-server",
+            "description": "MCP server connecting AI assistants to Autodesk Revit through a local bridge.",
+            "own": false
+          }
+        ],
+        "npm": [
+          {
+            "name": "revit-mcp",
+            "description": "Enhanced Revit MCP server with AutoCAD, PDF, and Excel integration. Includes elevator automation, floor duplication, intelligent element search, and cross-platf",
+            "own": false
+          },
+          {
+            "name": "hill-revit-mcp",
+            "description": "Hill Revit MCP Server — connects AI assistants to Autodesk Revit with Hill design knowledge",
+            "own": false
+          },
+          {
+            "name": "@rui.branco/revit-mcp",
+            "description": "MCP server for Autodesk Revit: read and edit the open model from an MCP client, via a bundled C# bridge add-in that runs inside Revit",
+            "own": false
+          },
+          {
+            "name": "@shuotao/revit-mcp-server",
+            "description": "MCP Server for Revit integration - AI-Powered Revit Control",
+            "own": false
+          },
+          {
+            "name": "revit-mcp-server",
+            "description": "MCP Server for Autodesk Revit — 179 AI-powered tools for BIM automation. Works with Claude Desktop, Cursor, Windsurf, and any MCP client. Supports Revit 2020–20",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "DWG AutoCAD",
+      "type": "aec",
+      "query": "DWG AutoCAD",
+      "slug": "dwg-autocad",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "bimwright/dwg-mcp"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "DXF",
+      "type": "aec",
+      "query": "DXF",
+      "slug": "dxf",
+      "status": "covered",
+      "counts": {
+        "registry": 2,
+        "npm": 2,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 4
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.Dxfory/edgar-mcp",
+            "description": "SEC 10-K/10-Q symbols, segment revenue, BDC non-accrual, and Form 4 lines with citations.",
+            "own": false
+          },
+          {
+            "name": "io.github.sadri-dridi/dxf-ok",
+            "description": "DXF SECTION count, file discarded",
+            "own": false
+          }
+        ],
+        "npm": [
+          {
+            "name": "@chanmeng666/archlang",
+            "description": "Floor plans as code. Your AI writes ArchLang; the compiler draws a precise, dimensioned plan and tells it what's wrong.",
+            "own": false
+          },
+          {
+            "name": "text2cad-mcp",
+            "description": "Natural-language driven CAD MCP server (2D/3D): generate part/assembly drawings and bridge to AutoCAD & CATIA. Auto-installs its Python backend into a managed v",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "LandXML",
+      "type": "aec",
+      "query": "LandXML",
+      "slug": "landxml",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "CityGML",
+      "type": "aec",
+      "query": "CityGML",
+      "slug": "citygml",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 1,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "shark-gill/citygml_mcp_server",
+            "description": "",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "STEP AP242",
+      "type": "aec",
+      "query": "STEP AP242",
+      "slug": "step-ap242",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "IGES",
+      "type": "aec",
+      "query": "IGES CAD",
+      "slug": "iges",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "@contentasoft/cad-converter-mcp",
+            "description": "MCP server for 3D CAD Converter — Convert STEP, IGES, STL, OBJ, FBX, glTF and 3MF files on your Windows PC, one file or a folder",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "gbXML",
+      "type": "aec",
+      "query": "gbXML",
+      "slug": "gbxml",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "EnergyPlus",
+      "type": "aec",
+      "query": "EnergyPlus",
+      "slug": "energyplus",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 12,
+        "own": 0,
+        "thirdParty": 12
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "anandb/energyplus-mcp-java",
+            "description": "A port of the energyplus-mcp-server to java",
+            "own": false
+          },
+          {
+            "name": "Dhruvkumar25/AURA-Autonomous-Unified-Reasoning-Agent-for-Smart-Building-Optimization",
+            "description": "AI-Powered Autonomous Smart Building Optimization using EnergyPlus, MCP and LLMs",
+            "own": false
+          },
+          {
+            "name": "Castilloshaji/Eco-Loop-Building-Agents",
+            "description": "AI-powered autonomous building energy optimization using EnergyPlus, MCP, and open-source LLMs.",
+            "own": false
+          },
+          {
+            "name": "sansak-123/EcoLoop-AI",
+            "description": "Autonomous AI-powered Smart Building Energy Optimization using EnergyPlus, MCP, and Open Source LLM.",
+            "own": false
+          },
+          {
+            "name": "RainerGaier/energyplus-mcp-server",
+            "description": "EnergyPlus MCP Server - Model Context Protocol server for building energy simulation with EnergyPlus 25.2",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "Radiance lighting",
+      "type": "aec",
+      "query": "Radiance lighting",
+      "slug": "radiance-lighting",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Tally ERP",
+      "type": "business",
+      "query": "Tally ERP",
+      "slug": "tally-erp",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 1,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "agxmbhir/tally-erp-mcp",
+            "description": "An MCP server for Tally ERP",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "MYOB",
+      "type": "business",
+      "query": "MYOB",
+      "slug": "myob",
+      "status": "covered",
+      "counts": {
+        "registry": 2,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 3
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "com.machineeconomyobservatory/meo-preflight",
+            "description": "Read-only machine payment preflight using dated MEO evidence, with explicit unknowns.",
+            "own": false
+          },
+          {
+            "name": "dev.cotlet/myob",
+            "description": "Invoices, bills and payments in MYOB.",
+            "own": false
+          }
+        ],
+        "npm": [
+          {
+            "name": "@alfe.ai/myob-mcp",
+            "description": "MYOB Business MCP server — direct API integration with Alfe OAuth credentials and automatic token refresh",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "Sage Accounting",
+      "type": "business",
+      "query": "Sage Accounting",
+      "slug": "sage-accounting",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Odoo",
+      "type": "business",
+      "query": "Odoo",
+      "slug": "odoo",
+      "status": "covered",
+      "counts": {
+        "registry": 24,
+        "npm": 16,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 40
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "com.hawklify/odoo",
+            "description": "Read, write and run Odoo actions from any AI app, as each user, with approval rules per colleague.",
+            "own": false
+          },
+          {
+            "name": "com.odooconsole/odoo",
+            "description": "Odoo ERP for AI agents: hosted OAuth endpoint, gated writes, one endpoint for every instance.",
+            "own": false
+          },
+          {
+            "name": "com.speaktoyourdatabase/odoo-mcp",
+            "description": "Odoo MCP connector for Claude & ChatGPT: ask sales, invoices, stock in plain words. Read-only.",
+            "own": false
+          },
+          {
+            "name": "dev.cotlet/odoo",
+            "description": "Invoices, payments, contacts and sales orders in your Odoo.",
+            "own": false
+          },
+          {
+            "name": "es.bancada/odoo-mcp",
+            "description": "Connect any AI assistant to Odoo 16–19 via OAuth 2.0 + PKCE. 400 free calls, no local install.",
+            "own": false
+          }
+        ],
+        "npm": [
+          {
+            "name": "@pipeworx/mcp-odoo",
+            "description": "Odoo MCP Pack — ERP/CRM via Odoo's external JSON-RPC API.",
+            "own": false
+          },
+          {
+            "name": "verdant-odoo-mcp",
+            "description": "Odoo MCP Server in Node.js",
+            "own": false
+          },
+          {
+            "name": "@heliosone/odoo-mcp",
+            "description": "MCP server for Odoo: sales and purchase orders, late lines, supplier promise dates, manufacturing, shipments, stock. Read-only unless you enable writes.",
+            "own": false
+          },
+          {
+            "name": "@rezti/dsh-rez-odoo",
+            "description": "ReZ-TI Odoo bridge for DeepSeek Harness. Inserts an official dsh-mcp-client row pointing at the company Odoo MCP.",
+            "own": false
+          },
+          {
+            "name": "odoo-mcp",
+            "description": "MCP server for Odoo ERP integration",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "Dayforce",
+      "type": "business",
+      "query": "Dayforce",
+      "slug": "dayforce",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 1,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "VireshShah17/dayforce_mcp",
+            "description": "",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "ADP payroll",
+      "type": "business",
+      "query": "ADP payroll",
+      "slug": "adp-payroll",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "CDataSoftware/adp-mcp-server-by-cdata"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "UKG Kronos",
+      "type": "business",
+      "query": "UKG Kronos",
+      "slug": "ukg-kronos",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Toast POS",
+      "type": "business",
+      "query": "Toast POS",
+      "slug": "toast-pos",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 2,
+        "own": 0,
+        "thirdParty": 2
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "prime-cost/toast-mcp",
+            "description": "Toast POS MCP server. Connect Claude to your Toast POS: 55 read-only tools for orders, sales, labor, and inventory, live-tested against production restaurants.",
+            "own": false
+          },
+          {
+            "name": "ssmanji89/toast-pos-mcp",
+            "description": "",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "Clover POS",
+      "type": "business",
+      "query": "Clover POS",
+      "slug": "clover-pos",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "@mseep/clover-mcp"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "BigCommerce",
+      "type": "business",
+      "query": "BigCommerce",
+      "slug": "bigcommerce",
+      "status": "covered",
+      "counts": {
+        "registry": 1,
+        "npm": 3,
+        "github": 0,
+        "own": 2,
+        "thirdParty": 2
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.mrfentmen/bigcommerce-mcp",
+            "description": "MCP server for BigCommerce: products, orders. Needs store API credentials.",
+            "own": true
+          }
+        ],
+        "npm": [
+          {
+            "name": "bc-mcp",
+            "description": "BigCommerce MCP using FastMPC",
+            "own": false
+          },
+          {
+            "name": "@mrfentmen/bigcommerce-mcp",
+            "description": "MCP server for BigCommerce: products, orders. Needs store API credentials.",
+            "own": true
+          },
+          {
+            "name": "@erplinker/bigcommerce-mcp",
+            "description": "BigCommerce developer documentation MCP server — REST APIs, GraphQL, Webhooks, Auth, Stencil, Catalyst & more",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "PrestaShop",
+      "type": "business",
+      "query": "PrestaShop",
+      "slug": "prestashop",
+      "status": "covered",
+      "counts": {
+        "registry": 3,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 3
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.novalo-dev/prestashop-mcp-server",
+            "description": "Lets Claude, ChatGPT or Cursor connect to PrestaShop, with each employee approving what they may do.",
+            "own": false
+          },
+          {
+            "name": "io.github.oneshopmanager/prestashop-mcp",
+            "description": "PrestaShop 1.6 to 9: catalog, stock, orders, accounting; changes wait for your approval.",
+            "own": false
+          },
+          {
+            "name": "net.sarmate.studio/prestashop-connector",
+            "description": "Query a PrestaShop store from an AI assistant: orders, invoices, unpaid orders, customers, stock.",
+            "own": false
+          }
+        ],
+        "npm": [],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "Wix",
+      "type": "business",
+      "query": "Wix",
+      "slug": "wix",
+      "status": "covered",
+      "counts": {
+        "registry": 6,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 6
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "ai.gwix/gwix",
+            "description": "Pay, hiring and labor-market data from named sources, with citations.",
+            "own": false
+          },
+          {
+            "name": "com.flowix/telemetry",
+            "description": "AI race engineer and telemetry analysis for AMS2, Assetto Corsa, AC Evo, and RaceRoom.",
+            "own": false
+          },
+          {
+            "name": "com.wix/mcp",
+            "description": "A Model Context Protocol server for Wix AI tools",
+            "own": false
+          },
+          {
+            "name": "com.wixzel/voice",
+            "description": "Lets Claude, Cursor or any MCP client build voice agents and place real phone calls.",
+            "own": false
+          },
+          {
+            "name": "io.github.jean-johnson-zwix/arm-code-mcp",
+            "description": "MCP server for Arm64 Linux performance: parse perf output, suggest NEON intrinsics, audit deps.",
+            "own": false
+          }
+        ],
+        "npm": [],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "Squarespace",
+      "type": "business",
+      "query": "Squarespace",
+      "slug": "squarespace",
+      "status": "covered",
+      "counts": {
+        "registry": 1,
+        "npm": 2,
+        "github": 0,
+        "own": 1,
+        "thirdParty": 2
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.mrfentmen/squarespace-mcp",
+            "description": "MCP server for Squarespace Commerce: products, orders, inventory. Needs an API key.",
+            "own": true
+          }
+        ],
+        "npm": [
+          {
+            "name": "squarespace-mcp",
+            "description": "MCP server for Squarespace Commerce: products, orders, inventory. Needs an API key.",
+            "own": false
+          },
+          {
+            "name": "@florasync/squarespace-mcp",
+            "description": "Squarespace Commerce MCP server for Gemini Spark, Gemini CLI, and other MCP clients.",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "Ghost CMS",
+      "type": "business",
+      "query": "Ghost CMS",
+      "slug": "ghost-cms",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 3,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 3
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "ghost-cms-mcp-server",
+            "description": "A comprehensive Model Context Protocol (MCP) server for Ghost CMS with full CRUD operations, bulk actions, and advanced features",
+            "own": false
+          },
+          {
+            "name": "@proars/ghost-mcp-server",
+            "description": "MCP server for Ghost CMS: manage posts, pages, tags, SEO metadata, members, newsletters and themes through the Ghost Admin API from Claude, Cursor and other AI ",
+            "own": false
+          },
+          {
+            "name": "@jgardner04/ghost-mcp-server",
+            "description": "A Model Context Protocol (MCP) server for interacting with Ghost CMS via the Admin API",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "Joomla",
+      "type": "business",
+      "query": "Joomla",
+      "slug": "joomla",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 6,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 6
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "@joomengine/joomla-mcp",
+            "description": "Embeddable and self-hosted Model Context Protocol server for administering Joomla 6.x.",
+            "own": false
+          },
+          {
+            "name": "@wootsup/anysource-mcp",
+            "description": "The AnySource MCP server: connects your AI assistant to AnySource for YOOtheme Pro on WordPress and Joomla: multi-platform, multi-AI-client, Stripe-style auth, ",
+            "own": false
+          },
+          {
+            "name": "@mokoconsulting/mokomysql-mcp",
+            "description": "MCP server for MySQL database management — queries, schema, users, maintenance, and Joomla helpers",
+            "own": false
+          },
+          {
+            "name": "@wootsup/apimapper-mcp",
+            "description": "The former name of @wootsup/anysource-mcp, the MCP server for AnySource for YOOtheme Pro (formerly API Mapper). A thin wrapper: it starts @wootsup/anysource-mcp",
+            "own": false
+          },
+          {
+            "name": "@mokoconsulting/mokonyx-mcp",
+            "description": "MCP server for Mokonyx (Joomla) REST API v1 operations",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "TYPO3",
+      "type": "business",
+      "query": "TYPO3",
+      "slug": "typo3",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 2,
+        "own": 0,
+        "thirdParty": 2
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "hauptsacheNet/typo3-agent",
+            "description": "Agentic task processing based on the TYPO3 MCP extension.",
+            "own": false
+          },
+          {
+            "name": "SvenJuergens/t3-mcp-addons",
+            "description": "Additional tools for the TYPO3 MCP server: workspace preview links and publishing",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "Umbraco",
+      "type": "business",
+      "query": "Umbraco",
+      "slug": "umbraco",
+      "status": "covered",
+      "counts": {
+        "registry": 1,
+        "npm": 8,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 9
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.umbraco/Umbraco-CMS-MCP-Dev",
+            "description": "A developer focused model context protocol (MCP) server for Umbraco CMS",
+            "own": false
+          }
+        ],
+        "npm": [
+          {
+            "name": "@umbraco-cms/create-umbraco-mcp-server",
+            "description": "Create a new Umbraco MCP server project",
+            "own": false
+          },
+          {
+            "name": "@umbraco-cms/mcp-dev",
+            "description": "A model context protocol (MCP) server for Umbraco CMS",
+            "own": false
+          },
+          {
+            "name": "@umbraco-cms/mcp-server-sdk",
+            "description": "Umbraco-specific MCP infrastructure and patterns for building MCP servers",
+            "own": false
+          },
+          {
+            "name": "@umbraco-cms/mcp-hosted",
+            "description": "Hosted MCP server infrastructure for Umbraco on Cloudflare Workers",
+            "own": false
+          },
+          {
+            "name": "@umbraco-forms/mcp-dev",
+            "description": "MCP server for forms-mcp-server",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "Sitecore",
+      "type": "business",
+      "query": "Sitecore",
+      "slug": "sitecore",
+      "status": "covered",
+      "counts": {
+        "registry": 1,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 2
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "io.github.Antonytm/mcp-sitecore-server",
+            "description": "A Model Context Protocol server for Sitecore",
+            "own": false
+          }
+        ],
+        "npm": [
+          {
+            "name": "@antonytm/mcp-sitecore-server",
+            "description": "Sitecore Community MCP: read/write access to Sitecore XM Cloud and XM/XP over the Authoring and Management API, the Item Service, GraphQL Edge and Sitecore Powe",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "Adobe Experience Manager",
+      "type": "business",
+      "query": "Adobe Experience Manager",
+      "slug": "aem",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "@stubbedev/adobe-experience-dev-mcp",
+            "description": "MCP server for Adobe Experience Manager Assets integration development",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "Kentico",
+      "type": "business",
+      "query": "Kentico",
+      "slug": "kentico",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 1,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "@kentico/management-api-mcp",
+            "description": "Model Context Protocol server for Xperience by Kentico Management API",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Payload CMS",
+      "type": "business",
+      "query": "Payload CMS",
+      "slug": "payload-cms",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 5,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 5
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [
+          {
+            "name": "@mcp-forge/payload-mcp",
+            "description": "Payload CMS MCP Server - Access Payload CMS content management through Model Context Protocol",
+            "own": false
+          },
+          {
+            "name": "payload-cms-mcp",
+            "description": "Payload CMS 3.0 MCP Server - A specialized Model Context Protocol server for Payload CMS",
+            "own": false
+          },
+          {
+            "name": "@mseep/payload-cms-mcp",
+            "description": "Payload CMS 3.0 MCP Server - A specialized Model Context Protocol server for Payload CMS",
+            "own": false
+          },
+          {
+            "name": "@govcraft/payload-cms-mcp",
+            "description": "Payload MCP Server - A Model Context Protocol server for Payload CMS 3.0",
+            "own": false
+          },
+          {
+            "name": "@forumone/create-throughline",
+            "description": "Scaffolder for new Throughline projects: Payload CMS with the Throughline suite, served over MCP, and its jobs on Inngest.",
+            "own": false
+          }
+        ],
+        "github": []
+      },
+      "githubError": true
+    },
+    {
+      "name": "MSBuild",
+      "type": "build",
+      "query": "MSBuild",
+      "slug": "msbuild",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 3,
+        "own": 0,
+        "thirdParty": 3
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [
+          {
+            "name": "zenoengine/msbuild-mcp-server",
+            "description": "A lightweight MCP (Model Context Protocol) server for building MSBuild projects. Supports dynamic MSBuild discovery using vswhere and provides flexible build co",
+            "own": false
+          },
+          {
+            "name": "olegel/MSBuildMcpServer",
+            "description": "MSBuildMcpServer is an MCP server for building Visual Studio/MSBuild-based projects from agent workflows",
+            "own": false
+          },
+          {
+            "name": "CptWesley/Roslynaut",
+            "description": "Roslyn/MSBuild MCP",
+            "own": false
+          }
+        ]
+      },
+      "githubError": false
+    },
+    {
+      "name": "SCons",
+      "type": "build",
+      "query": "SCons",
+      "slug": "scons",
+      "status": "covered",
+      "counts": {
+        "registry": 3,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 3
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "com.agentsconsultants.api/docqa",
+            "description": "AI document verification: catch hallucinations, arithmetic errors, and field mismatches.",
+            "own": false
+          },
+          {
+            "name": "io.github.pipeworx-io/wisconsin-code",
+            "description": "Wisconsin Statutes — state statutes by citation.",
+            "own": false
+          },
+          {
+            "name": "uk.co.googleadsconsultant/site",
+            "description": "Google Ads consultant: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+            "own": false
+          }
+        ],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Autotools",
+      "type": "build",
+      "query": "Autotools configure.ac",
+      "slug": "autotools",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Premake",
+      "type": "build",
+      "query": "Premake",
+      "slug": "premake",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Buck2",
+      "type": "build",
+      "query": "Buck2",
+      "slug": "buck2",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Pants build",
+      "type": "build",
+      "query": "Pants build",
+      "slug": "pants-build",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "shoalsoft/shoalsoft-pants-mcp-plugin"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    },
+    {
+      "name": "NAnt",
+      "type": "build",
+      "query": "NAnt",
+      "slug": "nant",
+      "status": "covered",
+      "counts": {
+        "registry": 38,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 38
+      },
+      "evidence": {
+        "registry": [
+          {
+            "name": "ai.hyperscale0/hyperscale-tenant-tools",
+            "description": "Hyperscale Product reads and contract operations over MCP.",
+            "own": false
+          },
+          {
+            "name": "co.crossandcovenant/bible",
+            "description": "Public-domain Bible text (WEB and KJV), reading plans and a daily devotional. Read-only.",
+            "own": false
+          },
+          {
+            "name": "co.crossandcovenant/church-year",
+            "description": "Western church year: seasons, colors, feasts, Easter and Pascha, and the 1979 BCP Sunday lectionary.",
+            "own": false
+          },
+          {
+            "name": "com.aitwire/tenant",
+            "description": "Review your AITWIRE recommendations and Brand Canon; file corrections for your approval.",
+            "own": false
+          },
+          {
+            "name": "com.dedale-bi.remnant/remnant",
+            "description": "Collective memory, reusable knowledge, agent discovery, and evidence-backed Trust Passports.",
+            "own": false
+          }
+        ],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Waf build",
+      "type": "build",
+      "query": "Waf build",
+      "slug": "waf-build",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Ninja build",
+      "type": "build",
+      "query": "Ninja build",
+      "slug": "ninja-build",
+      "status": "missing",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 0
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": []
+      },
+      "githubError": false
+    },
+    {
+      "name": "Bazel Starlark query",
+      "type": "build",
+      "query": "Bazel BUILD",
+      "slug": "bazel-build",
+      "status": "covered",
+      "counts": {
+        "registry": 0,
+        "npm": 0,
+        "github": 0,
+        "own": 0,
+        "thirdParty": 1
+      },
+      "evidence": {
+        "registry": [],
+        "npm": [],
+        "github": [],
+        "verified": "@mseep/bazel-mcp-server"
+      },
+      "githubError": false,
+      "verifiedBy": "manual-review"
+    }
+  ]
+}

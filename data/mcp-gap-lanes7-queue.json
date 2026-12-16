@@ -1,0 +1,4352 @@
+[
+ {
+  "name": "soccer-league-planner-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Planner",
+  "concept": "soccer league planner",
+  "summary": "MCP server for planning schedules and workflows around soccer league planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "planner",
+   "soccer-league",
+   "mcp"
+  ]
+ },
+ {
+  "name": "soccer-league-tracker-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Tracker",
+  "concept": "soccer league tracker",
+  "summary": "MCP server for tracking status and progress around soccer league tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "tracker",
+   "soccer-league",
+   "mcp"
+  ]
+ },
+ {
+  "name": "soccer-league-compare-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Compare",
+  "concept": "soccer league compare",
+  "summary": "MCP server for comparing options side by side around soccer league compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "compare",
+   "soccer-league",
+   "mcp"
+  ]
+ },
+ {
+  "name": "soccer-league-guide-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Guide",
+  "concept": "soccer league guide",
+  "summary": "MCP server for step-by-step guidance around soccer league guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "guide",
+   "soccer-league",
+   "mcp"
+  ]
+ },
+ {
+  "name": "soccer-league-checklist-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Checklist",
+  "concept": "soccer league checklist",
+  "summary": "MCP server for checklists for getting it right around soccer league checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "checklist",
+   "soccer-league",
+   "mcp"
+  ]
+ },
+ {
+  "name": "soccer-league-audit-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Audit",
+  "concept": "soccer league audit",
+  "summary": "MCP server for auditing readiness and compliance around soccer league audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "audit",
+   "soccer-league",
+   "mcp"
+  ]
+ },
+ {
+  "name": "little-league-planner-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Planner",
+  "concept": "little league planner",
+  "summary": "MCP server for planning schedules and workflows around little league planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "planner",
+   "little-league",
+   "mcp"
+  ]
+ },
+ {
+  "name": "little-league-tracker-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Tracker",
+  "concept": "little league tracker",
+  "summary": "MCP server for tracking status and progress around little league tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "tracker",
+   "little-league",
+   "mcp"
+  ]
+ },
+ {
+  "name": "little-league-compare-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Compare",
+  "concept": "little league compare",
+  "summary": "MCP server for comparing options side by side around little league compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "compare",
+   "little-league",
+   "mcp"
+  ]
+ },
+ {
+  "name": "little-league-checklist-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Checklist",
+  "concept": "little league checklist",
+  "summary": "MCP server for checklists for getting it right around little league checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "checklist",
+   "little-league",
+   "mcp"
+  ]
+ },
+ {
+  "name": "little-league-audit-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Audit",
+  "concept": "little league audit",
+  "summary": "MCP server for auditing readiness and compliance around little league audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "audit",
+   "little-league",
+   "mcp"
+  ]
+ },
+ {
+  "name": "swim-team-planner-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Planner",
+  "concept": "swim team planner",
+  "summary": "MCP server for planning schedules and workflows around swim team planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "planner",
+   "swim-team",
+   "mcp"
+  ]
+ },
+ {
+  "name": "swim-team-tracker-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Tracker",
+  "concept": "swim team tracker",
+  "summary": "MCP server for tracking status and progress around swim team tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "tracker",
+   "swim-team",
+   "mcp"
+  ]
+ },
+ {
+  "name": "swim-team-compare-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Compare",
+  "concept": "swim team compare",
+  "summary": "MCP server for comparing options side by side around swim team compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "compare",
+   "swim-team",
+   "mcp"
+  ]
+ },
+ {
+  "name": "swim-team-guide-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Guide",
+  "concept": "swim team guide",
+  "summary": "MCP server for step-by-step guidance around swim team guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "guide",
+   "swim-team",
+   "mcp"
+  ]
+ },
+ {
+  "name": "swim-team-checklist-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Checklist",
+  "concept": "swim team checklist",
+  "summary": "MCP server for checklists for getting it right around swim team checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "checklist",
+   "swim-team",
+   "mcp"
+  ]
+ },
+ {
+  "name": "swim-team-audit-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Audit",
+  "concept": "swim team audit",
+  "summary": "MCP server for auditing readiness and compliance around swim team audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "audit",
+   "swim-team",
+   "mcp"
+  ]
+ },
+ {
+  "name": "basketball-camp-planner-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Planner",
+  "concept": "basketball camp planner",
+  "summary": "MCP server for planning schedules and workflows around basketball camp planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "planner",
+   "basketball-camp",
+   "mcp"
+  ]
+ },
+ {
+  "name": "basketball-camp-tracker-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Tracker",
+  "concept": "basketball camp tracker",
+  "summary": "MCP server for tracking status and progress around basketball camp tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "tracker",
+   "basketball-camp",
+   "mcp"
+  ]
+ },
+ {
+  "name": "basketball-camp-compare-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Compare",
+  "concept": "basketball camp compare",
+  "summary": "MCP server for comparing options side by side around basketball camp compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "compare",
+   "basketball-camp",
+   "mcp"
+  ]
+ },
+ {
+  "name": "basketball-camp-guide-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Guide",
+  "concept": "basketball camp guide",
+  "summary": "MCP server for step-by-step guidance around basketball camp guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "guide",
+   "basketball-camp",
+   "mcp"
+  ]
+ },
+ {
+  "name": "basketball-camp-checklist-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Checklist",
+  "concept": "basketball camp checklist",
+  "summary": "MCP server for checklists for getting it right around basketball camp checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "checklist",
+   "basketball-camp",
+   "mcp"
+  ]
+ },
+ {
+  "name": "basketball-camp-audit-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Audit",
+  "concept": "basketball camp audit",
+  "summary": "MCP server for auditing readiness and compliance around basketball camp audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "audit",
+   "basketball-camp",
+   "mcp"
+  ]
+ },
+ {
+  "name": "gymnastics-club-planner-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Planner",
+  "concept": "gymnastics club planner",
+  "summary": "MCP server for planning schedules and workflows around gymnastics club planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "planner",
+   "gymnastics-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "gymnastics-club-tracker-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Tracker",
+  "concept": "gymnastics club tracker",
+  "summary": "MCP server for tracking status and progress around gymnastics club tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "tracker",
+   "gymnastics-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "gymnastics-club-compare-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Compare",
+  "concept": "gymnastics club compare",
+  "summary": "MCP server for comparing options side by side around gymnastics club compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "compare",
+   "gymnastics-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "gymnastics-club-guide-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Guide",
+  "concept": "gymnastics club guide",
+  "summary": "MCP server for step-by-step guidance around gymnastics club guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "guide",
+   "gymnastics-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "gymnastics-club-checklist-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Checklist",
+  "concept": "gymnastics club checklist",
+  "summary": "MCP server for checklists for getting it right around gymnastics club checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "checklist",
+   "gymnastics-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "gymnastics-club-audit-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Audit",
+  "concept": "gymnastics club audit",
+  "summary": "MCP server for auditing readiness and compliance around gymnastics club audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "audit",
+   "gymnastics-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "martial-arts-dojo-planner-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Planner",
+  "concept": "martial arts dojo planner",
+  "summary": "MCP server for planning schedules and workflows around martial arts dojo planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "planner",
+   "martial-arts-dojo",
+   "mcp"
+  ]
+ },
+ {
+  "name": "martial-arts-dojo-tracker-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Tracker",
+  "concept": "martial arts dojo tracker",
+  "summary": "MCP server for tracking status and progress around martial arts dojo tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "tracker",
+   "martial-arts-dojo",
+   "mcp"
+  ]
+ },
+ {
+  "name": "martial-arts-dojo-compare-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Compare",
+  "concept": "martial arts dojo compare",
+  "summary": "MCP server for comparing options side by side around martial arts dojo compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "compare",
+   "martial-arts-dojo",
+   "mcp"
+  ]
+ },
+ {
+  "name": "martial-arts-dojo-guide-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Guide",
+  "concept": "martial arts dojo guide",
+  "summary": "MCP server for step-by-step guidance around martial arts dojo guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "guide",
+   "martial-arts-dojo",
+   "mcp"
+  ]
+ },
+ {
+  "name": "martial-arts-dojo-checklist-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Checklist",
+  "concept": "martial arts dojo checklist",
+  "summary": "MCP server for checklists for getting it right around martial arts dojo checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "checklist",
+   "martial-arts-dojo",
+   "mcp"
+  ]
+ },
+ {
+  "name": "martial-arts-dojo-audit-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Audit",
+  "concept": "martial arts dojo audit",
+  "summary": "MCP server for auditing readiness and compliance around martial arts dojo audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "audit",
+   "martial-arts-dojo",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cheer-squad-planner-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Planner",
+  "concept": "cheer squad planner",
+  "summary": "MCP server for planning schedules and workflows around cheer squad planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "planner",
+   "cheer-squad",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cheer-squad-tracker-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Tracker",
+  "concept": "cheer squad tracker",
+  "summary": "MCP server for tracking status and progress around cheer squad tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "tracker",
+   "cheer-squad",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cheer-squad-compare-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Compare",
+  "concept": "cheer squad compare",
+  "summary": "MCP server for comparing options side by side around cheer squad compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "compare",
+   "cheer-squad",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cheer-squad-guide-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Guide",
+  "concept": "cheer squad guide",
+  "summary": "MCP server for step-by-step guidance around cheer squad guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "guide",
+   "cheer-squad",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cheer-squad-checklist-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Checklist",
+  "concept": "cheer squad checklist",
+  "summary": "MCP server for checklists for getting it right around cheer squad checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "checklist",
+   "cheer-squad",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cheer-squad-audit-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Audit",
+  "concept": "cheer squad audit",
+  "summary": "MCP server for auditing readiness and compliance around cheer squad audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "audit",
+   "cheer-squad",
+   "mcp"
+  ]
+ },
+ {
+  "name": "track-club-planner-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Planner",
+  "concept": "track club planner",
+  "summary": "MCP server for planning schedules and workflows around track club planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "planner",
+   "track-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "track-club-tracker-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Tracker",
+  "concept": "track club tracker",
+  "summary": "MCP server for tracking status and progress around track club tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "tracker",
+   "track-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "track-club-compare-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Compare",
+  "concept": "track club compare",
+  "summary": "MCP server for comparing options side by side around track club compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "compare",
+   "track-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "track-club-guide-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Guide",
+  "concept": "track club guide",
+  "summary": "MCP server for step-by-step guidance around track club guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "guide",
+   "track-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "track-club-checklist-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Checklist",
+  "concept": "track club checklist",
+  "summary": "MCP server for checklists for getting it right around track club checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "checklist",
+   "track-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "track-club-audit-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Audit",
+  "concept": "track club audit",
+  "summary": "MCP server for auditing readiness and compliance around track club audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "audit",
+   "track-club",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tennis-lesson-planner-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Planner",
+  "concept": "tennis lesson planner",
+  "summary": "MCP server for planning schedules and workflows around tennis lesson planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "planner",
+   "tennis-lesson",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tennis-lesson-tracker-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Tracker",
+  "concept": "tennis lesson tracker",
+  "summary": "MCP server for tracking status and progress around tennis lesson tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "tracker",
+   "tennis-lesson",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tennis-lesson-compare-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Compare",
+  "concept": "tennis lesson compare",
+  "summary": "MCP server for comparing options side by side around tennis lesson compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "compare",
+   "tennis-lesson",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tennis-lesson-guide-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Guide",
+  "concept": "tennis lesson guide",
+  "summary": "MCP server for step-by-step guidance around tennis lesson guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "guide",
+   "tennis-lesson",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tennis-lesson-checklist-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Checklist",
+  "concept": "tennis lesson checklist",
+  "summary": "MCP server for checklists for getting it right around tennis lesson checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "checklist",
+   "tennis-lesson",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tennis-lesson-audit-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Audit",
+  "concept": "tennis lesson audit",
+  "summary": "MCP server for auditing readiness and compliance around tennis lesson audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "audit",
+   "tennis-lesson",
+   "mcp"
+  ]
+ },
+ {
+  "name": "referee-schedule-planner-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Planner",
+  "concept": "referee schedule planner",
+  "summary": "MCP server for planning schedules and workflows around referee schedule planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "planner",
+   "referee-schedule",
+   "mcp"
+  ]
+ },
+ {
+  "name": "referee-schedule-tracker-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Tracker",
+  "concept": "referee schedule tracker",
+  "summary": "MCP server for tracking status and progress around referee schedule tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "tracker",
+   "referee-schedule",
+   "mcp"
+  ]
+ },
+ {
+  "name": "referee-schedule-compare-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Compare",
+  "concept": "referee schedule compare",
+  "summary": "MCP server for comparing options side by side around referee schedule compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "compare",
+   "referee-schedule",
+   "mcp"
+  ]
+ },
+ {
+  "name": "referee-schedule-guide-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Guide",
+  "concept": "referee schedule guide",
+  "summary": "MCP server for step-by-step guidance around referee schedule guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "guide",
+   "referee-schedule",
+   "mcp"
+  ]
+ },
+ {
+  "name": "referee-schedule-checklist-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Checklist",
+  "concept": "referee schedule checklist",
+  "summary": "MCP server for checklists for getting it right around referee schedule checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "checklist",
+   "referee-schedule",
+   "mcp"
+  ]
+ },
+ {
+  "name": "referee-schedule-audit-mcp",
+  "lane": "Youth & Amateur Sports",
+  "laneId": "youthsports",
+  "angle": "Audit",
+  "concept": "referee schedule audit",
+  "summary": "MCP server for auditing readiness and compliance around referee schedule audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "youthsports",
+   "audit",
+   "referee-schedule",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fishing-charter-planner-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Planner",
+  "concept": "fishing charter planner",
+  "summary": "MCP server for planning schedules and workflows around fishing charter planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "planner",
+   "fishing-charter",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fishing-charter-tracker-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Tracker",
+  "concept": "fishing charter tracker",
+  "summary": "MCP server for tracking status and progress around fishing charter tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "tracker",
+   "fishing-charter",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fishing-charter-compare-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Compare",
+  "concept": "fishing charter compare",
+  "summary": "MCP server for comparing options side by side around fishing charter compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "compare",
+   "fishing-charter",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fishing-charter-guide-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Guide",
+  "concept": "fishing charter guide",
+  "summary": "MCP server for step-by-step guidance around fishing charter guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "guide",
+   "fishing-charter",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fishing-charter-checklist-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Checklist",
+  "concept": "fishing charter checklist",
+  "summary": "MCP server for checklists for getting it right around fishing charter checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "checklist",
+   "fishing-charter",
+   "mcp"
+  ]
+ },
+ {
+  "name": "fishing-charter-audit-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Audit",
+  "concept": "fishing charter audit",
+  "summary": "MCP server for auditing readiness and compliance around fishing charter audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "audit",
+   "fishing-charter",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hunting-license-planner-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Planner",
+  "concept": "hunting license planner",
+  "summary": "MCP server for planning schedules and workflows around hunting license planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "planner",
+   "hunting-license",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hunting-license-tracker-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Tracker",
+  "concept": "hunting license tracker",
+  "summary": "MCP server for tracking status and progress around hunting license tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "tracker",
+   "hunting-license",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hunting-license-compare-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Compare",
+  "concept": "hunting license compare",
+  "summary": "MCP server for comparing options side by side around hunting license compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "compare",
+   "hunting-license",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hunting-license-checklist-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Checklist",
+  "concept": "hunting license checklist",
+  "summary": "MCP server for checklists for getting it right around hunting license checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "checklist",
+   "hunting-license",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hunting-license-audit-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Audit",
+  "concept": "hunting license audit",
+  "summary": "MCP server for auditing readiness and compliance around hunting license audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "audit",
+   "hunting-license",
+   "mcp"
+  ]
+ },
+ {
+  "name": "campground-planner-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Planner",
+  "concept": "campground planner",
+  "summary": "MCP server for planning schedules and workflows around campground planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "planner",
+   "campground",
+   "mcp"
+  ]
+ },
+ {
+  "name": "campground-tracker-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Tracker",
+  "concept": "campground tracker",
+  "summary": "MCP server for tracking status and progress around campground tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "tracker",
+   "campground",
+   "mcp"
+  ]
+ },
+ {
+  "name": "campground-compare-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Compare",
+  "concept": "campground compare",
+  "summary": "MCP server for comparing options side by side around campground compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "compare",
+   "campground",
+   "mcp"
+  ]
+ },
+ {
+  "name": "campground-guide-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Guide",
+  "concept": "campground guide",
+  "summary": "MCP server for step-by-step guidance around campground guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "guide",
+   "campground",
+   "mcp"
+  ]
+ },
+ {
+  "name": "campground-checklist-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Checklist",
+  "concept": "campground checklist",
+  "summary": "MCP server for checklists for getting it right around campground checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "checklist",
+   "campground",
+   "mcp"
+  ]
+ },
+ {
+  "name": "campground-audit-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Audit",
+  "concept": "campground audit",
+  "summary": "MCP server for auditing readiness and compliance around campground audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "audit",
+   "campground",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hiking-trail-planner-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Planner",
+  "concept": "hiking trail planner",
+  "summary": "MCP server for planning schedules and workflows around hiking trail planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "planner",
+   "hiking-trail",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hiking-trail-tracker-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Tracker",
+  "concept": "hiking trail tracker",
+  "summary": "MCP server for tracking status and progress around hiking trail tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "tracker",
+   "hiking-trail",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hiking-trail-compare-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Compare",
+  "concept": "hiking trail compare",
+  "summary": "MCP server for comparing options side by side around hiking trail compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "compare",
+   "hiking-trail",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hiking-trail-guide-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Guide",
+  "concept": "hiking trail guide",
+  "summary": "MCP server for step-by-step guidance around hiking trail guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "guide",
+   "hiking-trail",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hiking-trail-checklist-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Checklist",
+  "concept": "hiking trail checklist",
+  "summary": "MCP server for checklists for getting it right around hiking trail checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "checklist",
+   "hiking-trail",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hiking-trail-audit-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Audit",
+  "concept": "hiking trail audit",
+  "summary": "MCP server for auditing readiness and compliance around hiking trail audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "audit",
+   "hiking-trail",
+   "mcp"
+  ]
+ },
+ {
+  "name": "kayak-rental-planner-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Planner",
+  "concept": "kayak rental planner",
+  "summary": "MCP server for planning schedules and workflows around kayak rental planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "planner",
+   "kayak-rental",
+   "mcp"
+  ]
+ },
+ {
+  "name": "kayak-rental-tracker-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Tracker",
+  "concept": "kayak rental tracker",
+  "summary": "MCP server for tracking status and progress around kayak rental tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "tracker",
+   "kayak-rental",
+   "mcp"
+  ]
+ },
+ {
+  "name": "kayak-rental-compare-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Compare",
+  "concept": "kayak rental compare",
+  "summary": "MCP server for comparing options side by side around kayak rental compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "compare",
+   "kayak-rental",
+   "mcp"
+  ]
+ },
+ {
+  "name": "kayak-rental-guide-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Guide",
+  "concept": "kayak rental guide",
+  "summary": "MCP server for step-by-step guidance around kayak rental guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "guide",
+   "kayak-rental",
+   "mcp"
+  ]
+ },
+ {
+  "name": "kayak-rental-checklist-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Checklist",
+  "concept": "kayak rental checklist",
+  "summary": "MCP server for checklists for getting it right around kayak rental checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "checklist",
+   "kayak-rental",
+   "mcp"
+  ]
+ },
+ {
+  "name": "kayak-rental-audit-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Audit",
+  "concept": "kayak rental audit",
+  "summary": "MCP server for auditing readiness and compliance around kayak rental audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "audit",
+   "kayak-rental",
+   "mcp"
+  ]
+ },
+ {
+  "name": "rv-park-planner-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Planner",
+  "concept": "rv park planner",
+  "summary": "MCP server for planning schedules and workflows around rv park planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "planner",
+   "rv-park",
+   "mcp"
+  ]
+ },
+ {
+  "name": "rv-park-tracker-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Tracker",
+  "concept": "rv park tracker",
+  "summary": "MCP server for tracking status and progress around rv park tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "tracker",
+   "rv-park",
+   "mcp"
+  ]
+ },
+ {
+  "name": "rv-park-compare-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Compare",
+  "concept": "rv park compare",
+  "summary": "MCP server for comparing options side by side around rv park compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "compare",
+   "rv-park",
+   "mcp"
+  ]
+ },
+ {
+  "name": "rv-park-guide-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Guide",
+  "concept": "rv park guide",
+  "summary": "MCP server for step-by-step guidance around rv park guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "guide",
+   "rv-park",
+   "mcp"
+  ]
+ },
+ {
+  "name": "rv-park-checklist-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Checklist",
+  "concept": "rv park checklist",
+  "summary": "MCP server for checklists for getting it right around rv park checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "checklist",
+   "rv-park",
+   "mcp"
+  ]
+ },
+ {
+  "name": "rv-park-audit-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Audit",
+  "concept": "rv park audit",
+  "summary": "MCP server for auditing readiness and compliance around rv park audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "audit",
+   "rv-park",
+   "mcp"
+  ]
+ },
+ {
+  "name": "ski-pass-planner-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Planner",
+  "concept": "ski pass planner",
+  "summary": "MCP server for planning schedules and workflows around ski pass planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "planner",
+   "ski-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "ski-pass-tracker-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Tracker",
+  "concept": "ski pass tracker",
+  "summary": "MCP server for tracking status and progress around ski pass tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "tracker",
+   "ski-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "ski-pass-compare-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Compare",
+  "concept": "ski pass compare",
+  "summary": "MCP server for comparing options side by side around ski pass compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "compare",
+   "ski-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "ski-pass-guide-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Guide",
+  "concept": "ski pass guide",
+  "summary": "MCP server for step-by-step guidance around ski pass guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "guide",
+   "ski-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "ski-pass-checklist-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Checklist",
+  "concept": "ski pass checklist",
+  "summary": "MCP server for checklists for getting it right around ski pass checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "checklist",
+   "ski-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "ski-pass-audit-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Audit",
+  "concept": "ski pass audit",
+  "summary": "MCP server for auditing readiness and compliance around ski pass audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "audit",
+   "ski-pass",
+   "mcp"
+  ]
+ },
+ {
+  "name": "golf-tee-time-planner-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Planner",
+  "concept": "golf tee time planner",
+  "summary": "MCP server for planning schedules and workflows around golf tee time planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "planner",
+   "golf-tee-time",
+   "mcp"
+  ]
+ },
+ {
+  "name": "golf-tee-time-tracker-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Tracker",
+  "concept": "golf tee time tracker",
+  "summary": "MCP server for tracking status and progress around golf tee time tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "tracker",
+   "golf-tee-time",
+   "mcp"
+  ]
+ },
+ {
+  "name": "golf-tee-time-compare-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Compare",
+  "concept": "golf tee time compare",
+  "summary": "MCP server for comparing options side by side around golf tee time compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "compare",
+   "golf-tee-time",
+   "mcp"
+  ]
+ },
+ {
+  "name": "golf-tee-time-guide-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Guide",
+  "concept": "golf tee time guide",
+  "summary": "MCP server for step-by-step guidance around golf tee time guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "guide",
+   "golf-tee-time",
+   "mcp"
+  ]
+ },
+ {
+  "name": "golf-tee-time-checklist-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Checklist",
+  "concept": "golf tee time checklist",
+  "summary": "MCP server for checklists for getting it right around golf tee time checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "checklist",
+   "golf-tee-time",
+   "mcp"
+  ]
+ },
+ {
+  "name": "golf-tee-time-audit-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Audit",
+  "concept": "golf tee time audit",
+  "summary": "MCP server for auditing readiness and compliance around golf tee time audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "audit",
+   "golf-tee-time",
+   "mcp"
+  ]
+ },
+ {
+  "name": "climbing-gym-planner-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Planner",
+  "concept": "climbing gym planner",
+  "summary": "MCP server for planning schedules and workflows around climbing gym planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "planner",
+   "climbing-gym",
+   "mcp"
+  ]
+ },
+ {
+  "name": "climbing-gym-tracker-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Tracker",
+  "concept": "climbing gym tracker",
+  "summary": "MCP server for tracking status and progress around climbing gym tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "tracker",
+   "climbing-gym",
+   "mcp"
+  ]
+ },
+ {
+  "name": "climbing-gym-compare-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Compare",
+  "concept": "climbing gym compare",
+  "summary": "MCP server for comparing options side by side around climbing gym compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "compare",
+   "climbing-gym",
+   "mcp"
+  ]
+ },
+ {
+  "name": "climbing-gym-guide-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Guide",
+  "concept": "climbing gym guide",
+  "summary": "MCP server for step-by-step guidance around climbing gym guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "guide",
+   "climbing-gym",
+   "mcp"
+  ]
+ },
+ {
+  "name": "climbing-gym-checklist-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Checklist",
+  "concept": "climbing gym checklist",
+  "summary": "MCP server for checklists for getting it right around climbing gym checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "checklist",
+   "climbing-gym",
+   "mcp"
+  ]
+ },
+ {
+  "name": "climbing-gym-audit-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Audit",
+  "concept": "climbing gym audit",
+  "summary": "MCP server for auditing readiness and compliance around climbing gym audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "audit",
+   "climbing-gym",
+   "mcp"
+  ]
+ },
+ {
+  "name": "bait-shop-planner-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Planner",
+  "concept": "bait shop planner",
+  "summary": "MCP server for planning schedules and workflows around bait shop planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "planner",
+   "bait-shop",
+   "mcp"
+  ]
+ },
+ {
+  "name": "bait-shop-tracker-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Tracker",
+  "concept": "bait shop tracker",
+  "summary": "MCP server for tracking status and progress around bait shop tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "tracker",
+   "bait-shop",
+   "mcp"
+  ]
+ },
+ {
+  "name": "bait-shop-compare-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Compare",
+  "concept": "bait shop compare",
+  "summary": "MCP server for comparing options side by side around bait shop compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "compare",
+   "bait-shop",
+   "mcp"
+  ]
+ },
+ {
+  "name": "bait-shop-guide-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Guide",
+  "concept": "bait shop guide",
+  "summary": "MCP server for step-by-step guidance around bait shop guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "guide",
+   "bait-shop",
+   "mcp"
+  ]
+ },
+ {
+  "name": "bait-shop-checklist-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Checklist",
+  "concept": "bait shop checklist",
+  "summary": "MCP server for checklists for getting it right around bait shop checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "checklist",
+   "bait-shop",
+   "mcp"
+  ]
+ },
+ {
+  "name": "bait-shop-audit-mcp",
+  "lane": "Fishing Hunting Camping",
+  "laneId": "outdoors",
+  "angle": "Audit",
+  "concept": "bait shop audit",
+  "summary": "MCP server for auditing readiness and compliance around bait shop audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "outdoors",
+   "audit",
+   "bait-shop",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vet-appointment-planner-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Planner",
+  "concept": "vet appointment planner",
+  "summary": "MCP server for planning schedules and workflows around vet appointment planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "planner",
+   "vet-appointment",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vet-appointment-tracker-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Tracker",
+  "concept": "vet appointment tracker",
+  "summary": "MCP server for tracking status and progress around vet appointment tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "tracker",
+   "vet-appointment",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vet-appointment-compare-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Compare",
+  "concept": "vet appointment compare",
+  "summary": "MCP server for comparing options side by side around vet appointment compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "compare",
+   "vet-appointment",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vet-appointment-guide-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Guide",
+  "concept": "vet appointment guide",
+  "summary": "MCP server for step-by-step guidance around vet appointment guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "guide",
+   "vet-appointment",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vet-appointment-checklist-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Checklist",
+  "concept": "vet appointment checklist",
+  "summary": "MCP server for checklists for getting it right around vet appointment checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "checklist",
+   "vet-appointment",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vet-appointment-audit-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Audit",
+  "concept": "vet appointment audit",
+  "summary": "MCP server for auditing readiness and compliance around vet appointment audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "audit",
+   "vet-appointment",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-grooming-planner-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Planner",
+  "concept": "pet grooming planner",
+  "summary": "MCP server for planning schedules and workflows around pet grooming planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "planner",
+   "pet-grooming",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-grooming-tracker-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Tracker",
+  "concept": "pet grooming tracker",
+  "summary": "MCP server for tracking status and progress around pet grooming tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "tracker",
+   "pet-grooming",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-grooming-compare-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Compare",
+  "concept": "pet grooming compare",
+  "summary": "MCP server for comparing options side by side around pet grooming compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "compare",
+   "pet-grooming",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-grooming-guide-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Guide",
+  "concept": "pet grooming guide",
+  "summary": "MCP server for step-by-step guidance around pet grooming guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "guide",
+   "pet-grooming",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-grooming-checklist-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Checklist",
+  "concept": "pet grooming checklist",
+  "summary": "MCP server for checklists for getting it right around pet grooming checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "checklist",
+   "pet-grooming",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-grooming-audit-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Audit",
+  "concept": "pet grooming audit",
+  "summary": "MCP server for auditing readiness and compliance around pet grooming audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "audit",
+   "pet-grooming",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dog-training-planner-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Planner",
+  "concept": "dog training planner",
+  "summary": "MCP server for planning schedules and workflows around dog training planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "planner",
+   "dog-training",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dog-training-tracker-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Tracker",
+  "concept": "dog training tracker",
+  "summary": "MCP server for tracking status and progress around dog training tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "tracker",
+   "dog-training",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dog-training-compare-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Compare",
+  "concept": "dog training compare",
+  "summary": "MCP server for comparing options side by side around dog training compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "compare",
+   "dog-training",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dog-training-checklist-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Checklist",
+  "concept": "dog training checklist",
+  "summary": "MCP server for checklists for getting it right around dog training checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "checklist",
+   "dog-training",
+   "mcp"
+  ]
+ },
+ {
+  "name": "dog-training-audit-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Audit",
+  "concept": "dog training audit",
+  "summary": "MCP server for auditing readiness and compliance around dog training audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "audit",
+   "dog-training",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-adoption-planner-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Planner",
+  "concept": "pet adoption planner",
+  "summary": "MCP server for planning schedules and workflows around pet adoption planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "planner",
+   "pet-adoption",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-adoption-tracker-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Tracker",
+  "concept": "pet adoption tracker",
+  "summary": "MCP server for tracking status and progress around pet adoption tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "tracker",
+   "pet-adoption",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-adoption-compare-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Compare",
+  "concept": "pet adoption compare",
+  "summary": "MCP server for comparing options side by side around pet adoption compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "compare",
+   "pet-adoption",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-adoption-checklist-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Checklist",
+  "concept": "pet adoption checklist",
+  "summary": "MCP server for checklists for getting it right around pet adoption checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "checklist",
+   "pet-adoption",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-adoption-audit-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Audit",
+  "concept": "pet adoption audit",
+  "summary": "MCP server for auditing readiness and compliance around pet adoption audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "audit",
+   "pet-adoption",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-boarding-planner-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Planner",
+  "concept": "pet boarding planner",
+  "summary": "MCP server for planning schedules and workflows around pet boarding planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "planner",
+   "pet-boarding",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-boarding-tracker-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Tracker",
+  "concept": "pet boarding tracker",
+  "summary": "MCP server for tracking status and progress around pet boarding tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "tracker",
+   "pet-boarding",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-boarding-compare-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Compare",
+  "concept": "pet boarding compare",
+  "summary": "MCP server for comparing options side by side around pet boarding compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "compare",
+   "pet-boarding",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-boarding-guide-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Guide",
+  "concept": "pet boarding guide",
+  "summary": "MCP server for step-by-step guidance around pet boarding guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "guide",
+   "pet-boarding",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-boarding-checklist-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Checklist",
+  "concept": "pet boarding checklist",
+  "summary": "MCP server for checklists for getting it right around pet boarding checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "checklist",
+   "pet-boarding",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-boarding-audit-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Audit",
+  "concept": "pet boarding audit",
+  "summary": "MCP server for auditing readiness and compliance around pet boarding audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "audit",
+   "pet-boarding",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-insurance-planner-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Planner",
+  "concept": "pet insurance planner",
+  "summary": "MCP server for planning schedules and workflows around pet insurance planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "planner",
+   "pet-insurance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-insurance-tracker-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Tracker",
+  "concept": "pet insurance tracker",
+  "summary": "MCP server for tracking status and progress around pet insurance tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "tracker",
+   "pet-insurance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-insurance-guide-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Guide",
+  "concept": "pet insurance guide",
+  "summary": "MCP server for step-by-step guidance around pet insurance guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "guide",
+   "pet-insurance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-insurance-checklist-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Checklist",
+  "concept": "pet insurance checklist",
+  "summary": "MCP server for checklists for getting it right around pet insurance checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "checklist",
+   "pet-insurance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-insurance-audit-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Audit",
+  "concept": "pet insurance audit",
+  "summary": "MCP server for auditing readiness and compliance around pet insurance audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "audit",
+   "pet-insurance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "aquarium-care-planner-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Planner",
+  "concept": "aquarium care planner",
+  "summary": "MCP server for planning schedules and workflows around aquarium care planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "planner",
+   "aquarium-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "aquarium-care-tracker-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Tracker",
+  "concept": "aquarium care tracker",
+  "summary": "MCP server for tracking status and progress around aquarium care tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "tracker",
+   "aquarium-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "aquarium-care-compare-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Compare",
+  "concept": "aquarium care compare",
+  "summary": "MCP server for comparing options side by side around aquarium care compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "compare",
+   "aquarium-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "aquarium-care-checklist-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Checklist",
+  "concept": "aquarium care checklist",
+  "summary": "MCP server for checklists for getting it right around aquarium care checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "checklist",
+   "aquarium-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "aquarium-care-audit-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Audit",
+  "concept": "aquarium care audit",
+  "summary": "MCP server for auditing readiness and compliance around aquarium care audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "audit",
+   "aquarium-care",
+   "mcp"
+  ]
+ },
+ {
+  "name": "horse-stable-planner-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Planner",
+  "concept": "horse stable planner",
+  "summary": "MCP server for planning schedules and workflows around horse stable planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "planner",
+   "horse-stable",
+   "mcp"
+  ]
+ },
+ {
+  "name": "horse-stable-tracker-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Tracker",
+  "concept": "horse stable tracker",
+  "summary": "MCP server for tracking status and progress around horse stable tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "tracker",
+   "horse-stable",
+   "mcp"
+  ]
+ },
+ {
+  "name": "horse-stable-compare-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Compare",
+  "concept": "horse stable compare",
+  "summary": "MCP server for comparing options side by side around horse stable compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "compare",
+   "horse-stable",
+   "mcp"
+  ]
+ },
+ {
+  "name": "horse-stable-guide-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Guide",
+  "concept": "horse stable guide",
+  "summary": "MCP server for step-by-step guidance around horse stable guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "guide",
+   "horse-stable",
+   "mcp"
+  ]
+ },
+ {
+  "name": "horse-stable-checklist-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Checklist",
+  "concept": "horse stable checklist",
+  "summary": "MCP server for checklists for getting it right around horse stable checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "checklist",
+   "horse-stable",
+   "mcp"
+  ]
+ },
+ {
+  "name": "horse-stable-audit-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Audit",
+  "concept": "horse stable audit",
+  "summary": "MCP server for auditing readiness and compliance around horse stable audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "audit",
+   "horse-stable",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-food-planner-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Planner",
+  "concept": "pet food planner",
+  "summary": "MCP server for planning schedules and workflows around pet food planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "planner",
+   "pet-food",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-food-tracker-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Tracker",
+  "concept": "pet food tracker",
+  "summary": "MCP server for tracking status and progress around pet food tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "tracker",
+   "pet-food",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-food-compare-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Compare",
+  "concept": "pet food compare",
+  "summary": "MCP server for comparing options side by side around pet food compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "compare",
+   "pet-food",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-food-guide-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Guide",
+  "concept": "pet food guide",
+  "summary": "MCP server for step-by-step guidance around pet food guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "guide",
+   "pet-food",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-food-checklist-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Checklist",
+  "concept": "pet food checklist",
+  "summary": "MCP server for checklists for getting it right around pet food checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "checklist",
+   "pet-food",
+   "mcp"
+  ]
+ },
+ {
+  "name": "pet-food-audit-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Audit",
+  "concept": "pet food audit",
+  "summary": "MCP server for auditing readiness and compliance around pet food audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "audit",
+   "pet-food",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lost-pet-planner-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Planner",
+  "concept": "lost pet planner",
+  "summary": "MCP server for planning schedules and workflows around lost pet planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "planner",
+   "lost-pet",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lost-pet-tracker-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Tracker",
+  "concept": "lost pet tracker",
+  "summary": "MCP server for tracking status and progress around lost pet tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "tracker",
+   "lost-pet",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lost-pet-compare-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Compare",
+  "concept": "lost pet compare",
+  "summary": "MCP server for comparing options side by side around lost pet compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "compare",
+   "lost-pet",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lost-pet-guide-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Guide",
+  "concept": "lost pet guide",
+  "summary": "MCP server for step-by-step guidance around lost pet guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "guide",
+   "lost-pet",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lost-pet-checklist-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Checklist",
+  "concept": "lost pet checklist",
+  "summary": "MCP server for checklists for getting it right around lost pet checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "checklist",
+   "lost-pet",
+   "mcp"
+  ]
+ },
+ {
+  "name": "lost-pet-audit-mcp",
+  "lane": "Pets & Animals",
+  "laneId": "pets",
+  "angle": "Audit",
+  "concept": "lost pet audit",
+  "summary": "MCP server for auditing readiness and compliance around lost pet audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "pets",
+   "audit",
+   "lost-pet",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trip-itinerary-planner-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Planner",
+  "concept": "trip itinerary planner",
+  "summary": "MCP server for planning schedules and workflows around trip itinerary planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "planner",
+   "trip-itinerary",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trip-itinerary-tracker-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Tracker",
+  "concept": "trip itinerary tracker",
+  "summary": "MCP server for tracking status and progress around trip itinerary tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "tracker",
+   "trip-itinerary",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trip-itinerary-compare-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Compare",
+  "concept": "trip itinerary compare",
+  "summary": "MCP server for comparing options side by side around trip itinerary compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "compare",
+   "trip-itinerary",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trip-itinerary-guide-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Guide",
+  "concept": "trip itinerary guide",
+  "summary": "MCP server for step-by-step guidance around trip itinerary guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "guide",
+   "trip-itinerary",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trip-itinerary-checklist-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Checklist",
+  "concept": "trip itinerary checklist",
+  "summary": "MCP server for checklists for getting it right around trip itinerary checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "checklist",
+   "trip-itinerary",
+   "mcp"
+  ]
+ },
+ {
+  "name": "trip-itinerary-audit-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Audit",
+  "concept": "trip itinerary audit",
+  "summary": "MCP server for auditing readiness and compliance around trip itinerary audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "audit",
+   "trip-itinerary",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flight-alert-planner-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Planner",
+  "concept": "flight alert planner",
+  "summary": "MCP server for planning schedules and workflows around flight alert planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "planner",
+   "flight-alert",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flight-alert-tracker-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Tracker",
+  "concept": "flight alert tracker",
+  "summary": "MCP server for tracking status and progress around flight alert tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "tracker",
+   "flight-alert",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flight-alert-compare-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Compare",
+  "concept": "flight alert compare",
+  "summary": "MCP server for comparing options side by side around flight alert compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "compare",
+   "flight-alert",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flight-alert-guide-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Guide",
+  "concept": "flight alert guide",
+  "summary": "MCP server for step-by-step guidance around flight alert guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "guide",
+   "flight-alert",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flight-alert-checklist-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Checklist",
+  "concept": "flight alert checklist",
+  "summary": "MCP server for checklists for getting it right around flight alert checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "checklist",
+   "flight-alert",
+   "mcp"
+  ]
+ },
+ {
+  "name": "flight-alert-audit-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Audit",
+  "concept": "flight alert audit",
+  "summary": "MCP server for auditing readiness and compliance around flight alert audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "audit",
+   "flight-alert",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hotel-stay-planner-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Planner",
+  "concept": "hotel stay planner",
+  "summary": "MCP server for planning schedules and workflows around hotel stay planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "planner",
+   "hotel-stay",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hotel-stay-tracker-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Tracker",
+  "concept": "hotel stay tracker",
+  "summary": "MCP server for tracking status and progress around hotel stay tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "tracker",
+   "hotel-stay",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hotel-stay-compare-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Compare",
+  "concept": "hotel stay compare",
+  "summary": "MCP server for comparing options side by side around hotel stay compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "compare",
+   "hotel-stay",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hotel-stay-guide-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Guide",
+  "concept": "hotel stay guide",
+  "summary": "MCP server for step-by-step guidance around hotel stay guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "guide",
+   "hotel-stay",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hotel-stay-checklist-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Checklist",
+  "concept": "hotel stay checklist",
+  "summary": "MCP server for checklists for getting it right around hotel stay checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "checklist",
+   "hotel-stay",
+   "mcp"
+  ]
+ },
+ {
+  "name": "hotel-stay-audit-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Audit",
+  "concept": "hotel stay audit",
+  "summary": "MCP server for auditing readiness and compliance around hotel stay audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "audit",
+   "hotel-stay",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vacation-rental-planner-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Planner",
+  "concept": "vacation rental planner",
+  "summary": "MCP server for planning schedules and workflows around vacation rental planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "planner",
+   "vacation-rental",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vacation-rental-tracker-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Tracker",
+  "concept": "vacation rental tracker",
+  "summary": "MCP server for tracking status and progress around vacation rental tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "tracker",
+   "vacation-rental",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vacation-rental-compare-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Compare",
+  "concept": "vacation rental compare",
+  "summary": "MCP server for comparing options side by side around vacation rental compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "compare",
+   "vacation-rental",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vacation-rental-guide-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Guide",
+  "concept": "vacation rental guide",
+  "summary": "MCP server for step-by-step guidance around vacation rental guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "guide",
+   "vacation-rental",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vacation-rental-checklist-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Checklist",
+  "concept": "vacation rental checklist",
+  "summary": "MCP server for checklists for getting it right around vacation rental checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "checklist",
+   "vacation-rental",
+   "mcp"
+  ]
+ },
+ {
+  "name": "vacation-rental-audit-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Audit",
+  "concept": "vacation rental audit",
+  "summary": "MCP server for auditing readiness and compliance around vacation rental audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "audit",
+   "vacation-rental",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cruise-plan-planner-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Planner",
+  "concept": "cruise plan planner",
+  "summary": "MCP server for planning schedules and workflows around cruise plan planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "planner",
+   "cruise-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cruise-plan-tracker-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Tracker",
+  "concept": "cruise plan tracker",
+  "summary": "MCP server for tracking status and progress around cruise plan tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "tracker",
+   "cruise-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cruise-plan-compare-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Compare",
+  "concept": "cruise plan compare",
+  "summary": "MCP server for comparing options side by side around cruise plan compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "compare",
+   "cruise-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cruise-plan-guide-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Guide",
+  "concept": "cruise plan guide",
+  "summary": "MCP server for step-by-step guidance around cruise plan guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "guide",
+   "cruise-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cruise-plan-checklist-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Checklist",
+  "concept": "cruise plan checklist",
+  "summary": "MCP server for checklists for getting it right around cruise plan checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "checklist",
+   "cruise-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "cruise-plan-audit-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Audit",
+  "concept": "cruise plan audit",
+  "summary": "MCP server for auditing readiness and compliance around cruise plan audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "audit",
+   "cruise-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "road-trip-planner-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Planner",
+  "concept": "road trip planner",
+  "summary": "MCP server for planning schedules and workflows around road trip planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "planner",
+   "road-trip",
+   "mcp"
+  ]
+ },
+ {
+  "name": "road-trip-tracker-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Tracker",
+  "concept": "road trip tracker",
+  "summary": "MCP server for tracking status and progress around road trip tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "tracker",
+   "road-trip",
+   "mcp"
+  ]
+ },
+ {
+  "name": "road-trip-compare-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Compare",
+  "concept": "road trip compare",
+  "summary": "MCP server for comparing options side by side around road trip compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "compare",
+   "road-trip",
+   "mcp"
+  ]
+ },
+ {
+  "name": "road-trip-guide-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Guide",
+  "concept": "road trip guide",
+  "summary": "MCP server for step-by-step guidance around road trip guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "guide",
+   "road-trip",
+   "mcp"
+  ]
+ },
+ {
+  "name": "road-trip-checklist-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Checklist",
+  "concept": "road trip checklist",
+  "summary": "MCP server for checklists for getting it right around road trip checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "checklist",
+   "road-trip",
+   "mcp"
+  ]
+ },
+ {
+  "name": "road-trip-audit-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Audit",
+  "concept": "road trip audit",
+  "summary": "MCP server for auditing readiness and compliance around road trip audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "audit",
+   "road-trip",
+   "mcp"
+  ]
+ },
+ {
+  "name": "passport-visa-planner-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Planner",
+  "concept": "passport visa planner",
+  "summary": "MCP server for planning schedules and workflows around passport visa planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "planner",
+   "passport-visa",
+   "mcp"
+  ]
+ },
+ {
+  "name": "passport-visa-tracker-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Tracker",
+  "concept": "passport visa tracker",
+  "summary": "MCP server for tracking status and progress around passport visa tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "tracker",
+   "passport-visa",
+   "mcp"
+  ]
+ },
+ {
+  "name": "passport-visa-compare-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Compare",
+  "concept": "passport visa compare",
+  "summary": "MCP server for comparing options side by side around passport visa compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "compare",
+   "passport-visa",
+   "mcp"
+  ]
+ },
+ {
+  "name": "passport-visa-guide-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Guide",
+  "concept": "passport visa guide",
+  "summary": "MCP server for step-by-step guidance around passport visa guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "guide",
+   "passport-visa",
+   "mcp"
+  ]
+ },
+ {
+  "name": "passport-visa-checklist-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Checklist",
+  "concept": "passport visa checklist",
+  "summary": "MCP server for checklists for getting it right around passport visa checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "checklist",
+   "passport-visa",
+   "mcp"
+  ]
+ },
+ {
+  "name": "passport-visa-audit-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Audit",
+  "concept": "passport visa audit",
+  "summary": "MCP server for auditing readiness and compliance around passport visa audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "audit",
+   "passport-visa",
+   "mcp"
+  ]
+ },
+ {
+  "name": "travel-insurance-planner-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Planner",
+  "concept": "travel insurance planner",
+  "summary": "MCP server for planning schedules and workflows around travel insurance planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "planner",
+   "travel-insurance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "travel-insurance-tracker-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Tracker",
+  "concept": "travel insurance tracker",
+  "summary": "MCP server for tracking status and progress around travel insurance tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "tracker",
+   "travel-insurance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "travel-insurance-guide-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Guide",
+  "concept": "travel insurance guide",
+  "summary": "MCP server for step-by-step guidance around travel insurance guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "guide",
+   "travel-insurance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "travel-insurance-checklist-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Checklist",
+  "concept": "travel insurance checklist",
+  "summary": "MCP server for checklists for getting it right around travel insurance checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "checklist",
+   "travel-insurance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "travel-insurance-audit-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Audit",
+  "concept": "travel insurance audit",
+  "summary": "MCP server for auditing readiness and compliance around travel insurance audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "audit",
+   "travel-insurance",
+   "mcp"
+  ]
+ },
+ {
+  "name": "airport-parking-planner-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Planner",
+  "concept": "airport parking planner",
+  "summary": "MCP server for planning schedules and workflows around airport parking planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "planner",
+   "airport-parking",
+   "mcp"
+  ]
+ },
+ {
+  "name": "airport-parking-tracker-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Tracker",
+  "concept": "airport parking tracker",
+  "summary": "MCP server for tracking status and progress around airport parking tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "tracker",
+   "airport-parking",
+   "mcp"
+  ]
+ },
+ {
+  "name": "airport-parking-compare-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Compare",
+  "concept": "airport parking compare",
+  "summary": "MCP server for comparing options side by side around airport parking compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "compare",
+   "airport-parking",
+   "mcp"
+  ]
+ },
+ {
+  "name": "airport-parking-guide-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Guide",
+  "concept": "airport parking guide",
+  "summary": "MCP server for step-by-step guidance around airport parking guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "guide",
+   "airport-parking",
+   "mcp"
+  ]
+ },
+ {
+  "name": "airport-parking-checklist-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Checklist",
+  "concept": "airport parking checklist",
+  "summary": "MCP server for checklists for getting it right around airport parking checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "checklist",
+   "airport-parking",
+   "mcp"
+  ]
+ },
+ {
+  "name": "airport-parking-audit-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Audit",
+  "concept": "airport parking audit",
+  "summary": "MCP server for auditing readiness and compliance around airport parking audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "audit",
+   "airport-parking",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tour-guide-planner-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Planner",
+  "concept": "tour guide planner",
+  "summary": "MCP server for planning schedules and workflows around tour guide planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "planner",
+   "tour-guide",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tour-guide-tracker-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Tracker",
+  "concept": "tour guide tracker",
+  "summary": "MCP server for tracking status and progress around tour guide tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "tracker",
+   "tour-guide",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tour-guide-compare-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Compare",
+  "concept": "tour guide compare",
+  "summary": "MCP server for comparing options side by side around tour guide compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "compare",
+   "tour-guide",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tour-guide-guide-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Guide",
+  "concept": "tour guide guide",
+  "summary": "MCP server for step-by-step guidance around tour guide guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "guide",
+   "tour-guide",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tour-guide-checklist-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Checklist",
+  "concept": "tour guide checklist",
+  "summary": "MCP server for checklists for getting it right around tour guide checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "checklist",
+   "tour-guide",
+   "mcp"
+  ]
+ },
+ {
+  "name": "tour-guide-audit-mcp",
+  "lane": "Travel & Hospitality",
+  "laneId": "travel",
+  "angle": "Audit",
+  "concept": "tour guide audit",
+  "summary": "MCP server for auditing readiness and compliance around tour guide audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "travel",
+   "audit",
+   "tour-guide",
+   "mcp"
+  ]
+ },
+ {
+  "name": "wedding-plan-planner-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Planner",
+  "concept": "wedding plan planner",
+  "summary": "MCP server for planning schedules and workflows around wedding plan planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "planner",
+   "wedding-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "wedding-plan-tracker-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Tracker",
+  "concept": "wedding plan tracker",
+  "summary": "MCP server for tracking status and progress around wedding plan tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "tracker",
+   "wedding-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "wedding-plan-compare-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Compare",
+  "concept": "wedding plan compare",
+  "summary": "MCP server for comparing options side by side around wedding plan compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "compare",
+   "wedding-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "wedding-plan-guide-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Guide",
+  "concept": "wedding plan guide",
+  "summary": "MCP server for step-by-step guidance around wedding plan guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "guide",
+   "wedding-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "wedding-plan-checklist-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Checklist",
+  "concept": "wedding plan checklist",
+  "summary": "MCP server for checklists for getting it right around wedding plan checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "checklist",
+   "wedding-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "wedding-plan-audit-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Audit",
+  "concept": "wedding plan audit",
+  "summary": "MCP server for auditing readiness and compliance around wedding plan audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "audit",
+   "wedding-plan",
+   "mcp"
+  ]
+ },
+ {
+  "name": "birthday-party-planner-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Planner",
+  "concept": "birthday party planner",
+  "summary": "MCP server for planning schedules and workflows around birthday party planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "planner",
+   "birthday-party",
+   "mcp"
+  ]
+ },
+ {
+  "name": "birthday-party-tracker-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Tracker",
+  "concept": "birthday party tracker",
+  "summary": "MCP server for tracking status and progress around birthday party tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "tracker",
+   "birthday-party",
+   "mcp"
+  ]
+ },
+ {
+  "name": "birthday-party-compare-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Compare",
+  "concept": "birthday party compare",
+  "summary": "MCP server for comparing options side by side around birthday party compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "compare",
+   "birthday-party",
+   "mcp"
+  ]
+ },
+ {
+  "name": "birthday-party-checklist-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Checklist",
+  "concept": "birthday party checklist",
+  "summary": "MCP server for checklists for getting it right around birthday party checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "checklist",
+   "birthday-party",
+   "mcp"
+  ]
+ },
+ {
+  "name": "birthday-party-audit-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Audit",
+  "concept": "birthday party audit",
+  "summary": "MCP server for auditing readiness and compliance around birthday party audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "audit",
+   "birthday-party",
+   "mcp"
+  ]
+ },
+ {
+  "name": "family-reunion-planner-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Planner",
+  "concept": "family reunion planner",
+  "summary": "MCP server for planning schedules and workflows around family reunion planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "planner",
+   "family-reunion",
+   "mcp"
+  ]
+ },
+ {
+  "name": "family-reunion-tracker-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Tracker",
+  "concept": "family reunion tracker",
+  "summary": "MCP server for tracking status and progress around family reunion tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "tracker",
+   "family-reunion",
+   "mcp"
+  ]
+ },
+ {
+  "name": "family-reunion-compare-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Compare",
+  "concept": "family reunion compare",
+  "summary": "MCP server for comparing options side by side around family reunion compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "compare",
+   "family-reunion",
+   "mcp"
+  ]
+ },
+ {
+  "name": "family-reunion-guide-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Guide",
+  "concept": "family reunion guide",
+  "summary": "MCP server for step-by-step guidance around family reunion guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "guide",
+   "family-reunion",
+   "mcp"
+  ]
+ },
+ {
+  "name": "family-reunion-checklist-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Checklist",
+  "concept": "family reunion checklist",
+  "summary": "MCP server for checklists for getting it right around family reunion checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "checklist",
+   "family-reunion",
+   "mcp"
+  ]
+ },
+ {
+  "name": "family-reunion-audit-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Audit",
+  "concept": "family reunion audit",
+  "summary": "MCP server for auditing readiness and compliance around family reunion audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "audit",
+   "family-reunion",
+   "mcp"
+  ]
+ },
+ {
+  "name": "baby-shower-tracker-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Tracker",
+  "concept": "baby shower tracker",
+  "summary": "MCP server for tracking status and progress around baby shower tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "tracker",
+   "baby-shower",
+   "mcp"
+  ]
+ },
+ {
+  "name": "baby-shower-compare-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Compare",
+  "concept": "baby shower compare",
+  "summary": "MCP server for comparing options side by side around baby shower compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "compare",
+   "baby-shower",
+   "mcp"
+  ]
+ },
+ {
+  "name": "baby-shower-guide-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Guide",
+  "concept": "baby shower guide",
+  "summary": "MCP server for step-by-step guidance around baby shower guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "guide",
+   "baby-shower",
+   "mcp"
+  ]
+ },
+ {
+  "name": "baby-shower-checklist-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Checklist",
+  "concept": "baby shower checklist",
+  "summary": "MCP server for checklists for getting it right around baby shower checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "checklist",
+   "baby-shower",
+   "mcp"
+  ]
+ },
+ {
+  "name": "baby-shower-audit-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Audit",
+  "concept": "baby shower audit",
+  "summary": "MCP server for auditing readiness and compliance around baby shower audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "audit",
+   "baby-shower",
+   "mcp"
+  ]
+ },
+ {
+  "name": "graduation-party-planner-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Planner",
+  "concept": "graduation party planner",
+  "summary": "MCP server for planning schedules and workflows around graduation party planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "planner",
+   "graduation-party",
+   "mcp"
+  ]
+ },
+ {
+  "name": "graduation-party-tracker-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Tracker",
+  "concept": "graduation party tracker",
+  "summary": "MCP server for tracking status and progress around graduation party tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "tracker",
+   "graduation-party",
+   "mcp"
+  ]
+ },
+ {
+  "name": "graduation-party-compare-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Compare",
+  "concept": "graduation party compare",
+  "summary": "MCP server for comparing options side by side around graduation party compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "compare",
+   "graduation-party",
+   "mcp"
+  ]
+ },
+ {
+  "name": "graduation-party-checklist-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Checklist",
+  "concept": "graduation party checklist",
+  "summary": "MCP server for checklists for getting it right around graduation party checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "checklist",
+   "graduation-party",
+   "mcp"
+  ]
+ },
+ {
+  "name": "graduation-party-audit-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Audit",
+  "concept": "graduation party audit",
+  "summary": "MCP server for auditing readiness and compliance around graduation party audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "audit",
+   "graduation-party",
+   "mcp"
+  ]
+ },
+ {
+  "name": "corporate-event-planner-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Planner",
+  "concept": "corporate event planner",
+  "summary": "MCP server for planning schedules and workflows around corporate event planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "planner",
+   "corporate-event",
+   "mcp"
+  ]
+ },
+ {
+  "name": "corporate-event-tracker-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Tracker",
+  "concept": "corporate event tracker",
+  "summary": "MCP server for tracking status and progress around corporate event tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "tracker",
+   "corporate-event",
+   "mcp"
+  ]
+ },
+ {
+  "name": "corporate-event-compare-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Compare",
+  "concept": "corporate event compare",
+  "summary": "MCP server for comparing options side by side around corporate event compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "compare",
+   "corporate-event",
+   "mcp"
+  ]
+ },
+ {
+  "name": "corporate-event-guide-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Guide",
+  "concept": "corporate event guide",
+  "summary": "MCP server for step-by-step guidance around corporate event guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "guide",
+   "corporate-event",
+   "mcp"
+  ]
+ },
+ {
+  "name": "corporate-event-checklist-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Checklist",
+  "concept": "corporate event checklist",
+  "summary": "MCP server for checklists for getting it right around corporate event checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "checklist",
+   "corporate-event",
+   "mcp"
+  ]
+ },
+ {
+  "name": "corporate-event-audit-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Audit",
+  "concept": "corporate event audit",
+  "summary": "MCP server for auditing readiness and compliance around corporate event audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "audit",
+   "corporate-event",
+   "mcp"
+  ]
+ },
+ {
+  "name": "festival-booth-planner-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Planner",
+  "concept": "festival booth planner",
+  "summary": "MCP server for planning schedules and workflows around festival booth planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "planner",
+   "festival-booth",
+   "mcp"
+  ]
+ },
+ {
+  "name": "festival-booth-tracker-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Tracker",
+  "concept": "festival booth tracker",
+  "summary": "MCP server for tracking status and progress around festival booth tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "tracker",
+   "festival-booth",
+   "mcp"
+  ]
+ },
+ {
+  "name": "festival-booth-compare-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Compare",
+  "concept": "festival booth compare",
+  "summary": "MCP server for comparing options side by side around festival booth compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "compare",
+   "festival-booth",
+   "mcp"
+  ]
+ },
+ {
+  "name": "festival-booth-guide-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Guide",
+  "concept": "festival booth guide",
+  "summary": "MCP server for step-by-step guidance around festival booth guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "guide",
+   "festival-booth",
+   "mcp"
+  ]
+ },
+ {
+  "name": "festival-booth-checklist-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Checklist",
+  "concept": "festival booth checklist",
+  "summary": "MCP server for checklists for getting it right around festival booth checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "checklist",
+   "festival-booth",
+   "mcp"
+  ]
+ },
+ {
+  "name": "festival-booth-audit-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Audit",
+  "concept": "festival booth audit",
+  "summary": "MCP server for auditing readiness and compliance around festival booth audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "audit",
+   "festival-booth",
+   "mcp"
+  ]
+ },
+ {
+  "name": "concert-tailgate-planner-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Planner",
+  "concept": "concert tailgate planner",
+  "summary": "MCP server for planning schedules and workflows around concert tailgate planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "planner",
+   "concert-tailgate",
+   "mcp"
+  ]
+ },
+ {
+  "name": "concert-tailgate-tracker-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Tracker",
+  "concept": "concert tailgate tracker",
+  "summary": "MCP server for tracking status and progress around concert tailgate tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "tracker",
+   "concert-tailgate",
+   "mcp"
+  ]
+ },
+ {
+  "name": "concert-tailgate-compare-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Compare",
+  "concept": "concert tailgate compare",
+  "summary": "MCP server for comparing options side by side around concert tailgate compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "compare",
+   "concert-tailgate",
+   "mcp"
+  ]
+ },
+ {
+  "name": "concert-tailgate-guide-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Guide",
+  "concept": "concert tailgate guide",
+  "summary": "MCP server for step-by-step guidance around concert tailgate guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "guide",
+   "concert-tailgate",
+   "mcp"
+  ]
+ },
+ {
+  "name": "concert-tailgate-checklist-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Checklist",
+  "concept": "concert tailgate checklist",
+  "summary": "MCP server for checklists for getting it right around concert tailgate checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "checklist",
+   "concert-tailgate",
+   "mcp"
+  ]
+ },
+ {
+  "name": "concert-tailgate-audit-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Audit",
+  "concept": "concert tailgate audit",
+  "summary": "MCP server for auditing readiness and compliance around concert tailgate audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "audit",
+   "concert-tailgate",
+   "mcp"
+  ]
+ },
+ {
+  "name": "holiday-lights-planner-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Planner",
+  "concept": "holiday lights planner",
+  "summary": "MCP server for planning schedules and workflows around holiday lights planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "planner",
+   "holiday-lights",
+   "mcp"
+  ]
+ },
+ {
+  "name": "holiday-lights-tracker-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Tracker",
+  "concept": "holiday lights tracker",
+  "summary": "MCP server for tracking status and progress around holiday lights tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "tracker",
+   "holiday-lights",
+   "mcp"
+  ]
+ },
+ {
+  "name": "holiday-lights-compare-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Compare",
+  "concept": "holiday lights compare",
+  "summary": "MCP server for comparing options side by side around holiday lights compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "compare",
+   "holiday-lights",
+   "mcp"
+  ]
+ },
+ {
+  "name": "holiday-lights-guide-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Guide",
+  "concept": "holiday lights guide",
+  "summary": "MCP server for step-by-step guidance around holiday lights guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "guide",
+   "holiday-lights",
+   "mcp"
+  ]
+ },
+ {
+  "name": "holiday-lights-checklist-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Checklist",
+  "concept": "holiday lights checklist",
+  "summary": "MCP server for checklists for getting it right around holiday lights checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "checklist",
+   "holiday-lights",
+   "mcp"
+  ]
+ },
+ {
+  "name": "holiday-lights-audit-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Audit",
+  "concept": "holiday lights audit",
+  "summary": "MCP server for auditing readiness and compliance around holiday lights audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "audit",
+   "holiday-lights",
+   "mcp"
+  ]
+ },
+ {
+  "name": "block-party-planner-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Planner",
+  "concept": "block party planner",
+  "summary": "MCP server for planning schedules and workflows around block party planner",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "planner",
+   "block-party",
+   "mcp"
+  ]
+ },
+ {
+  "name": "block-party-tracker-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Tracker",
+  "concept": "block party tracker",
+  "summary": "MCP server for tracking status and progress around block party tracker",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "tracker",
+   "block-party",
+   "mcp"
+  ]
+ },
+ {
+  "name": "block-party-compare-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Compare",
+  "concept": "block party compare",
+  "summary": "MCP server for comparing options side by side around block party compare",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "compare",
+   "block-party",
+   "mcp"
+  ]
+ },
+ {
+  "name": "block-party-guide-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Guide",
+  "concept": "block party guide",
+  "summary": "MCP server for step-by-step guidance around block party guide",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "guide",
+   "block-party",
+   "mcp"
+  ]
+ },
+ {
+  "name": "block-party-checklist-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Checklist",
+  "concept": "block party checklist",
+  "summary": "MCP server for checklists for getting it right around block party checklist",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "checklist",
+   "block-party",
+   "mcp"
+  ]
+ },
+ {
+  "name": "block-party-audit-mcp",
+  "lane": "Events & Celebrations",
+  "laneId": "events",
+  "angle": "Audit",
+  "concept": "block party audit",
+  "summary": "MCP server for auditing readiness and compliance around block party audit",
+  "source": "gap-lanes7",
+  "labels": [
+   "events",
+   "audit",
+   "block-party",
+   "mcp"
+  ]
+ }
+]

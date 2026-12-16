@@ -1,0 +1,4292 @@
+[
+ {
+  "name": "roto-rooter-drain-mcp",
+  "lane": "Roto Rooter",
+  "laneId": "roto-rooter",
+  "angle": "Tracker",
+  "concept": "Roto Rooter Drain",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "got-junk-booking-mcp",
+  "lane": "Got Junk",
+  "laneId": "got-junk",
+  "angle": "Tracker",
+  "concept": "Got Junk Booking",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "aaa-roadside-guide-mcp",
+  "lane": "Aaa Roadside",
+  "laneId": "aaa-roadside",
+  "angle": "Tracker",
+  "concept": "Aaa Roadside Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "adidas-drop-tracker-mcp",
+  "lane": "Adidas Drop",
+  "laneId": "adidas-drop",
+  "angle": "Tracker",
+  "concept": "Adidas Drop Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "adt-alarm-guide-mcp",
+  "lane": "Adt Alarm",
+  "laneId": "adt-alarm",
+  "angle": "Tracker",
+  "concept": "Adt Alarm Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "aetna-benefits-checker-mcp",
+  "lane": "Aetna Benefits",
+  "laneId": "aetna-benefits",
+  "angle": "Tracker",
+  "concept": "Aetna Benefits Checker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "all-clad-guide-mcp",
+  "lane": "All Clad",
+  "laneId": "all-clad",
+  "angle": "Tracker",
+  "concept": "All Clad Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "allstate-policy-guide-mcp",
+  "lane": "Allstate Policy",
+  "laneId": "allstate-policy",
+  "angle": "Tracker",
+  "concept": "Allstate Policy Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "american-standard-guide-mcp",
+  "lane": "American Standard",
+  "laneId": "american-standard",
+  "angle": "Tracker",
+  "concept": "American Standard Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "anthem-claim-tracker-mcp",
+  "lane": "Anthem Claim",
+  "laneId": "anthem-claim",
+  "angle": "Tracker",
+  "concept": "Anthem Claim Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "apartments-rent-tracker-mcp",
+  "lane": "Apartments Rent",
+  "laneId": "apartments-rent",
+  "angle": "Tracker",
+  "concept": "Apartments Rent Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "arbors-tree-service-mcp",
+  "lane": "Arbors Tree",
+  "laneId": "arbors-tree",
+  "angle": "Tracker",
+  "concept": "Arbors Tree Service",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "arlo-camera-setup-mcp",
+  "lane": "Arlo Camera",
+  "laneId": "arlo-camera",
+  "angle": "Tracker",
+  "concept": "Arlo Camera Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "asus-router-setup-mcp",
+  "lane": "Asus Router",
+  "laneId": "asus-router",
+  "angle": "Tracker",
+  "concept": "Asus Router Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "att-plan-compare-mcp",
+  "lane": "Att Plan",
+  "laneId": "att-plan",
+  "angle": "Tracker",
+  "concept": "Att Plan Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "audible-audiobook-picker-mcp",
+  "lane": "Audible Audiobook",
+  "laneId": "audible-audiobook",
+  "angle": "Tracker",
+  "concept": "Audible Audiobook Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "autozone-part-finder-mcp",
+  "lane": "Autozone Part",
+  "laneId": "autozone-part",
+  "angle": "Tracker",
+  "concept": "Autozone Part Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "behr-paint-calculator-mcp",
+  "lane": "Behr Paint",
+  "laneId": "behr-paint",
+  "angle": "Tracker",
+  "concept": "Behr Paint Calculator",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "benjamin-franklin-plumbing-mcp",
+  "lane": "Benjamin Franklin",
+  "laneId": "benjamin-franklin",
+  "angle": "Tracker",
+  "concept": "Benjamin Franklin Plumbing",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "benjamin-moore-color-mcp",
+  "lane": "Benjamin Moore",
+  "laneId": "benjamin-moore",
+  "angle": "Tracker",
+  "concept": "Benjamin Moore Color",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "best-buy-deals-tracker-mcp",
+  "lane": "Best Buy",
+  "laneId": "best-buy",
+  "angle": "Tracker",
+  "concept": "Best Buy Deals Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "best-buy-geek-squad-booking-mcp",
+  "lane": "Best Buy",
+  "laneId": "best-buy",
+  "angle": "Tracker",
+  "concept": "Best Buy Geek Squad Booking",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "best-buy-recycling-guide-mcp",
+  "lane": "Best Buy",
+  "laneId": "best-buy",
+  "angle": "Tracker",
+  "concept": "Best Buy Recycling Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "best-buy-tv-mount-guide-mcp",
+  "lane": "Best Buy",
+  "laneId": "best-buy",
+  "angle": "Tracker",
+  "concept": "Best Buy Tv Mount Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "big-green-egg-cook-mcp",
+  "lane": "Big Green",
+  "laneId": "big-green",
+  "angle": "Tracker",
+  "concept": "Big Green Egg Cook",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "blackstone-griddle-guide-mcp",
+  "lane": "Blackstone Griddle",
+  "laneId": "blackstone-griddle",
+  "angle": "Tracker",
+  "concept": "Blackstone Griddle Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "blendtec-smoothie-guide-mcp",
+  "lane": "Blendtec Smoothie",
+  "laneId": "blendtec-smoothie",
+  "angle": "Tracker",
+  "concept": "Blendtec Smoothie Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "blink-camera-setup-mcp",
+  "lane": "Blink Camera",
+  "laneId": "blink-camera",
+  "angle": "Tracker",
+  "concept": "Blink Camera Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "blue-apron-recipe-box-mcp",
+  "lane": "Blue Apron",
+  "laneId": "blue-apron",
+  "angle": "Tracker",
+  "concept": "Blue Apron Recipe Box",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bose-sound-picker-mcp",
+  "lane": "Bose Sound",
+  "laneId": "bose-sound",
+  "angle": "Tracker",
+  "concept": "Bose Sound Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "breville-espresso-guide-mcp",
+  "lane": "Breville Espresso",
+  "laneId": "breville-espresso",
+  "angle": "Tracker",
+  "concept": "Breville Espresso Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "brother-printer-setup-mcp",
+  "lane": "Brother Printer",
+  "laneId": "brother-printer",
+  "angle": "Tracker",
+  "concept": "Brother Printer Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "calphalon-set-picker-mcp",
+  "lane": "Calphalon Set",
+  "laneId": "calphalon-set",
+  "angle": "Tracker",
+  "concept": "Calphalon Set Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "canon-camera-picker-mcp",
+  "lane": "Canon Camera",
+  "laneId": "canon-camera",
+  "angle": "Tracker",
+  "concept": "Canon Camera Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "canon-printer-setup-mcp",
+  "lane": "Canon Printer",
+  "laneId": "canon-printer",
+  "angle": "Tracker",
+  "concept": "Canon Printer Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "carmax-appraisal-guide-mcp",
+  "lane": "Carmax Appraisal",
+  "laneId": "carmax-appraisal",
+  "angle": "Tracker",
+  "concept": "Carmax Appraisal Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "carrier-hvac-guide-mcp",
+  "lane": "Carrier Hvac",
+  "laneId": "carrier-hvac",
+  "angle": "Tracker",
+  "concept": "Carrier Hvac Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "carvana-car-finder-mcp",
+  "lane": "Carvana Car",
+  "laneId": "carvana-car",
+  "angle": "Tracker",
+  "concept": "Carvana Car Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cashapp-payment-tracker-mcp",
+  "lane": "Cashapp Payment",
+  "laneId": "cashapp-payment",
+  "angle": "Tracker",
+  "concept": "Cashapp Payment Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cashapp-stock-bitcoin-guide-mcp",
+  "lane": "Cashapp Stock",
+  "laneId": "cashapp-stock",
+  "angle": "Tracker",
+  "concept": "Cashapp Stock Bitcoin Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "chewy-autoship-tracker-mcp",
+  "lane": "Chewy Autoship",
+  "laneId": "chewy-autoship",
+  "angle": "Tracker",
+  "concept": "Chewy Autoship Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "chime-overdraft-guide-mcp",
+  "lane": "Chime Overdraft",
+  "laneId": "chime-overdraft",
+  "angle": "Tracker",
+  "concept": "Chime Overdraft Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "chipotle-bowl-builder-mcp",
+  "lane": "Chipotle Bowl",
+  "laneId": "chipotle-bowl",
+  "angle": "Tracker",
+  "concept": "Chipotle Bowl Builder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "chipotle-catering-planner-mcp",
+  "lane": "Chipotle Catering",
+  "laneId": "chipotle-catering",
+  "angle": "Tracker",
+  "concept": "Chipotle Catering Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "chipotle-nutrition-tracker-mcp",
+  "lane": "Chipotle Nutrition",
+  "laneId": "chipotle-nutrition",
+  "angle": "Tracker",
+  "concept": "Chipotle Nutrition Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "chipotle-rewards-tracker-mcp",
+  "lane": "Chipotle Rewards",
+  "laneId": "chipotle-rewards",
+  "angle": "Tracker",
+  "concept": "Chipotle Rewards Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cigna-provider-finder-mcp",
+  "lane": "Cigna Provider",
+  "laneId": "cigna-provider",
+  "angle": "Tracker",
+  "concept": "Cigna Provider Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cnn-news-digest-mcp",
+  "lane": "Cnn News",
+  "laneId": "cnn-news",
+  "angle": "Tracker",
+  "concept": "Cnn News Digest",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "corsair-build-picker-mcp",
+  "lane": "Corsair Build",
+  "laneId": "corsair-build",
+  "angle": "Tracker",
+  "concept": "Corsair Build Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cox-internet-setup-mcp",
+  "lane": "Cox Internet",
+  "laneId": "cox-internet",
+  "angle": "Tracker",
+  "concept": "Cox Internet Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cricut-project-picker-mcp",
+  "lane": "Cricut Project",
+  "laneId": "cricut-project",
+  "angle": "Tracker",
+  "concept": "Cricut Project Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "crockpot-slow-cook-mcp",
+  "lane": "Crockpot Slow",
+  "laneId": "crockpot-slow",
+  "angle": "Tracker",
+  "concept": "Crockpot Slow Cook",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cuisinart-picker-mcp",
+  "lane": "Cuisinart Picker",
+  "laneId": "cuisinart-picker",
+  "angle": "Tracker",
+  "concept": "Cuisinart Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "delonghi-coffee-guide-mcp",
+  "lane": "Delonghi Coffee",
+  "laneId": "delonghi-coffee",
+  "angle": "Tracker",
+  "concept": "Delonghi Coffee Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "delta-faucet-guide-mcp",
+  "lane": "Delta Faucet",
+  "laneId": "delta-faucet",
+  "angle": "Tracker",
+  "concept": "Delta Faucet Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dewalt-battery-picker-mcp",
+  "lane": "Dewalt Battery",
+  "laneId": "dewalt-battery",
+  "angle": "Tracker",
+  "concept": "Dewalt Battery Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dhl-express-tracker-mcp",
+  "lane": "Dhl Express",
+  "laneId": "dhl-express",
+  "angle": "Tracker",
+  "concept": "Dhl Express Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "directv-stream-picker-mcp",
+  "lane": "Directv Stream",
+  "laneId": "directv-stream",
+  "angle": "Tracker",
+  "concept": "Directv Stream Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dish-network-guide-mcp",
+  "lane": "Dish Network",
+  "laneId": "dish-network",
+  "angle": "Tracker",
+  "concept": "Dish Network Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "disney-plus-kids-guide-mcp",
+  "lane": "Disney Plus",
+  "laneId": "disney-plus",
+  "angle": "Tracker",
+  "concept": "Disney Plus Kids Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dominos-coupon-finder-mcp",
+  "lane": "Dominos Coupon",
+  "laneId": "dominos-coupon",
+  "angle": "Tracker",
+  "concept": "Dominos Coupon Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dominos-group-order-mcp",
+  "lane": "Dominos Group",
+  "laneId": "dominos-group",
+  "angle": "Tracker",
+  "concept": "Dominos Group Order",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dominos-pizza-tracker-mcp",
+  "lane": "Dominos Pizza",
+  "laneId": "dominos-pizza",
+  "angle": "Tracker",
+  "concept": "Dominos Pizza Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dominos-store-finder-mcp",
+  "lane": "Dominos Store",
+  "laneId": "dominos-store",
+  "angle": "Tracker",
+  "concept": "Dominos Store Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "doordash-dasher-earnings-mcp",
+  "lane": "Doordash Dasher",
+  "laneId": "doordash-dasher",
+  "angle": "Tracker",
+  "concept": "Doordash Dasher Earnings",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "doordash-group-order-mcp",
+  "lane": "Doordash Group",
+  "laneId": "doordash-group",
+  "angle": "Tracker",
+  "concept": "Doordash Group Order",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "doordash-order-tracker-mcp",
+  "lane": "Doordash Order",
+  "laneId": "doordash-order",
+  "angle": "Tracker",
+  "concept": "Doordash Order Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "doordash-promo-finder-mcp",
+  "lane": "Doordash Promo",
+  "laneId": "doordash-promo",
+  "angle": "Tracker",
+  "concept": "Doordash Promo Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dyson-vacuum-picker-mcp",
+  "lane": "Dyson Vacuum",
+  "laneId": "dyson-vacuum",
+  "angle": "Tracker",
+  "concept": "Dyson Vacuum Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ebay-bid-tracker-mcp",
+  "lane": "Ebay Bid",
+  "laneId": "ebay-bid",
+  "angle": "Tracker",
+  "concept": "Ebay Bid Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ecobee-setup-helper-mcp",
+  "lane": "Ecobee Setup",
+  "laneId": "ecobee-setup",
+  "angle": "Tracker",
+  "concept": "Ecobee Setup Helper",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "eero-wifi-guide-mcp",
+  "lane": "Eero Wifi",
+  "laneId": "eero-wifi",
+  "angle": "Tracker",
+  "concept": "Eero Wifi Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ego-mower-picker-mcp",
+  "lane": "Ego Mower",
+  "laneId": "ego-mower",
+  "angle": "Tracker",
+  "concept": "Ego Mower Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "elgato-stream-setup-mcp",
+  "lane": "Elgato Stream",
+  "laneId": "elgato-stream",
+  "angle": "Tracker",
+  "concept": "Elgato Stream Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "epson-ink-tracker-mcp",
+  "lane": "Epson Ink",
+  "laneId": "epson-ink",
+  "angle": "Tracker",
+  "concept": "Epson Ink Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "espn-score-tracker-mcp",
+  "lane": "Espn Score",
+  "laneId": "espn-score",
+  "angle": "Tracker",
+  "concept": "Espn Score Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "etsy-shop-finder-mcp",
+  "lane": "Etsy Shop",
+  "laneId": "etsy-shop",
+  "angle": "Tracker",
+  "concept": "Etsy Shop Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fedex-ship-tracker-mcp",
+  "lane": "Fedex Ship",
+  "laneId": "fedex-ship",
+  "angle": "Tracker",
+  "concept": "Fedex Ship Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fidelity-portfolio-tracker-mcp",
+  "lane": "Fidelity Portfolio",
+  "laneId": "fidelity-portfolio",
+  "angle": "Tracker",
+  "concept": "Fidelity Portfolio Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "firestone-tire-finder-mcp",
+  "lane": "Firestone Tire",
+  "laneId": "firestone-tire",
+  "angle": "Tracker",
+  "concept": "Firestone Tire Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ford-service-scheduler-mcp",
+  "lane": "Ford Service",
+  "laneId": "ford-service",
+  "angle": "Tracker",
+  "concept": "Ford Service Scheduler",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "frontier-fiber-checker-mcp",
+  "lane": "Frontier Fiber",
+  "laneId": "frontier-fiber",
+  "angle": "Tracker",
+  "concept": "Frontier Fiber Checker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "geico-quote-compare-mcp",
+  "lane": "Geico Quote",
+  "laneId": "geico-quote",
+  "angle": "Tracker",
+  "concept": "Geico Quote Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "generac-generator-guide-mcp",
+  "lane": "Generac Generator",
+  "laneId": "generac-generator",
+  "angle": "Tracker",
+  "concept": "Generac Generator Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "goodrx-coupon-finder-mcp",
+  "lane": "Goodrx Coupon",
+  "laneId": "goodrx-coupon",
+  "angle": "Tracker",
+  "concept": "Goodrx Coupon Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "gopro-video-guide-mcp",
+  "lane": "Gopro Video",
+  "laneId": "gopro-video",
+  "angle": "Tracker",
+  "concept": "Gopro Video Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "harley-ride-planner-mcp",
+  "lane": "Harley Ride",
+  "laneId": "harley-ride",
+  "angle": "Tracker",
+  "concept": "Harley Ride Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hasbro-game-night-mcp",
+  "lane": "Hasbro Game",
+  "laneId": "hasbro-game",
+  "angle": "Tracker",
+  "concept": "Hasbro Game Night",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hbo-max-watchlist-mcp",
+  "lane": "Hbo Max",
+  "laneId": "hbo-max",
+  "angle": "Tracker",
+  "concept": "Hbo Max Watchlist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hellofresh-menu-picker-mcp",
+  "lane": "Hellofresh Menu",
+  "laneId": "hellofresh-menu",
+  "angle": "Tracker",
+  "concept": "Hellofresh Menu Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hexclad-pan-guide-mcp",
+  "lane": "Hexclad Pan",
+  "laneId": "hexclad-pan",
+  "angle": "Tracker",
+  "concept": "Hexclad Pan Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hilton-booking-guide-mcp",
+  "lane": "Hilton Booking",
+  "laneId": "hilton-booking",
+  "angle": "Tracker",
+  "concept": "Hilton Booking Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hilton-event-planner-mcp",
+  "lane": "Hilton Event",
+  "laneId": "hilton-event",
+  "angle": "Tracker",
+  "concept": "Hilton Event Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hilton-honors-tracker-mcp",
+  "lane": "Hilton Honors",
+  "laneId": "hilton-honors",
+  "angle": "Tracker",
+  "concept": "Hilton Honors Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hilton-room-service-mcp",
+  "lane": "Hilton Room",
+  "laneId": "hilton-room",
+  "angle": "Tracker",
+  "concept": "Hilton Room Service",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hims-care-guide-mcp",
+  "lane": "Hims Care",
+  "laneId": "hims-care",
+  "angle": "Tracker",
+  "concept": "Hims Care Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hm-outfit-picker-mcp",
+  "lane": "Hm Outfit",
+  "laneId": "hm-outfit",
+  "angle": "Tracker",
+  "concept": "Hm Outfit Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hoa-dues-tracker-mcp",
+  "lane": "Hoa Dues",
+  "laneId": "hoa-dues",
+  "angle": "Tracker",
+  "concept": "Hoa Dues Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "home-depot-lumber-calculator-mcp",
+  "lane": "Home Depot",
+  "laneId": "home-depot",
+  "angle": "Tracker",
+  "concept": "Home Depot Lumber Calculator",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "home-depot-paint-matcher-mcp",
+  "lane": "Home Depot",
+  "laneId": "home-depot",
+  "angle": "Tracker",
+  "concept": "Home Depot Paint Matcher",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "home-depot-project-planner-mcp",
+  "lane": "Home Depot",
+  "laneId": "home-depot",
+  "angle": "Tracker",
+  "concept": "Home Depot Project Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "home-depot-tool-rental-mcp",
+  "lane": "Home Depot",
+  "laneId": "home-depot",
+  "angle": "Tracker",
+  "concept": "Home Depot Tool Rental",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "honda-service-scheduler-mcp",
+  "lane": "Honda Service",
+  "laneId": "honda-service",
+  "angle": "Tracker",
+  "concept": "Honda Service Scheduler",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hp-printer-ink-mcp",
+  "lane": "Hp Printer",
+  "laneId": "hp-printer",
+  "angle": "Tracker",
+  "concept": "Hp Printer Ink",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hr-block-appointment-scheduler-mcp",
+  "lane": "Hr Block",
+  "laneId": "hr-block",
+  "angle": "Tracker",
+  "concept": "Hr Block Appointment Scheduler",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hr-block-deduction-finder-mcp",
+  "lane": "Hr Block",
+  "laneId": "hr-block",
+  "angle": "Tracker",
+  "concept": "Hr Block Deduction Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hr-block-refund-tracker-mcp",
+  "lane": "Hr Block",
+  "laneId": "hr-block",
+  "angle": "Tracker",
+  "concept": "Hr Block Refund Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hr-block-tax-filing-guide-mcp",
+  "lane": "Hr Block",
+  "laneId": "hr-block",
+  "angle": "Tracker",
+  "concept": "Hr Block Tax Filing Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hulu-watchlist-picker-mcp",
+  "lane": "Hulu Watchlist",
+  "laneId": "hulu-watchlist",
+  "angle": "Tracker",
+  "concept": "Hulu Watchlist Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "humana-medicare-guide-mcp",
+  "lane": "Humana Medicare",
+  "laneId": "humana-medicare",
+  "angle": "Tracker",
+  "concept": "Humana Medicare Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hydro-flask-guide-mcp",
+  "lane": "Hydro Flask",
+  "laneId": "hydro-flask",
+  "angle": "Tracker",
+  "concept": "Hydro Flask Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hyperx-mic-guide-mcp",
+  "lane": "Hyperx Mic",
+  "laneId": "hyperx-mic",
+  "angle": "Tracker",
+  "concept": "Hyperx Mic Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ikea-delivery-tracker-mcp",
+  "lane": "Ikea Delivery",
+  "laneId": "ikea-delivery",
+  "angle": "Tracker",
+  "concept": "Ikea Delivery Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ikea-furniture-assembly-mcp",
+  "lane": "Ikea Furniture",
+  "laneId": "ikea-furniture",
+  "angle": "Tracker",
+  "concept": "Ikea Furniture Assembly",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ikea-room-planner-mcp",
+  "lane": "Ikea Room",
+  "laneId": "ikea-room",
+  "angle": "Tracker",
+  "concept": "Ikea Room Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ikea-stock-checker-mcp",
+  "lane": "Ikea Stock",
+  "laneId": "ikea-stock",
+  "angle": "Tracker",
+  "concept": "Ikea Stock Checker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "instacart-coupon-finder-mcp",
+  "lane": "Instacart Coupon",
+  "laneId": "instacart-coupon",
+  "angle": "Tracker",
+  "concept": "Instacart Coupon Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "instacart-delivery-scheduler-mcp",
+  "lane": "Instacart Delivery",
+  "laneId": "instacart-delivery",
+  "angle": "Tracker",
+  "concept": "Instacart Delivery Scheduler",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "instacart-grocery-list-mcp",
+  "lane": "Instacart Grocery",
+  "laneId": "instacart-grocery",
+  "angle": "Tracker",
+  "concept": "Instacart Grocery List",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "instacart-shopper-earnings-mcp",
+  "lane": "Instacart Shopper",
+  "laneId": "instacart-shopper",
+  "angle": "Tracker",
+  "concept": "Instacart Shopper Earnings",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "instant-pot-timer-mcp",
+  "lane": "Instant Pot",
+  "laneId": "instant-pot",
+  "angle": "Tracker",
+  "concept": "Instant Pot Timer",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "irobot-schedule-mcp",
+  "lane": "Irobot Schedule",
+  "laneId": "irobot-schedule",
+  "angle": "Tracker",
+  "concept": "Irobot Schedule",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "jeep-trail-guide-mcp",
+  "lane": "Jeep Trail",
+  "laneId": "jeep-trail",
+  "angle": "Tracker",
+  "concept": "Jeep Trail Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "jiffy-lube-service-reminder-mcp",
+  "lane": "Jiffy Lube",
+  "laneId": "jiffy-lube",
+  "angle": "Tracker",
+  "concept": "Jiffy Lube Service Reminder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "kaiser-appointment-booking-mcp",
+  "lane": "Kaiser Appointment",
+  "laneId": "kaiser-appointment",
+  "angle": "Tracker",
+  "concept": "Kaiser Appointment Booking",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "keurig-pod-picker-mcp",
+  "lane": "Keurig Pod",
+  "laneId": "keurig-pod",
+  "angle": "Tracker",
+  "concept": "Keurig Pod Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "kindle-reading-list-mcp",
+  "lane": "Kindle Reading",
+  "laneId": "kindle-reading",
+  "angle": "Tracker",
+  "concept": "Kindle Reading List",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "kitchenaid-mixer-guide-mcp",
+  "lane": "Kitchenaid Mixer",
+  "laneId": "kitchenaid-mixer",
+  "angle": "Tracker",
+  "concept": "Kitchenaid Mixer Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "kohler-toilet-picker-mcp",
+  "lane": "Kohler Toilet",
+  "laneId": "kohler-toilet",
+  "angle": "Tracker",
+  "concept": "Kohler Toilet Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "kraus-faucet-picker-mcp",
+  "lane": "Kraus Faucet",
+  "laneId": "kraus-faucet",
+  "angle": "Tracker",
+  "concept": "Kraus Faucet Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "kroger-coupon-finder-mcp",
+  "lane": "Kroger Coupon",
+  "laneId": "kroger-coupon",
+  "angle": "Tracker",
+  "concept": "Kroger Coupon Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "kroger-fuel-points-tracker-mcp",
+  "lane": "Kroger Fuel",
+  "laneId": "kroger-fuel",
+  "angle": "Tracker",
+  "concept": "Kroger Fuel Points Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "kroger-grocery-list-mcp",
+  "lane": "Kroger Grocery",
+  "laneId": "kroger-grocery",
+  "angle": "Tracker",
+  "concept": "Kroger Grocery List",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "kroger-pickup-scheduler-mcp",
+  "lane": "Kroger Pickup",
+  "laneId": "kroger-pickup",
+  "angle": "Tracker",
+  "concept": "Kroger Pickup Scheduler",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lawn-doctor-schedule-mcp",
+  "lane": "Lawn Doctor",
+  "laneId": "lawn-doctor",
+  "angle": "Tracker",
+  "concept": "Lawn Doctor Schedule",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "le-creuset-pot-picker-mcp",
+  "lane": "Le Creuset",
+  "laneId": "le-creuset",
+  "angle": "Tracker",
+  "concept": "Le Creuset Pot Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lego-build-guide-mcp",
+  "lane": "Lego Build",
+  "laneId": "lego-build",
+  "angle": "Tracker",
+  "concept": "Lego Build Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lego-set-finder-mcp",
+  "lane": "Lego Set",
+  "laneId": "lego-set",
+  "angle": "Tracker",
+  "concept": "Lego Set Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lennox-furnace-guide-mcp",
+  "lane": "Lennox Furnace",
+  "laneId": "lennox-furnace",
+  "angle": "Tracker",
+  "concept": "Lennox Furnace Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "liberty-mutual-quote-mcp",
+  "lane": "Liberty Mutual",
+  "laneId": "liberty-mutual",
+  "angle": "Tracker",
+  "concept": "Liberty Mutual Quote",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lodge-cast-iron-guide-mcp",
+  "lane": "Lodge Cast",
+  "laneId": "lodge-cast",
+  "angle": "Tracker",
+  "concept": "Lodge Cast Iron Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "logitech-keyboard-picker-mcp",
+  "lane": "Logitech Keyboard",
+  "laneId": "logitech-keyboard",
+  "angle": "Tracker",
+  "concept": "Logitech Keyboard Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lululemon-size-guide-mcp",
+  "lane": "Lululemon Size",
+  "laneId": "lululemon-size",
+  "angle": "Tracker",
+  "concept": "Lululemon Size Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lutron-dimmer-guide-mcp",
+  "lane": "Lutron Dimmer",
+  "laneId": "lutron-dimmer",
+  "angle": "Tracker",
+  "concept": "Lutron Dimmer Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "makita-drill-guide-mcp",
+  "lane": "Makita Drill",
+  "laneId": "makita-drill",
+  "angle": "Tracker",
+  "concept": "Makita Drill Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "marriott-booking-guide-mcp",
+  "lane": "Marriott Booking",
+  "laneId": "marriott-booking",
+  "angle": "Tracker",
+  "concept": "Marriott Booking Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "marriott-event-planner-mcp",
+  "lane": "Marriott Event",
+  "laneId": "marriott-event",
+  "angle": "Tracker",
+  "concept": "Marriott Event Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "marriott-rewards-tracker-mcp",
+  "lane": "Marriott Rewards",
+  "laneId": "marriott-rewards",
+  "angle": "Tracker",
+  "concept": "Marriott Rewards Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "marriott-room-upgrade-mcp",
+  "lane": "Marriott Room",
+  "laneId": "marriott-room",
+  "angle": "Tracker",
+  "concept": "Marriott Room Upgrade",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mattel-toy-picker-mcp",
+  "lane": "Mattel Toy",
+  "laneId": "mattel-toy",
+  "angle": "Tracker",
+  "concept": "Mattel Toy Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mcdonalds-deals-tracker-mcp",
+  "lane": "Mcdonalds Deals",
+  "laneId": "mcdonalds-deals",
+  "angle": "Tracker",
+  "concept": "Mcdonalds Deals Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mcdonalds-menu-nutrition-mcp",
+  "lane": "Mcdonalds Menu",
+  "laneId": "mcdonalds-menu",
+  "angle": "Tracker",
+  "concept": "Mcdonalds Menu Nutrition",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mcdonalds-order-tracker-mcp",
+  "lane": "Mcdonalds Order",
+  "laneId": "mcdonalds-order",
+  "angle": "Tracker",
+  "concept": "Mcdonalds Order Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mcdonalds-store-finder-mcp",
+  "lane": "Mcdonalds Store",
+  "laneId": "mcdonalds-store",
+  "angle": "Tracker",
+  "concept": "Mcdonalds Store Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "merry-maids-booking-mcp",
+  "lane": "Merry Maids",
+  "laneId": "merry-maids",
+  "angle": "Tracker",
+  "concept": "Merry Maids Booking",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "milwaukee-tool-tracker-mcp",
+  "lane": "Milwaukee Tool",
+  "laneId": "milwaukee-tool",
+  "angle": "Tracker",
+  "concept": "Milwaukee Tool Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mister-sparky-booking-mcp",
+  "lane": "Mister Sparky",
+  "laneId": "mister-sparky",
+  "angle": "Tracker",
+  "concept": "Mister Sparky Booking",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mlb-schedule-tracker-mcp",
+  "lane": "Mlb Schedule",
+  "laneId": "mlb-schedule",
+  "angle": "Tracker",
+  "concept": "Mlb Schedule Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "moen-faucet-finder-mcp",
+  "lane": "Moen Faucet",
+  "laneId": "moen-faucet",
+  "angle": "Tracker",
+  "concept": "Moen Faucet Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nascar-race-schedule-mcp",
+  "lane": "Nascar Race",
+  "laneId": "nascar-race",
+  "angle": "Tracker",
+  "concept": "Nascar Race Schedule",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nba-score-tracker-mcp",
+  "lane": "Nba Score",
+  "laneId": "nba-score",
+  "angle": "Tracker",
+  "concept": "Nba Score Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nespresso-pod-tracker-mcp",
+  "lane": "Nespresso Pod",
+  "laneId": "nespresso-pod",
+  "angle": "Tracker",
+  "concept": "Nespresso Pod Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nest-thermostat-guide-mcp",
+  "lane": "Nest Thermostat",
+  "laneId": "nest-thermostat",
+  "angle": "Tracker",
+  "concept": "Nest Thermostat Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "netflix-new-releases-mcp",
+  "lane": "Netflix New",
+  "laneId": "netflix-new",
+  "angle": "Tracker",
+  "concept": "Netflix New Releases",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "netflix-watchlist-picker-mcp",
+  "lane": "Netflix Watchlist",
+  "laneId": "netflix-watchlist",
+  "angle": "Tracker",
+  "concept": "Netflix Watchlist Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "netgear-wifi-guide-mcp",
+  "lane": "Netgear Wifi",
+  "laneId": "netgear-wifi",
+  "angle": "Tracker",
+  "concept": "Netgear Wifi Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nfl-schedule-tracker-mcp",
+  "lane": "Nfl Schedule",
+  "laneId": "nfl-schedule",
+  "angle": "Tracker",
+  "concept": "Nfl Schedule Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nhl-score-tracker-mcp",
+  "lane": "Nhl Score",
+  "laneId": "nhl-score",
+  "angle": "Tracker",
+  "concept": "Nhl Score Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nike-shoe-finder-mcp",
+  "lane": "Nike Shoe",
+  "laneId": "nike-shoe",
+  "angle": "Tracker",
+  "concept": "Nike Shoe Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nikon-lens-guide-mcp",
+  "lane": "Nikon Lens",
+  "laneId": "nikon-lens",
+  "angle": "Tracker",
+  "concept": "Nikon Lens Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ninja-airfryer-cook-mcp",
+  "lane": "Ninja Airfryer",
+  "laneId": "ninja-airfryer",
+  "angle": "Tracker",
+  "concept": "Ninja Airfryer Cook",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "noom-meal-tracker-mcp",
+  "lane": "Noom Meal",
+  "laneId": "noom-meal",
+  "angle": "Tracker",
+  "concept": "Noom Meal Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nytimes-article-saver-mcp",
+  "lane": "Nytimes Article",
+  "laneId": "nytimes-article",
+  "angle": "Tracker",
+  "concept": "Nytimes Article Saver",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nzxt-pc-builder-mcp",
+  "lane": "Nzxt Pc",
+  "laneId": "nzxt-pc",
+  "angle": "Tracker",
+  "concept": "Nzxt Pc Builder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "one-hour-ac-repair-mcp",
+  "lane": "One Hour",
+  "laneId": "one-hour",
+  "angle": "Tracker",
+  "concept": "One Hour Ac Repair",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "orkin-inspection-booking-mcp",
+  "lane": "Orkin Inspection",
+  "laneId": "orkin-inspection",
+  "angle": "Tracker",
+  "concept": "Orkin Inspection Booking",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pandora-playlist-mcp",
+  "lane": "Pandora Playlist",
+  "laneId": "pandora-playlist",
+  "angle": "Tracker",
+  "concept": "Pandora Playlist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "peloton-bike-setup-guide-mcp",
+  "lane": "Peloton Bike",
+  "laneId": "peloton-bike",
+  "angle": "Tracker",
+  "concept": "Peloton Bike Setup Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "peloton-class-schedule-mcp",
+  "lane": "Peloton Class",
+  "laneId": "peloton-class",
+  "angle": "Tracker",
+  "concept": "Peloton Class Schedule",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "peloton-leaderboard-tracker-mcp",
+  "lane": "Peloton Leaderboard",
+  "laneId": "peloton-leaderboard",
+  "angle": "Tracker",
+  "concept": "Peloton Leaderboard Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "peloton-workout-picker-mcp",
+  "lane": "Peloton Workout",
+  "laneId": "peloton-workout",
+  "angle": "Tracker",
+  "concept": "Peloton Workout Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "penske-truck-rental-mcp",
+  "lane": "Penske Truck",
+  "laneId": "penske-truck",
+  "angle": "Tracker",
+  "concept": "Penske Truck Rental",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "petco-grooming-booking-mcp",
+  "lane": "Petco Grooming",
+  "laneId": "petco-grooming",
+  "angle": "Tracker",
+  "concept": "Petco Grooming Booking",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "petsmart-training-guide-mcp",
+  "lane": "Petsmart Training",
+  "laneId": "petsmart-training",
+  "angle": "Tracker",
+  "concept": "Petsmart Training Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "philips-hue-planner-mcp",
+  "lane": "Philips Hue",
+  "laneId": "philips-hue",
+  "angle": "Tracker",
+  "concept": "Philips Hue Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pirate-ship-compare-mcp",
+  "lane": "Pirate Ship",
+  "laneId": "pirate-ship",
+  "angle": "Tracker",
+  "concept": "Pirate Ship Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "planet-fitness-class-schedule-mcp",
+  "lane": "Planet Fitness",
+  "laneId": "planet-fitness",
+  "angle": "Tracker",
+  "concept": "Planet Fitness Class Schedule",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "planet-fitness-guest-pass-tracker-mcp",
+  "lane": "Planet Fitness",
+  "laneId": "planet-fitness",
+  "angle": "Tracker",
+  "concept": "Planet Fitness Guest Pass Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "planet-fitness-membership-guide-mcp",
+  "lane": "Planet Fitness",
+  "laneId": "planet-fitness",
+  "angle": "Tracker",
+  "concept": "Planet Fitness Membership Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "planet-fitness-workout-plan-mcp",
+  "lane": "Planet Fitness",
+  "laneId": "planet-fitness",
+  "angle": "Tracker",
+  "concept": "Planet Fitness Workout Plan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pods-moving-quote-mcp",
+  "lane": "Pods Moving",
+  "laneId": "pods-moving",
+  "angle": "Tracker",
+  "concept": "Pods Moving Quote",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "poshmark-closet-manager-mcp",
+  "lane": "Poshmark Closet",
+  "laneId": "poshmark-closet",
+  "angle": "Tracker",
+  "concept": "Poshmark Closet Manager",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "progressive-claim-tracker-mcp",
+  "lane": "Progressive Claim",
+  "laneId": "progressive-claim",
+  "angle": "Tracker",
+  "concept": "Progressive Claim Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "rain-bird-zone-mcp",
+  "lane": "Rain Bird",
+  "laneId": "rain-bird",
+  "angle": "Tracker",
+  "concept": "Rain Bird Zone",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "razer-headset-guide-mcp",
+  "lane": "Razer Headset",
+  "laneId": "razer-headset",
+  "angle": "Tracker",
+  "concept": "Razer Headset Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "redfin-tour-scheduler-mcp",
+  "lane": "Redfin Tour",
+  "laneId": "redfin-tour",
+  "angle": "Tracker",
+  "concept": "Redfin Tour Scheduler",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ring-doorbell-setup-mcp",
+  "lane": "Ring Doorbell",
+  "laneId": "ring-doorbell",
+  "angle": "Tracker",
+  "concept": "Ring Doorbell Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "roborock-map-guide-mcp",
+  "lane": "Roborock Map",
+  "laneId": "roborock-map",
+  "angle": "Tracker",
+  "concept": "Roborock Map Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "rover-sitter-finder-mcp",
+  "lane": "Rover Sitter",
+  "laneId": "rover-sitter",
+  "angle": "Tracker",
+  "concept": "Rover Sitter Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ryobi-tool-guide-mcp",
+  "lane": "Ryobi Tool",
+  "laneId": "ryobi-tool",
+  "angle": "Tracker",
+  "concept": "Ryobi Tool Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "safelite-windshield-booking-mcp",
+  "lane": "Safelite Windshield",
+  "laneId": "safelite-windshield",
+  "angle": "Tracker",
+  "concept": "Safelite Windshield Booking",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "schwab-account-guide-mcp",
+  "lane": "Schwab Account",
+  "laneId": "schwab-account",
+  "angle": "Tracker",
+  "concept": "Schwab Account Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sephora-shade-matcher-mcp",
+  "lane": "Sephora Shade",
+  "laneId": "sephora-shade",
+  "angle": "Tracker",
+  "concept": "Sephora Shade Matcher",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "servpro-cleanup-guide-mcp",
+  "lane": "Servpro Cleanup",
+  "laneId": "servpro-cleanup",
+  "angle": "Tracker",
+  "concept": "Servpro Cleanup Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "shark-vacuum-compare-mcp",
+  "lane": "Shark Vacuum",
+  "laneId": "shark-vacuum",
+  "angle": "Tracker",
+  "concept": "Shark Vacuum Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sherwin-williams-paint-mcp",
+  "lane": "Sherwin Williams",
+  "laneId": "sherwin-williams",
+  "angle": "Tracker",
+  "concept": "Sherwin Williams Paint",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "shun-knife-guide-mcp",
+  "lane": "Shun Knife",
+  "laneId": "shun-knife",
+  "angle": "Tracker",
+  "concept": "Shun Knife Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "shutterfly-photo-book-mcp",
+  "lane": "Shutterfly Photo",
+  "laneId": "shutterfly-photo",
+  "angle": "Tracker",
+  "concept": "Shutterfly Photo Book",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "silhouette-cut-guide-mcp",
+  "lane": "Silhouette Cut",
+  "laneId": "silhouette-cut",
+  "angle": "Tracker",
+  "concept": "Silhouette Cut Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "simplisafe-setup-mcp",
+  "lane": "Simplisafe Setup",
+  "laneId": "simplisafe-setup",
+  "angle": "Tracker",
+  "concept": "Simplisafe Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "siriusxm-channel-guide-mcp",
+  "lane": "Siriusxm Channel",
+  "laneId": "siriusxm-channel",
+  "angle": "Tracker",
+  "concept": "Siriusxm Channel Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "snapfish-print-order-mcp",
+  "lane": "Snapfish Print",
+  "laneId": "snapfish-print",
+  "angle": "Tracker",
+  "concept": "Snapfish Print Order",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sofi-loan-compare-mcp",
+  "lane": "Sofi Loan",
+  "laneId": "sofi-loan",
+  "angle": "Tracker",
+  "concept": "Sofi Loan Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sonos-setup-guide-mcp",
+  "lane": "Sonos Setup",
+  "laneId": "sonos-setup",
+  "angle": "Tracker",
+  "concept": "Sonos Setup Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "spectrum-bill-explainer-mcp",
+  "lane": "Spectrum Bill",
+  "laneId": "spectrum-bill",
+  "angle": "Tracker",
+  "concept": "Spectrum Bill Explainer",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "spotify-playlist-builder-mcp",
+  "lane": "Spotify Playlist",
+  "laneId": "spotify-playlist",
+  "angle": "Tracker",
+  "concept": "Spotify Playlist Builder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "stamps-postage-mcp",
+  "lane": "Stamps Postage",
+  "laneId": "stamps-postage",
+  "angle": "Tracker",
+  "concept": "Stamps Postage",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "stanley-cup-finder-mcp",
+  "lane": "Stanley Cup",
+  "laneId": "stanley-cup",
+  "angle": "Tracker",
+  "concept": "Stanley Cup Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "stanley-steemer-booking-mcp",
+  "lane": "Stanley Steemer",
+  "laneId": "stanley-steemer",
+  "angle": "Tracker",
+  "concept": "Stanley Steemer Booking",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "starbucks-drink-customizer-mcp",
+  "lane": "Starbucks Drink",
+  "laneId": "starbucks-drink",
+  "angle": "Tracker",
+  "concept": "Starbucks Drink Customizer",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "starbucks-order-ahead-mcp",
+  "lane": "Starbucks Order",
+  "laneId": "starbucks-order",
+  "angle": "Tracker",
+  "concept": "Starbucks Order Ahead",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "starbucks-rewards-tracker-mcp",
+  "lane": "Starbucks Rewards",
+  "laneId": "starbucks-rewards",
+  "angle": "Tracker",
+  "concept": "Starbucks Rewards Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "starbucks-store-finder-mcp",
+  "lane": "Starbucks Store",
+  "laneId": "starbucks-store",
+  "angle": "Tracker",
+  "concept": "Starbucks Store Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "state-farm-agent-finder-mcp",
+  "lane": "State Farm",
+  "laneId": "state-farm",
+  "angle": "Tracker",
+  "concept": "State Farm Agent Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "state-farm-claim-filer-mcp",
+  "lane": "State Farm",
+  "laneId": "state-farm",
+  "angle": "Tracker",
+  "concept": "State Farm Claim Filer",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "state-farm-policy-tracker-mcp",
+  "lane": "State Farm",
+  "laneId": "state-farm",
+  "angle": "Tracker",
+  "concept": "State Farm Policy Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "state-farm-quote-compare-mcp",
+  "lane": "State Farm",
+  "laneId": "state-farm",
+  "angle": "Tracker",
+  "concept": "State Farm Quote Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "steelseries-audio-mcp",
+  "lane": "Steelseries Audio",
+  "laneId": "steelseries-audio",
+  "angle": "Tracker",
+  "concept": "Steelseries Audio",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sunrun-solar-guide-mcp",
+  "lane": "Sunrun Solar",
+  "laneId": "sunrun-solar",
+  "angle": "Tracker",
+  "concept": "Sunrun Solar Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "taskrabbit-task-poster-mcp",
+  "lane": "Taskrabbit Task",
+  "laneId": "taskrabbit-task",
+  "angle": "Tracker",
+  "concept": "Taskrabbit Task Poster",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "terminix-pest-plan-mcp",
+  "lane": "Terminix Pest",
+  "laneId": "terminix-pest",
+  "angle": "Tracker",
+  "concept": "Terminix Pest Plan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tesla-charging-map-mcp",
+  "lane": "Tesla Charging",
+  "laneId": "tesla-charging",
+  "angle": "Tracker",
+  "concept": "Tesla Charging Map",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tesla-solar-quote-mcp",
+  "lane": "Tesla Solar",
+  "laneId": "tesla-solar",
+  "angle": "Tracker",
+  "concept": "Tesla Solar Quote",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "thredup-sell-guide-mcp",
+  "lane": "Thredup Sell",
+  "laneId": "thredup-sell",
+  "angle": "Tracker",
+  "concept": "Thredup Sell Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "thumbtack-pro-finder-mcp",
+  "lane": "Thumbtack Pro",
+  "laneId": "thumbtack-pro",
+  "angle": "Tracker",
+  "concept": "Thumbtack Pro Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tmobile-coverage-checker-mcp",
+  "lane": "Tmobile Coverage",
+  "laneId": "tmobile-coverage",
+  "angle": "Tracker",
+  "concept": "Tmobile Coverage Checker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "toro-sprinkler-planner-mcp",
+  "lane": "Toro Sprinkler",
+  "laneId": "toro-sprinkler",
+  "angle": "Tracker",
+  "concept": "Toro Sprinkler Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "toyota-maintenance-tracker-mcp",
+  "lane": "Toyota Maintenance",
+  "laneId": "toyota-maintenance",
+  "angle": "Tracker",
+  "concept": "Toyota Maintenance Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tp-link-mesh-setup-mcp",
+  "lane": "Tp Link",
+  "laneId": "tp-link",
+  "angle": "Tracker",
+  "concept": "Tp Link Mesh Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "traeger-pellet-guide-mcp",
+  "lane": "Traeger Pellet",
+  "laneId": "traeger-pellet",
+  "angle": "Tracker",
+  "concept": "Traeger Pellet Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "trane-ac-picker-mcp",
+  "lane": "Trane Ac",
+  "laneId": "trane-ac",
+  "angle": "Tracker",
+  "concept": "Trane Ac Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "trugreen-lawn-plan-mcp",
+  "lane": "Trugreen Lawn",
+  "laneId": "trugreen-lawn",
+  "angle": "Tracker",
+  "concept": "Trugreen Lawn Plan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "turbotax-deduction-finder-mcp",
+  "lane": "Turbotax Deduction",
+  "laneId": "turbotax-deduction",
+  "angle": "Tracker",
+  "concept": "Turbotax Deduction Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "turbotax-filing-guide-mcp",
+  "lane": "Turbotax Filing",
+  "laneId": "turbotax-filing",
+  "angle": "Tracker",
+  "concept": "Turbotax Filing Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "turbotax-refund-tracker-mcp",
+  "lane": "Turbotax Refund",
+  "laneId": "turbotax-refund",
+  "angle": "Tracker",
+  "concept": "Turbotax Refund Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "turbotax-vs-cpa-compare-mcp",
+  "lane": "Turbotax Vs",
+  "laneId": "turbotax-vs",
+  "angle": "Tracker",
+  "concept": "Turbotax Vs Cpa Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ufc-fight-card-mcp",
+  "lane": "Ufc Fight",
+  "laneId": "ufc-fight",
+  "angle": "Tracker",
+  "concept": "Ufc Fight Card",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "uhaul-box-picker-mcp",
+  "lane": "Uhaul Box",
+  "laneId": "uhaul-box",
+  "angle": "Tracker",
+  "concept": "Uhaul Box Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "uhaul-moving-checklist-mcp",
+  "lane": "Uhaul Moving",
+  "laneId": "uhaul-moving",
+  "angle": "Tracker",
+  "concept": "Uhaul Moving Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "uhaul-storage-unit-finder-mcp",
+  "lane": "Uhaul Storage",
+  "laneId": "uhaul-storage",
+  "angle": "Tracker",
+  "concept": "Uhaul Storage Unit Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "uhaul-trailer-size-picker-mcp",
+  "lane": "Uhaul Trailer",
+  "laneId": "uhaul-trailer",
+  "angle": "Tracker",
+  "concept": "Uhaul Trailer Size Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "uhaul-truck-rental-guide-mcp",
+  "lane": "Uhaul Truck",
+  "laneId": "uhaul-truck",
+  "angle": "Tracker",
+  "concept": "Uhaul Truck Rental Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ulta-rewards-tracker-mcp",
+  "lane": "Ulta Rewards",
+  "laneId": "ulta-rewards",
+  "angle": "Tracker",
+  "concept": "Ulta Rewards Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "uniqlo-size-guide-mcp",
+  "lane": "Uniqlo Size",
+  "laneId": "uniqlo-size",
+  "angle": "Tracker",
+  "concept": "Uniqlo Size Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ups-ship-estimate-mcp",
+  "lane": "Ups Ship",
+  "laneId": "ups-ship",
+  "angle": "Tracker",
+  "concept": "Ups Ship Estimate",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "usps-postage-guide-mcp",
+  "lane": "Usps Postage",
+  "laneId": "usps-postage",
+  "angle": "Tracker",
+  "concept": "Usps Postage Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "vanguard-fund-picker-mcp",
+  "lane": "Vanguard Fund",
+  "laneId": "vanguard-fund",
+  "angle": "Tracker",
+  "concept": "Vanguard Fund Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "venmo-business-guide-mcp",
+  "lane": "Venmo Business",
+  "laneId": "venmo-business",
+  "angle": "Tracker",
+  "concept": "Venmo Business Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "venmo-payment-tracker-mcp",
+  "lane": "Venmo Payment",
+  "laneId": "venmo-payment",
+  "angle": "Tracker",
+  "concept": "Venmo Payment Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "venmo-split-bill-mcp",
+  "lane": "Venmo Split",
+  "laneId": "venmo-split",
+  "angle": "Tracker",
+  "concept": "Venmo Split Bill",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "verizon-plan-compare-mcp",
+  "lane": "Verizon Plan",
+  "laneId": "verizon-plan",
+  "angle": "Tracker",
+  "concept": "Verizon Plan Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "victorinox-knife-guide-mcp",
+  "lane": "Victorinox Knife",
+  "laneId": "victorinox-knife",
+  "angle": "Tracker",
+  "concept": "Victorinox Knife Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "vista-print-card-mcp",
+  "lane": "Vista Print",
+  "laneId": "vista-print",
+  "angle": "Tracker",
+  "concept": "Vista Print Card",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "vitamix-recipe-picker-mcp",
+  "lane": "Vitamix Recipe",
+  "laneId": "vitamix-recipe",
+  "angle": "Tracker",
+  "concept": "Vitamix Recipe Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "vivint-security-setup-mcp",
+  "lane": "Vivint Security",
+  "laneId": "vivint-security",
+  "angle": "Tracker",
+  "concept": "Vivint Security Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "walgreens-clinic-booking-mcp",
+  "lane": "Walgreens Clinic",
+  "laneId": "walgreens-clinic",
+  "angle": "Tracker",
+  "concept": "Walgreens Clinic Booking",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "walgreens-deals-tracker-mcp",
+  "lane": "Walgreens Deals",
+  "laneId": "walgreens-deals",
+  "angle": "Tracker",
+  "concept": "Walgreens Deals Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "walgreens-photo-order-mcp",
+  "lane": "Walgreens Photo",
+  "laneId": "walgreens-photo",
+  "angle": "Tracker",
+  "concept": "Walgreens Photo Order",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "walgreens-prescription-refill-mcp",
+  "lane": "Walgreens Prescription",
+  "laneId": "walgreens-prescription",
+  "angle": "Tracker",
+  "concept": "Walgreens Prescription Refill",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "weber-grill-guide-mcp",
+  "lane": "Weber Grill",
+  "laneId": "weber-grill",
+  "angle": "Tracker",
+  "concept": "Weber Grill Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "whole-foods-deals-tracker-mcp",
+  "lane": "Whole Foods",
+  "laneId": "whole-foods",
+  "angle": "Tracker",
+  "concept": "Whole Foods Deals Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "whole-foods-delivery-scheduler-mcp",
+  "lane": "Whole Foods",
+  "laneId": "whole-foods",
+  "angle": "Tracker",
+  "concept": "Whole Foods Delivery Scheduler",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "whole-foods-grocery-list-mcp",
+  "lane": "Whole Foods",
+  "laneId": "whole-foods",
+  "angle": "Tracker",
+  "concept": "Whole Foods Grocery List",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "whole-foods-recipe-picker-mcp",
+  "lane": "Whole Foods",
+  "laneId": "whole-foods",
+  "angle": "Tracker",
+  "concept": "Whole Foods Recipe Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wsj-market-brief-mcp",
+  "lane": "Wsj Market",
+  "laneId": "wsj-market",
+  "angle": "Tracker",
+  "concept": "Wsj Market Brief",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wusthof-knife-picker-mcp",
+  "lane": "Wusthof Knife",
+  "laneId": "wusthof-knife",
+  "angle": "Tracker",
+  "concept": "Wusthof Knife Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wwe-event-schedule-mcp",
+  "lane": "Wwe Event",
+  "laneId": "wwe-event",
+  "angle": "Tracker",
+  "concept": "Wwe Event Schedule",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wyze-cam-guide-mcp",
+  "lane": "Wyze Cam",
+  "laneId": "wyze-cam",
+  "angle": "Tracker",
+  "concept": "Wyze Cam Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "xfinity-outage-tracker-mcp",
+  "lane": "Xfinity Outage",
+  "laneId": "xfinity-outage",
+  "angle": "Tracker",
+  "concept": "Xfinity Outage Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "yeti-cooler-picker-mcp",
+  "lane": "Yeti Cooler",
+  "laneId": "yeti-cooler",
+  "angle": "Tracker",
+  "concept": "Yeti Cooler Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "yeti-rambler-guide-mcp",
+  "lane": "Yeti Rambler",
+  "laneId": "yeti-rambler",
+  "angle": "Tracker",
+  "concept": "Yeti Rambler Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "zara-outfit-picker-mcp",
+  "lane": "Zara Outfit",
+  "laneId": "zara-outfit",
+  "angle": "Tracker",
+  "concept": "Zara Outfit Picker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "zelle-scam-safety-mcp",
+  "lane": "Zelle Scam",
+  "laneId": "zelle-scam",
+  "angle": "Tracker",
+  "concept": "Zelle Scam Safety",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "zelle-transfer-guide-mcp",
+  "lane": "Zelle Transfer",
+  "laneId": "zelle-transfer",
+  "angle": "Tracker",
+  "concept": "Zelle Transfer Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "zillow-home-value-mcp",
+  "lane": "Zillow Home",
+  "laneId": "zillow-home",
+  "angle": "Tracker",
+  "concept": "Zillow Home Value",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "zocdoc-appointment-finder-mcp",
+  "lane": "Zocdoc Appointment",
+  "laneId": "zocdoc-appointment",
+  "angle": "Tracker",
+  "concept": "Zocdoc Appointment Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ }
+]

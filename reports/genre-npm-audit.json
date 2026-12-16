@@ -1,0 +1,391 @@
+{
+  "terms": {
+    "medical": [
+      "evidence-mcp",
+      "@pipeworx/mcp-medical-codes",
+      "@cyanheads/medical-codes-mcp-server",
+      "medical-terminologies-mcp",
+      "@modelcontextprotocol/sdk",
+      "@yuancanxiao/mcp-medical-calc",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install",
+      "med-research-mcp",
+      "medical-mcp",
+      "@earendil-works/pi-mcp"
+    ],
+    "healthcare": [
+      "@mambalabsdev/mcp-healthcare-provider-npi-enricher",
+      "@easysolutions906/mcp-healthcare",
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@langcare/langcare-mcp-fhir",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install",
+      "@earendil-works/pi-mcp",
+      "mcp-remote",
+      "@iflow-mcp/healthcare-mcp-public",
+      "@zereight/mcp-gitlab",
+      "@ai-sdk/mcp",
+      "mcp-proxy",
+      "@langchain/mcp-adapters"
+    ],
+    "fhir": [
+      "@langcare/langcare-mcp-fhir",
+      "@modelcontextprotocol/sdk",
+      "mcp-fhir-tools",
+      "@modelcontextprotocol/client"
+    ],
+    "dicom": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server"
+    ],
+    "hl7": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@cosyte/cli",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server"
+    ],
+    "clinical": [
+      "@modelcontextprotocol/sdk",
+      "@langcare/langcare-mcp-fhir",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@mrfentmen/clinical-codes-mcp",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install",
+      "@earendil-works/pi-mcp",
+      "mcp-remote",
+      "@zereight/mcp-gitlab",
+      "@ai-sdk/mcp",
+      "mcp-proxy",
+      "@langchain/mcp-adapters",
+      "pi-mcp-adapter",
+      "@wonderwhy-er/desktop-commander",
+      "@mrfentmen/clinical-trials-mcp",
+      "pi-mcp-extension"
+    ],
+    "pharmacy": [
+      "rxlocal-mcp",
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@pharmadate/mcp",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install",
+      "@earendil-works/pi-mcp",
+      "mcp-remote",
+      "@zereight/mcp-gitlab",
+      "@ai-sdk/mcp",
+      "mcp-proxy",
+      "@langchain/mcp-adapters",
+      "pi-mcp-adapter",
+      "@wonderwhy-er/desktop-commander",
+      "pi-mcp-extension",
+      "@playwright/mcp"
+    ],
+    "nursing": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@pipeworx/mcp-fl-medicaid-rates",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install",
+      "@earendil-works/pi-mcp",
+      "mcp-remote",
+      "@zereight/mcp-gitlab",
+      "@ai-sdk/mcp",
+      "mcp-proxy",
+      "@langchain/mcp-adapters",
+      "pi-mcp-adapter",
+      "@wonderwhy-er/desktop-commander",
+      "pi-mcp-extension",
+      "@playwright/mcp",
+      "@posthog/mcp",
+      "hostinger-api-mcp",
+      "@lovable.dev/mcp-js",
+      "@hostinger/mcp"
+    ],
+    "ehr": [
+      "@lastehr/mcp",
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install",
+      "@earendil-works/pi-mcp",
+      "mcp-remote",
+      "@zereight/mcp-gitlab",
+      "@ai-sdk/mcp",
+      "mcp-proxy",
+      "@langchain/mcp-adapters",
+      "pi-mcp-adapter",
+      "@wonderwhy-er/desktop-commander",
+      "pi-mcp-extension"
+    ],
+    "radiology": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install",
+      "@earendil-works/pi-mcp",
+      "mcp-remote",
+      "@zereight/mcp-gitlab",
+      "@ai-sdk/mcp",
+      "mcp-proxy",
+      "@langchain/mcp-adapters",
+      "pi-mcp-adapter",
+      "@wonderwhy-er/desktop-commander",
+      "pi-mcp-extension",
+      "@playwright/mcp"
+    ]
+  },
+  "packages": [
+    {
+      "name": "evidence-mcp",
+      "description": "Forever Healthy Evidence MCP — medical literature research for agents: a local library of cited sources, claim verification, a cached fetch, and cached PubMed and ClinicalTrials.gov access",
+      "version": "0.2.43"
+    },
+    {
+      "name": "@pipeworx/mcp-medical-codes",
+      "description": "Medical codes MCP.",
+      "version": "0.2.1"
+    },
+    {
+      "name": "@cyanheads/medical-codes-mcp-server",
+      "description": "Decode, search, validate, and crosswalk US medical codes — ICD-10-CM, ICD-10-PCS, HCPCS Level II, RxNorm — over a bundled offline index via MCP. STDIO or Streamable HTTP.",
+      "version": "0.5.1"
+    },
+    {
+      "name": "medical-terminologies-mcp",
+      "description": "Unified MCP server for six medical terminologies (ICD-11, LOINC, RxNorm, MeSH, ATC, CID-10) with authoritative WHO ICD-10→ICD-11 mapping. 33 tools, hosted endpoint available, MIT.",
+      "version": "2.4.0"
+    },
+    {
+      "name": "@modelcontextprotocol/sdk",
+      "description": "Model Context Protocol implementation for TypeScript",
+      "version": "1.32.2"
+    },
+    {
+      "name": "@yuancanxiao/mcp-medical-calc",
+      "description": "Auditable MCP server with case-isolation gates and 12 perioperative medical calculators for Huawei Nexent.",
+      "version": "1.2.0"
+    },
+    {
+      "name": "@modelcontextprotocol/client",
+      "description": "Model Context Protocol implementation for TypeScript - Client package",
+      "version": "2.4.0"
+    },
+    {
+      "name": "@storybook/addon-mcp",
+      "description": "Help agents automatically write and test stories for your UI components",
+      "version": "10.6.7"
+    },
+    {
+      "name": "mcp-handler",
+      "description": "Framework-agnostic HTTP adapter for Model Context Protocol servers",
+      "version": "2.4.0"
+    },
+    {
+      "name": "@modelcontextprotocol/server",
+      "description": "Model Context Protocol implementation for TypeScript - Server package",
+      "version": "2.4.0"
+    },
+    {
+      "name": "@storybook/mcp",
+      "description": "MCP server that serves knowledge about your components based on your Storybook stories and documentation",
+      "version": "10.6.7"
+    },
+    {
+      "name": "@upstash/context7-mcp",
+      "description": "MCP server for Context7",
+      "version": "4.7.0"
+    },
+    {
+      "name": "@better-auth/mcp",
+      "description": "Model Context Protocol (MCP) plugin for Better Auth",
+      "version": "1.7.22"
+    },
+    {
+      "name": "agent-install",
+      "description": "Install SKILL.md files, MCP servers, and AGENTS.md guidance for any coding agent. Ships both a Node API and a CLI.",
+      "version": "0.0.8"
+    },
+    {
+      "name": "med-research-mcp",
+      "description": "Evidence-graded scientific literature search for AI agents — multi-database (PubMed, Europe PMC, ChinaXiv, RussiaRxiv), built for medical, clinical and supplementation research.",
+      "version": "0.7.1"
+    },
+    {
+      "name": "medical-mcp",
+      "description": "A Model Context Protocol (MCP) server that provides comprehensive medical information by querying multiple authoritative medical APIs including FDA, WHO, PubMed, and RxNorm.",
+      "version": "1.0.8"
+    },
+    {
+      "name": "@earendil-works/pi-mcp",
+      "description": "Standalone Model Context Protocol client for pi and other applications",
+      "version": "1.5.2"
+    },
+    {
+      "name": "@mambalabsdev/mcp-healthcare-provider-npi-enricher",
+      "description": "MCP server for Healthcare Provider NPI Enricher. Turn NPIs or provider names into NPI Registry records with taxonomy and practice address. Runs on Apify. Clay-ready output.",
+      "version": "1.0.2"
+    },
+    {
+      "name": "@easysolutions906/mcp-healthcare",
+      "description": "MCP server bundling healthcare data tools: ICD-10 codes, NPI provider lookup, NDC drug search, and DEA number validation",
+      "version": "1.1.3"
+    },
+    {
+      "name": "@langcare/langcare-mcp-fhir",
+      "description": "An MCP server written in Go that provides FHIR R4-compliant API access to EMR systems like Epic, Cerner, and Google Cloud Healthcare API",
+      "version": "2.5.0"
+    },
+    {
+      "name": "mcp-remote",
+      "description": "Remote proxy for Model Context Protocol, allowing local-only clients to connect to remote servers using oAuth",
+      "version": "0.16.6"
+    },
+    {
+      "name": "@iflow-mcp/healthcare-mcp-public",
+      "description": "Healthcare MCP Server for medical information access",
+      "version": "2.1.2"
+    },
+    {
+      "name": "@zereight/mcp-gitlab",
+      "description": "GitLab MCP server for projects, merge requests, issues, pipelines, wiki, releases, and more",
+      "version": "2.3.26"
+    },
+    {
+      "name": "@ai-sdk/mcp",
+      "description": "The **Model Context Protocol (MCP) client** for the [AI SDK](https://ai-sdk.dev/docs) lets you connect to MCP servers and use their tools with AI SDK functions like `generateText` and `streamText`.",
+      "version": "2.0.98"
+    },
+    {
+      "name": "mcp-proxy",
+      "description": "A TypeScript SSE proxy for MCP servers that use stdio transport.",
+      "version": "6.10.0"
+    },
+    {
+      "name": "@langchain/mcp-adapters",
+      "description": "LangChain.js adapters for Model Context Protocol (MCP)",
+      "version": "2.0.3"
+    },
+    {
+      "name": "mcp-fhir-tools",
+      "description": "Tools for adding FHIR capabilities to LLMs.",
+      "version": "1.0.1"
+    },
+    {
+      "name": "@cosyte/cli",
+      "description": "The Cosyte command line for Node.js and TypeScript: one command over HL7 v2, FHIR R4, X12, ASTM, NCPDP, C-CDA, DICOM, and MLLP, with HL7 v2 to FHIR conversion from transform, code mapping from terminology, and the cosyte-mcp MCP server for agents.",
+      "version": "0.1.12"
+    },
+    {
+      "name": "@mrfentmen/clinical-codes-mcp",
+      "description": "Look up LOINC lab codes, ICD-10-CM diagnoses and condition names from the NIH Clinical Tables API - keyless.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "pi-mcp-adapter",
+      "description": "MCP (Model Context Protocol) adapter extension for Pi coding agent",
+      "version": "7.0.1"
+    },
+    {
+      "name": "@wonderwhy-er/desktop-commander",
+      "description": "MCP server for terminal operations and file editing",
+      "version": "0.3.3"
+    },
+    {
+      "name": "@mrfentmen/clinical-trials-mcp",
+      "description": "ClinicalTrials.gov v2 API: trial search, sponsors, eligibility, sites and outcomes — keyless.",
+      "version": "1.0.1"
+    },
+    {
+      "name": "pi-mcp-extension",
+      "description": "Full-featured, lightweight MCP extension for the Pi coding agent: stdio, SSE & Streamable HTTP transports, OAuth 2.1 (PKCE + DCR), lazy/eager lifecycles — minimal dependencies, zero bloat.",
+      "version": "1.15.1"
+    },
+    {
+      "name": "rxlocal-mcp",
+      "description": "RxLocal (PioneerRx/RedSail) pharmacy patient-portal MCP server for Claude: prescriptions, refill options and pharmacy messages, plus confirm-gated refill requests and messages",
+      "version": "0.3.1"
+    },
+    {
+      "name": "@pharmadate/mcp",
+      "description": "Servidor MCP de Pharmadate: consulta el catalogo, valora y cursa pedidos y gestiona las farmacias de un partner desde Claude, ChatGPT, Cursor o cualquier cliente MCP. 19 herramientas sobre la API v1, stdio, Streamable HTTP y OAuth 2.1.",
+      "version": "0.1.1"
+    },
+    {
+      "name": "@playwright/mcp",
+      "description": "Playwright Tools for MCP",
+      "version": "0.0.85"
+    },
+    {
+      "name": "@pipeworx/mcp-fl-medicaid-rates",
+      "description": "Florida Medicaid rate schedules (Florida AHCA, Medicaid cost reimbursement).",
+      "version": "0.2.2"
+    },
+    {
+      "name": "@posthog/mcp",
+      "description": "PostHog SDK for Model Context Protocol (MCP) servers — tracks tool usage, intent, and identity",
+      "version": "1.2.1"
+    },
+    {
+      "name": "hostinger-api-mcp",
+      "description": "MCP server for Hostinger API",
+      "version": "3.40.0"
+    },
+    {
+      "name": "@lovable.dev/mcp-js",
+      "description": "Author MCP servers for Lovable apps. Declare tools with defineTool, register them in defineMcp, and a framework adapter (TanStack or Supabase Edge Functions) emits the route(s) at build time.",
+      "version": "3.5.0"
+    },
+    {
+      "name": "@hostinger/mcp",
+      "description": "MCP server for Hostinger API",
+      "version": "3.40.0"
+    },
+    {
+      "name": "@lastehr/mcp",
+      "description": "FHIR chart tools for MCP clients: read-only by default, with an opt-in elicitation-gated write profile where a human approves each proposed write.",
+      "version": "0.5.4"
+    }
+  ]
+}

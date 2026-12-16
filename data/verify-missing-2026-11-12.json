@@ -1,0 +1,1466 @@
+[
+  {
+    "name": "VSAM",
+    "core": "vsam",
+    "type": "legacy",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "IMS DB",
+    "core": "ims",
+    "type": "legacy",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "ims-mcp-client",
+        "description": "MCP client for Impact Moments RAG system - Search podcast transcripts and Ninety.io brand content vi"
+      },
+      {
+        "source": "github",
+        "name": "ShunL12324/imsg-mcp",
+        "description": "Forward iMessages to Cloudflare Worker + D1 via iOS Shortcuts, with MCP server for AI access"
+      },
+      {
+        "source": "github",
+        "name": "meghs315/imsdbMCP",
+        "description": "MCP that connects to a movie database for catch-up tool. "
+      },
+      {
+        "source": "github",
+        "name": "jongbeau/imsg-mcp",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "Adabas Natural",
+    "core": "adabas",
+    "type": "legacy",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "Teradata BTEQ",
+    "core": "teradata",
+    "type": "legacy",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "Teradata/teradata-mcp-server",
+        "description": "The community development of a MCP server for a Teradata database"
+      },
+      {
+        "source": "github",
+        "name": "drsalmanshahid/teradataMCP1",
+        "description": ""
+      },
+      {
+        "source": "github",
+        "name": "mintmcp/teradata-mcp",
+        "description": ""
+      },
+      {
+        "source": "github",
+        "name": "denismolin/teradata-mcp-minimal",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "Informatica PowerCenter",
+    "core": "informatica",
+    "type": "legacy",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "jpeckjr/informatica-mcp",
+        "description": "MCP server for Informatica cloud Agentic workflows"
+      }
+    ]
+  },
+  {
+    "name": "Ab Initio",
+    "core": "ab",
+    "type": "legacy",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@sellable/mcp",
+        "description": "Sellable MCP server for Claude Code, Codex, and Hermes campaign workflows"
+      },
+      {
+        "source": "npm",
+        "name": "@zereight/mcp-gitlab",
+        "description": "GitLab MCP server for projects, merge requests, issues, pipelines, wiki, releases, and more"
+      },
+      {
+        "source": "npm",
+        "name": "@lovable.dev/mcp-js",
+        "description": "Author MCP servers for Lovable apps. Declare tools with defineTool, register them in defineMcp, and "
+      },
+      {
+        "source": "github",
+        "name": "ahujasid/ableton-mcp",
+        "description": "Control Ableton Live with any LLM: create tracks, arrange clips & compose music via MCP"
+      }
+    ]
+  },
+  {
+    "name": "SSIS (dtsx)",
+    "core": "ssis",
+    "type": "legacy",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "dilovancelik/SSISTranslationMCPs",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "Oracle Reports",
+    "core": "oracle",
+    "type": "legacy",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@pipeworx/mcp-emoji-oracle",
+        "description": "emoji-oracle MCP — wraps StupidAPIs (keyless — no credential needed)"
+      },
+      {
+        "source": "npm",
+        "name": "@studious-xiaoyu/oracle-link",
+        "description": "Oracle MCP Query Server (Node.js) - Read-only SELECT via MCP"
+      },
+      {
+        "source": "npm",
+        "name": "@pipeworx/mcp-startup-oracle",
+        "description": "startup-oracle MCP — wraps StupidAPIs (keyless — no credential needed)"
+      },
+      {
+        "source": "npm",
+        "name": "oracle-mcp-v1",
+        "description": "Servidor MCP completo para Oracle Database com operações DDL, DML, DCL, monitoramento e auditoria"
+      }
+    ]
+  },
+  {
+    "name": "JD Edwards",
+    "core": "jd",
+    "type": "legacy",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@team-jd/mcp-project-explorer",
+        "description": "An MCP server for exploring project folders and analyzing imports/exports."
+      },
+      {
+        "source": "npm",
+        "name": "jd-intel-mcp",
+        "description": "MCP server for jd-intel. Your AI assistant fetches and reads full job descriptions across nine ATS p"
+      },
+      {
+        "source": "npm",
+        "name": "@orbiscend/jd-mcp",
+        "description": "MCP server for Jira — AI assistants manage issues with human-in-the-loop approval"
+      },
+      {
+        "source": "npm",
+        "name": "@flyengine/jd-drama-mcp",
+        "description": "MCP server for agent-safe JianDan AI short-drama workflows"
+      }
+    ]
+  },
+  {
+    "name": "Siebel",
+    "core": "siebel",
+    "type": "legacy",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "yanivshoval0104/siebel-mcp-gateway",
+        "description": "siebel-mcp-gateway"
+      }
+    ]
+  },
+  {
+    "name": "Guidewire",
+    "core": "guidewire",
+    "type": "legacy",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "jeremylongshore/guidewire-mcp-for-claude",
+        "description": "Works with the Guidewire InsuranceSuite (PolicyCenter, ClaimCenter, BillingCenter, etc.). Carrier-na"
+      }
+    ]
+  },
+  {
+    "name": "Duck Creek",
+    "core": "duck",
+    "type": "legacy",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@black-duck/mcp-server",
+        "description": "Black Duck MCP brings Signal's AI-powered security analysis directly into your development environme"
+      },
+      {
+        "source": "npm",
+        "name": "@2lab.ai/rubber-duck-mcp",
+        "description": "Prebuilt MCP server binary wrapper for rubber-duck-mcp"
+      },
+      {
+        "source": "npm",
+        "name": "duck-mcp",
+        "description": "Random duck photos. No key required."
+      },
+      {
+        "source": "npm",
+        "name": "duck-duck-mcp",
+        "description": "DuckDuckGo search implementation for Model Context Protocol (MCP)"
+      }
+    ]
+  },
+  {
+    "name": "Temenos T24",
+    "core": "temenos",
+    "type": "legacy",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "Murex",
+    "core": "murex",
+    "type": "legacy",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "Calypso trading",
+    "core": "calypso",
+    "type": "legacy",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@calypsohq/multimodal-rag-mcp-server",
+        "description": "MCP server for Calypso (AIcore) agents via OpenAI-compatible API."
+      },
+      {
+        "source": "github",
+        "name": "calypso-so/calypso-mcp-server",
+        "description": "Multimodal RAG for source-backed AI answers MCP Server"
+      }
+    ]
+  },
+  {
+    "name": "HP NonStop TAL",
+    "core": "nonstop",
+    "type": "legacy",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "Progress OpenEdge ABL",
+    "core": "openedge",
+    "type": "legacy",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "UniBasic / Pick",
+    "core": "unibasic",
+    "type": "legacy",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "HL7 v2",
+    "core": "hl7",
+    "type": "health",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "NCPDP pharmacy",
+    "core": "ncpdp",
+    "type": "health",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "SWIFT MT",
+    "core": "swift",
+    "type": "finance",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "swift-mcp",
+        "description": "MCP server for Swift and SwiftUI best practices"
+      },
+      {
+        "source": "npm",
+        "name": "automerge-swift-mcp",
+        "description": "MCP server for Automerge Swift skills, prompts, and vendored docs from any MCP-compatible AI coding "
+      },
+      {
+        "source": "github",
+        "name": "Cocoanetics/SwiftMCP",
+        "description": "Model Context Protocol Server for Swift"
+      },
+      {
+        "source": "github",
+        "name": "Compiler-Inc/SwiftMCP",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "NACHA ACH",
+    "core": "nacha",
+    "type": "finance",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "msuresh007/nacha-mcp",
+        "description": "An MCP (Model Context Protocol) server for parsing and validating NACHA/ACH files — structural + ari"
+      }
+    ]
+  },
+  {
+    "name": "syslog RFC5424",
+    "core": "syslog",
+    "type": "network",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "SNMP MIB",
+    "core": "snmp",
+    "type": "network",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "sdempsay/snmp-mcp",
+        "description": "Wrapper around snmpwalk to allow my mcp agents to be useful from AI"
+      },
+      {
+        "source": "github",
+        "name": "acato/snmp-mcp",
+        "description": "Vendor-neutral MCP server wrapping SNMP polling for read-only monitoring of any SNMP-speaking device"
+      }
+    ]
+  },
+  {
+    "name": "ASN.1",
+    "core": "asn",
+    "type": "network",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "ethaniel-jacoby/asn-mcp-docs",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "Cisco IOS config",
+    "core": "cisco",
+    "type": "network",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@calltelemetry/cisco-axl-mcp",
+        "description": "MCP server for Cisco CUCM AXL (SOAP) via cisco-axl"
+      },
+      {
+        "source": "npm",
+        "name": "@calltelemetry/cisco-cucm-mcp",
+        "description": "MCP server for CUCM operational debugging: DIME logs, AXL config, RIS device status, PerfMon counter"
+      },
+      {
+        "source": "npm",
+        "name": "@calltelemetry/cisco-phone-mcp",
+        "description": "MCP server for direct Cisco IP phone control and monitoring via built-in HTTP endpoints"
+      },
+      {
+        "source": "github",
+        "name": "very99/cisco-mcp",
+        "description": "🌐 A comprehensive MCP server for Cisco device management via SSH/Telnet. Execute commands and manag"
+      }
+    ]
+  },
+  {
+    "name": "Junos config",
+    "core": "junos",
+    "type": "network",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "Juniper/junos-mcp-server",
+        "description": "This is a Junos Model Context Protocol (MCP) Server project that provides a bridge between MCP-compa"
+      },
+      {
+        "source": "github",
+        "name": "dovel-pr17-validation/pr17r57-pypi-junos-mcp-server",
+        "description": "Dovel pr17r57 test mirror of Juniper/junos-mcp-server (temporary)"
+      },
+      {
+        "source": "github",
+        "name": "shigechika/junos-mcp",
+        "description": "MCP server for Juniper/JUNOS — show, upgrade with rollback, config push (commit confirmed) with safe"
+      },
+      {
+        "source": "github",
+        "name": "workfloworchestrator/junos-mcp-server",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "nftables rules",
+    "core": "nftables",
+    "type": "network",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "CAN DBC",
+    "core": "can",
+    "type": "embedded",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "vishalsachdev/canvas-mcp",
+        "description": "Canvas LMS MCP server — up to 102 tools and 8 agent skills for students & educators. Works with Clau"
+      },
+      {
+        "source": "github",
+        "name": "n00bvn/CanvasMCPClient",
+        "description": "Canvas MCP Client is an open-source, self-hostable dashboard application built around an infinite, z"
+      },
+      {
+        "source": "github",
+        "name": "boyuchengz/canvas-mcp",
+        "description": "Read-only MCP server that connects Claude, ChatGPT and other AI assistants to Canvas LMS."
+      },
+      {
+        "source": "github",
+        "name": "Longan-Labs/Longan_CAN_MCP2515",
+        "description": "Arduino Library for CAN Bed"
+      }
+    ]
+  },
+  {
+    "name": "ARINC 429",
+    "core": "arinc",
+    "type": "embedded",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "MIL-STD-1553",
+    "core": "mil",
+    "type": "embedded",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "8itlab/genshin-miliastra-mcp",
+        "description": "原神千星奇域 MCP 服务器：让 Claude、Cursor 等 AI 替你搭关卡、写节点图、自动试玩 | Unofficial MCP server for Genshin Impact's Mil"
+      },
+      {
+        "source": "github",
+        "name": "thwinter-ch/milkee-mcp",
+        "description": "MCP server for MILKEE Swiss accounting software"
+      },
+      {
+        "source": "github",
+        "name": "donkitchen/milk-mcp",
+        "description": "A TypeScript MCP server that uses Remember The Milk as persistent memory and task management for Cla"
+      },
+      {
+        "source": "github",
+        "name": "kwonsw812/mile-mcp",
+        "description": "마일 미팅 mcp"
+      }
+    ]
+  },
+  {
+    "name": "KNX",
+    "core": "knx",
+    "type": "embedded",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "registry",
+        "name": "io.github.NickoScope/nickol-knx-mcp",
+        "description": "Read-only KNX/ETS project auditor: validates a .knxproj and generates Home Assistant YAML"
+      },
+      {
+        "source": "github",
+        "name": "NickoScope/nickol-knx-mcp",
+        "description": "Design-time KNX/ETS assistant as an MCP server: validate (naming·DPT·status·Secure·Matter), repair ("
+      },
+      {
+        "source": "github",
+        "name": "knx-mcp/knx-mcp-community",
+        "description": "Community for KNX-MCP – the ETS App that lets AI assistants (Claude, Copilot, ChatGPT) work directly"
+      },
+      {
+        "source": "github",
+        "name": "tostmann/knxproject-mcp",
+        "description": "MCP server that keeps the record of a KNX installation for an AI agent: devices, group addresses, li"
+      }
+    ]
+  },
+  {
+    "name": "Z-Wave",
+    "core": "z",
+    "type": "embedded",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@mcp-z/mcp-gmail",
+        "description": "MCP server for Gmail integration with OAuth authentication, message search, batch operations, and Go"
+      },
+      {
+        "source": "npm",
+        "name": "@mcp-z/mcp-pdf",
+        "description": "MCP server for creative PDF generation with full emoji, Unicode, and offline support"
+      },
+      {
+        "source": "npm",
+        "name": "@mcp-z/mcp-drive",
+        "description": "MCP server for Google Drive integration with file operations, folder navigation, search capabilities"
+      },
+      {
+        "source": "npm",
+        "name": "@mcp-z/mcp-outlook",
+        "description": "MCP server for Outlook integration with OAuth authentication, message search, and batch operations"
+      }
+    ]
+  },
+  {
+    "name": "EAGLE CAD",
+    "core": "eagle",
+    "type": "embedded",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "eagle-mcp-server",
+        "description": "Eagle MCP server - A Model Context Protocol server for accessing Eagle image management tool APIs. P"
+      },
+      {
+        "source": "github",
+        "name": "tuki0918/eagle-mcp-server",
+        "description": "[MCP] A Model Context Protocol (MCP) server for Eagle.  Manages local media files (e.g., images, mp3"
+      },
+      {
+        "source": "github",
+        "name": "baimaomaomao556/eagleeye-mcp",
+        "description": "EagleEye MCP — pixel-accurate visual toolbox for Agents (screenshot, measure, OCR, regression)"
+      },
+      {
+        "source": "github",
+        "name": "chrismbori/eagles-mcp",
+        "description": "MCP server proxy for the Eagles Energy Management Portal"
+      }
+    ]
+  },
+  {
+    "name": "Device tree (DTS)",
+    "core": "device",
+    "type": "embedded",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "device-mcp-client",
+        "description": "Connect your computer to Device MCP applications"
+      },
+      {
+        "source": "npm",
+        "name": "@metamask/device-mcp",
+        "description": "MCP server for mobile device interaction — iOS (IDB), Android (ADB), and Appium/BrowserStack"
+      },
+      {
+        "source": "npm",
+        "name": "agent-device",
+        "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control m"
+      },
+      {
+        "source": "npm",
+        "name": "@beeos-ai/device-agent",
+        "description": "BeeOS device-agent — Android AI control agent (TypeScript) speaking ACP over Bridge WebSocket. Conne"
+      }
+    ]
+  },
+  {
+    "name": "Yocto recipe",
+    "core": "yocto",
+    "type": "embedded",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "Juan-Pablo-Espinosa/polarfire-yocto-mcp2518fd",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "AMBER MD",
+    "core": "amber",
+    "type": "science",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@unclick/amber-mcp",
+        "description": "Real-time Australian electricity spot prices and renewables data from Amber Electric. By UnClick (ht"
+      },
+      {
+        "source": "npm",
+        "name": "cyber-amber-mcp",
+        "description": "MCP server for AI agents — query hot/trending news articles, top stories, and topic-filtered trends "
+      },
+      {
+        "source": "github",
+        "name": "tcaceresm/AmberMCPBHelper",
+        "description": "Automatization of pre-processing steps of MCPB.py from AmberTools"
+      },
+      {
+        "source": "github",
+        "name": "gitakader/Amber-MCP",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "NAMD",
+    "core": "namd",
+    "type": "science",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "Quantum ESPRESSO",
+    "core": "quantum",
+    "type": "science",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@chkp/quantum-infra",
+        "description": "Shared infrastructure for Check Point Quantum Management MCP servers"
+      },
+      {
+        "source": "npm",
+        "name": "@chkp/quantum-management-mcp",
+        "description": "Official MCP server for Check Point Quantum Management"
+      },
+      {
+        "source": "github",
+        "name": "aaronsb/ibm-quantum-mcp",
+        "description": "MCP servers enabling AI assistants to perform quantum computing experiments using IBM Quantum hardwa"
+      },
+      {
+        "source": "github",
+        "name": "q-hardware-tii/tii-quantum-mcp",
+        "description": "MCP for circuit execution on cloud"
+      }
+    ]
+  },
+  {
+    "name": "VASP",
+    "core": "vasp",
+    "type": "science",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "registry",
+        "name": "io.github.RCOLKITT/vaspera-hardening",
+        "description": "Enterprise certification for codebases with multi-agent security, reliability, and quality audits"
+      },
+      {
+        "source": "registry",
+        "name": "io.github.RCOLKITT/vaspera-pm",
+        "description": "Verify docs against code, detect drift, and generate verified specs (MCP server)."
+      },
+      {
+        "source": "registry",
+        "name": "io.github.RCOLKITT/vasperamemory",
+        "description": "Persistent AI memory for coding assistants. 80+ tools for decisions, patterns, errors."
+      },
+      {
+        "source": "github",
+        "name": "NabKh/vasp-mcp",
+        "description": "MCP server to check VASP inputs before you submit and read the results after: convergence, energies,"
+      }
+    ]
+  },
+  {
+    "name": "Gaussian",
+    "core": "gaussian",
+    "type": "science",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "registry",
+        "name": "com.gaussian-beam/diffbeam",
+        "description": "Gaussian beam validation, simulation, component search, design links, and live workspaces."
+      },
+      {
+        "source": "github",
+        "name": "babygirldontcry/Gaussian-MCP",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "ORCA quantum chemistry",
+    "core": "orca",
+    "type": "science",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "orca-mcp",
+        "description": "External MCP server for controlling Orca (worktrees, sessions, orchestration)"
+      },
+      {
+        "source": "npm",
+        "name": "orca-cli-mcp",
+        "description": "MCP server that lets AI agents drive Orca (worktrees, coding agents, terminals) through the official"
+      },
+      {
+        "source": "npm",
+        "name": "@orcalang/orca-mcp-server",
+        "description": "LLM agents can now build verified state machines. Generate, parse, verify, and compile Orca state ma"
+      },
+      {
+        "source": "github",
+        "name": "MaxEllis/orcaslicer-mcp",
+        "description": "OrcaSlicer MCP — drive OrcaSlicer from Claude or any MCP client: load models, tune settings, slice, "
+      }
+    ]
+  },
+  {
+    "name": "NWChem",
+    "core": "nwchem",
+    "type": "science",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "CellML",
+    "core": "cellml",
+    "type": "science",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "NeuroML",
+    "core": "neuroml",
+    "type": "science",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "ANSYS APDL",
+    "core": "ansys",
+    "type": "science",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "knewnothing-git/ansys-mcp-server",
+        "description": "Comprehensive MCP server that can interface with various Ansys products"
+      },
+      {
+        "source": "github",
+        "name": "Bettertoo2/ansys-mcp-server",
+        "description": "ANSYS MCP Server - Fluent + Mechanical + Geometry with built-in TUI Command Skill"
+      },
+      {
+        "source": "github",
+        "name": "vorobjewsen30-max/ansys-mcp-server",
+        "description": "MCP server giving Claude Code CLI direct control over Ansys engineering simulations — CFD, FEA, mesh"
+      },
+      {
+        "source": "github",
+        "name": "CassiusXiang/ansys-mcp",
+        "description": "ANSYS 2026 R1 (MAPDL / Fluent / CFX) exposed as MCP servers for remote agents over Tailscale"
+      }
+    ]
+  },
+  {
+    "name": "LS-DYNA",
+    "core": "ls",
+    "type": "science",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "ls-mcp",
+        "description": "list and detect MCP servers and configurations"
+      },
+      {
+        "source": "npm",
+        "name": "@symbo.ls/mcp",
+        "description": "Symbols.app MCP — docs, code generation, publishing, CLI/SDK reference"
+      },
+      {
+        "source": "npm",
+        "name": "@apexdevtools/apex-ls-mcp",
+        "description": "NPX wrapper for Apex Language Server MCP (Model Context Protocol) server"
+      },
+      {
+        "source": "github",
+        "name": "oOo0oOo/lean-lsp-mcp",
+        "description": "Lean Theorem Prover MCP"
+      }
+    ]
+  },
+  {
+    "name": "Nastran BDF",
+    "core": "nastran",
+    "type": "science",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "CIF crystallography",
+    "core": "cif",
+    "type": "science",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "natural-eaglets/cifer-mcp-server",
+        "description": "MCP server + CLI giving AI agents (Hermes, OpenClaw, Claude, Cursor) quantum-resistant encryption vi"
+      }
+    ]
+  },
+  {
+    "name": "mmCIF",
+    "core": "mmcif",
+    "type": "science",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "SAM / BAM",
+    "core": "sam",
+    "type": "science",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@cliwant/mcp-sam-gov",
+        "description": "Most comprehensive keyless-first MCP server for US federal + state/local (SLED) contracting + spendi"
+      },
+      {
+        "source": "npm",
+        "name": "@itcustomsolution/sam-gov-mcp",
+        "description": "MCP server for searching SAM.gov contract opportunities (read-only, bring your own free SAM.gov API "
+      },
+      {
+        "source": "github",
+        "name": "aws-samples/sample-mcp-server-s3",
+        "description": ""
+      },
+      {
+        "source": "github",
+        "name": "ashitaprasad/sample-mcp-apps-chatflow",
+        "description": "Source for article \"How I built MCP Apps based Sales Analytics Agentic UI & deployed it on Amazon Be"
+      }
+    ]
+  },
+  {
+    "name": "VCF variants",
+    "core": "vcf",
+    "type": "science",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "vcf-orchestrator-mcp",
+        "description": "MCP server for VCF Operations Orchestrator (vRO) 9.x — embedded in VCF Automation or standalone. Spe"
+      },
+      {
+        "source": "npm",
+        "name": "vcf-automation-mcp",
+        "description": "MCP server for VCF Automation 9 (VM Apps organization) — one MCP tool per REST operation across ABX,"
+      },
+      {
+        "source": "npm",
+        "name": "@mgovedarov/mcp-vcf-orchestrator",
+        "description": "MCP server for VCF Automation Orchestrator — manage workflows, actions, configuration elements, and "
+      },
+      {
+        "source": "github",
+        "name": "giulianoberteo/vcf-mcp",
+        "description": "A local MCP server for VCF APIs (different specs available via Swagger REST specification)"
+      }
+    ]
+  },
+  {
+    "name": "Newick tree",
+    "core": "newick",
+    "type": "science",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "NEXUS phylogenetics",
+    "core": "nexus",
+    "type": "science",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "nexus-mcp-client",
+        "description": "Nexus MCP Client - Proxy for Claude Desktop to Nexus MCP Server"
+      },
+      {
+        "source": "npm",
+        "name": "nexus-mcp",
+        "description": "Nexus MCP server - Intelligent AI model search and discovery with OpenRouter integration"
+      },
+      {
+        "source": "npm",
+        "name": "@wazobiatech/nexus-mcp",
+        "description": "TypeScript SDK for Nexus MCP — HMAC middleware, server factory, and manifest generation"
+      },
+      {
+        "source": "npm",
+        "name": "veridion-nexus-mcp",
+        "description": "Veridion Nexus MCP server — GDPR Art. 44-49 runtime transfer enforcement for AI agents"
+      }
+    ]
+  },
+  {
+    "name": "CMX3600 EDL",
+    "core": "cmx3600",
+    "type": "media",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "AAF media",
+    "core": "aaf",
+    "type": "media",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "Final Cut Pro XML",
+    "core": "final",
+    "type": "media",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "elliotttate/finalcutpro-mcp",
+        "description": "MCP server for controlling Final Cut Pro with 99 tools - editing, AI features, 360/VR, color grading"
+      },
+      {
+        "source": "github",
+        "name": "The-INTJ/FinaleMCP",
+        "description": "MCP server for controlling the Finale music notation app via AI agents (RGP Lua bridge + FastMCP)"
+      },
+      {
+        "source": "github",
+        "name": "conssoto/finalMCPB",
+        "description": ""
+      },
+      {
+        "source": "github",
+        "name": "Michael-Abril/mcp-test-final",
+        "description": "Final MCP workflow test"
+      }
+    ]
+  },
+  {
+    "name": "Nuke .nk script",
+    "core": "nuke",
+    "type": "media",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "nuke-mcp-server",
+        "description": "The automotive knowledge graph. Fully normalized vehicle ontology at component resolution with prove"
+      },
+      {
+        "source": "github",
+        "name": "kleer001/nuke-mcp",
+        "description": "MCP server for Nuke: drive the compositor from Claude and other LLMs. 57 tools — node graph, 3D, dee"
+      },
+      {
+        "source": "github",
+        "name": "dughogan/nuke_mcp",
+        "description": "MCP Server and Tool code for Nuke"
+      },
+      {
+        "source": "github",
+        "name": "linchpinhq/nuke-mcp",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "MaterialX",
+    "core": "materialx",
+    "type": "media",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "OSL shader",
+    "core": "osl",
+    "type": "media",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "OSLC/oslc-mcp-server",
+        "description": "OSLC MCP server for AI/LLM integration"
+      },
+      {
+        "source": "github",
+        "name": "will-pang/osler-mcp",
+        "description": "Building a MCP Server for healthcare knowledge bases, starting with the Tuva Synthetic Dataset"
+      },
+      {
+        "source": "github",
+        "name": "x-PiXiu/MemOSLocalMcp",
+        "description": ""
+      },
+      {
+        "source": "github",
+        "name": "shirleyfyx/TheBlankOSL_mcp",
+        "description": "AI-driven Operating System control layer with the Model Context Protocol."
+      }
+    ]
+  },
+  {
+    "name": "Sketch file",
+    "core": "sketch",
+    "type": "media",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@tripsketch/trip-sketch-mcp",
+        "description": "Trip Sketch MCP Server - AI Assistant Integration"
+      },
+      {
+        "source": "npm",
+        "name": "sketch-mcp-server",
+        "description": "A server for processing Sketch files and generating code using MCP tools."
+      },
+      {
+        "source": "npm",
+        "name": "@stack-sketch/mcp",
+        "description": "Model Context Protocol server for StackSketch — read, create, and manage architecture diagrams from "
+      },
+      {
+        "source": "npm",
+        "name": "@szc-ft/sketch-mcp-server",
+        "description": "A server for processing Sketch files and generating code using MCP tools (forked with stdio protocol"
+      }
+    ]
+  },
+  {
+    "name": "UFO font",
+    "core": "ufo",
+    "type": "media",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@krauq/ufo-cli",
+        "description": "Pinned local file inspection, extraction and guarded edits for CLI and MCP. Linux x86_64."
+      },
+      {
+        "source": "github",
+        "name": "BishalTimalsina12/UForum-MCP",
+        "description": ""
+      },
+      {
+        "source": "github",
+        "name": "unclerico-1982/ufo-mcp",
+        "description": ""
+      },
+      {
+        "source": "github",
+        "name": "rhoegg/ufo-mcp-server",
+        "description": "MCP server for Dynatrace UFO"
+      }
+    ]
+  },
+  {
+    "name": "Glyphs font",
+    "core": "glyphs",
+    "type": "media",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "thierryc/Glyphs-mcp",
+        "description": "Glyphs app mcp server"
+      },
+      {
+        "source": "github",
+        "name": "nmassi/glyphs-mcp",
+        "description": "MCP bridge for AI-assisted type design in Glyphs"
+      },
+      {
+        "source": "github",
+        "name": "thierryc/glyphs-mcp-workshop",
+        "description": "Workshop materials and Glyphs MCP app project template — October 8, 2026 (preparation draft)"
+      },
+      {
+        "source": "github",
+        "name": "thierryc/glyphs3-to-glyphs4-skill",
+        "description": "Agent skill for migrating Glyphs 3 Python plug-ins to Glyphs 4 with Glyphs MCP documentation"
+      }
+    ]
+  },
+  {
+    "name": "Sibelius",
+    "core": "sibelius",
+    "type": "media",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "Finale music",
+    "core": "finale",
+    "type": "media",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "The-INTJ/FinaleMCP",
+        "description": "MCP server for controlling the Finale music notation app via AI agents (RGP Lua bridge + FastMCP)"
+      }
+    ]
+  },
+  {
+    "name": "DWG AutoCAD",
+    "core": "dwg",
+    "type": "aec",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@dmytro-prototypes/dwg-mcp-server",
+        "description": "DWG file format access for AI via MCP"
+      },
+      {
+        "source": "github",
+        "name": "bimwright/dwg-mcp",
+        "description": "MCP gateway for AutoCAD 2022-2027 - text reading, spatial clustering, translation rewriting, and cod"
+      },
+      {
+        "source": "github",
+        "name": "dimitrovakulenko/dwg-mcp-server",
+        "description": "DWG file format access for AI via MCP. Connect DWG files to Claude, ChatGPT, Codex, Cursor, and othe"
+      },
+      {
+        "source": "github",
+        "name": "Dutchworkz/dwg-mcp-demo",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "LandXML",
+    "core": "landxml",
+    "type": "aec",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "STEP AP242",
+    "core": "step",
+    "type": "aec",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "step-mcp-server",
+        "description": "MCP Server for Step (step.dev) execution reporting and analysis"
+      },
+      {
+        "source": "github",
+        "name": "step-security/stepsecurity-mcp",
+        "description": "Model Context Protocol (MCP) server for the StepSecurity platform"
+      },
+      {
+        "source": "github",
+        "name": "rodrigoramosrs/FlowStepMCP",
+        "description": "Bridge LLMs to end-users through notifications, confirmations, forms, and progress tracking across m"
+      },
+      {
+        "source": "github",
+        "name": "Daiyimo/Stepfun-mcp",
+        "description": "Stepfun-mcp，支持Search等功能"
+      }
+    ]
+  },
+  {
+    "name": "gbXML",
+    "core": "gbxml",
+    "type": "aec",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "Radiance lighting",
+    "core": "radiance",
+    "type": "aec",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "Sage Accounting",
+    "core": "sage",
+    "type": "business",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@alemdarlabs/sage-mcp",
+        "description": "Sage MCP server for Unreal Engine"
+      },
+      {
+        "source": "npm",
+        "name": "@wrongstack/sage-mcp",
+        "description": "WrongStack SAGE Memory as an MCP (Model Context Protocol) server: STDIO and loopback HTTP, additive "
+      },
+      {
+        "source": "npm",
+        "name": "oh-my-sage-mcp",
+        "description": "米家自动化极客版 MCP Server：在任意 AI Agent 里用说话的方式创建和修改米家中枢网关的自动化规则"
+      },
+      {
+        "source": "npm",
+        "name": "@lq0910/vuesage-mcp",
+        "description": "Vue Sage MCP Service"
+      }
+    ]
+  },
+  {
+    "name": "ADP payroll",
+    "core": "adp",
+    "type": "business",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@laiye-adp/mcp",
+        "description": "MCP server for Laiye ADP OpenAPI tools."
+      },
+      {
+        "source": "github",
+        "name": "ADPList/adplist-mcp",
+        "description": "Find and book an ADPList mentor through Claude — the official ADPList MCP server. Free to start; peo"
+      },
+      {
+        "source": "github",
+        "name": "CDataSoftware/adp-mcp-server-by-cdata",
+        "description": "This read-only MCP Server allows you to connect to ADP data from Claude Desktop through CData JDBC D"
+      },
+      {
+        "source": "github",
+        "name": "Laiye-ADP/adp-mcp",
+        "description": "Official Laiye ADP MCP Server: zero-code document parsing for mainstream MCP clients over Streamable"
+      }
+    ]
+  },
+  {
+    "name": "UKG Kronos",
+    "core": "ukg",
+    "type": "business",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "samurso/UKG-MCP",
+        "description": "Landing place for UKG Integration"
+      }
+    ]
+  },
+  {
+    "name": "Clover POS",
+    "core": "clover",
+    "type": "business",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@mseep/clover-mcp",
+        "description": "A Clover MCP server for interacting with Clover's API"
+      },
+      {
+        "source": "npm",
+        "name": "@nulib/clover-mcp",
+        "description": "A Node.js package that provides a ready-to-use [Clover IIIF Viewer](https://samvera-labs.github.io/c"
+      },
+      {
+        "source": "github",
+        "name": "nulib-labs/clover-mcp",
+        "description": "An MCP Resource UI wrapper for clover-iiif"
+      },
+      {
+        "source": "github",
+        "name": "BusyBee3333/clover-mcp-2026-complete",
+        "description": "MCP server for Clover API - Complete 2026 version with 100+ tools"
+      }
+    ]
+  },
+  {
+    "name": "Autotools",
+    "core": "autotools",
+    "type": "build",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "Premake",
+    "core": "premake",
+    "type": "build",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "Buck2",
+    "core": "buck2",
+    "type": "build",
+    "status": "missing",
+    "hits": []
+  },
+  {
+    "name": "Pants build",
+    "core": "pants",
+    "type": "build",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "github",
+        "name": "shoalsoft/shoalsoft-pants-mcp-plugin",
+        "description": "Model Context Protocol plugin for Pantsbuild"
+      }
+    ]
+  },
+  {
+    "name": "Waf build",
+    "core": "waf",
+    "type": "build",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@chkp/checkpoint-waf-mcp",
+        "description": "Check Point WAF MCP server for Check Point WAF management"
+      },
+      {
+        "source": "npm",
+        "name": "@chkp/cloudguard-waf-mcp",
+        "description": "DEPRECATED: renamed to @chkp/checkpoint-waf-mcp. This package is a tombstone and no longer functiona"
+      },
+      {
+        "source": "npm",
+        "name": "@f5devcentral/waf-mcp-remote",
+        "description": "WAF-aware proxy for Model Context Protocol streaming, converting WAF block pages into valid JSON-RPC"
+      },
+      {
+        "source": "github",
+        "name": "ThalesGroup/imperva-cloud-WAF-MCP-server",
+        "description": "MCP server for Imperva Cloud WAF"
+      }
+    ]
+  },
+  {
+    "name": "Ninja build",
+    "core": "ninja",
+    "type": "build",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "binary-ninja-mcp",
+        "description": "Model Context Protocol server for Binary Ninja - enables seamless integration of Binary Ninja's capa"
+      },
+      {
+        "source": "npm",
+        "name": "@vjeko.com/al-object-id-ninja-mcp",
+        "description": "MCP Server for AL Object ID Ninja - Assign and manage AL object IDs for Business Central development"
+      },
+      {
+        "source": "npm",
+        "name": "ninja-mcp-guard",
+        "description": "Security checks for MCP servers before you connect: supply chain, config, package code, prompt injec"
+      },
+      {
+        "source": "npm",
+        "name": "skill-ninja-mcp-server",
+        "description": "MCP Server for Agent Skill Ninja - Search, Install, and Manage Agent Skills"
+      }
+    ]
+  },
+  {
+    "name": "Bazel Starlark query",
+    "core": "bazel",
+    "type": "build",
+    "status": "missing",
+    "hits": [
+      {
+        "source": "npm",
+        "name": "@mseep/bazel-mcp-server",
+        "description": "MCP server for interacting with Bazel"
+      },
+      {
+        "source": "github",
+        "name": "nacgarg/bazel-mcp-server",
+        "description": "MCP server for Bazel"
+      },
+      {
+        "source": "github",
+        "name": "ewhauser/bazel-mcp",
+        "description": "MCP server for Bazel focused on token reduction"
+      },
+      {
+        "source": "github",
+        "name": "DebugSwift/XcodeBazelMCP",
+        "description": "MCP server and CLI for Bazel-based Apple platform development — tools for iOS, macOS, tvOS, watchOS,"
+      }
+    ]
+  }
+]

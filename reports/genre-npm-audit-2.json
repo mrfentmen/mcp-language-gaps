@@ -1,0 +1,1021 @@
+{
+  "terms": {
+    "medical": [
+      "evidence-mcp",
+      "@pipeworx/mcp-medical-codes",
+      "@cyanheads/medical-codes-mcp-server",
+      "medical-terminologies-mcp",
+      "@modelcontextprotocol/sdk",
+      "@yuancanxiao/mcp-medical-calc"
+    ],
+    "healthcare": [
+      "@mambalabsdev/mcp-healthcare-provider-npi-enricher",
+      "@easysolutions906/mcp-healthcare",
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp"
+    ],
+    "fhir": [
+      "@langcare/langcare-mcp-fhir"
+    ],
+    "dicom": [
+      "@modelcontextprotocol/sdk"
+    ],
+    "hl7": [
+      "@modelcontextprotocol/sdk"
+    ],
+    "clinical": [
+      "@modelcontextprotocol/sdk",
+      "@langcare/langcare-mcp-fhir",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@mrfentmen/clinical-codes-mcp",
+      "@storybook/mcp"
+    ],
+    "pharmacy": [
+      "rxlocal-mcp",
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@pharmadate/mcp",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp"
+    ],
+    "nursing": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@pipeworx/mcp-fl-medicaid-rates",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install"
+    ],
+    "ehr": [
+      "@lastehr/mcp",
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler"
+    ],
+    "radiology": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp"
+    ],
+    "pathology": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install"
+    ],
+    "veterinary": [
+      "@pipeworx/mcp-veterinary-fda",
+      "@modelcontextprotocol/sdk",
+      "@pipeworx/mcp-codex-mrl",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp"
+    ],
+    "dentistry": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install",
+      "@earendil-works/pi-mcp"
+    ],
+    "laboratory": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler"
+    ],
+    "genomics": [
+      "block-genomics-mcp",
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp"
+    ],
+    "fashion": [
+      "@modelcontextprotocol/sdk",
+      "polopan-products-mcp",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install"
+    ],
+    "clothing": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install",
+      "@earendil-works/pi-mcp"
+    ],
+    "apparel": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "armornglory-mcp-server",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install"
+    ],
+    "garment": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install",
+      "@earendil-works/pi-mcp"
+    ],
+    "sewing": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install",
+      "@earendil-works/pi-mcp"
+    ],
+    "textile": [],
+    "pattern making": [
+      "@modelcontextprotocol/sdk",
+      "@google-cloud/gcloud-mcp"
+    ],
+    "wardrobe": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp"
+    ],
+    "size chart": [
+      "@antv/mcp-server-chart"
+    ],
+    "jewelry": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "icebox-mcp"
+    ],
+    "cosmetics": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@mrfentmen/openbeautyfacts-mcp",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp"
+    ],
+    "footwear": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install",
+      "@earendil-works/pi-mcp"
+    ],
+    "legal": [
+      "@mambalabsdev/mcp-legal-entity-resolver",
+      "qcc-dsh-mcp-legal-oauth",
+      "mcp-legal-doc-analyzer",
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client"
+    ],
+    "accounting": [
+      "@xeroapi/xero-mcp-server",
+      "@modelcontextprotocol/sdk",
+      "@apideck/docs-mcp",
+      "@modelcontextprotocol/client"
+    ],
+    "real estate": [
+      "@pipeworx/mcp-altos",
+      "reel-estate-mcp",
+      "@iflow-mcp/zellerhaus-batchdata-mcp-real-estate",
+      "@webcrawl/mcp",
+      "@rundum-immo/real-estate-appraisal-mcp",
+      "@sugukuru/japan-real-estate-intel-mcp",
+      "@scavio/mcp-server"
+    ],
+    "agriculture": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@2sio/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp"
+    ],
+    "construction": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@ngrislain/ergo-mcp",
+      "@storybook/mcp"
+    ],
+    "logistics": [
+      "@mapbox/mcp-server",
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp"
+    ],
+    "insurance": [
+      "@pipeworx/mcp-insurance-denials",
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@waniwani/sdk",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp"
+    ],
+    "fitness": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp"
+    ],
+    "cooking": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "mcp-ptitchef",
+      "@upstash/context7-mcp",
+      "mcp-marmiton"
+    ],
+    "travel": [
+      "@pipeworx/mcp-travel-feeds",
+      "@pipeworx/mcp-travel-advisories",
+      "@modelcontextprotocol/sdk",
+      "@mapbox/mcp-server",
+      "@modelcontextprotocol/client",
+      "@cablate/mcp-google-map",
+      "@storybook/addon-mcp",
+      "mcp-handler"
+    ],
+    "education": [
+      "@pipeworx/mcp-education-feeds",
+      "@pipeworx/mcp-education-data",
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "uis-mcp-server"
+    ],
+    "music": [
+      "mcp-music-studio",
+      "@pipeworx/mcp-discogs",
+      "@iflow-mcp/linxule-mcp-music-studio",
+      "@modelcontextprotocol/sdk",
+      "@imgly/codesign-mcp",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp"
+    ],
+    "automotive": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp"
+    ],
+    "aviation": [
+      "@pipeworx/mcp-aviation-weather",
+      "@cyanheads/aviation-weather-mcp-server",
+      "@mrfentmen/aviation-weather-mcp",
+      "@vbotholemu/mcp-aviation-weather",
+      "@modelcontextprotocol/sdk",
+      "@mrfentmen/metar-mcp",
+      "@squawk/mcp",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler"
+    ],
+    "energy": [
+      "@pipeworx/mcp-energy-charts",
+      "@modelcontextprotocol/sdk",
+      "@cyanheads/eia-energy-mcp-server",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server"
+    ],
+    "geology": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install",
+      "@earendil-works/pi-mcp"
+    ],
+    "sports": [
+      "@pipeworx/mcp-thesportsdb",
+      "mcp-sports-hub",
+      "@pipeworx/mcp-sports-feeds",
+      "@pipeworx/mcp-sports-game-odds",
+      "@kynver-app/mcp-sports-betting",
+      "@modelcontextprotocol/sdk",
+      "@cyanheads/sports-mcp-server"
+    ],
+    "photography": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install",
+      "@pipeworx/mcp-design-feeds"
+    ],
+    "3d printing": [
+      "@meshy-ai/meshy-mcp-server",
+      "mcp-3d-printer-server",
+      "@upstash/context7-mcp",
+      "@currents/mcp"
+    ],
+    "robotics": [
+      "@agentic-robotics/mcp",
+      "@modelcontextprotocol/sdk",
+      "rdk-docs-mcp",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler"
+    ],
+    "manufacturing": [
+      "@modelcontextprotocol/sdk",
+      "pcbway-mcp-server",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp"
+    ],
+    "supply chain": [
+      "@agentdefenders/mcp-scan",
+      "easyeda-mcp-pro",
+      "@mintmark/census",
+      "@mintmark/core",
+      "@better-auth/mcp"
+    ],
+    "recruiting": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install",
+      "@earendil-works/pi-mcp"
+    ],
+    "tax": [
+      "shared-mcp-runtime",
+      "mcp-tax-cli",
+      "@pipeworx/mcp-tax-regulations",
+      "@theluckystrike/mcp-tax-calc",
+      "@modelcontextprotocol/sdk",
+      "tax-law-mcp",
+      "@invaro/opentax"
+    ],
+    "banking": [
+      "@pipeworx/mcp-banking-regulations",
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@foreverworks/mcp-enable-banking"
+    ],
+    "shipping": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server"
+    ],
+    "hotel": [
+      "@curless/hotel-storefront",
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@pricewin/dsh",
+      "@modelcontextprotocol/server"
+    ],
+    "mining": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@seed-ship/duckdb-mcp-native",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp"
+    ],
+    "forestry": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "@better-auth/mcp",
+      "agent-install"
+    ],
+    "fishing": [
+      "@modelcontextprotocol/sdk",
+      "@modelcontextprotocol/client",
+      "@storybook/addon-mcp",
+      "mcp-handler",
+      "@modelcontextprotocol/server",
+      "@pipeworx/mcp-global-fishing-watch",
+      "@storybook/mcp",
+      "@upstash/context7-mcp",
+      "tides-mcp",
+      "@better-auth/mcp"
+    ]
+  },
+  "packages": [
+    {
+      "name": "evidence-mcp",
+      "description": "Forever Healthy Evidence MCP — medical literature research for agents: a local library of cited sources, claim verification, a cached fetch, and cached PubMed and ClinicalTrials.gov access",
+      "version": "0.2.43"
+    },
+    {
+      "name": "@pipeworx/mcp-medical-codes",
+      "description": "Medical codes MCP.",
+      "version": "0.2.1"
+    },
+    {
+      "name": "@cyanheads/medical-codes-mcp-server",
+      "description": "Decode, search, validate, and crosswalk US medical codes — ICD-10-CM, ICD-10-PCS, HCPCS Level II, RxNorm — over a bundled offline index via MCP. STDIO or Streamable HTTP.",
+      "version": "0.5.1"
+    },
+    {
+      "name": "medical-terminologies-mcp",
+      "description": "Unified MCP server for six medical terminologies (ICD-11, LOINC, RxNorm, MeSH, ATC, CID-10) with authoritative WHO ICD-10→ICD-11 mapping. 33 tools, hosted endpoint available, MIT.",
+      "version": "2.4.0"
+    },
+    {
+      "name": "@modelcontextprotocol/sdk",
+      "description": "Model Context Protocol implementation for TypeScript",
+      "version": "1.32.2"
+    },
+    {
+      "name": "@yuancanxiao/mcp-medical-calc",
+      "description": "Auditable MCP server with case-isolation gates and 12 perioperative medical calculators for Huawei Nexent.",
+      "version": "1.2.0"
+    },
+    {
+      "name": "@mambalabsdev/mcp-healthcare-provider-npi-enricher",
+      "description": "MCP server for Healthcare Provider NPI Enricher. Turn NPIs or provider names into NPI Registry records with taxonomy and practice address. Runs on Apify. Clay-ready output.",
+      "version": "1.0.2"
+    },
+    {
+      "name": "@easysolutions906/mcp-healthcare",
+      "description": "MCP server bundling healthcare data tools: ICD-10 codes, NPI provider lookup, NDC drug search, and DEA number validation",
+      "version": "1.1.3"
+    },
+    {
+      "name": "@modelcontextprotocol/client",
+      "description": "Model Context Protocol implementation for TypeScript - Client package",
+      "version": "2.4.0"
+    },
+    {
+      "name": "@storybook/addon-mcp",
+      "description": "Help agents automatically write and test stories for your UI components",
+      "version": "10.6.7"
+    },
+    {
+      "name": "@langcare/langcare-mcp-fhir",
+      "description": "An MCP server written in Go that provides FHIR R4-compliant API access to EMR systems like Epic, Cerner, and Google Cloud Healthcare API",
+      "version": "2.5.0"
+    },
+    {
+      "name": "mcp-handler",
+      "description": "Framework-agnostic HTTP adapter for Model Context Protocol servers",
+      "version": "2.4.0"
+    },
+    {
+      "name": "@modelcontextprotocol/server",
+      "description": "Model Context Protocol implementation for TypeScript - Server package",
+      "version": "2.4.0"
+    },
+    {
+      "name": "@mrfentmen/clinical-codes-mcp",
+      "description": "Look up LOINC lab codes, ICD-10-CM diagnoses and condition names from the NIH Clinical Tables API - keyless.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "@storybook/mcp",
+      "description": "MCP server that serves knowledge about your components based on your Storybook stories and documentation",
+      "version": "10.6.7"
+    },
+    {
+      "name": "rxlocal-mcp",
+      "description": "RxLocal (PioneerRx/RedSail) pharmacy patient-portal MCP server for Claude: prescriptions, refill options and pharmacy messages, plus confirm-gated refill requests and messages",
+      "version": "0.3.1"
+    },
+    {
+      "name": "@pharmadate/mcp",
+      "description": "Servidor MCP de Pharmadate: consulta el catalogo, valora y cursa pedidos y gestiona las farmacias de un partner desde Claude, ChatGPT, Cursor o cualquier cliente MCP. 19 herramientas sobre la API v1, stdio, Streamable HTTP y OAuth 2.1.",
+      "version": "0.1.1"
+    },
+    {
+      "name": "@pipeworx/mcp-fl-medicaid-rates",
+      "description": "Florida Medicaid rate schedules (Florida AHCA, Medicaid cost reimbursement).",
+      "version": "0.2.2"
+    },
+    {
+      "name": "@upstash/context7-mcp",
+      "description": "MCP server for Context7",
+      "version": "4.7.0"
+    },
+    {
+      "name": "@better-auth/mcp",
+      "description": "Model Context Protocol (MCP) plugin for Better Auth",
+      "version": "1.7.22"
+    },
+    {
+      "name": "agent-install",
+      "description": "Install SKILL.md files, MCP servers, and AGENTS.md guidance for any coding agent. Ships both a Node API and a CLI.",
+      "version": "0.0.8"
+    },
+    {
+      "name": "@lastehr/mcp",
+      "description": "FHIR chart tools for MCP clients: read-only by default, with an opt-in elicitation-gated write profile where a human approves each proposed write.",
+      "version": "0.5.4"
+    },
+    {
+      "name": "@pipeworx/mcp-veterinary-fda",
+      "description": "Veterinary FDA MCP — openFDA Animal & Veterinary adverse events, pet/animal food & drug recalls (openFDA Enforcement Reports), and pet services nearby (OpenStreetMap via Overpass).",
+      "version": "0.2.1"
+    },
+    {
+      "name": "@pipeworx/mcp-codex-mrl",
+      "description": "Codex Alimentarius maximum residue limits — the internationally agreed legal ceilings for pesticide residues and veterinary drug residues in food, adopted by the FAO/WHO Codex Alimentarius Commission and used as the reference for food trade disputes.",
+      "version": "0.2.1"
+    },
+    {
+      "name": "@earendil-works/pi-mcp",
+      "description": "Standalone Model Context Protocol client for pi and other applications",
+      "version": "1.5.2"
+    },
+    {
+      "name": "block-genomics-mcp",
+      "description": "MCP server for Block Genomics (Nexus Protocol). Read tools are open to any agent; every write/build tool is gated on Bitcoin-native identity — sign a challenge with the wallet holding your .bitmap inscription (BIP-322) to receive a session token scoped to",
+      "version": "0.2.2"
+    },
+    {
+      "name": "polopan-products-mcp",
+      "description": "The premier Fashion & Apparel Model Context Protocol (MCP) server. Discover products, deconstruct outfit photos with AI bounding boxes, check real-time size stock, find 100% in-stock occasion looks, and generate 1-click checkout permalinks.",
+      "version": "1.7.0"
+    },
+    {
+      "name": "armornglory-mcp-server",
+      "description": "Official MCP server for ArmorNGlory: shop modern Christian streetwear and faith apparel from any AI assistant. Scripture trucker hats, Bible verse tees, Christian hoodies, EVA foam clogs, gym wear, and Christian gifts with 1-click checkout.",
+      "version": "1.2.0"
+    },
+    {
+      "name": "@google-cloud/gcloud-mcp",
+      "description": "Model Context Protocol (MCP) Server for interacting with GCP APIs",
+      "version": "0.5.3"
+    },
+    {
+      "name": "@antv/mcp-server-chart",
+      "description": "A Model Context Protocol server for generating charts using AntV. This is a TypeScript-based MCP server that provides chart generation capabilities. It allows you to create various types of charts through MCP tools.",
+      "version": "0.9.10"
+    },
+    {
+      "name": "icebox-mcp",
+      "description": "Query the Icebox Diamonds & Watches catalog: search diamond jewelry and watches, newest arrivals by type, enriched product details, price stats, below-median deals.",
+      "version": "1.0.6"
+    },
+    {
+      "name": "@mrfentmen/openbeautyfacts-mcp",
+      "description": "Open Beauty Facts cosmetics database: look products up by barcode, brand or search terms with ingredients - keyless.",
+      "version": "1.0.2"
+    },
+    {
+      "name": "@mambalabsdev/mcp-legal-entity-resolver",
+      "description": "MCP server for the Mamba Labs Legal Entity Resolver actor on Apify. Company domain in, the registered legal entity out: legal name, company number, jurisdiction, status, LEI and VAT number.",
+      "version": "1.4.1"
+    },
+    {
+      "name": "qcc-dsh-mcp-legal-oauth",
+      "description": "DeepSeek Harness 插件：一键 OAuth 授权连接企查查（Qichacha）法律数据 MCP（法律产品：法规/reg 案例） / One-click OAuth connect to Qichacha Legal MCP (regulation & case)",
+      "version": "0.1.5"
+    },
+    {
+      "name": "mcp-legal-doc-analyzer",
+      "description": "Domain-specific MCP tooling for legal document workflows",
+      "version": "1.0.1"
+    },
+    {
+      "name": "@xeroapi/xero-mcp-server",
+      "description": "MCP server implementation for Xero integration",
+      "version": "0.0.18"
+    },
+    {
+      "name": "@apideck/docs-mcp",
+      "description": "MCP server that lets agents search and retrieve your documentation at query time instead of relying on stale training data.",
+      "version": "0.4.1"
+    },
+    {
+      "name": "@pipeworx/mcp-altos",
+      "description": "Altos Research MCP — Real estate market intelligence",
+      "version": "0.2.1"
+    },
+    {
+      "name": "reel-estate-mcp",
+      "description": "Generate real estate listing videos from Claude, Cursor, and any MCP client — AI virtual staging, twilight photo edits, drone-style motion clips, voiceover, and rendered property videos for Instagram, TikTok, and YouTube. Official Reel Estate MCP server.",
+      "version": "0.4.1"
+    },
+    {
+      "name": "@iflow-mcp/zellerhaus-batchdata-mcp-real-estate",
+      "description": "Model Context Protocol (MCP) server for BatchData.io property and address APIs",
+      "version": "1.0.1"
+    },
+    {
+      "name": "@webcrawl/mcp",
+      "description": "MCP server for Webcrawl Anything: search, scrape, map, crawl, parse and monitor the web from your agent. Runs locally with no API key, or on webcrawl.app cloud.",
+      "version": "1.4.7"
+    },
+    {
+      "name": "@rundum-immo/real-estate-appraisal-mcp",
+      "description": "MCP server for German real-estate depreciation (AfA), Restnutzungsdauer and purchase-price allocation powered by AfAMax",
+      "version": "0.2.2"
+    },
+    {
+      "name": "@sugukuru/japan-real-estate-intel-mcp",
+      "description": "Japan real estate intelligence MCP - land price, transactions, population, zoning, vacancy, population projection, disaster risk, human flow, education, corporate location cross-analysis (10 prefectures: Aichi/Tokyo/Osaka/Fukuoka/Hokkaido/Kanagawa/Kyoto/H",
+      "version": "6.16.0"
+    },
+    {
+      "name": "@scavio/mcp-server",
+      "description": "MCP server connecting AI agents to Scavio: web search, page extraction, and structured e-commerce, social, travel, jobs, real-estate, app-store, ad-library and company-filing data. 493 tools across 73 platforms plus Extract, Company Enrich, site map, craw",
+      "version": "0.52.0"
+    },
+    {
+      "name": "@2sio/mcp",
+      "description": "MCP server for 2s.io — 575+ pay-per-call tools for AI agents — ground-truth data, AI gateway, and agent infra (storage, locks, queues, watchers). x402 USDC on Base/Solana, no API keys, upto usage billing, free trials.",
+      "version": "1.82.0"
+    },
+    {
+      "name": "@ngrislain/ergo-mcp",
+      "description": "Ergo construction MCP server with bundled native bridge and local WASM runtime",
+      "version": "0.5.16"
+    },
+    {
+      "name": "@mapbox/mcp-server",
+      "description": "Mapbox MCP server.",
+      "version": "0.18.0"
+    },
+    {
+      "name": "@pipeworx/mcp-insurance-denials",
+      "description": "US health-insurance claim denials and appeal outcomes, by insurer.",
+      "version": "0.2.1"
+    },
+    {
+      "name": "@waniwani/sdk",
+      "description": "MCP distribution SDK. Build sales funnels, lead generation, booking, and quote apps on top of your MCP server. Event tracking, flows, widgets, knowledge base.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "mcp-ptitchef",
+      "description": "MCP server for Ptitchef. Search recipes, browse the category tree, read one with its ingredients and method, rescale it, and cook from what is in the fridge. No API key required.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "mcp-marmiton",
+      "description": "MCP server for Marmiton. Search recipes, read ingredients and steps, and scale quantities to any number of servings. No API key required.",
+      "version": "2.2.0"
+    },
+    {
+      "name": "@pipeworx/mcp-travel-feeds",
+      "description": "Travel Feeds MCP.",
+      "version": "0.2.1"
+    },
+    {
+      "name": "@pipeworx/mcp-travel-advisories",
+      "description": "US Travel Advisories MCP.",
+      "version": "0.2.1"
+    },
+    {
+      "name": "@cablate/mcp-google-map",
+      "description": "18 Google Maps tools for AI agents — geocode, search, directions, weather, air quality, local rank tracking, map images via MCP server or standalone CLI",
+      "version": "0.0.69"
+    },
+    {
+      "name": "@pipeworx/mcp-education-feeds",
+      "description": "Education Feeds MCP.",
+      "version": "0.2.1"
+    },
+    {
+      "name": "@pipeworx/mcp-education-data",
+      "description": "Education Data MCP — US K-12 schools, districts, funding and child poverty.",
+      "version": "0.2.1"
+    },
+    {
+      "name": "uis-mcp-server",
+      "description": "UNESCO UIS education statistics MCP server — remote, for the UNESCO Institute for Statistics (UIS): ~5,000 indicators on education, science/R&D, culture and communication by country, region and year — hosted, nothing to install, no API key, with source UR",
+      "version": "1.9.0"
+    },
+    {
+      "name": "mcp-music-studio",
+      "description": "MCP music studio: ABC sheet music and Strudel live coding in interactive widgets, with 128 General MIDI instruments, Hydra visuals, music videos, live jam sessions with the AI, and player tools for browser agents.",
+      "version": "0.14.0"
+    },
+    {
+      "name": "@pipeworx/mcp-discogs",
+      "description": "Discogs MCP — music release / artist / label database",
+      "version": "0.2.1"
+    },
+    {
+      "name": "@iflow-mcp/linxule-mcp-music-studio",
+      "description": "Two-mode MCP music studio: scored composition (ABC notation) and live performance (Strudel). Interactive ext-apps UI with sheet music rendering, 30+ instruments, style presets, and live coding REPL.",
+      "version": "0.3.0"
+    },
+    {
+      "name": "@imgly/codesign-mcp",
+      "description": "A real design engine for your AI agent: generate designs, print-ready PDFs and videos with audio, over MCP.",
+      "version": "0.6.0"
+    },
+    {
+      "name": "@pipeworx/mcp-aviation-weather",
+      "description": "Aviation Weather MCP — METAR, TAF, PIREPs, AIRMET/SIGMET, station info",
+      "version": "0.2.1"
+    },
+    {
+      "name": "@cyanheads/aviation-weather-mcp-server",
+      "description": "Fetch METARs, TAFs, PIREPs, domestic/international SIGMETs and CWAs from NWS AWC via MCP. AIRMETs not served. STDIO or Streamable HTTP.",
+      "version": "0.7.1"
+    },
+    {
+      "name": "@mrfentmen/aviation-weather-mcp",
+      "description": "METAR and TAF aviation weather reports from the FAA and NWS. No key required.",
+      "version": "1.0.6"
+    },
+    {
+      "name": "@vbotholemu/mcp-aviation-weather",
+      "description": "MCP tool for aviation weather data — METAR reports, TAF forecasts, and nearby station lookup via L402 API",
+      "version": "1.0.0"
+    },
+    {
+      "name": "@mrfentmen/metar-mcp",
+      "description": "Live aviation weather from NOAA: current METAR observations, TAF forecasts and station records for airports worldwide - keyless.",
+      "version": "1.0.1"
+    },
+    {
+      "name": "@squawk/mcp",
+      "description": "Model Context Protocol server exposing squawk's aviation libraries as tools for LLM clients",
+      "version": "0.15.4"
+    },
+    {
+      "name": "@pipeworx/mcp-energy-charts",
+      "description": "Energy-Charts (Fraunhofer ISE) MCP — European electricity generation, prices, and capacity. Keyless public API at https://api.energy-charts.info.",
+      "version": "0.2.1"
+    },
+    {
+      "name": "@cyanheads/eia-energy-mcp-server",
+      "description": "Browse and query the U.S. Energy Information Administration API v2 — electricity, petroleum, natural gas, coal, forecasts, and more via MCP. STDIO or Streamable HTTP.",
+      "version": "0.5.1"
+    },
+    {
+      "name": "@pipeworx/mcp-thesportsdb",
+      "description": "TheSportsDB MCP — sports catalog (teams, players, events)",
+      "version": "0.2.1"
+    },
+    {
+      "name": "mcp-sports-hub",
+      "description": "Unified MCP server — 42 sports API providers, 410 tools. Scores, stats, odds, esports, chess, motorsport, boxing, AFL, and more.",
+      "version": "1.4.1"
+    },
+    {
+      "name": "@pipeworx/mcp-sports-feeds",
+      "description": "Sports Feeds MCP.",
+      "version": "0.2.1"
+    },
+    {
+      "name": "@pipeworx/mcp-sports-game-odds",
+      "description": "Sports Game Odds MCP — wraps the Sports Game Odds API (sportsgameodds.com)",
+      "version": "0.2.1"
+    },
+    {
+      "name": "@kynver-app/mcp-sports-betting",
+      "description": "Kynver Sports Betting MCP server — recommend-only paper handicapping across six engines (NFL/NBA/MLB/NHL/NCAA plus horse racing): per-sport adjustable parameters, one-call game and race analysis (research → number → edge), day-board slate, paper ledger. N",
+      "version": "0.11.4"
+    },
+    {
+      "name": "@cyanheads/sports-mcp-server",
+      "description": "Get live scores, schedules, standings, team and player data for NFL, NBA, MLB, NHL, soccer, and more via MCP. STDIO or Streamable HTTP.",
+      "version": "0.6.0"
+    },
+    {
+      "name": "@pipeworx/mcp-design-feeds",
+      "description": "Design Feeds MCP.",
+      "version": "0.2.1"
+    },
+    {
+      "name": "@meshy-ai/meshy-mcp-server",
+      "description": "MCP server for Meshy AI 3D generation platform",
+      "version": "0.6.11"
+    },
+    {
+      "name": "mcp-3d-printer-server",
+      "description": "MCP server for connecting Claude with 3D printer management systems",
+      "version": "1.2.76"
+    },
+    {
+      "name": "@currents/mcp",
+      "description": "Currents MCP server",
+      "version": "2.7.0"
+    },
+    {
+      "name": "@agentic-robotics/mcp",
+      "description": "Model Context Protocol server for agentic robotics with AgentDB integration",
+      "version": "0.2.9"
+    },
+    {
+      "name": "rdk-docs-mcp",
+      "description": "Search RDK documentation and Skills, and publish cases, Skills and forum posts as the signed-in user.",
+      "version": "0.4.2"
+    },
+    {
+      "name": "pcbway-mcp-server",
+      "description": "PCBWay MCP server for AI coding assistants — PCBWay API tools for instant PCB manufacturing quotes, SMT assembly pricing, order management, and shipping costs.",
+      "version": "0.1.26"
+    },
+    {
+      "name": "@agentdefenders/mcp-scan",
+      "description": "MCP supply chain scanner - detect tool poisoning, prompt injection, and shadowing attacks",
+      "version": "0.5.0-alpha"
+    },
+    {
+      "name": "easyeda-mcp-pro",
+      "description": "MCP server for EasyEDA Pro: PCB inspection, BOM, exports, and hardware review.",
+      "version": "1.15.2"
+    },
+    {
+      "name": "@mintmark/census",
+      "description": "Static crawler + threat-intel API + dashboard for the MCP supply chain (the Mintmark census / Dirty Surface Index).",
+      "version": "0.2.0"
+    },
+    {
+      "name": "@mintmark/core",
+      "description": "Fingerprinting + drift/rug-pull detection engine for the MCP supply chain (Mintmark core).",
+      "version": "0.2.0"
+    },
+    {
+      "name": "shared-mcp-runtime",
+      "description": "Stage-aware MCP tool exposure runtime for reducing MCP Tax",
+      "version": "0.5.0"
+    },
+    {
+      "name": "mcp-tax-cli",
+      "description": "How many tokens your MCP servers burn before you type a word",
+      "version": "1.0.1"
+    },
+    {
+      "name": "@pipeworx/mcp-tax-regulations",
+      "description": "Tax Regulations MCP — US Treasury / IRS regulations (26 CFR, 'Treas. Reg.').",
+      "version": "0.2.1"
+    },
+    {
+      "name": "@theluckystrike/mcp-tax-calc",
+      "description": "MCP server: tax-calc",
+      "version": "0.22.6"
+    },
+    {
+      "name": "tax-law-mcp",
+      "description": "MCP server & REST API for Japanese tax law — e-Gov API, NTA 通達, KFS 裁決事例",
+      "version": "0.5.4"
+    },
+    {
+      "name": "@invaro/opentax",
+      "description": "The verifiable US tax oracle: MCP server for AI agents + full CLI in one self-contained package — every answer cited to statute and machine-checkable",
+      "version": "0.19.0"
+    },
+    {
+      "name": "@pipeworx/mcp-banking-regulations",
+      "description": "Banking Regulations MCP — US banking & consumer-finance rules (12 CFR).",
+      "version": "0.2.1"
+    },
+    {
+      "name": "@foreverworks/mcp-enable-banking",
+      "description": "MCP server for bank accounts through Enable Banking's PSD2 API: read and search statements across accounts, export them as CSV, read balances, and manage the consents; it moves no money",
+      "version": "0.1.1"
+    },
+    {
+      "name": "@curless/hotel-storefront",
+      "description": "One hotel-booking MCP connector, driven by a config file. Brand, tool names, vocabulary and where the rooms come from live in a HotelConfig, so the second hotel group is a JSON file rather than a fork.",
+      "version": "0.70.1"
+    },
+    {
+      "name": "@pricewin/dsh",
+      "description": "PriceWin for DeepSeek Harness: live hotel and flight prices compared across Booking.com, Agoda, Trip.com and Traveloka, in USD, through the PriceWin MCP server, with the pricewin-travel-search skill.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "@seed-ship/duckdb-mcp-native",
+      "description": "Native Node.js/TypeScript implementation of DuckDB MCP extension",
+      "version": "1.7.3"
+    },
+    {
+      "name": "@pipeworx/mcp-global-fishing-watch",
+      "description": "Global Fishing Watch — AIS-derived fishing vessel identity, at-sea events (apparent fishing, vessel-to-vessel encounters, loitering, port visits, AIS gaps) and aggregated apparent fishing effort by flag, gear type and area.",
+      "version": "0.2.1"
+    },
+    {
+      "name": "tides-mcp",
+      "description": "MCP server for NOAA tides and currents predictions and water levels.",
+      "version": "1.0.6"
+    }
+  ]
+}

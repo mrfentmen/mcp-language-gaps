@@ -1,0 +1,573 @@
+name,status,confidence,lsp,aliases,extensions,group,in_linguist,evidence,top_match
+1C Enterprise,covered,project,False,1C Enterprise,.bsl|.os,,True,1C Enterprise MCP built by this project; 20 tools,
+4D,covered,project,False,4D,.4dm,,True,4D MCP built by this project; 20 tools,
+ABAP,covered,project,False,ABAP,.abap,,True,ABAP MCP built by this project; 20 tools,
+ABAP CDS,covered,project,False,ABAP CDS,.asddls,,True,ABAP CDS MCP built by this project; 20 tools,
+ActionScript,partial,desk-check,True,ActionScript|actionscript 3|actionscript3|as3,.as,,True,generic LSP bridge only; no dedicated MCP found,
+Ada,covered,project,True,Ada|ada2005|ada95,.adb|.ada|.ads,,True,Ada MCP built by this project; 20 tools,adacreativeco/ada-turbo-ai-mcp
+Agda,covered,project,False,Agda,.agda,,True,Agda MCP built by this project; 20 tools,
+AGS Script,covered,project,False,AGS Script|ags,.asc|.ash,,True,AGS Script MCP built by this project; 20 tools,
+AIDL,covered,project,False,AIDL,.aidl,,True,AIDL MCP built by this project; 20 tools,
+Aiken,covered,project,False,Aiken,.ak,,True,Aiken MCP built by this project; 20 tools,
+AL,covered,project,False,AL,.al,,True,AL MCP built by this project; 20 tools,
+Aleo,covered,project,False,Aleo,.aleo,,True,Aleo MCP built by this project; 20 tools,
+ALGOL,missing,desk-check,False,ALGOL,.alg,,True,no dedicated MCP found in the checked catalogs,
+Alloy,covered,project,False,Alloy,.als,,True,Alloy MCP built by this project; 20 tools,ai.usealloy/alloy
+Alpine Abuild,covered,project,False,Alpine Abuild|abuild|apkbuild,,Shell,True,Alpine Abuild MCP built by this project; 20 tools,
+AMPL,missing,desk-check,False,AMPL,.ampl|.mod,,True,no dedicated MCP found in the checked catalogs,
+AngelScript,covered,project,False,AngelScript,.as|.angelscript,,True,AngelScript MCP built by this project; 20 tools,
+Answer Set Programming,missing,desk-check,False,Answer Set Programming,.lp,,True,no dedicated MCP found in the checked catalogs,
+ANTLR,partial,desk-check,True,ANTLR,.g4,,True,generic LSP bridge only; no dedicated MCP found,
+Apex,covered,project,False,Apex,.cls|.apex|.trigger,,True,Apex MCP built by this project; 20 tools,com.drip-apex/mcp
+APL,covered,project,False,APL,.apl|.dyalog,,True,APL MCP built by this project; 20 tools,co.axiom/mcp
+Apollo Guidance Computer,missing,desk-check,False,Apollo Guidance Computer,.agc,Assembly,True,no dedicated MCP found in the checked catalogs,
+AppleScript,covered,project,False,AppleScript|apples|osascript,.applescript|.scpt,,True,AppleScript MCP built by this project; 20 tools,ailenshen/apple-notes-mcp
+Arc,missing,verified,False,Arc,.arc,,True,"name collision: runtime governance, not the Arc language",9hannahnine-jpg/arc-gate-mcp
+ArkTS,covered,project,False,ArkTS,.ets,,True,ArkTS MCP built by this project; 20 tools,aiulms/codelattice
+ASL,missing,desk-check,False,ASL,.asl|.dsl,,True,no dedicated MCP found in the checked catalogs,com.autosecurelogin/ai-hub
+ASP.NET,missing,desk-check,False,ASP.NET|aspx|aspx-vb,.asax|.ascx|.ashx|.asmx|.aspx|.axd,,True,no dedicated MCP found in the checked catalogs,magna-nz/aspnetcore-debugger-mcp
+AspectJ,missing,desk-check,False,AspectJ,.aj,,True,no dedicated MCP found in the checked catalogs,
+Assembly,covered,project,True,Assembly|asm|nasm,.asm|.a51|.i|.inc|.nas|.nasm|.s,,True,Assembly MCP built by this project; 20 tools,ai.multi-turn/enacta
+Asymptote,covered,project,False,Asymptote,.asy,,True,Asymptote MCP built by this project; 20 tools,
+ATS,covered,project,False,ATS|ats2,.dats|.hats|.sats,,True,ATS MCP built by this project; 20 tools,ats-jobs-mcp
+Augeas,missing,desk-check,False,Augeas,.aug,,True,no dedicated MCP found in the checked catalogs,
+AutoHotkey,covered,project,False,AutoHotkey|ahk,.ahk|.ah1|.ah2|.ahkl,,True,AutoHotkey MCP built by this project; 20 tools,
+AutoIt,covered,project,False,AutoIt|AutoIt3|AutoItScript|au3,.au3,,True,AutoIt MCP built by this project; 20 tools,
+AviSynth,missing,desk-check,False,AviSynth|avisynth+|avisynthplus|avs|avsplus,.avs|.avsi,,True,no dedicated MCP found in the checked catalogs,
+Awk,covered,project,False,Awk,.awk|.auk|.gawk|.mawk|.nawk,,True,Awk MCP built by this project; 20 tools,
+B,covered,project,False,B,.b,,True,B MCP built by this project; 20 tools,
+B (Formal Method),covered,project,False,B (Formal Method),.mch,,True,B (Formal Method) MCP built by this project; 20 tools,
+B4X,missing,desk-check,False,B4X|basic for android,.bas,,True,no dedicated MCP found in the checked catalogs,
+Ballerina,covered,project,True,Ballerina,.bal,,True,Ballerina MCP built by this project; 20 tools,
+BAML,missing,desk-check,False,BAML,.baml,,True,no dedicated MCP found in the checked catalogs,
+BASIC,covered,project,False,BASIC,.bas,,True,BASIC MCP built by this project; 20 tools,basicmachines-co/basic-memory
+Batchfile,covered,project,False,Batchfile|bat|batch|dosbatch|winbatch,.bat|.cmd,,True,Batchfile MCP built by this project; 20 tools,com.bonissystems/compliance-batch
+Beef,covered,project,False,Beef,.bf,,True,Beef MCP built by this project; 20 tools,
+Befunge,missing,desk-check,False,Befunge,.befunge|.bf,,True,no dedicated MCP found in the checked catalogs,
+Bend,missing,desk-check,False,Bend|bend2,.bend,,True,no dedicated MCP found in the checked catalogs,
+Berry,missing,desk-check,False,Berry|be,.be,,True,no dedicated MCP found in the checked catalogs,
+BibTeX Style,missing,desk-check,False,BibTeX Style,.bst,,True,no dedicated MCP found in the checked catalogs,
+Bicep,covered,project,False,Bicep,.bicep|.bicepparam,,True,Bicep MCP built by this project; 20 tools,
+Bison,missing,desk-check,False,Bison,.bison,Yacc,True,no dedicated MCP found in the checked catalogs,
+BitBake,missing,desk-check,False,BitBake,.bb|.bbappend|.bbclass|.inc,,True,no dedicated MCP found in the checked catalogs,
+BlitzBasic,missing,desk-check,False,BlitzBasic|b3d|blitz3d|blitzplus|bplus,.bb|.decls,,True,no dedicated MCP found in the checked catalogs,
+BlitzMax,missing,desk-check,False,BlitzMax|bmax,.bmx,,True,no dedicated MCP found in the checked catalogs,
+Bluespec,covered,project,False,Bluespec|bluespec bsv|bsv,.bsv,,True,Bluespec MCP built by this project; 20 tools,BSVKey/inference-mcp
+Bluespec BH,missing,desk-check,False,Bluespec BH|bh|bluespec classic,.bs,Bluespec,True,no dedicated MCP found in the checked catalogs,
+Boo,covered,project,False,Boo,.boo,,True,Boo MCP built by this project; 20 tools,boo.artifacts/artifacts
+Boogie,covered,project,False,Boogie,.bpl,,True,Boogie MCP built by this project; 20 tools,
+BQN,covered,verified,False,BQN,.bqn,,True,bqn-mcp exists in awesome-servers,
+Brainfuck,missing,desk-check,False,Brainfuck,.b|.bf,,True,no dedicated MCP found in the checked catalogs,
+BrighterScript,missing,desk-check,False,BrighterScript,.bs,,True,no dedicated MCP found in the checked catalogs,
+Brightscript,missing,desk-check,False,Brightscript,.brs,,True,no dedicated MCP found in the checked catalogs,paramount-engineering/roku-dev-studio
+C,partial,desk-check,True,C,.c|.cats|.h|.h.in|.idc,,True,generic LSP bridge only; no dedicated MCP found,ai.nebelus/construction
+C#,partial,desk-check,True,C#|cake|cakescript|csharp,.cs|.cake|.cs.pp|.csx|.linq,,True,generic LSP bridge only; no dedicated MCP found,ContextManager
+C++,partial,desk-check,True,C++|cpp,.cpp|.c++|.cc|.cp|.cppm|.cxx|.h|.h++|.hh|.hpp|.hxx|.inc|.inl|.ino|.ipp|.ixx|.re|.tcc|.tpp|.txx,,True,generic LSP bridge only; no dedicated MCP found,eviscerations/whisper-windows-mcp
+C2hs Haskell,missing,desk-check,False,C2hs Haskell|c2hs,.chs,Haskell,True,no dedicated MCP found in the checked catalogs,
+C3,covered,project,False,C3,.c3,,True,C3 MCP built by this project; 20 tools,
+Cadence,covered,project,False,Cadence,.cdc,,True,Cadence MCP built by this project; 20 tools,com.cadencercs/cadence
+Cairo,covered,project,False,Cairo,.cairo,Cairo,True,Cairo MCP built by this project; 20 tools,
+Cairo Zero,covered,project,False,Cairo Zero,.cairo,Cairo,True,Cairo Zero MCP built by this project; 20 tools,
+CameLIGO,covered,project,False,CameLIGO,.mligo,LigoLANG,True,CameLIGO MCP built by this project; 20 tools,
+Cangjie,covered,project,False,Cangjie,.cj,,True,Cangjie MCP built by this project; 20 tools,aiulms/codelattice
+CAP CDS,missing,desk-check,False,CAP CDS|cds,.cds,,True,no dedicated MCP found in the checked catalogs,
+Cap'n Proto,missing,desk-check,False,Cap'n Proto,.capnp,,True,no dedicated MCP found in the checked catalogs,
+Carbon,covered,project,False,Carbon,.carbon,,True,Carbon MCP built by this project; 20 tools,com.carbondesignsystem.mcp/carbon-mcp
+CartoCSS,missing,verified,False,Carto|CartoCSS,.mss,,True,"name collision: Carto mapping product, not CartoCSS",com.carto/carto
+Ceylon,covered,project,False,Ceylon,.ceylon,,True,Ceylon MCP built by this project; 20 tools,
+Chapel,covered,project,False,Chapel|chpl,.chpl,,True,Chapel MCP built by this project; 20 tools,
+Charity,missing,verified,False,Charity,.ch,,True,"name collision: charity registry, not the Charity language",com.giveradar/charity-registry
+ChucK,covered,project,False,ChucK,.ck,,True,ChucK MCP built by this project; 20 tools,@mrfentmen/chuck-norris-mcp
+Circom,covered,project,False,Circom,.circom,,True,Circom MCP built by this project; 20 tools,
+Cirru,missing,desk-check,False,Cirru,.cirru,,True,no dedicated MCP found in the checked catalogs,
+Clarion,missing,desk-check,False,Clarion,.clw,,True,no dedicated MCP found in the checked catalogs,
+Clarity,covered,project,False,Clarity,.clar,,True,Clarity MCP built by this project; 20 tools,thehealthai/clarity-mcp
+Classic ASP,covered,project,False,Classic ASP|asp,.asp,,True,Classic ASP MCP built by this project; 20 tools,magna-nz/aspnetcore-debugger-mcp
+Clean,covered,project,False,Clean,.icl|.dcl,,True,Clean MCP built by this project; 20 tools,app.cleannotes/clean-notes
+Click,missing,verified,False,Click,.click,,True,"name collision: click.lickity app, not Click",click.lickity/mcp
+CLIPS,missing,desk-check,False,CLIPS,.clp,,True,no dedicated MCP found in the checked catalogs,apancyborg/appsgolem-mcp
+Clojure,covered,project,True,Clojure,.clj|.bb|.boot|.cl2|.cljc|.cljs|.cljs.hl|.cljscm|.cljx|.hic,,True,Clojure MCP built by this project; 20 tools,Bigsy/Clojars-MCP-Server
+Clue,missing,verified,False,Clue,.clue,,True,"name collision: clueforge app, not Clue",com.clue-forge/clueforge
+CMake,covered,project,False,CMake,.cmake|.cmake.in,,True,CMake MCP built by this project; 20 tools,
+COBOL,covered,verified,True,COBOL,.cob|.cbl|.ccp|.cobol|.cpy,,True,"cobolMCP, cobol-parser-mcp, mainframe-architect-mcp",
+CodeQL,missing,desk-check,False,CodeQL|ql,.ql|.qll,,True,no dedicated MCP found in the checked catalogs,Skyrxin/sast-mcp-server
+CoffeeScript,candidate,needs-review,False,CoffeeScript|coffee|coffee-script,.coffee|._coffee|.cake|.cjsx|.coffee.erb|.iced,,True,"possible match: coffee-mcp (awesome-servers, score 17)",coffee-mcp
+ColdFusion,missing,desk-check,False,ColdFusion|cfm|cfml|coldfusion html,.cfm|.cfml,,True,no dedicated MCP found in the checked catalogs,
+ColdFusion CFC,missing,desk-check,False,ColdFusion CFC|cfc,.cfc,ColdFusion,True,no dedicated MCP found in the checked catalogs,
+Common Lisp,covered,project,False,Common Lisp|lisp,.lisp|.asd|.cl|.l|.lsp|.ny|.podsl|.sexp,,True,Common Lisp MCP built by this project; 20 tools,
+Common Workflow Language,partial,desk-check,True,Common Workflow Language|cwl,.cwl,,True,generic LSP bridge only; no dedicated MCP found,
+Component Pascal,covered,project,False,Component Pascal,.cp|.cps,,True,Component Pascal MCP built by this project; 20 tools,
+Cool,covered,project,False,Cool,.cl,,True,Cool MCP built by this project; 20 tools,casa.find-me.sub1/send-email-mcp
+CQL,covered,project,False,CQL,.cql,,True,CQL MCP built by this project; 20 tools,KS-GEN-AI/confluence-mcp-server
+Crystal,covered,verified,True,Crystal,.cr,,True,Crystal MCP exposes crystal tool/ameba/shard.lock,ai.enscon/circuit-sim
+Csound,covered,project,False,Csound|csound-orc,.orc|.udo,,True,Csound MCP built by this project; 20 tools,
+Csound Document,missing,desk-check,False,Csound Document|csound-csd,.csd,,True,no dedicated MCP found in the checked catalogs,
+Csound Score,missing,desk-check,False,Csound Score|csound-sco,.sco,,True,no dedicated MCP found in the checked catalogs,
+Cuda,covered,project,False,Cuda,.cu|.cuh,,True,CUDA MCP built by this project; 20 tools,phonology024/babelscribe
+CUE,covered,project,False,CUE,.cue,,True,CUE MCP built by this project; 20 tools,com.doseedo/film-score
+Curry,covered,project,False,Curry,.curry,,True,Curry MCP built by this project; 20 tools,
+CWeb,missing,desk-check,False,CWeb,.w,,True,no dedicated MCP found in the checked catalogs,
+Cycript,missing,desk-check,False,Cycript,.cy,,True,no dedicated MCP found in the checked catalogs,
+Cypher,covered,project,False,Cypher,.cyp|.cypher,,True,Cypher MCP built by this project; 20 tools,ArcadeData/arcadedb
+Cython,covered,project,False,Cython|pyrex,.pyx|.pxd|.pxi,,True,Cython MCP built by this project; 20 tools,
+D,covered,project,True,D|Dlang,.d|.di,,True,D MCP built by this project; 20 tools,com.doublevoix/doublevoix
+Dafny,covered,project,False,Dafny,.dfy,,True,Dafny MCP built by this project; 20 tools,
+Dart,covered,project,True,Dart,.dart,,True,Dart MCP built by this project; 20 tools,com.dartai/dart
+Daslang,missing,desk-check,False,Daslang,.das,,True,no dedicated MCP found in the checked catalogs,
+DataWeave,missing,desk-check,False,DataWeave,.dwl,,True,no dedicated MCP found in the checked catalogs,
+DenizenScript,missing,desk-check,False,DenizenScript,.dsc,,True,no dedicated MCP found in the checked catalogs,
+Dhall,covered,project,False,Dhall,.dhall,,True,Dhall MCP built by this project; 20 tools,
+DIGITAL Command Language,covered,project,False,DIGITAL Command Language|dcl,.com,,True,DCL MCP built by this project; 20 tools,com.fronesislabs/dcl-trust-oracle
+DM,missing,desk-check,False,DM|byond,.dm,,True,no dedicated MCP found in the checked catalogs,
+Dockerfile,partial,desk-check,True,Containerfile|Dockerfile,.dockerfile|.containerfile,,True,generic LSP bridge only; no dedicated MCP found,ai.dataecho/mcp
+Dogescript,missing,desk-check,False,Dogescript,.djs,,True,no dedicated MCP found in the checked catalogs,
+DTrace,missing,desk-check,False,DTrace|dtrace-script,.d,,True,no dedicated MCP found in the checked catalogs,
+Dune,missing,verified,False,Dune,,,True,"name collision: Dune analytics, not the Dune language",kukapay/dune-analytics-mcp
+Dylan,covered,project,False,Dylan,.dylan|.dyl|.intr|.lid,,True,Dylan MCP built by this project; 20 tools,
+E,missing,desk-check,False,E,.e,,True,no dedicated MCP found in the checked catalogs,
+Earthly,covered,project,False,Earthfile|Earthly,,,True,Earthly MCP built by this project; 20 tools,
+EasyCrypt,missing,desk-check,False,EasyCrypt,.ec,,True,no dedicated MCP found in the checked catalogs,
+eC,missing,desk-check,False,eC,.ec|.eh,,True,no dedicated MCP found in the checked catalogs,
+ECL,missing,desk-check,False,ECL,.ecl|.eclxml,,True,no dedicated MCP found in the checked catalogs,
+ECLiPSe,missing,desk-check,False,ECLiPSe,.ecl,Prolog,True,no dedicated MCP found in the checked catalogs,JannLeo/telinksdk-builder-mcp
+EdgeQL,covered,project,False,EdgeQL|esdl,.edgeql|.esdl,,True,EdgeQL MCP built by this project; 20 tools,
+Eiffel,covered,project,False,Eiffel,.e,,True,Eiffel MCP built by this project; 20 tools,
+Elixir,covered,project,True,Elixir,.ex|.exs,,True,Elixir MCP built by this project; 20 tools,RepoAssay/repo-test-architect
+Elm,covered,project,True,Elm,.elm,,True,Elm MCP built by this project; 20 tools,
+Elvish,covered,project,False,Elvish,.elv,,True,Elvish MCP built by this project; 20 tools,
+Elvish Transcript,missing,desk-check,False,Elvish Transcript,,Elvish,True,no dedicated MCP found in the checked catalogs,
+Emacs Lisp,covered,project,False,Emacs Lisp|cask|eask|elisp|emacs|lisp data,.el|.eld|.emacs|.emacs.desktop,,True,Emacs Lisp MCP built by this project; 20 tools,
+EmberScript,missing,desk-check,False,EmberScript,.em|.emberscript,,True,no dedicated MCP found in the checked catalogs,
+EQ,missing,desk-check,False,EQ,.eq,,True,no dedicated MCP found in the checked catalogs,
+Erlang,covered,project,True,Erlang,.erl|.app|.app.src|.es|.escript|.hrl|.xrl|.yrl,,True,Erlang MCP built by this project; 20 tools,
+Euphoria,covered,project,False,Euphoria,.e|.ex,,True,Euphoria MCP built by this project; 20 tools,
+F#,covered,project,True,F#|fsharp,.fs|.fsi|.fsx,,True,F# MCP built by this project; 20 tools,
+F*,covered,project,False,F*|fstar,.fst|.fsti,,True,F* MCP built by this project; 20 tools,
+Factor,covered,project,False,Factor,.factor,,True,Factor MCP built by this project; 20 tools,com.brainonbnb/health-factor
+Fancy,missing,desk-check,False,Fancy,.fy|.fancypack,,True,no dedicated MCP found in the checked catalogs,com.bigballi/serialhunt
+Fantom,covered,project,False,Fantom,.fan,,True,Fantom MCP built by this project; 20 tools,
+Faust,missing,desk-check,False,Faust,.dsp,,True,no dedicated MCP found in the checked catalogs,
+Fennel,covered,project,True,Fennel,.fnl,,True,Fennel MCP built by this project; 20 tools,
+Filebench WML,missing,desk-check,False,Filebench WML,.f,,True,no dedicated MCP found in the checked catalogs,
+Filterscript,missing,desk-check,False,Filterscript,.fs,RenderScript,True,no dedicated MCP found in the checked catalogs,
+FIRRTL,missing,desk-check,False,FIRRTL,.fir,,True,no dedicated MCP found in the checked catalogs,
+fish,candidate,needs-review,False,fish,.fish,Shell,True,"possible match: MakeaMouse/fish-bridge-mcp (punkpeye, score 17)",MakeaMouse/fish-bridge-mcp
+Flix,covered,project,False,Flix,.flix,,True,Flix MCP built by this project; 20 tools,
+Fluent,missing,desk-check,False,Fluent,.ftl,,True,no dedicated MCP found in the checked catalogs,
+FLUX,partial,desk-check,True,FLUX,.fx|.flux,,True,generic LSP bridge only; no dedicated MCP found,awkoy/replicate-flux-mcp
+Forth,covered,project,False,Forth,.fth|.4th|.f|.for|.forth|.fr|.frt|.fs,,True,Forth MCP built by this project; 20 tools,
+Fortran,covered,verified,True,Fortran,.f|.f77|.for|.fpp,Fortran,True,fortran-mcp (compile/lint/format) + docs MCP,
+Fortran Free Form,covered,project,False,Fortran Free Form,.f90|.f03|.f08|.f95,Fortran,True,Fortran Free Form MCP built by this project; 20 tools,
+FPP,missing,desk-check,False,FPP,.fpp|.fppi,,True,no dedicated MCP found in the checked catalogs,
+FreeBASIC,missing,desk-check,False,FreeBASIC|fb,.bi|.bas,,True,no dedicated MCP found in the checked catalogs,
+FreeMarker,missing,desk-check,False,FreeMarker|ftl,.ftl|.ftlh,,True,no dedicated MCP found in the checked catalogs,warpfreight/warp-agent-mcp
+Frege,missing,desk-check,False,Frege,.fr,,True,no dedicated MCP found in the checked catalogs,
+Futhark,covered,project,False,Futhark,.fut,,True,Futhark MCP built by this project; 20 tools,
+G-code,missing,desk-check,False,G-code,.g|.cnc|.gco|.gcode,,True,no dedicated MCP found in the checked catalogs,zackpeters93/ugs-mcp
+Game Maker Language,missing,desk-check,False,Game Maker Language,.gml,,True,no dedicated MCP found in the checked catalogs,
+GAML,missing,desk-check,False,GAML,.gaml,,True,no dedicated MCP found in the checked catalogs,
+GAMS,missing,desk-check,False,GAMS,.gms,,True,no dedicated MCP found in the checked catalogs,
+GAP,missing,verified,False,GAP,.g|.gap|.gd|.gi|.tst,,True,"name collision: patent gap analysis, not GAP",com.dropwatchhq/patent-gap
+GCC Machine Description,missing,desk-check,False,GCC Machine Description,.md,,True,no dedicated MCP found in the checked catalogs,
+GDB,candidate,needs-review,False,GDB,.gdb|.gdbinit,,True,"possible match: Zeraissh/stm32-gdb-mcp (punkpeye, score 17)",Zeraissh/stm32-gdb-mcp
+GDScript,covered,project,False,GDScript,.gd,,True,GDScript MCP built by this project; 20 tools,beckettlab/beckett-godot-mcp
+GDShader,missing,desk-check,False,GDShader,.gdshader|.gdshaderinc,,True,no dedicated MCP found in the checked catalogs,
+Genero 4gl,missing,desk-check,False,Genero 4gl,.4gl,,True,no dedicated MCP found in the checked catalogs,
+Genie,missing,verified,False,Genie,.gs,,True,"name collision: Databricks Genie, not Genie",yashshingvi/databricks-genie-MCP
+Genshi,missing,desk-check,False,Genshi|xml+genshi|xml+kid,.kid,,True,no dedicated MCP found in the checked catalogs,
+Gentoo Ebuild,missing,desk-check,False,Gentoo Ebuild,.ebuild,Shell,True,no dedicated MCP found in the checked catalogs,
+Gentoo Eclass,missing,desk-check,False,Gentoo Eclass,.eclass,Shell,True,no dedicated MCP found in the checked catalogs,
+Gherkin,partial,desk-check,True,Gherkin|cucumber,.feature|.story,,True,generic LSP bridge only; no dedicated MCP found,eyaushev/swagger-testcase-mcp
+Gleam,covered,project,True,Gleam,.gleam,,True,Gleam MCP built by this project; 20 tools,
+Glimmer JS,missing,desk-check,False,Glimmer JS|gjs,.gjs,JavaScript,True,no dedicated MCP found in the checked catalogs,
+Glimmer TS,candidate,needs-review,False,Glimmer TS|gts,.gts,TypeScript,True,"possible match: Focus-GTS/eds-mcp-server (punkpeye, score 17)",Focus-GTS/eds-mcp-server
+GLSL,covered,project,True,GLSL,.glsl|.fp|.frag|.frg|.fs|.fsh|.fshader|.geo|.geom|.glslf|.glslv|.gs|.gshader|.rchit|.rmiss|.shader|.tesc|.tese|.vert|.vrx|.vs|.vsh|.vshader,,True,GLSL MCP built by this project; 20 tools,
+Glyph,missing,desk-check,False,Glyph,.glf,,True,no dedicated MCP found in the checked catalogs,
+Gno,covered,project,False,Gno|gnolang,.gno,,True,Gno MCP built by this project; 20 tools,
+Gnuplot,covered,project,False,Gnuplot,.gp|.gnu|.gnuplot|.p|.plot|.plt,,True,Gnuplot MCP built by this project; 20 tools,
+Go,partial,desk-check,True,Go|golang,.go,,True,generic LSP bridge only; no dedicated MCP found,hloiseaufcms/mcp-gopls
+Golo,covered,project,False,Golo,.golo,,True,Golo MCP built by this project; 20 tools,
+Goose,covered,project,True,Goose|goose language,.goose,,False,Goose MCP built by this project; goose lsp exists,
+Gosu,covered,project,False,Gosu,.gs|.gst|.gsx|.vark,,True,Gosu MCP built by this project; 20 tools,
+Grace,covered,project,False,Grace,.grace,,True,Grace MCP built by this project; 20 tools,
+Grain,covered,project,True,Grain|grain language,.gr,,False,Grain MCP built by this project; 20 tools,ar.pampaia/pampaia
+Grammatical Framework,missing,desk-check,False,Grammatical Framework|gf,.gf,,True,no dedicated MCP found in the checked catalogs,
+Groovy,covered,project,True,Groovy,.groovy|.grt|.gtpl|.gvy,,True,Groovy MCP built by this project; 20 tools,
+Groovy Server Pages,missing,desk-check,False,Groovy Server Pages|gsp|java server page,.gsp,Groovy,True,no dedicated MCP found in the checked catalogs,app.wishpool/india-invoice-mcp
+GSC,covered,project,False,GSC,.gsc|.csc|.gsh,,True,GSC MCP built by this project; 20 tools,AKzar1el/mcp-gsc
+Hack,covered,project,True,Hack,.hack|.hh|.hhi|.php,,True,Hack MCP built by this project; 20 tools,
+Harbour,missing,desk-check,False,Harbour,.hb,,True,no dedicated MCP found in the checked catalogs,
+Hare,covered,project,False,Hare,.ha,,True,Hare MCP built by this project; 20 tools,
+Haskell,covered,project,True,Haskell,.hs|.hs-boot|.hsc,,True,Haskell MCP built by this project; 20 tools,
+Haxe,covered,project,True,Haxe,.hx|.hxsl,,True,Haxe MCP built by this project; 20 tools,
+HCL,covered,verified,False,HCL|HashiCorp Configuration Language|opentofu|terraform,.hcl|.nomad|.tf|.tfvars|.tofu|.workflow,,True,"HashiCorp Terraform MCP: provider discovery, module analysis, registry API",hashicorp/terraform-mcp-server
+HIP,missing,desk-check,False,HIP,.hip,,True,no dedicated MCP found in the checked catalogs,Liquidiction/liquidiction-mcp
+HiveQL,covered,project,False,HiveQL,.q|.hql,,True,HiveQL MCP built by this project; 20 tools,
+HLSL,covered,project,False,HLSL,.hlsl|.cginc|.fx|.fxh|.hlsli,,True,HLSL MCP built by this project; 20 tools,
+HolyC,missing,desk-check,False,HolyC,.hc,,True,no dedicated MCP found in the checked catalogs,
+hoon,missing,desk-check,False,hoon,.hoon,,True,no dedicated MCP found in the checked catalogs,
+Hurl,missing,desk-check,False,Hurl,.hurl,,True,no dedicated MCP found in the checked catalogs,
+Hy,covered,project,False,Hy|hylang,.hy,,True,Hy MCP built by this project; 20 tools,
+HyPhy,missing,desk-check,False,HyPhy,.bf,,True,no dedicated MCP found in the checked catalogs,
+IDL,covered,project,False,IDL,.pro|.dlm,,True,IDL MCP built by this project; 20 tools,adeptus-innovatio/solvitor-mcp
+Idris,covered,project,False,Idris,.idr|.lidr,,True,Idris MCP built by this project; 20 tools,
+IGOR Pro,covered,project,False,IGOR Pro|igor|igorpro,.ipf,,True,IGOR Pro MCP built by this project; 20 tools,
+IL Assembly,missing,desk-check,False,IL Assembly|ilasm|msil,.il,,True,no dedicated MCP found in the checked catalogs,
+ImageJ Macro,missing,desk-check,False,ImageJ Macro|ijm,.ijm,,True,no dedicated MCP found in the checked catalogs,
+Imba,missing,desk-check,False,Imba,.imba,,True,no dedicated MCP found in the checked catalogs,IMBAwallet/agent-mcp
+ImHex Pattern Language,missing,desk-check,False,ImHex|ImHex Pattern Language|ImHexPatternLanguage|imhexpl,.hexpat,,True,no dedicated MCP found in the checked catalogs,
+Inform 7,missing,desk-check,False,Inform 7|i7|inform7,.ni|.i7x,,True,no dedicated MCP found in the checked catalogs,
+Ink,missing,desk-check,False,Ink,.ink,,True,no dedicated MCP found in the checked catalogs,jshelley/briefing-mcp
+Inno Setup,missing,desk-check,False,Inno Setup,.iss|.isl,,True,no dedicated MCP found in the checked catalogs,
+Io,covered,project,False,Io,.io,,True,Io MCP built by this project; 20 tools,
+Ioke,covered,project,False,Ioke,.ik,,True,Ioke MCP built by this project; 20 tools,
+Isabelle,missing,desk-check,False,Isabelle,.thy,,True,no dedicated MCP found in the checked catalogs,
+Isabelle ROOT,missing,desk-check,False,Isabelle ROOT,,Isabelle,True,no dedicated MCP found in the checked catalogs,
+ISPC,covered,project,False,ISPC,.ispc,,True,ISPC MCP built by this project; 20 tools,
+J,covered,project,False,J,.ijs,,True,J MCP built by this project; 20 tools,
+Jac,missing,desk-check,False,Jac,.jac,,True,no dedicated MCP found in the checked catalogs,
+Jai,covered,project,False,Jai,.jai,,True,Jai MCP built by this project; 20 tools,
+Janet,covered,project,False,Janet,.janet,,True,Janet MCP built by this project; 20 tools,
+Jasmin,missing,desk-check,False,Jasmin,.j,,True,no dedicated MCP found in the checked catalogs,
+JASS,missing,desk-check,False,JASS|jass2,.j,,True,no dedicated MCP found in the checked catalogs,ch.jassverband/jasswiki
+Java,partial,desk-check,True,Java,.java|.jav|.jsh,,True,generic LSP bridge only; no dedicated MCP found,log-logn/langfuse-mcp-java
+Java Server Pages,missing,desk-check,False,Java Server Pages|jsp,.jsp|.tag,Java,True,no dedicated MCP found in the checked catalogs,
+Java Template Engine,missing,desk-check,False,Java Template Engine|jte,.jte,Java,True,no dedicated MCP found in the checked catalogs,
+JavaScript,partial,desk-check,True,JavaScript|js|node,.js|._js|.bones|.cjs|.es|.es6|.frag|.gs|.jake|.javascript|.jsb|.jscad|.jsfl|.jslib|.jsm|.jspre|.jss|.jsx|.mjs|.njs|.pac|.sjs|.ssjs|.xsjs|.xsjslib,,True,generic LSP bridge only; no dedicated MCP found,alfonsograziano/node-code-sandbox-mcp
+JavaScript+ERB,missing,desk-check,False,JavaScript+ERB,.js.erb,JavaScript,True,no dedicated MCP found in the checked catalogs,
+JCL,missing,desk-check,False,JCL,.jcl,,True,no dedicated MCP found in the checked catalogs,
+JetBrains MPS,missing,desk-check,False,JetBrains MPS|mps,.mps|.mpl|.msd,,True,no dedicated MCP found in the checked catalogs,
+JFlex,missing,desk-check,False,JFlex,.flex|.jflex,Lex,True,no dedicated MCP found in the checked catalogs,
+Jison,missing,desk-check,False,Jison,.jison,Yacc,True,no dedicated MCP found in the checked catalogs,
+Jison Lex,missing,desk-check,False,Jison Lex,.jisonlex,Lex,True,no dedicated MCP found in the checked catalogs,
+Jolie,covered,project,False,Jolie,.ol|.iol,,True,Jolie MCP built by this project; 20 tools,
+jq,missing,desk-check,False,jq,.jq,,True,no dedicated MCP found in the checked catalogs,
+JSONiq,missing,desk-check,False,JSONiq,.jq,,True,no dedicated MCP found in the checked catalogs,
+Jsonnet,partial,desk-check,True,Jsonnet,.jsonnet|.libsonnet,,True,generic LSP bridge only; no dedicated MCP found,
+Julia,covered,project,True,Julia,.jl,,True,Julia MCP built by this project; 20 tools,
+Julia REPL,missing,desk-check,False,Julia REPL,,Julia,True,no dedicated MCP found in the checked catalogs,
+Just,covered,project,False,Just|Justfile,.just,,True,Just MCP built by this project; 20 tools,just-every/mcp-read-website-fast
+Kaitai Struct,missing,desk-check,False,Kaitai Struct|ksy,.ksy,,True,no dedicated MCP found in the checked catalogs,ai.kinsy/mcp-server
+KakouneScript,missing,desk-check,False,KakouneScript|kak|kakscript,.kak,,True,no dedicated MCP found in the checked catalogs,
+KCL,covered,project,False,KCL,.k,,True,KCL MCP built by this project; 20 tools,
+KerboScript,missing,desk-check,False,KerboScript,.ks,,True,no dedicated MCP found in the checked catalogs,
+KFramework,missing,desk-check,False,KFramework,.k,,True,no dedicated MCP found in the checked catalogs,
+Koka,covered,project,False,Koka,.kk,,True,Koka MCP built by this project; 20 tools,
+KoLmafia ASH,missing,desk-check,False,KoLmafia ASH,.ash,,True,no dedicated MCP found in the checked catalogs,
+Kotlin,covered,project,True,Kotlin,.kt|.ktm|.kts,,True,Kotlin MCP built by this project; 20 tools,com.exoquery/mcp-server
+KRL,missing,desk-check,False,KRL,.krl,,True,no dedicated MCP found in the checked catalogs,
+LabVIEW,missing,desk-check,False,LabVIEW,.lvproj|.lvclass|.lvlib,,True,no dedicated MCP found in the checked catalogs,
+Lambdapi,missing,desk-check,False,Lambdapi,.lp,,True,no dedicated MCP found in the checked catalogs,
+Langium,partial,desk-check,True,Langium,.langium,,True,generic LSP bridge only; no dedicated MCP found,
+Lasso,covered,project,False,Lasso|lassoscript,.lasso|.las|.lasso8|.lasso9,,True,Lasso MCP built by this project; 20 tools,Lasso
+Lean,covered,verified,False,Lean,.lean|.hlean,,True,"lean-lsp-mcp, lean4-mcp, lean-host-mcp, LeanProbe",Wuesteon/lean-memory
+Lean 4,covered,project,False,Lean 4|lean4,.lean,Lean,True,Lean 4 MCP built by this project; 20 tools,rafapra3008/cervellaswarm
+Leo,covered,project,False,Leo,.leo,,True,Leo MCP built by this project; 20 tools,
+Lex,missing,verified,False,Lex|flex,.l|.lex,,True,"name collision: Lex API, not the Lex language",Lex-API/lexapi-mcp
+LFE,covered,project,False,LFE,.lfe,,True,LFE MCP built by this project; 20 tools,
+LigoLANG,covered,project,False,LigoLANG,.ligo,LigoLANG,True,LigoLANG MCP built by this project; 20 tools,
+LilyPond,covered,project,False,LilyPond,.ly|.ily,,True,LilyPond MCP built by this project; 20 tools,
+Limbo,missing,desk-check,False,Limbo,.b|.m,,True,no dedicated MCP found in the checked catalogs,razz-games/razz-mcp
+Linear Programming,missing,desk-check,False,Linear Programming,.lp,,True,no dedicated MCP found in the checked catalogs,
+Linker Script,missing,desk-check,False,Linker Script,.ld|.lds|.x,,True,no dedicated MCP found in the checked catalogs,
+Liquidsoap,missing,desk-check,False,Liquidsoap,.liq,,True,no dedicated MCP found in the checked catalogs,
+Literate Agda,missing,desk-check,False,Literate Agda,.lagda,Agda,True,no dedicated MCP found in the checked catalogs,
+Literate CoffeeScript,missing,desk-check,False,Literate CoffeeScript|litcoffee,.litcoffee|.coffee.md,CoffeeScript,True,no dedicated MCP found in the checked catalogs,
+Literate Haskell,missing,desk-check,False,Literate Haskell|lhaskell|lhs,.lhs,Haskell,True,no dedicated MCP found in the checked catalogs,
+LiveCode Script,missing,desk-check,False,LiveCode Script,.livecodescript,,True,no dedicated MCP found in the checked catalogs,
+LiveScript,missing,desk-check,False,LiveScript|live-script|ls,.ls|._ls,,True,no dedicated MCP found in the checked catalogs,
+LLVM,missing,desk-check,False,LLVM,.ll,,True,no dedicated MCP found in the checked catalogs,
+LLVM TableGen,missing,desk-check,False,LLVM TableGen|tablegen,.td,,True,no dedicated MCP found in the checked catalogs,
+Lobster,covered,project,True,Lobster,.lobster,,True,Lobster MCP built by this project; VSCode LSP exists,
+Logos,missing,desk-check,False,Logos,.xm|.x|.xi,,True,no dedicated MCP found in the checked catalogs,ejwhite7/brandkit-mcp
+Logtalk,covered,project,False,Logtalk,.lgt|.logtalk,,True,Logtalk MCP built by this project; 20 tools,
+LOLCODE,missing,desk-check,False,LOLCODE,.lol,,True,no dedicated MCP found in the checked catalogs,
+LookML,missing,desk-check,False,LookML,.lkml|.lookml,,True,no dedicated MCP found in the checked catalogs,
+LoomScript,missing,desk-check,False,LoomScript,.ls,,True,no dedicated MCP found in the checked catalogs,
+LSL,missing,desk-check,False,LSL,.lsl|.lslp,,True,no dedicated MCP found in the checked catalogs,
+Lua,covered,project,True,Lua,.lua|.fcgi|.nse|.p8|.pd_lua|.rbxs|.rockspec|.wlua,,True,Lua MCP built by this project; 20 tools,
+Luau,partial,desk-check,True,Luau,.luau,,True,generic LSP bridge only; no dedicated MCP found,
+M,missing,desk-check,False,M|mumps,.mumps|.m,,True,no dedicated MCP found in the checked catalogs,
+M4,covered,project,False,M4,.m4|.mc,,True,M4 MCP built by this project; 20 tools,
+M4Sugar,missing,desk-check,False,M4Sugar|autoconf,.m4,M4,True,no dedicated MCP found in the checked catalogs,
+Macaulay2,covered,project,False,Macaulay2|m2,.m2,,True,Macaulay2 MCP built by this project; 20 tools,
+Makefile,covered,project,False,Makefile|bsdmake|make|mf,.mak|.d|.make|.makefile|.mk|.mkfile,,True,Makefile MCP built by this project; 20 tools,integromat/make-mcp-server
+Mako,missing,desk-check,False,Mako,.mako|.mao,,True,no dedicated MCP found in the checked catalogs,denyn1/aifeed-protocol
+Mathematical Programming System,missing,desk-check,False,Mathematical Programming System,.mps,,True,no dedicated MCP found in the checked catalogs,
+MATLAB,covered,verified,False,MATLAB|octave,.matlab|.m,,True,"matlab-mcp-server-python: execute code, async jobs, plots, custom .m functions",HanSur94/matlab-mcp-server-python
+Max,covered,verified,False,Max|max/msp|maxmsp,.maxpat|.maxhelp|.maxproj|.mxt|.pat,,True,MaxMSP-MCP-Server: coding agent for Max/MSP/Jitter,tiianhk/MaxMSP-MCP-Server
+MAXScript,missing,desk-check,False,MAXScript,.ms|.mcr,,True,no dedicated MCP found in the checked catalogs,
+mcfunction,missing,desk-check,False,mcfunction,.mcfunction,,True,no dedicated MCP found in the checked catalogs,
+Mercury,covered,project,False,Mercury,.m|.moo,,True,Mercury MCP built by this project; 20 tools,dkaleganov/mercury-multiorg-mcp
+Meson,covered,project,False,Meson,,,True,Meson MCP built by this project; 20 tools,
+METAFONT,missing,desk-check,False,METAFONT,.mf,,True,no dedicated MCP found in the checked catalogs,
+Metal,covered,project,False,Metal,.metal,,True,Metal MCP built by this project; 20 tools,Nodeflare-app/nodeflare-mcp
+MetaPost,missing,desk-check,False,MetaPost,.mp,,True,no dedicated MCP found in the checked catalogs,
+MeTTa,missing,desk-check,False,MeTTa,.metta,,True,no dedicated MCP found in the checked catalogs,
+MiniD,missing,desk-check,False,MiniD,.minid,,True,no dedicated MCP found in the checked catalogs,
+MiniScript,covered,project,False,MiniScript,.ms,,True,MiniScript MCP built by this project; 20 tools,
+MiniZinc,missing,desk-check,False,MiniZinc,.mzn,,True,no dedicated MCP found in the checked catalogs,
+Mint,missing,verified,False,Mint,.mint,,True,"name collision: MINT protocol, not Mint",FoundryNet/mint-mcp
+Mirah,missing,desk-check,False,Mirah,.druby|.duby|.mirah,,True,no dedicated MCP found in the checked catalogs,
+mIRC Script,missing,desk-check,False,mIRC Script,.mrc,,True,no dedicated MCP found in the checked catalogs,
+MLIR,missing,desk-check,False,MLIR,.mlir,,True,no dedicated MCP found in the checked catalogs,
+Modelica,covered,project,False,Modelica,.mo,,True,Modelica MCP built by this project; 20 tools,
+Modula-2,covered,project,False,Modula-2,.mod,,True,Modula-2 MCP built by this project; 20 tools,
+Modula-3,covered,project,False,Modula-3,.i3|.ig|.m3|.mg,,True,Modula-3 MCP built by this project; 20 tools,
+Module Management System,missing,desk-check,False,Module Management System,.mms|.mmk,,True,no dedicated MCP found in the checked catalogs,
+Mojo,covered,project,False,Mojo,.mojo,,True,Mojo MCP built by this project; 20 tools,
+Monkey,missing,desk-check,False,Monkey,.monkey|.monkey2,,True,no dedicated MCP found in the checked catalogs,
+Monkey C,missing,desk-check,False,Monkey C,.mc,,True,no dedicated MCP found in the checked catalogs,
+Moocode,missing,desk-check,False,Moocode,.moo,,True,no dedicated MCP found in the checked catalogs,
+MoonBit,covered,project,False,MoonBit,.mbt,,True,MoonBit MCP built by this project; 20 tools,
+MoonScript,missing,desk-check,False,MoonScript,.moon,,True,no dedicated MCP found in the checked catalogs,
+Motoko,missing,desk-check,False,Motoko,.mo,,True,no dedicated MCP found in the checked catalogs,
+Motorola 68K Assembly,missing,desk-check,False,Motorola 68K Assembly|m68k,.asm|.i|.inc|.s|.x68,Assembly,True,no dedicated MCP found in the checked catalogs,
+Move,missing,desk-check,False,Move,.move,,True,no dedicated MCP found in the checked catalogs,ArtBreguez/greeks-mcp
+MQL4,missing,desk-check,False,MQL4,.mq4|.mqh,,True,no dedicated MCP found in the checked catalogs,
+MQL5,missing,desk-check,False,MQL5,.mq5|.mqh,,True,no dedicated MCP found in the checked catalogs,
+MUF,missing,desk-check,False,MUF,.muf|.m,Forth,True,no dedicated MCP found in the checked catalogs,
+mupad,missing,desk-check,False,mupad,.mu,,True,no dedicated MCP found in the checked catalogs,
+Myghty,missing,desk-check,False,Myghty,.myt,,True,no dedicated MCP found in the checked catalogs,
+Nasal,missing,desk-check,False,Nasal,.nas,,True,no dedicated MCP found in the checked catalogs,
+NASL,missing,desk-check,False,NASL,.nasl|.inc,,True,no dedicated MCP found in the checked catalogs,
+NCL,missing,desk-check,False,NCL,.ncl,,True,no dedicated MCP found in the checked catalogs,
+Nearley,missing,desk-check,False,Nearley,.ne|.nearley,,True,no dedicated MCP found in the checked catalogs,
+Nemerle,covered,project,False,Nemerle,.n,,True,Nemerle MCP built by this project; 20 tools,
+nesC,missing,desk-check,False,nesC,.nc,,True,no dedicated MCP found in the checked catalogs,
+NetLinx,missing,desk-check,False,NetLinx,.axs|.axi,,True,no dedicated MCP found in the checked catalogs,
+NetLinx+ERB,missing,desk-check,False,NetLinx+ERB,.axs.erb|.axi.erb,,True,no dedicated MCP found in the checked catalogs,
+NetLogo,missing,desk-check,False,NetLogo,.nlogo,,True,no dedicated MCP found in the checked catalogs,
+NewLisp,missing,desk-check,False,NewLisp,.nl|.lisp|.lsp,,True,no dedicated MCP found in the checked catalogs,
+Nextflow,partial,desk-check,True,Nextflow,.nf,,True,generic LSP bridge only; no dedicated MCP found,ajibadedapo/flowproof-mcp
+Nickel,covered,project,False,Nickel,.ncl,,True,Nickel MCP built by this project; 20 tools,
+Nim,covered,verified,True,Nim,.nim|.nim.cfg|.nimble|.nimrod|.nims,,True,official nimlangserver MCP mode,carrasquelalex1/hipocampo
+Nit,covered,project,False,Nit,.nit,,True,Nit MCP built by this project; 20 tools,co.radicadouno/mcp
+Nix,partial,desk-check,True,Nix|nixos,.nix,,True,generic LSP bridge only; no dedicated MCP found,nix-packages-mcp
+NMODL,missing,desk-check,False,NMODL,.mod,,True,no dedicated MCP found in the checked catalogs,
+Noir,covered,project,False,Noir|nargo,.nr,,True,Noir MCP built by this project; 20 tools,
+NSIS,missing,desk-check,False,NSIS,.nsi|.nsh,,True,no dedicated MCP found in the checked catalogs,
+Nu,missing,desk-check,False,Nu|nush,.nu,,True,no dedicated MCP found in the checked catalogs,
+NumPy,missing,desk-check,False,NumPy,.numpy|.numpyw|.numsc,Python,True,no dedicated MCP found in the checked catalogs,abhiphile/fermat-mcp
+Nushell,covered,project,False,Nushell|nu-script|nushell-script,.nu,,True,Nushell MCP built by this project; 20 tools,
+NWScript,missing,desk-check,False,NWScript,.nss,,True,no dedicated MCP found in the checked catalogs,
+Oberon,covered,project,False,Oberon,.ob2,,True,Oberon MCP built by this project; 20 tools,
+Objective-C,covered,project,False,Objective-C|obj-c|objc|objectivec,.m|.h,,True,Objective-C MCP built by this project; 20 tools,
+Objective-C++,missing,desk-check,False,Objective-C++|obj-c++|objc++|objectivec++,.mm,,True,no dedicated MCP found in the checked catalogs,
+Objective-J,missing,desk-check,False,Objective-J|obj-j|objectivej|objj,.j|.sj,,True,no dedicated MCP found in the checked catalogs,
+ObjectScript,missing,desk-check,False,ObjectScript,.cls,,True,no dedicated MCP found in the checked catalogs,
+OCaml,partial,desk-check,True,OCaml,.ml|.eliom|.eliomi|.ml4|.mli|.mll|.mly,,True,generic LSP bridge only; no dedicated MCP found,
+Odin,covered,project,True,Odin|odin-lang|odinlang,.odin,,True,Odin MCP built by this project; 20 tools,
+Omgrofl,missing,desk-check,False,Omgrofl,.omgrofl,,True,no dedicated MCP found in the checked catalogs,
+OMNeT++ MSG,missing,desk-check,False,OMNeT++ MSG|omnetpp-msg,.msg,,True,no dedicated MCP found in the checked catalogs,
+OMNeT++ NED,missing,desk-check,False,OMNeT++ NED|omnetpp-ned,.ned,,True,no dedicated MCP found in the checked catalogs,
+ooc,covered,project,False,ooc,.ooc,,True,ooc MCP built by this project; 20 tools,
+Opa,missing,verified,False,Opa,.opa,,True,"name collision: Open Policy Agent / Rego, not the Opa language",OrygnsCode/opa-mcp-server
+Opal,missing,desk-check,False,Opal,.opal,,True,no dedicated MCP found in the checked catalogs,
+Open Policy Agent,missing,desk-check,False,Open Policy Agent,.rego,,True,no dedicated MCP found in the checked catalogs,
+OpenCL,covered,project,False,OpenCL,.cl|.opencl,C,True,OpenCL MCP built by this project; 20 tools,
+OpenEdge ABL,missing,desk-check,False,OpenEdge ABL|abl|openedge|progress,.p|.cls|.w,,True,no dedicated MCP found in the checked catalogs,yusong652/yade-mcp
+OpenQASM,covered,project,False,OpenQASM,.qasm,,True,OpenQASM MCP built by this project; 20 tools,
+OpenRC runscript,missing,desk-check,False,OpenRC runscript|openrc,,Shell,True,no dedicated MCP found in the checked catalogs,
+OpenSCAD,covered,project,False,OpenSCAD,.scad,,True,OpenSCAD MCP built by this project; 20 tools,
+OverpassQL,missing,desk-check,False,OverpassQL,.overpassql,,True,no dedicated MCP found in the checked catalogs,
+OverPy,missing,desk-check,False,OverPy|opy,.opy,,True,no dedicated MCP found in the checked catalogs,
+Ox,missing,desk-check,False,Ox,.ox|.oxh|.oxo,,True,no dedicated MCP found in the checked catalogs,
+Oxygene,missing,desk-check,False,Oxygene,.oxygene,,True,no dedicated MCP found in the checked catalogs,
+Oz,covered,project,False,Oz,.oz,,True,Oz MCP built by this project; 20 tools,
+P4,covered,project,False,P4,.p4,,True,P4 MCP built by this project; 20 tools,
+Pact,covered,project,False,Pact,.pact,,True,Pact MCP built by this project; 20 tools,
+Pan,covered,project,False,Pan,.pan,,True,Pan MCP built by this project; 20 tools,AbhijatSaxena/blink-camera-mcp
+Papyrus,covered,project,False,Papyrus,.psc,,True,Papyrus MCP built by this project; 20 tools,
+Parrot,missing,verified,False,Parrot,.parrot,,True,"name collision: data parrot product, not Parrot",ai.dataparrot/data-parrot
+Parrot Assembly,missing,desk-check,False,Parrot Assembly|pasm,.pasm,Parrot,True,no dedicated MCP found in the checked catalogs,
+Parrot Internal Representation,missing,desk-check,False,Parrot Internal Representation|pir,.pir,Parrot,True,no dedicated MCP found in the checked catalogs,
+Pascal,covered,project,False,Pascal|delphi|objectpascal,.pas|.dfm|.dpr|.inc|.lpr|.pascal|.pp,,True,Pascal MCP built by this project; 20 tools,app.pascal/editor
+Pawn,missing,desk-check,False,Pawn,.pwn|.inc|.sma,,True,no dedicated MCP found in the checked catalogs,
+PDDL,missing,desk-check,False,PDDL,.pddl,,True,no dedicated MCP found in the checked catalogs,SPL-BGU/PlanningCopilot
+PEG.js,missing,desk-check,False,PEG.js,.pegjs|.peggy,,True,no dedicated MCP found in the checked catalogs,
+Pep8,missing,desk-check,False,Pep8,.pep,,True,no dedicated MCP found in the checked catalogs,
+Perl,covered,project,True,Perl|cperl,.pl|.al|.cgi|.fcgi|.perl|.ph|.plx|.pm|.psgi|.t,,True,Perl MCP built by this project; 20 tools,
+Pharo,partial,verified,True,Pharo|Smalltalk/Pharo,.st,,False,Smalltalk/Pharo LSP; no dedicated Pharo MCP found,mumez/pharo-smalltalk-interop-mcp-server
+PHP,covered,project,True,PHP|inc,.php|.aw|.ctp|.fcgi|.inc|.php3|.php4|.php5|.phps|.phpt,,True,PHP MCP built by this project; 20 tools,scalekit-inc/scalekit-mcp-server
+PicoLisp,missing,desk-check,False,PicoLisp,.l,,True,no dedicated MCP found in the checked catalogs,
+PigLatin,missing,desk-check,False,PigLatin,.pig,,True,no dedicated MCP found in the checked catalogs,
+Pike,covered,project,False,Pike,.pike|.pmod,,True,Pike MCP built by this project; 20 tools,
+Pkl,covered,project,False,Pkl,.pkl,,True,Pkl MCP built by this project; 20 tools,
+PLpgSQL,covered,project,False,PLpgSQL,.pgsql|.sql,,True,PLpgSQL MCP built by this project; 20 tools,
+PLSQL,missing,desk-check,False,PLSQL,.pls|.bdy|.ddl|.fnc|.pck|.pkb|.pks|.plb|.plsql|.prc|.spc|.sql|.tpb|.tps|.trg|.vw,,True,no dedicated MCP found in the checked catalogs,
+PogoScript,covered,project,False,PogoScript,.pogo,,True,PogoScript MCP built by this project; 20 tools,
+Polar,missing,desk-check,False,Polar,.polar,,True,no dedicated MCP found in the checked catalogs,app.wishpool/digital-goods-mcp
+Pony,covered,project,False,Pony,.pony,,True,Pony MCP built by this project; 20 tools,
+Portugol,missing,desk-check,False,Portugol,.por,,True,no dedicated MCP found in the checked catalogs,
+POV-Ray SDL,missing,desk-check,False,POV-Ray SDL|pov-ray|povray,.pov|.inc,,True,no dedicated MCP found in the checked catalogs,
+Power Query,missing,desk-check,False,Power Query|m formula language|m language|powerquery,.pq,,True,no dedicated MCP found in the checked catalogs,sbroenne/mcp-server-excel
+PowerBuilder,missing,desk-check,False,PowerBuilder,.pbt|.sra|.sru|.srw,,True,no dedicated MCP found in the checked catalogs,
+PowerShell,covered,project,True,PowerShell|posh|pwsh,.ps1|.psd1|.psm1,,True,PowerShell MCP built by this project; 20 tools,ai.smithery/DynamicEndpoints-powershell-exec-mcp-server
+Praat,missing,desk-check,False,Praat,.praat,,True,no dedicated MCP found in the checked catalogs,
+Pro*C,missing,desk-check,False,Pro*C,.pc,,True,no dedicated MCP found in the checked catalogs,
+Processing,covered,project,False,Processing,.pde,,True,Processing MCP built by this project; 20 tools,ai.filegraph/document-processing
+Procfile,missing,desk-check,False,Procfile,,,True,no dedicated MCP found in the checked catalogs,
+Prolog,covered,verified,False,Prolog,.pl|.plt|.pro|.prolog|.yap,,True,multiple SWI-Prolog MCP servers,rikarazome/prolog-reasoner
+Promela,covered,project,False,Promela,.pml,,True,Promela MCP built by this project; 20 tools,
+Propeller Spin,missing,desk-check,False,Propeller Spin,.spin,,True,no dedicated MCP found in the checked catalogs,
+Puppet,partial,desk-check,True,Puppet,.pp,,True,generic LSP bridge only; no dedicated MCP found,
+PureBasic,missing,desk-check,False,PureBasic,.pb|.pbi,,True,no dedicated MCP found in the checked catalogs,
+PureScript,covered,project,True,PureScript,.purs,,True,PureScript MCP built by this project; 20 tools,
+Pyret,missing,desk-check,False,Pyret,.arr,,True,no dedicated MCP found in the checked catalogs,
+Python,partial,desk-check,True,Python|py|py3|python3|rusthon,.py|.cgi|.fcgi|.gyp|.gypi|.lmi|.py3|.pyde|.pyi|.pyp|.pyt|.pyw|.rpy|.spec|.tac|.vpy|.wsgi|.xpy,,True,generic LSP bridge only; no dedicated MCP found,ayhammouda/python-docs-mcp-server
+Python console,missing,desk-check,False,Python console|pycon,,Python,True,no dedicated MCP found in the checked catalogs,
+q,missing,desk-check,False,q,.q,,True,no dedicated MCP found in the checked catalogs,
+Q#,partial,desk-check,True,Q#|qsharp,.qs,,True,generic LSP bridge only; no dedicated MCP found,
+QMake,missing,desk-check,False,QMake,.pro|.pri,,True,no dedicated MCP found in the checked catalogs,
+QML,covered,project,False,QML,.qml|.qbs,,True,QML MCP built by this project; 20 tools,
+Qt Script,missing,desk-check,False,Qt Script,.qs,,True,no dedicated MCP found in the checked catalogs,
+Quake,missing,desk-check,False,Quake,,,True,no dedicated MCP found in the checked catalogs,
+QuakeC,missing,desk-check,False,QuakeC,.qc,,True,no dedicated MCP found in the checked catalogs,
+QuickBASIC,missing,desk-check,False,QuickBASIC|classic qbasic|classic quickbasic|qb|qb64|qbasic,.bas|.bi,,True,no dedicated MCP found in the checked catalogs,
+Quint,covered,project,False,Quint,.qnt,,True,Quint MCP built by this project; 20 tools,dearlordylord/5e-quint
+R,covered,project,True,R|Rscript|splus,.r|.rd|.rhistory|.rsx,,True,R MCP built by this project; 20 tools,
+Racket,covered,project,True,Racket,.rkt|.rktd|.rktl|.scrbl,,True,Racket MCP built by this project; 20 tools,app.turnale/turnale
+Ragel,covered,project,False,Ragel|ragel-rb|ragel-ruby,.rl,,True,Ragel MCP built by this project; 20 tools,
+Raku,partial,desk-check,True,Raku|perl-6|perl6,.6pl|.6pm|.nqp|.p6|.p6l|.p6m|.pl|.pl6|.pm|.pm6|.raku|.rakumod|.t,,True,generic LSP bridge only; no dedicated MCP found,
+Rascal,covered,project,False,Rascal,.rsc,,True,Rascal MCP built by this project; 20 tools,rascal-3/chainanalyzer-mcp
+RAScript,missing,desk-check,False,RAScript,.rascript,,True,no dedicated MCP found in the checked catalogs,
+REALbasic,missing,desk-check,False,REALbasic,.rbbas|.rbfrm|.rbmnu|.rbres|.rbtbar|.rbuistate,,True,no dedicated MCP found in the checked catalogs,
+Reason,covered,project,False,Reason,.re|.rei,,True,Reason MCP built by this project; 20 tools,tobee89/mcp-paperless-ngx
+ReasonLIGO,covered,project,False,ReasonLIGO,.religo,LigoLANG,True,ReasonLIGO MCP built by this project; 20 tools,
+Rebol,covered,project,False,Rebol,.reb|.r|.r2|.r3|.rebol,,True,Rebol MCP built by this project; 20 tools,
+Red,partial,desk-check,True,Red|red/system,.red|.reds,,True,generic LSP bridge only; no dedicated MCP found,com.atlas-red/mind-map
+Redcode,missing,desk-check,False,Redcode,.cw,,True,no dedicated MCP found in the checked catalogs,
+Redscript,covered,project,False,Redscript,.reds,,True,Redscript MCP built by this project; 20 tools,
+Ren'Py,missing,desk-check,False,Ren'Py|renpy,.rpy,,True,no dedicated MCP found in the checked catalogs,
+RenderScript,missing,desk-check,False,RenderScript,.rs|.rsh,,True,no dedicated MCP found in the checked catalogs,
+ReScript,covered,project,False,ReScript,.res|.resi,,True,ReScript MCP built by this project; 20 tools,
+REXX,missing,desk-check,False,REXX|arexx,.rexx|.pprx|.rex,,True,no dedicated MCP found in the checked catalogs,
+Rez,missing,desk-check,False,Rez,.r,,True,no dedicated MCP found in the checked catalogs,
+Rhai,covered,project,False,Rhai,.rhai,,True,Rhai MCP built by this project; 20 tools,
+Ring,covered,project,False,Ring,.ring,,True,Ring MCP built by this project; 20 tools,I4cTime/quantum_ring
+RobotFramework,covered,project,False,RobotFramework,.robot|.resource,,True,Robot Framework MCP built by this project; 20 tools,
+Roc,covered,project,False,Roc,.roc,,True,Roc MCP built by this project; 20 tools,ai.roc/mcp
+Rocq Prover,missing,desk-check,False,Rocq Prover|coq|rocq,.v|.coq,,True,no dedicated MCP found in the checked catalogs,
+Rouge,missing,desk-check,False,Rouge,.rg,,True,no dedicated MCP found in the checked catalogs,
+RouterOS Script,missing,desk-check,False,RouterOS Script,.rsc,,True,no dedicated MCP found in the checked catalogs,
+RPC,missing,verified,False,RPC|oncrpc|rpcgen|xdr,.x,,True,"name collision: blockchain RPC, not the RPC language",com.blockreq/rpc
+RPGLE,missing,desk-check,False,RPGLE|ile rpg|sqlrpgle,.rpgle|.sqlrpgle,,True,no dedicated MCP found in the checked catalogs,
+Ruby,partial,desk-check,True,Ruby|jruby|macruby|rake|rb|rbx,.rb|.builder|.eye|.fcgi|.gemspec|.god|.jbuilder|.mspec|.pluginspec|.podspec|.prawn|.rabl|.rake|.rbi|.rbuild|.rbw|.rbx|.ru|.ruby|.spec|.thor|.watchr,,True,generic LSP bridge only; no dedicated MCP found,app.vercel.groundtruth-ruby/groundtruth
+Rust,partial,desk-check,True,Rust|rs,.rs|.rs.in,,True,generic LSP bridge only; no dedicated MCP found,Govcraft/rust-docs-mcp-server
+Sage,missing,verified,False,Sage,.sage|.sagews,,True,"name collision: stoic sage app, not Sage",ai.stoicsage/stoic-sage
+Sail,missing,verified,False,Sail,.sail,,True,"name collision: ride-hailing, not Sail",co.sailrides/sail
+Salt,missing,verified,False,Salt|saltstack|saltstate,.sls,,True,"name collision: Salt app, not Salt",ai.saltapp/salt
+SAS,missing,desk-check,False,SAS,.sas,,True,no dedicated MCP found in the checked catalogs,
+Scala,covered,project,True,Scala,.scala|.kojo|.sbt|.sc,,True,Scala MCP built by this project; 20 tools,Alessandro114/scala-mcp-server
+Scenic,missing,desk-check,False,Scenic,.scenic,,True,no dedicated MCP found in the checked catalogs,Flightmussy/trainrouter-atlas
+Scheme,covered,project,False,Scheme,.scm|.sch|.sld|.sls|.sps|.ss,,True,Scheme MCP built by this project; 20 tools,Hiroshi-Ichiyanagi/obolpay-x402-mcp
+Scilab,covered,project,False,Scilab,.sci|.sce|.tst,,True,Scilab MCP built by this project; 20 tools,
+sed,covered,project,False,sed,.sed,,True,sed MCP built by this project; 20 tools,ckanthony/Chisel
+Self,missing,verified,False,Self,.self,,True,"name collision: self-service banking, not Self",openMF/mcp-mifosx-self-service
+ShaderLab,covered,project,False,ShaderLab,.shader,,True,ShaderLab MCP built by this project; 20 tools,
+Shell,covered,project,False,Shell|bash|envrc|sh|shell-script|zsh,.sh|.bash|.bats|.cgi|.command|.fcgi|.ksh|.pacscript|.sbatch|.sh.in|.slurm|.tmux|.tool|.trigger|.zsh|.zsh-theme,,True,Shell MCP built by this project; 20 tools,sonirico/mcp-shell
+ShellSession,missing,verified,False,ShellSession|bash session|console,.sh-session,,True,"name collision: Google Search Console, not ShellSession",A1-x-Tech/mcp-google-search-console
+Shen,covered,project,False,Shen,.shen,,True,Shen MCP built by this project; 20 tools,alexsu1212/freebazi-mcp
+Sieve,missing,verified,False,Sieve,.sieve,,True,"name collision: secrets scanner, not Sieve",gautam-u/sieve-mcp
+Singularity,missing,desk-check,False,Singularity,,,True,no dedicated MCP found in the checked catalogs,
+SIP,missing,desk-check,False,SIP,.sip,,True,no dedicated MCP found in the checked catalogs,com.didlogic/mcp
+Slang,covered,project,False,Slang,.slang,,True,Slang MCP built by this project; 20 tools,com.emojidig/emoji-search
+Slash,missing,desk-check,False,Slash,.sl,,True,no dedicated MCP found in the checked catalogs,AIStorageDepot/aistoragedepot-mcp
+Slice,missing,desk-check,False,Slice,.ice,,True,no dedicated MCP found in the checked catalogs,MaxEllis/orcaslicer-mcp
+Smali,missing,desk-check,False,Smali,.smali,,True,no dedicated MCP found in the checked catalogs,
+Smalltalk,partial,desk-check,True,Smalltalk|squeak,.st|.cs,,True,generic LSP bridge only; no dedicated MCP found,mumez/pharo-smalltalk-interop-mcp-server
+Smarty,missing,desk-check,False,Smarty,.tpl,,True,no dedicated MCP found in the checked catalogs,
+Smithy,covered,project,False,Smithy,.smithy,,True,Smithy MCP built by this project; 20 tools,
+SmPL,missing,desk-check,False,SmPL|coccinelle,.cocci,,True,no dedicated MCP found in the checked catalogs,
+SMT,covered,project,False,SMT,.smt2|.smt|.z3,,True,SMT MCP built by this project; 20 tools,Sowiedu/Edict
+Snakemake,missing,desk-check,False,Snakemake|snakefile,.smk|.snakefile,Python,True,no dedicated MCP found in the checked catalogs,
+Solidity,covered,project,False,Solidity,.sol,,True,Solidity MCP built by this project; 20 tools,Tanod
+SourcePawn,covered,project,False,SourcePawn|sourcemod,.sp|.inc,,True,SourcePawn MCP built by this project; 20 tools,
+SQF,covered,project,False,SQF,.sqf|.hqf,,True,SQF MCP built by this project; 20 tools,
+SQLPL,covered,project,False,SQLPL,.sql|.db2,,True,SQLPL MCP built by this project; 20 tools,
+Squirrel,covered,project,False,Squirrel,.nut,,True,Squirrel MCP built by this project; 20 tools,
+Stan,covered,project,False,Stan,.stan,,True,Stan MCP built by this project; 20 tools,
+Standard ML,partial,desk-check,True,Standard ML|sml,.ml|.fun|.sig|.sml,,True,generic LSP bridge only; no dedicated MCP found,
+Starlark,covered,project,False,Starlark|bazel|bzl,.bzl|.star,,True,Starlark MCP built by this project; 20 tools,gavelcode/gavel
+Stata,covered,project,False,Stata,.do|.ado|.doh|.ihlp|.mata|.matah|.sthlp,,True,Stata MCP built by this project; 20 tools,
+SuperCollider,missing,desk-check,False,SuperCollider,.sc|.scd,,True,no dedicated MCP found in the checked catalogs,
+SurrealQL,missing,desk-check,False,SurrealQL|surql,.surql,,True,no dedicated MCP found in the checked catalogs,
+Sway,covered,project,False,Sway,.sw,,True,Sway MCP built by this project; 20 tools,
+Swift,covered,project,True,Swift,.swift,,True,Swift MCP built by this project; 20 tools,efremidze/swift-patterns-mcp
+SWIG,missing,desk-check,False,SWIG,.i|.swg|.swig,,True,no dedicated MCP found in the checked catalogs,
+SystemVerilog,covered,project,True,SystemVerilog,.sv|.svh|.vh,,True,SystemVerilog MCP built by this project; 20 tools,najaeda/naja-scope
+Tact,covered,project,False,Tact,.tact,,True,Tact MCP built by this project; 20 tools,
+Talon,missing,desk-check,False,Talon,.talon,,True,no dedicated MCP found in the checked catalogs,
+Tape,missing,verified,False,Tape|vhs,.tape,,True,"name collision: clear tape product, not Tape",ai.cleartape/clear-tape
+Tcl,covered,project,False,Tcl|sdc|xdc,.tcl|.adp|.sdc|.tcl.in|.tm|.xdc,,True,Tcl MCP built by this project; 20 tools,
+Tcsh,covered,project,False,Tcsh,.tcsh|.csh,Shell,True,Tcsh MCP built by this project; 20 tools,
+Teal,missing,desk-check,False,Teal,.tl,,True,no dedicated MCP found in the checked catalogs,
+Terra,covered,project,False,Terra,.t,,True,Terra MCP built by this project; 20 tools,ai.terra-lab/terralab
+Thrift,covered,project,False,Thrift,.thrift,,True,Thrift MCP built by this project; 20 tools,
+TI Program,missing,desk-check,False,TI Program,.8xp|.8xp.txt,,True,no dedicated MCP found in the checked catalogs,
+TL-Verilog,missing,desk-check,False,TL-Verilog,.tlv,,True,no dedicated MCP found in the checked catalogs,
+TLA,covered,project,False,TLA,.tla,,True,TLA MCP built by this project; 20 tools,
+Toit,missing,desk-check,False,Toit,.toit,,True,no dedicated MCP found in the checked catalogs,
+Tolk,covered,project,False,Tolk,.tolk,,True,Tolk MCP built by this project; 20 tools,izzzzzi/izTolkMcp
+TSQL,covered,project,False,TSQL,.sql,,True,T-SQL MCP built by this project; 20 tools,
+TSRX,missing,desk-check,False,TSRX,.tsrx,,True,no dedicated MCP found in the checked catalogs,
+TSX,missing,desk-check,False,TSX|typescriptreact,.tsx,TypeScript,True,no dedicated MCP found in the checked catalogs,ai.varg/mcp
+Turing,covered,project,False,Turing,.t|.tu,,True,Turing MCP built by this project; 20 tools,
+TXL,missing,desk-check,False,TXL,.txl,,True,no dedicated MCP found in the checked catalogs,
+TypeScript,partial,desk-check,True,TypeScript|ts,.ts|.cts|.mts,,True,generic LSP bridge only; no dedicated MCP found,ai.smithery/devbrother2024-typescript-mcp-server-boilerplate
+TypeSpec,covered,project,False,TypeSpec|tsp,.tsp,,True,TypeSpec MCP built by this project; 20 tools,
+Typst,covered,verified,False,Typst|typ,.typ,,True,"typst-mcp: LaTeX/Typst conversion, syntax validation, image generation",johannesbrandenburger/typst-mcp
+ucode,missing,desk-check,False,ucode,.uc,,True,no dedicated MCP found in the checked catalogs,
+Uiua,covered,project,False,Uiua,.ua,,True,Uiua MCP built by this project; 20 tools,
+Unified Parallel C,missing,desk-check,False,Unified Parallel C,.upc,C,True,no dedicated MCP found in the checked catalogs,
+Unix Assembly,missing,verified,False,Unix Assembly|gas|gnu asm|unix asm,.s|.ms,Assembly,True,"name collision: gas tracker, not Unix Assembly",ai.tokenos/gas-tracker
+Uno,missing,desk-check,False,Uno,.uno,,True,no dedicated MCP found in the checked catalogs,co.radicadouno/mcp
+UnrealScript,missing,desk-check,False,UnrealScript,.uc,,True,no dedicated MCP found in the checked catalogs,
+Untyped Plutus Core,missing,desk-check,False,Untyped Plutus Core,.uplc,,True,no dedicated MCP found in the checked catalogs,
+UrWeb,missing,desk-check,False,Ur|Ur/Web|UrWeb,.ur|.urs,,True,no dedicated MCP found in the checked catalogs,
+V,covered,verified,True,V|vlang,.v,,True,v-vlang-mcp + V standard-library MCP,
+Vala,covered,project,True,Vala,.vala|.vapi,,True,Vala MCP built by this project; 20 tools,
+VBA,covered,project,False,VBA|visual basic for applications,.bas|.cls|.frm|.vba,,True,VBA MCP built by this project; 20 tools,sbroenne/mcp-server-excel
+VBScript,covered,project,False,VBScript,.vbs,,True,VBScript MCP built by this project; 20 tools,
+VCL,missing,desk-check,False,VCL,.vcl,,True,no dedicated MCP found in the checked catalogs,
+Verilog,covered,project,False,Verilog,.v|.veo,,True,Verilog MCP built by this project; 20 tools,najaeda/naja-scope
+Verse,covered,project,False,Verse,.verse,,True,Verse MCP built by this project; 20 tools,app.john11/john11
+VHDL,covered,project,False,VHDL,.vhdl|.vhd|.vhf|.vhi|.vho|.vhs|.vht|.vhw,,True,VHDL MCP built by this project; 20 tools,
+Vim script,covered,project,False,Vim script|nvim|vim|viml|vimscript,.vim|.vba|.vimrc|.vmb,,True,Vim script MCP built by this project; 20 tools,paulburgess1357/nvim-mcp
+Visual Basic .NET,missing,desk-check,False,Visual Basic .NET|vb .net|vb.net|vbnet|visual basic,.vb|.vbhtml,,True,no dedicated MCP found in the checked catalogs,
+Visual Basic 6.0,missing,desk-check,False,Visual Basic 6.0|classic visual basic|vb 6|vb6|visual basic 6|visual basic classic,.bas|.cls|.ctl|.Dsr|.frm,,True,no dedicated MCP found in the checked catalogs,
+Volt,missing,desk-check,False,Volt,.volt,,True,no dedicated MCP found in the checked catalogs,
+Vyper,missing,desk-check,False,Vyper,.vy,,True,no dedicated MCP found in the checked catalogs,
+WDL,covered,project,False,WDL|Workflow Description Language,.wdl,,True,WDL MCP built by this project; 20 tools,
+WebAssembly,covered,project,True,WebAssembly|wasm|wast,.wast|.wat,,True,WebAssembly MCP built by this project; 20 tools,telleroutlook/agentkit-js/mcp-server
+WebIDL,covered,project,False,WebIDL,.webidl,,True,WebIDL MCP built by this project; 20 tools,
+WESL,missing,desk-check,False,WESL,.wesl,,True,no dedicated MCP found in the checked catalogs,
+WGSL,covered,project,False,WGSL,.wgsl,,True,WGSL MCP built by this project; 20 tools,getopenscreen/openscreen
+Whiley,covered,project,False,Whiley,.whiley,,True,Whiley MCP built by this project; 20 tools,
+wisp,missing,desk-check,False,wisp,.wisp,,True,no dedicated MCP found in the checked catalogs,
+Witcher Script,covered,project,False,Witcher Script,.ws,,True,Witcher Script MCP built by this project; 20 tools,
+Wolfram Language,missing,verified,False,Wolfram Language|mathematica|mma|wl|wolfram|wolfram lang,.mathematica|.cdf|.m|.ma|.mt|.nb|.nbp|.wl|.wls|.wlt,,True,"name collision: Wolfram Alpha API, not language tooling",SecretiveShell/MCP-wolfram-alpha
+Wollok,covered,project,False,Wollok,.wlk,,True,Wollok MCP built by this project; 20 tools,
+Wren,covered,project,False,Wren|wrenlang,.wren,,True,Wren MCP built by this project; 20 tools,
+X10,covered,project,False,X10|xten,.x10,,True,X10 MCP built by this project; 20 tools,
+xBase,missing,desk-check,False,advpl|clipper|foxpro|xBase,.prg|.ch|.prw,,True,no dedicated MCP found in the checked catalogs,com.cutshed/cutshed
+XC,missing,desk-check,False,XC,.xc,,True,no dedicated MCP found in the checked catalogs,
+Xmake,covered,project,False,Xmake,,,True,Xmake MCP built by this project; 20 tools,
+Xojo,missing,desk-check,False,Xojo,.xojo_code|.xojo_menu|.xojo_report|.xojo_script|.xojo_toolbar|.xojo_window,,True,no dedicated MCP found in the checked catalogs,
+Xonsh,covered,project,False,Xonsh,.xsh,,True,Xonsh MCP built by this project; 20 tools,
+XProc,missing,desk-check,False,XProc,.xpl|.xproc,,True,no dedicated MCP found in the checked catalogs,
+XQuery,missing,desk-check,False,XQuery,.xquery|.xq|.xql|.xqm|.xqy,,True,no dedicated MCP found in the checked catalogs,
+XS,missing,desk-check,False,XS,.xs,,True,no dedicated MCP found in the checked catalogs,
+XSLT,missing,desk-check,False,XSLT|xsl,.xslt|.xsl,,True,no dedicated MCP found in the checked catalogs,
+Xtend,covered,project,False,Xtend,.xtend,,True,Xtend MCP built by this project; 20 tools,
+Yacc,missing,desk-check,False,Yacc,.y|.yacc|.yy,,True,no dedicated MCP found in the checked catalogs,
+YARA,covered,project,False,YARA,.yar|.yara,,True,YARA MCP built by this project; 20 tools,
+Yul,covered,project,False,Yul,.yul,,True,Yul MCP built by this project; 20 tools,
+ZAP,covered,project,False,ZAP,.zap|.xzap,,True,ZAP MCP built by this project; 20 tools,dtkmn/mcp-zap-server
+Zeek,covered,project,False,Zeek|bro,.zeek|.bro,,True,Zeek MCP built by this project; 20 tools,com.brofindai/brofindai
+ZenScript,missing,desk-check,False,ZenScript,.zs,,True,no dedicated MCP found in the checked catalogs,
+Zephir,missing,desk-check,False,Zephir,.zep,,True,no dedicated MCP found in the checked catalogs,
+Zig,covered,verified,True,Zig,.zig|.zig.zon,,True,zig-mcp docs server + ZLS MCP; generic LSP,
+ZIL,missing,desk-check,False,ZIL,.zil|.mud,,True,no dedicated MCP found in the checked catalogs,
+Zimpl,missing,desk-check,False,Zimpl,.zimpl|.zmpl|.zpl,,True,no dedicated MCP found in the checked catalogs,

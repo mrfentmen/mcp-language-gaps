@@ -1,0 +1,1296 @@
+{
+  "collectedAt": "2026-11-13",
+  "totalMonth": 394,
+  "totalWeek": 394,
+  "control": 623,
+  "rows": [
+    {
+      "slug": "openedge-abl",
+      "name": "@mrfentmen/openedge-abl-mcp",
+      "version": "1.0.1",
+      "batch": 5,
+      "month": 394,
+      "week": 394
+    },
+    {
+      "slug": "a2l",
+      "name": "@mrfentmen/a2l-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "aaf",
+      "name": "@mrfentmen/aaf-mcp",
+      "version": "1.0.1",
+      "batch": 4,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "aama-dxf",
+      "name": "@mrfentmen/aama-dxf-mcp",
+      "version": "1.0.0",
+      "batch": 8,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ab-initio",
+      "name": "@mrfentmen/ab-initio-mcp",
+      "version": "1.0.3",
+      "batch": 6,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "abc-notation",
+      "name": "@mrfentmen/abc-notation-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "acord",
+      "name": "@mrfentmen/acord-mcp",
+      "version": "1.0.0",
+      "batch": 9,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "adabas-natural",
+      "name": "@mrfentmen/adabas-natural-mcp",
+      "version": "1.0.1",
+      "batch": 5,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "afm",
+      "name": "@mrfentmen/afm-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "aidx",
+      "name": "@mrfentmen/aidx-mcp",
+      "version": "1.0.0",
+      "batch": 11,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "aixm",
+      "name": "@mrfentmen/aixm-mcp",
+      "version": "1.0.0",
+      "batch": 9,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "alto",
+      "name": "@mrfentmen/alto-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "apkbuild",
+      "name": "@mrfentmen/apkbuild-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "apparmor",
+      "name": "@mrfentmen/apparmor-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "arinc429",
+      "name": "@mrfentmen/arinc429-mcp",
+      "version": "1.0.1",
+      "batch": 3,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "asn1",
+      "name": "@mrfentmen/asn1-mcp",
+      "version": "1.0.1",
+      "batch": 3,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "atml",
+      "name": "@mrfentmen/atml-mcp",
+      "version": "1.0.0",
+      "batch": 11,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "auditd",
+      "name": "@mrfentmen/auditd-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "automationml",
+      "name": "@mrfentmen/automationml-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "autosar-arxml",
+      "name": "@mrfentmen/autosar-arxml-mcp",
+      "version": "1.0.0",
+      "batch": 9,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "autotools",
+      "name": "@mrfentmen/autotools-mcp",
+      "version": "1.0.1",
+      "batch": 2,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "biopax",
+      "name": "@mrfentmen/biopax-mcp",
+      "version": "1.0.0",
+      "batch": 11,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "buck2",
+      "name": "@mrfentmen/buck2-mcp",
+      "version": "1.0.1",
+      "batch": 3,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "calypso",
+      "name": "@mrfentmen/calypso-mcp",
+      "version": "1.0.1",
+      "batch": 5,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "can-dbc",
+      "name": "@mrfentmen/can-dbc-mcp",
+      "version": "1.0.1",
+      "batch": 1,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "care-label",
+      "name": "@mrfentmen/care-label-mcp",
+      "version": "1.0.0",
+      "batch": 8,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "cellml",
+      "name": "@mrfentmen/cellml-mcp",
+      "version": "1.0.1",
+      "batch": 4,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "cif",
+      "name": "@mrfentmen/cif-mcp",
+      "version": "1.0.1",
+      "batch": 2,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "cml",
+      "name": "@mrfentmen/cml-mcp",
+      "version": "1.0.0",
+      "batch": 11,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "cpt",
+      "name": "@mrfentmen/cpt-mcp",
+      "version": "1.0.0",
+      "batch": 7,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "crypttab",
+      "name": "@mrfentmen/crypttab-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "dcp",
+      "name": "@mrfentmen/dcp-mcp",
+      "version": "1.0.1",
+      "batch": 12,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "dts-device-tree",
+      "name": "@mrfentmen/dts-device-tree-mcp",
+      "version": "1.0.1",
+      "batch": 1,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "duck-creek",
+      "name": "@mrfentmen/duck-creek-mcp",
+      "version": "1.0.1",
+      "batch": 5,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ead",
+      "name": "@mrfentmen/ead-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "eagle-cad",
+      "name": "@mrfentmen/eagle-cad-mcp",
+      "version": "1.0.1",
+      "batch": 6,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "edifact",
+      "name": "@mrfentmen/edifact-mcp",
+      "version": "1.0.0",
+      "batch": 9,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "edl-cmx3600",
+      "name": "@mrfentmen/edl-cmx3600-mcp",
+      "version": "1.0.1",
+      "batch": 1,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "excellon",
+      "name": "@mrfentmen/excellon-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "fabric-spec",
+      "name": "@mrfentmen/fabric-spec-mcp",
+      "version": "1.0.0",
+      "batch": 8,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "fdx",
+      "name": "@mrfentmen/fdx-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "fea",
+      "name": "@mrfentmen/fea-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "fhir-shorthand",
+      "name": "@mrfentmen/fhir-shorthand-mcp",
+      "version": "1.0.0",
+      "batch": 7,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "fibex",
+      "name": "@mrfentmen/fibex-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "fixml",
+      "name": "@mrfentmen/fixml-mcp",
+      "version": "1.0.0",
+      "batch": 11,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "fpml",
+      "name": "@mrfentmen/fpml-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "gbxml",
+      "name": "@mrfentmen/gbxml-mcp",
+      "version": "1.0.1",
+      "batch": 2,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "gemstone",
+      "name": "@mrfentmen/gemstone-mcp",
+      "version": "1.0.0",
+      "batch": 8,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "gff3",
+      "name": "@mrfentmen/gff3-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "gs1-gdsn",
+      "name": "@mrfentmen/gs1-gdsn-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "gsdml",
+      "name": "@mrfentmen/gsdml-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": null
+    },
+    {
+      "slug": "hl7-cda",
+      "name": "@mrfentmen/hl7-cda-mcp",
+      "version": "1.0.0",
+      "batch": 7,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "hl7-v2",
+      "name": "@mrfentmen/hl7-v2-mcp",
+      "version": "1.0.1",
+      "batch": 1,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "icd11",
+      "name": "@mrfentmen/icd11-mcp",
+      "version": "1.0.0",
+      "batch": 7,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "iec61970-cim",
+      "name": "@mrfentmen/iec61970-cim-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ieee2030-5",
+      "name": "@mrfentmen/ieee2030-5-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ims-db",
+      "name": "@mrfentmen/ims-db-mcp",
+      "version": "1.0.1",
+      "batch": 5,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "inci",
+      "name": "@mrfentmen/inci-mcp",
+      "version": "1.0.1",
+      "batch": 8,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ipc2581",
+      "name": "@mrfentmen/ipc2581-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ipsec-conf",
+      "name": "@mrfentmen/ipsec-conf-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "isda-cdm",
+      "name": "@mrfentmen/isda-cdm-mcp",
+      "version": "1.0.0",
+      "batch": 11,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "jd-edwards",
+      "name": "@mrfentmen/jd-edwards-mcp",
+      "version": "1.0.2",
+      "batch": 5,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "kgml",
+      "name": "@mrfentmen/kgml-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "landxml",
+      "name": "@mrfentmen/landxml-mcp",
+      "version": "1.0.1",
+      "batch": 2,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ldf",
+      "name": "@mrfentmen/ldf-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ledes",
+      "name": "@mrfentmen/ledes-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "loinc",
+      "name": "@mrfentmen/loinc-mcp",
+      "version": "1.0.0",
+      "batch": 7,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ls-dyna",
+      "name": "@mrfentmen/ls-dyna-mcp",
+      "version": "1.0.1",
+      "batch": 4,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "materialx",
+      "name": "@mrfentmen/materialx-mcp",
+      "version": "1.0.1",
+      "batch": 2,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "meddra",
+      "name": "@mrfentmen/meddra-mcp",
+      "version": "1.0.0",
+      "batch": 7,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "mei",
+      "name": "@mrfentmen/mei-mcp",
+      "version": "1.0.0",
+      "batch": 12,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "mets",
+      "name": "@mrfentmen/mets-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": null
+    },
+    {
+      "slug": "mil-std-1553",
+      "name": "@mrfentmen/mil-std-1553-mcp",
+      "version": "1.0.1",
+      "batch": 3,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "mmcif",
+      "name": "@mrfentmen/mmcif-mcp",
+      "version": "1.0.1",
+      "batch": 2,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "mods",
+      "name": "@mrfentmen/mods-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "mol2",
+      "name": "@mrfentmen/mol2-mcp",
+      "version": "1.0.0",
+      "batch": 12,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "mt535",
+      "name": "@mrfentmen/mt535-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "mt564",
+      "name": "@mrfentmen/mt564-mcp",
+      "version": "1.0.0",
+      "batch": 11,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "mtconnect",
+      "name": "@mrfentmen/mtconnect-mcp",
+      "version": "1.0.0",
+      "batch": 9,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "murex",
+      "name": "@mrfentmen/murex-mcp",
+      "version": "1.0.1",
+      "batch": 5,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "musicxml",
+      "name": "@mrfentmen/musicxml-mcp",
+      "version": "1.0.0",
+      "batch": 9,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "mzidentml",
+      "name": "@mrfentmen/mzidentml-mcp",
+      "version": "1.0.0",
+      "batch": 11,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "mzxml",
+      "name": "@mrfentmen/mzxml-mcp",
+      "version": "1.0.0",
+      "batch": 11,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "namd",
+      "name": "@mrfentmen/namd-mcp",
+      "version": "1.0.1",
+      "batch": 4,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "nastran-bdf",
+      "name": "@mrfentmen/nastran-bdf-mcp",
+      "version": "1.0.1",
+      "batch": 4,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ncpdp",
+      "name": "@mrfentmen/ncpdp-mcp",
+      "version": "1.0.1",
+      "batch": 3,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ndc",
+      "name": "@mrfentmen/ndc-mcp",
+      "version": "1.0.0",
+      "batch": 7,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "nessus",
+      "name": "@mrfentmen/nessus-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "neuroml",
+      "name": "@mrfentmen/neuroml-mcp",
+      "version": "1.0.1",
+      "batch": 4,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "newick-tree",
+      "name": "@mrfentmen/newick-tree-mcp",
+      "version": "1.0.1",
+      "batch": 1,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "nexus-phylo",
+      "name": "@mrfentmen/nexus-phylo-mcp",
+      "version": "1.0.1",
+      "batch": 1,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "nftables",
+      "name": "@mrfentmen/nftables-mcp",
+      "version": "1.0.1",
+      "batch": 3,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ninja-build",
+      "name": "@mrfentmen/ninja-build-mcp",
+      "version": "1.0.1",
+      "batch": 2,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "nodeset",
+      "name": "@mrfentmen/nodeset-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "nonstop-tal",
+      "name": "@mrfentmen/nonstop-tal-mcp",
+      "version": "1.0.1",
+      "batch": 6,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "nwchem",
+      "name": "@mrfentmen/nwchem-mcp",
+      "version": "1.0.1",
+      "batch": 4,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "odx",
+      "name": "@mrfentmen/odx-mcp",
+      "version": "1.0.0",
+      "batch": 9,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "omop-cdm",
+      "name": "@mrfentmen/omop-cdm-mcp",
+      "version": "1.0.0",
+      "batch": 7,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "onix",
+      "name": "@mrfentmen/onix-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "openadr",
+      "name": "@mrfentmen/openadr-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "openioc",
+      "name": "@mrfentmen/openioc-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "openocd-config",
+      "name": "@mrfentmen/openocd-config-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "openscap",
+      "name": "@mrfentmen/openscap-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "openvas",
+      "name": "@mrfentmen/openvas-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "oracle-reports",
+      "name": "@mrfentmen/oracle-reports-mcp",
+      "version": "1.0.1",
+      "batch": 5,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "orca",
+      "name": "@mrfentmen/orca-mcp",
+      "version": "1.0.1",
+      "batch": 4,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "osl-shader",
+      "name": "@mrfentmen/osl-shader-mcp",
+      "version": "1.0.1",
+      "batch": 2,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ossec",
+      "name": "@mrfentmen/ossec-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "oval",
+      "name": "@mrfentmen/oval-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "pattern-grading",
+      "name": "@mrfentmen/pattern-grading-mcp",
+      "version": "1.0.0",
+      "batch": 8,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "pepxml",
+      "name": "@mrfentmen/pepxml-mcp",
+      "version": "1.0.0",
+      "batch": 11,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "phylip",
+      "name": "@mrfentmen/phylip-mcp",
+      "version": "1.0.1",
+      "batch": 11,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "plcopen",
+      "name": "@mrfentmen/plcopen-mcp",
+      "version": "1.0.0",
+      "batch": 11,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ppml",
+      "name": "@mrfentmen/ppml-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "qti",
+      "name": "@mrfentmen/qti-mcp",
+      "version": "1.0.0",
+      "batch": 9,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "quantum-espresso",
+      "name": "@mrfentmen/quantum-espresso-mcp",
+      "version": "1.0.1",
+      "batch": 4,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "radiance",
+      "name": "@mrfentmen/radiance-mcp",
+      "version": "1.0.1",
+      "batch": 3,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "rinex",
+      "name": "@mrfentmen/rinex-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "rosettanet",
+      "name": "@mrfentmen/rosettanet-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "sage-accounting",
+      "name": "@mrfentmen/sage-accounting-mcp",
+      "version": "1.0.1",
+      "batch": 6,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "sam-bam",
+      "name": "@mrfentmen/sam-bam-mcp",
+      "version": "1.0.1",
+      "batch": 1,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "sbml",
+      "name": "@mrfentmen/sbml-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "scorm",
+      "name": "@mrfentmen/scorm-mcp",
+      "version": "1.0.0",
+      "batch": 9,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "sdc",
+      "name": "@mrfentmen/sdc-mcp",
+      "version": "1.0.0",
+      "batch": 11,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "seamly2d",
+      "name": "@mrfentmen/seamly2d-mcp",
+      "version": "1.0.0",
+      "batch": 8,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "selinux",
+      "name": "@mrfentmen/selinux-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "sfd",
+      "name": "@mrfentmen/sfd-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "shoe-size",
+      "name": "@mrfentmen/shoe-size-mcp",
+      "version": "1.0.0",
+      "batch": 8,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "sibelius",
+      "name": "@mrfentmen/sibelius-mcp",
+      "version": "1.0.1",
+      "batch": 4,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "sigma-rules",
+      "name": "@mrfentmen/sigma-rules-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "size-chart",
+      "name": "@mrfentmen/size-chart-mcp",
+      "version": "1.0.0",
+      "batch": 8,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "snomed-ct",
+      "name": "@mrfentmen/snomed-ct-mcp",
+      "version": "1.0.0",
+      "batch": 7,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "snort",
+      "name": "@mrfentmen/snort-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "spef",
+      "name": "@mrfentmen/spef-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "srec",
+      "name": "@mrfentmen/srec-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "sshd-config",
+      "name": "@mrfentmen/sshd-config-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ssis",
+      "name": "@mrfentmen/ssis-mcp",
+      "version": "1.0.1",
+      "batch": 5,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "step-ap242",
+      "name": "@mrfentmen/step-ap242-mcp",
+      "version": "1.0.1",
+      "batch": 2,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "sudoers",
+      "name": "@mrfentmen/sudoers-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "swift-mt",
+      "name": "@mrfentmen/swift-mt-mcp",
+      "version": "1.0.1",
+      "batch": 1,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "syslog-rfc5424",
+      "name": "@mrfentmen/syslog-rfc5424-mcp",
+      "version": "1.0.1",
+      "batch": 1,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "tacacs-config",
+      "name": "@mrfentmen/tacacs-config-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "tcx",
+      "name": "@mrfentmen/tcx-mcp",
+      "version": "1.0.0",
+      "batch": 9,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "techpack",
+      "name": "@mrfentmen/techpack-mcp",
+      "version": "1.0.0",
+      "batch": 8,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "temenos-t24",
+      "name": "@mrfentmen/temenos-t24-mcp",
+      "version": "1.0.1",
+      "batch": 5,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "traceql",
+      "name": "@mrfentmen/traceql-mcp",
+      "version": "1.0.0",
+      "batch": 14,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "tradacoms",
+      "name": "@mrfentmen/tradacoms-mcp",
+      "version": "1.0.0",
+      "batch": 10,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ufo-font",
+      "name": "@mrfentmen/ufo-font-mcp",
+      "version": "1.0.1",
+      "batch": 2,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "ukg-kronos",
+      "name": "@mrfentmen/ukg-kronos-mcp",
+      "version": "1.0.1",
+      "batch": 6,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "unibasic-pick",
+      "name": "@mrfentmen/unibasic-pick-mcp",
+      "version": "1.0.1",
+      "batch": 6,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "upf",
+      "name": "@mrfentmen/upf-mcp",
+      "version": "1.0.0",
+      "batch": 11,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "vcf-variants",
+      "name": "@mrfentmen/vcf-variants-mcp",
+      "version": "1.0.1",
+      "batch": 1,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "votable",
+      "name": "@mrfentmen/votable-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "vsam",
+      "name": "@mrfentmen/vsam-mcp",
+      "version": "1.0.1",
+      "batch": 6,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "waf",
+      "name": "@mrfentmen/waf-mcp",
+      "version": "1.0.1",
+      "batch": 3,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "wgl",
+      "name": "@mrfentmen/wgl-mcp",
+      "version": "1.0.0",
+      "batch": 11,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "x12-837",
+      "name": "@mrfentmen/x12-837-mcp",
+      "version": "1.0.0",
+      "batch": 7,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "xyz",
+      "name": "@mrfentmen/xyz-mcp",
+      "version": "1.0.0",
+      "batch": 13,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "z-wave",
+      "name": "@mrfentmen/z-wave-mcp",
+      "version": "1.0.1",
+      "batch": 6,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "premake",
+      "name": "@mrfentmen/premake-mcp",
+      "version": "1.0.1",
+      "batch": 3,
+      "month": 0,
+      "week": 0
+    },
+    {
+      "slug": "yocto-recipe",
+      "name": "@mrfentmen/yocto-recipe-mcp",
+      "version": "1.0.2",
+      "batch": 3,
+      "month": 0,
+      "week": 0
+    }
+  ]
+}

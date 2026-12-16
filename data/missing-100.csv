@@ -1,0 +1,101 @@
+rank,name,type,extensions,slug,suggested_package,registry_hits,npm_hits,github_hits,checked
+1,2-Dimensional Array,data,.2da,2-dimensional-array,@mrfentmen/2-dimensional-array-mcp,0,0,0,2026-11-09
+2,Adblock Filter List,data,.txt,adblock-filter-list,@mrfentmen/adblock-filter-list-mcp,0,0,0,2026-11-09
+3,Adobe Font Metrics,data,.afm,adobe-font-metrics,@mrfentmen/adobe-font-metrics-mcp,0,0,0,2026-11-09
+4,Ant Build System,data,—,ant-build-system,@mrfentmen/ant-build-system-mcp,0,0,0,2026-11-09
+5,ApacheConf,data,".apacheconf, .vhost",apacheconf,@mrfentmen/apacheconf-mcp,0,0,0,2026-11-09
+6,BIRD2,data,—,bird2,@mrfentmen/bird2-mcp,0,0,0,2026-11-09
+7,Bikeshed,markup,.bs,bikeshed,@mrfentmen/bikeshed-mcp,0,0,0,2026-11-09
+8,BuildStream,data,.bst,buildstream,@mrfentmen/buildstream-mcp,0,0,0,2026-11-09
+9,CODEOWNERS,data,—,codeowners,@mrfentmen/codeowners-mcp,0,0,0,2026-11-09
+10,COLLADA,data,.dae,collada,@mrfentmen/collada-mcp,0,0,0,2026-11-09
+11,Cabal Config,data,.cabal,cabal-config,@mrfentmen/cabal-config-mcp,0,0,0,2026-11-09
+12,Closure Templates,markup,.soy,closure-templates,@mrfentmen/closure-templates-mcp,0,0,0,2026-11-09
+13,CoNLL-U,data,".conllu, .conll",conll-u,@mrfentmen/conll-u-mcp,0,0,0,2026-11-09
+14,Cue Sheet,data,.cue,cue-sheet,@mrfentmen/cue-sheet-mcp,0,0,0,2026-11-09
+15,Cylc,data,.cylc,cylc,@mrfentmen/cylc-mcp,0,0,0,2026-11-09
+16,DNS Zone,data,".zone, .arpa",dns-zone,@mrfentmen/dns-zone-mcp,0,0,0,2026-11-09
+17,Darcs Patch,data,".darcspatch, .dpatch",darcs-patch,@mrfentmen/darcs-patch-mcp,0,0,0,2026-11-09
+18,Debian Package Control File,data,.dsc,debian-package-control-file,@mrfentmen/debian-package-control-file-mcp,0,0,0,2026-11-09
+19,DirectX 3D File,data,.x,directx-3d-file,@mrfentmen/directx-3d-file-mcp,0,0,0,2026-11-09
+20,Ecere Projects,data,.epj,ecere-projects,@mrfentmen/ecere-projects-mcp,0,0,0,2026-11-09
+21,Ecmarkup,markup,.html,ecmarkup,@mrfentmen/ecmarkup-mcp,0,0,0,2026-11-09
+22,Edje Data Collection,data,.edc,edje-data-collection,@mrfentmen/edje-data-collection-mcp,0,0,0,2026-11-09
+23,FIGlet Font,data,.flf,figlet-font,@mrfentmen/figlet-font-mcp,0,0,0,2026-11-09
+24,FlatBuffers,data,.fbs,flatbuffers,@mrfentmen/flatbuffers-mcp,0,0,0,2026-11-09
+25,Genero per,markup,.per,genero-per,@mrfentmen/genero-per-mcp,0,0,0,2026-11-09
+26,Gerber Image,data,".gbr, .cmp, .gbl, .gbo …",gerber-image,@mrfentmen/gerber-image-mcp,0,0,0,2026-11-09
+27,Git Config,data,.gitconfig,git-config,@mrfentmen/git-config-mcp,0,0,0,2026-11-09
+28,Glyph Bitmap Distribution Format,data,.bdf,glyph-bitmap-distribution-format,@mrfentmen/glyph-bitmap-distribution-format-mcp,0,0,0,2026-11-09
+29,Graph Modeling Language,data,.gml,graph-modeling-language,@mrfentmen/graph-modeling-language-mcp,0,0,0,2026-11-09
+30,GtkRC,data,.gtkrc,gtkrc,@mrfentmen/gtkrc-mcp,0,0,0,2026-11-09
+31,HOCON,data,.hocon,hocon,@mrfentmen/hocon-mcp,0,0,0,2026-11-09
+32,HTML+ECR,markup,.ecr,html-plusecr,@mrfentmen/html-plusecr-mcp,0,0,0,2026-11-09
+33,HTML+EEX,markup,".html.eex, .heex, .leex",html-pluseex,@mrfentmen/html-pluseex-mcp,0,0,0,2026-11-09
+34,HTML+ERB,markup,".erb, .erb.deface, .rhtml",html-pluserb,@mrfentmen/html-pluserb-mcp,0,0,0,2026-11-09
+35,HTML+PHP,markup,.phtml,html-plusphp,@mrfentmen/html-plusphp-mcp,0,0,0,2026-11-09
+36,HTML+Razor,markup,".cshtml, .razor",html-plusrazor,@mrfentmen/html-plusrazor-mcp,0,0,0,2026-11-09
+37,HXML,data,.hxml,hxml,@mrfentmen/hxml-mcp,0,0,0,2026-11-09
+38,Hosts File,data,—,hosts-file,@mrfentmen/hosts-file-mcp,0,0,0,2026-11-09
+39,IRC log,data,".irclog, .weechatlog",irc-log,@mrfentmen/irc-log-mcp,0,0,0,2026-11-09
+40,JSON with Comments,data,".jsonc, .code-snippets, .code-workspace, .hujson …",json-with-comments,@mrfentmen/json-with-comments-mcp,0,0,0,2026-11-09
+41,Java Properties,data,.properties,java-properties,@mrfentmen/java-properties-mcp,0,0,0,2026-11-09
+42,Java Server Pages,programming,".jsp, .tag",java-server-pages,@mrfentmen/java-server-pages-mcp,0,0,0,2026-11-09
+43,JavaScript+ERB,programming,.js.erb,javascript-pluserb,@mrfentmen/javascript-pluserb-mcp,0,0,0,2026-11-09
+44,JetBrains MPS,programming,".mps, .mpl, .msd",jetbrains-mps,@mrfentmen/jetbrains-mps-mcp,0,0,0,2026-11-09
+45,KDL,data,.kdl,kdl,@mrfentmen/kdl-mcp,0,0,0,2026-11-09
+46,Linux Kernel Module,data,.mod,linux-kernel-module,@mrfentmen/linux-kernel-module-mcp,0,0,0,2026-11-09
+47,M3U,data,".m3u, .m3u8",m3u,@mrfentmen/m3u-mcp,0,0,0,2026-11-09
+48,MTML,markup,.mtml,mtml,@mrfentmen/mtml-mcp,0,0,0,2026-11-09
+49,Microsoft Developer Studio Project,data,.dsp,microsoft-developer-studio-project,@mrfentmen/microsoft-developer-studio-project-mcp,0,0,0,2026-11-09
+50,Microsoft Visual Studio Solution,data,.sln,microsoft-visual-studio-solution,@mrfentmen/microsoft-visual-studio-solution-mcp,0,0,0,2026-11-09
+51,NetLinx+ERB,programming,".axs.erb, .axi.erb",netlinx-pluserb,@mrfentmen/netlinx-pluserb-mcp,0,0,0,2026-11-09
+52,Nunjucks,markup,.njk,nunjucks,@mrfentmen/nunjucks-mcp,0,0,0,2026-11-09
+53,OMNeT++ MSG,programming,.msg,omnet-plus-plus-msg,@mrfentmen/omnet-plus-plus-msg-mcp,0,0,0,2026-11-09
+54,OMNeT++ NED,programming,.ned,omnet-plus-plus-ned,@mrfentmen/omnet-plus-plus-ned-mcp,0,0,0,2026-11-09
+55,Object Data Instance Notation,data,.odin,object-data-instance-notation,@mrfentmen/object-data-instance-notation-mcp,0,0,0,2026-11-09
+56,OpenStep Property List,data,".plist, .glyphs",openstep-property-list,@mrfentmen/openstep-property-list-mcp,0,0,0,2026-11-09
+57,OpenType Feature File,data,.fea,opentype-feature-file,@mrfentmen/opentype-feature-file-mcp,0,0,0,2026-11-09
+58,Parrot Internal Representation,programming,.pir,parrot-internal-representation,@mrfentmen/parrot-internal-representation-mcp,0,0,0,2026-11-09
+59,Pod 6,prose,".pod, .pod6",pod-6,@mrfentmen/pod-6-mcp,0,0,0,2026-11-09
+60,Quartus Simulation IP,data,.sip,quartus-simulation-ip,@mrfentmen/quartus-simulation-ip-mcp,0,0,0,2026-11-09
+61,RMarkdown,prose,".qmd, .rmd",rmarkdown,@mrfentmen/rmarkdown-mcp,0,0,0,2026-11-09
+62,RUNOFF,markup,".rnh, .rno",runoff,@mrfentmen/runoff-mcp,0,0,0,2026-11-09
+63,Rich Text Format,markup,.rtf,rich-text-format,@mrfentmen/rich-text-format-mcp,0,0,0,2026-11-09
+64,Robots Exclusion Rules,data,—,robots-exclusion-rules,@mrfentmen/robots-exclusion-rules-mcp,0,0,0,2026-11-09
+65,Roff Manpage,markup,".1, .1in, .1m, .1x …",roff-manpage,@mrfentmen/roff-manpage-mcp,0,0,0,2026-11-09
+66,SELinux Policy,data,.te,selinux-policy,@mrfentmen/selinux-policy-mcp,0,0,0,2026-11-09
+67,SRecode Template,markup,.srt,srecode-template,@mrfentmen/srecode-template-mcp,0,0,0,2026-11-09
+68,SSH Config,data,—,ssh-config,@mrfentmen/ssh-config-mcp,0,0,0,2026-11-09
+69,Scaml,markup,.scaml,scaml,@mrfentmen/scaml-mcp,0,0,0,2026-11-09
+70,Spline Font Database,data,.sfd,spline-font-database,@mrfentmen/spline-font-database-mcp,0,0,0,2026-11-09
+71,SugarSS,markup,.sss,sugarss,@mrfentmen/sugarss-mcp,0,0,0,2026-11-09
+72,Survex data,data,.svx,survex-data,@mrfentmen/survex-data-mcp,0,0,0,2026-11-09
+73,TMDL,data,.tmdl,tmdl,@mrfentmen/tmdl-mcp,0,0,0,2026-11-09
+74,TSPLIB data,data,.tsp,tsplib-data,@mrfentmen/tsplib-data-mcp,0,0,0,2026-11-09
+75,TextGrid,data,.TextGrid,textgrid,@mrfentmen/textgrid-mcp,0,0,0,2026-11-09
+76,Tor Config,data,—,tor-config,@mrfentmen/tor-config-mcp,0,0,0,2026-11-09
+77,Type Language,data,.tl,type-language,@mrfentmen/type-language-mcp,0,0,0,2026-11-09
+78,Valve Data Format,data,".vdf, .vmf",valve-data-format,@mrfentmen/valve-data-format-mcp,0,0,0,2026-11-09
+79,Velocity Template Language,markup,.vtl,velocity-template-language,@mrfentmen/velocity-template-language-mcp,0,0,0,2026-11-09
+80,Vespa Schema Definition,data,.sd,vespa-schema-definition,@mrfentmen/vespa-schema-definition-mcp,0,0,0,2026-11-09
+81,Visual Basic .NET,programming,".vb, .vbhtml",visual-basic-net,@mrfentmen/visual-basic-net-mcp,0,0,0,2026-11-09
+82,Wavefront Material,data,.mtl,wavefront-material,@mrfentmen/wavefront-material-mcp,0,0,0,2026-11-09
+83,Wavefront Object,data,.obj,wavefront-object,@mrfentmen/wavefront-object-mcp,0,0,0,2026-11-09
+84,WebAssembly Interface Type,data,.wit,webassembly-interface-type,@mrfentmen/webassembly-interface-type-mcp,0,0,0,2026-11-09
+85,WebVTT,data,.vtt,webvtt,@mrfentmen/webvtt-mcp,0,0,0,2026-11-09
+86,Wget Config,data,—,wget-config,@mrfentmen/wget-config-mcp,0,0,0,2026-11-09
+87,Win32 Message File,data,.mc,win32-message-file,@mrfentmen/win32-message-file-mcp,0,0,0,2026-11-09
+88,Windows Registry Entries,data,.reg,windows-registry-entries,@mrfentmen/windows-registry-entries-mcp,0,0,0,2026-11-09
+89,World of Warcraft Addon Data,data,.toc,world-of-warcraft-addon-data,@mrfentmen/world-of-warcraft-addon-data-mcp,0,0,0,2026-11-09
+90,X BitMap,data,.xbm,x-bitmap,@mrfentmen/x-bitmap-mcp,0,0,0,2026-11-09
+91,X PixMap,data,".xpm, .pm",x-pixmap,@mrfentmen/x-pixmap-mcp,0,0,0,2026-11-09
+92,XCompose,data,—,xcompose,@mrfentmen/xcompose-mcp,0,0,0,2026-11-09
+93,XML Property List,data,".plist, .stTheme, .tmCommand, .tmLanguage …",xml-property-list,@mrfentmen/xml-property-list-mcp,0,0,0,2026-11-09
+94,XPages,data,".xsp-config, .xsp.metadata",xpages,@mrfentmen/xpages-mcp,0,0,0,2026-11-09
+95,YASnippet,markup,.yasnippet,yasnippet,@mrfentmen/yasnippet-mcp,0,0,0,2026-11-09
+96,Zmodel,data,.zmodel,zmodel,@mrfentmen/zmodel-mcp,0,0,0,2026-11-09
+97,cURL Config,data,—,curl-config,@mrfentmen/curl-config-mcp,0,0,0,2026-11-09
+98,kvlang,markup,.kv,kvlang,@mrfentmen/kvlang-mcp,0,0,0,2026-11-09
+99,mdsvex,markup,.svx,mdsvex,@mrfentmen/mdsvex-mcp,0,0,0,2026-11-09
+100,pkg-config,data,".pc, .pc.in",pkg-config,@mrfentmen/pkg-config-mcp,0,0,0,2026-11-09

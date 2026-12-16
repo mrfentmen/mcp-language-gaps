@@ -1,0 +1,1108 @@
+{
+  "scannedAt": "2026-11-13",
+  "summary": {
+    "industrial": {
+      "candidates": 10,
+      "empty": 4,
+      "errors": 0
+    },
+    "maritime": {
+      "candidates": 12,
+      "empty": 9,
+      "errors": 0
+    },
+    "rail": {
+      "candidates": 10,
+      "empty": 5,
+      "errors": 0
+    },
+    "telecom": {
+      "candidates": 10,
+      "empty": 9,
+      "errors": 1
+    }
+  },
+  "results": [
+    {
+      "lane": "industrial",
+      "id": "bacnet",
+      "q": "bacnet",
+      "tokens": [
+        "bacnet"
+      ],
+      "note": "building automation",
+      "npmMatches": 29,
+      "npmParsers": [
+        "@baclib/bacnet-asn1-parser",
+        "@emitucom/bacnet-connector"
+      ],
+      "npmMcp": [
+        "industriagents-bacnet-mcp"
+      ],
+      "npmTop": [
+        "bacnet",
+        "node-bacnet",
+        "@bacnet-js/client"
+      ],
+      "probes": [
+        "bacnet"
+      ],
+      "mcpNames": [
+        "io.github.Evozim/bacnet-ip-discovery-mcp",
+        "io.github.Yveshby27/brick-bacnet-mcp"
+      ],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "industrial",
+      "id": "canopen",
+      "q": "canopen",
+      "tokens": [
+        "canopen"
+      ],
+      "note": "CANopen devices",
+      "npmMatches": 5,
+      "npmParsers": [
+        "canopen-eds",
+        "bufferstack-canopen-core",
+        "canopen-xdd"
+      ],
+      "npmMcp": [],
+      "npmTop": [
+        "canopen",
+        "canopen-eds",
+        "ecatcia"
+      ],
+      "probes": [
+        "canopen"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "industrial",
+      "id": "devicenet",
+      "q": "devicenet",
+      "tokens": [
+        "devicenet"
+      ],
+      "note": "DeviceNet network",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "jscifx"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "industrial",
+      "id": "ethercat",
+      "q": "ethercat",
+      "tokens": [
+        "ethercat"
+      ],
+      "note": "EtherCAT network",
+      "npmMatches": 3,
+      "npmParsers": [
+        "ethercat-cstruct2json"
+      ],
+      "npmMcp": [
+        "industriagents-ethercat-mcp"
+      ],
+      "npmTop": [
+        "etherlab-nodejs",
+        "industriagents-ethercat-mcp",
+        "node-ethercat"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "industrial",
+      "id": "fieldbus",
+      "q": "foundation fieldbus",
+      "tokens": [
+        "fieldbus"
+      ],
+      "note": "Foundation Fieldbus",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "spdx-exceptions",
+        "moment",
+        "@pact-foundation/pact-core"
+      ],
+      "probes": [
+        "fieldbus"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "industrial",
+      "id": "hart",
+      "q": "hart protocol",
+      "tokens": [
+        "hart"
+      ],
+      "note": "HART instruments",
+      "npmMatches": 2,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "webdriver-bidi-protocol",
+        "mutation-server-protocol",
+        "protocol-buffers-schema"
+      ],
+      "probes": [
+        "hart"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "industrial",
+      "id": "knx",
+      "q": "knx",
+      "tokens": [
+        "knx"
+      ],
+      "note": "building bus",
+      "npmMatches": 31,
+      "npmParsers": [
+        "knx-toolkit",
+        "knx-datapoints",
+        "knx-dpt"
+      ],
+      "npmMcp": [],
+      "npmTop": [
+        "knx",
+        "node-red-contrib-knx-ultimate",
+        "knxultimate"
+      ],
+      "probes": [
+        "knx"
+      ],
+      "mcpNames": [
+        "io.github.NickoScope/nickol-knx-mcp"
+      ],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "industrial",
+      "id": "modbus",
+      "q": "modbus",
+      "tokens": [
+        "modbus"
+      ],
+      "note": "Modbus PLC protocol",
+      "npmMatches": 38,
+      "npmParsers": [
+        "@ya-modbus/driver-loader",
+        "@ya-modbus/driver-sdk",
+        "iobroker.idm-modbus"
+      ],
+      "npmMcp": [],
+      "npmTop": [
+        "modbus",
+        "modbus-pdu",
+        "modbus-stream"
+      ],
+      "probes": [
+        "modbus"
+      ],
+      "mcpNames": [
+        "io.github.K-Dense-AI/labmcp-modbus"
+      ],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "industrial",
+      "id": "opcua",
+      "q": "opc ua",
+      "tokens": [
+        "opc"
+      ],
+      "note": "OPC UA industrial data",
+      "npmMatches": 1,
+      "npmParsers": [
+        "ncd-to-opc-ua"
+      ],
+      "npmMcp": [
+        "node-opcua-modeler-mcp-server",
+        "opcua-mcp-server",
+        "@iflow-mcp/midhunxavier_opcua_mcp_npx_server"
+      ],
+      "npmTop": [
+        "node-opcua-json",
+        "node-red-contrib-opcua",
+        "node-opcua-client-browser"
+      ],
+      "probes": [
+        "opc"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "industrial",
+      "id": "profinet",
+      "q": "profinet",
+      "tokens": [
+        "profinet"
+      ],
+      "note": "PROFINET network",
+      "npmMatches": 2,
+      "npmParsers": [],
+      "npmMcp": [
+        "industriagents-profinet-mcp",
+        "@mrfentmen/gsdml-mcp"
+      ],
+      "npmTop": [
+        "profinet",
+        "industriagents-profinet-mcp",
+        "profinetdcp"
+      ],
+      "probes": [
+        "profinet"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "maritime",
+      "id": "ais",
+      "q": "ais vessel tracking",
+      "tokens": [
+        "ais"
+      ],
+      "note": "AIS vessel messages",
+      "npmMatches": 12,
+      "npmParsers": [
+        "ais-nmea-decoder",
+        "signalk-vessels-to-ais",
+        "ais-web",
+        "ais-decoder-ts",
+        "ais-stream-decoder"
+      ],
+      "npmMcp": [
+        "@pipeworx/mcp-digitraffic-ais",
+        "@pipeworx/mcp-vessel-tracking"
+      ],
+      "npmTop": [
+        "@sailingrotevista/rotevista-dash",
+        "@freighttech/shipment-tracking",
+        "sk-ais-status-plugin"
+      ],
+      "probes": [
+        "ais"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "maritime",
+      "id": "equasis",
+      "q": "equasis",
+      "tokens": [
+        "equasis"
+      ],
+      "note": "ship safety database",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "maritime",
+      "id": "gmdss",
+      "q": "gmdss",
+      "tokens": [
+        "gmdss"
+      ],
+      "note": "distress and safety messages",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "@sailingnaturali/signalk-ais-distress",
+        "imo-publications-mcp-server",
+        "@sailingnaturali/signalk-dsc"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "maritime",
+      "id": "imo-fal",
+      "q": "imo fal",
+      "tokens": [
+        "fal"
+      ],
+      "note": "ship clearance forms",
+      "npmMatches": 26,
+      "npmParsers": [],
+      "npmMcp": [
+        "fal-ai-mcp",
+        "@reaatech/media-pipeline-mcp-fal",
+        "fal-image-video-mcp",
+        "fal-mcp",
+        "simple-fal-mcp"
+      ],
+      "npmTop": [
+        "@fal-ai/client",
+        "@ai-sdk/fal",
+        "@fal-ai/server-proxy"
+      ],
+      "probes": [
+        "fal"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "maritime",
+      "id": "navtex",
+      "q": "navtex",
+      "tokens": [
+        "navtex"
+      ],
+      "note": "navigational telex",
+      "npmMatches": 1,
+      "npmParsers": [
+        "signalk-navtex-plugin"
+      ],
+      "npmMcp": [],
+      "npmTop": [
+        "signalk-navtex-plugin",
+        "signalk-mfd-plugin"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "maritime",
+      "id": "nmea0183",
+      "q": "nmea 0183",
+      "tokens": [
+        "nmea"
+      ],
+      "note": "GPS and marine instrument sentences",
+      "npmMatches": 12,
+      "npmParsers": [
+        "nmea-simple",
+        "@gnss/nmea",
+        "@coremarine/nmea-parser",
+        "@coremarine/nmea-parser-nodered",
+        "nmea-0183"
+      ],
+      "npmMcp": [],
+      "npmTop": [
+        "nmea-simple",
+        "signalk-n2kais-to-nmea0183",
+        "@gnss/nmea"
+      ],
+      "probes": [
+        "nmea",
+        "nmea-parser"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "maritime",
+      "id": "nmea2000",
+      "q": "nmea 2000",
+      "tokens": [
+        "nmea"
+      ],
+      "note": "CAN marine device network",
+      "npmMatches": 5,
+      "npmParsers": [
+        "nmea-simple",
+        "@coremarine/nmea-parser",
+        "@coremarine/nmea-parser-nodered"
+      ],
+      "npmMcp": [],
+      "npmTop": [
+        "@signalk/n2k-signalk",
+        "signalk-czone",
+        "@canboat/visual-analyzer"
+      ],
+      "probes": [
+        "nmea",
+        "nmea-parser"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "maritime",
+      "id": "port-call",
+      "q": "port call",
+      "tokens": [
+        "port call"
+      ],
+      "note": "berth and port call messages",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "worktree-dev-port",
+        "@tulipes/testing",
+        "detect-port-alt"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "maritime",
+      "id": "port-state-control",
+      "q": "port state control",
+      "tokens": [
+        "port state"
+      ],
+      "note": "PSC inspection records",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "tcp-port-used",
+        "detect-port-alt",
+        "get-port"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "maritime",
+      "id": "s101",
+      "q": "s-101 enc",
+      "tokens": [
+        "s-101",
+        "s101"
+      ],
+      "note": "next-generation ENC",
+      "npmMatches": 1,
+      "npmParsers": [
+        "@s57-parser/s101"
+      ],
+      "npmMcp": [],
+      "npmTop": [
+        "@s57-parser/s101",
+        "@nodable/entities",
+        "js-tiktoken"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "maritime",
+      "id": "s57",
+      "q": "s-57 enc chart",
+      "tokens": [
+        "s-57",
+        "s57"
+      ],
+      "note": "electronic navigational charts",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "signalk-charts-provider-simple",
+        "@nodable/entities",
+        "js-tiktoken"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "maritime",
+      "id": "vessel-registry",
+      "q": "vessel registry",
+      "tokens": [
+        "vessel"
+      ],
+      "note": "ship identity records",
+      "npmMatches": 11,
+      "npmParsers": [
+        "@medicine-wheel/episode-vessel",
+        "@miadi/episode-vessel",
+        "@tools-mcp/vessel-traffic-mcp"
+      ],
+      "npmMcp": [
+        "vesselapi-mcp",
+        "@tools-mcp/vessel-traffic-mcp"
+      ],
+      "npmTop": [
+        "@maelstrom-co/client",
+        "@superinstance/fleet-orchestrator",
+        "registry-auth-token"
+      ],
+      "probes": [
+        "vessel"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "rail",
+      "id": "ertms",
+      "q": "ertms",
+      "tokens": [
+        "ertms"
+      ],
+      "note": "European rail traffic management",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "rail",
+      "id": "etcs",
+      "q": "etcs",
+      "tokens": [
+        "etcs"
+      ],
+      "note": "European train control",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "eionet2-dashboard",
+        "msteams-apps",
+        "@mozeyinedu/react-lab"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "rail",
+      "id": "gtfs",
+      "q": "gtfs",
+      "tokens": [
+        "gtfs"
+      ],
+      "note": "transit feeds",
+      "npmMatches": 34,
+      "npmParsers": [
+        "@tmlmobilidade/gtfs-validator",
+        "@osmix/gtfs",
+        "gtfs-stream",
+        "gtfs-rt-bindings",
+        "corequery-gtfs"
+      ],
+      "npmMcp": [
+        "gtfs-mcp",
+        "timetable-api-node",
+        "@pipeworx/mcp-transit-land"
+      ],
+      "npmTop": [
+        "gtfs",
+        "gtfs-realtime-bindings",
+        "gtfs-types"
+      ],
+      "probes": [
+        "gtfs",
+        "gtfs-parser"
+      ],
+      "mcpNames": [
+        "io.github.ChelseaKR/gtfs-scorecard"
+      ],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "rail",
+      "id": "gtfs-rt",
+      "q": "gtfs realtime",
+      "tokens": [
+        "gtfs"
+      ],
+      "note": "realtime transit feeds",
+      "npmMatches": 23,
+      "npmParsers": [
+        "gtfs-rt-bindings",
+        "gtfs-realtime",
+        "print-gtfs-rt-cli",
+        "node-red-contrib-gtfs-feed",
+        "corequery-gtfs"
+      ],
+      "npmMcp": [
+        "gtfs-mcp"
+      ],
+      "npmTop": [
+        "gtfs-realtime-bindings",
+        "gtfs-realtime-bindings-transit",
+        "@golemio/ovapi-gtfs-realtime-bindings"
+      ],
+      "probes": [
+        "gtfs",
+        "gtfs-parser"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "rail",
+      "id": "rail-freight",
+      "q": "rail freight",
+      "tokens": [
+        "rail freight"
+      ],
+      "note": "freight operations",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "@nexusforgetools/eu-transport",
+        "@deepseek-ai/dsh-client-ui-attachment",
+        "@silkline/freight-car-america-api"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "rail",
+      "id": "railml",
+      "q": "railml",
+      "tokens": [
+        "railml"
+      ],
+      "note": "rail data exchange",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "@matdata/schema-explorer"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "rail",
+      "id": "siri",
+      "q": "siri transit",
+      "tokens": [
+        "siri"
+      ],
+      "note": "realtime transit messages",
+      "npmMatches": 3,
+      "npmParsers": [],
+      "npmMcp": [
+        "siriskills"
+      ],
+      "npmTop": [
+        "transit-js",
+        "react-native-siri-shortcut",
+        "transit-immutable-js"
+      ],
+      "probes": [
+        "siri"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "rail",
+      "id": "station-board",
+      "q": "station departure board",
+      "tokens": [
+        "station board"
+      ],
+      "note": "live station boards",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "@bull-board/ui",
+        "clackboard",
+        "@bull-board/api"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "rail",
+      "id": "taf-tsi",
+      "q": "taf tsi",
+      "tokens": [
+        "taf",
+        "tsi"
+      ],
+      "note": "rail freight telematics",
+      "npmMatches": 11,
+      "npmParsers": [
+        "metar-taf-parser",
+        "@tsi-forge/core"
+      ],
+      "npmMcp": [
+        "@mrfentmen/aviation-weather-mcp",
+        "@mrfentmen/metar-mcp",
+        "@mrfentmen/aviationweather-mcp",
+        "@pipeworx/mcp-aviation-weather"
+      ],
+      "npmTop": [
+        "metar-taf-parser",
+        "@opengeoweb/taf",
+        "faf-taf-git"
+      ],
+      "probes": [
+        "taf",
+        "taf-parser"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "rail",
+      "id": "timetable",
+      "q": "rail timetable",
+      "tokens": [
+        "timetable"
+      ],
+      "note": "passenger timetables",
+      "npmMatches": 6,
+      "npmParsers": [
+        "timetable-api-node",
+        "@gouvfr-anct/timetable-to-osm-opening-hours"
+      ],
+      "npmMcp": [
+        "timetable-api-node",
+        "@innlabkz/qk-mcp"
+      ],
+      "npmTop": [
+        "@deepseek-ai/dsh-client-ui-attachment",
+        "timetable-api-node",
+        "@osrd-project/netzgrafik-frontend"
+      ],
+      "probes": [
+        "timetable",
+        "timetable-parser"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "telecom",
+      "id": "cdr",
+      "q": "call detail record",
+      "tokens": [
+        "cdr"
+      ],
+      "note": "call detail records",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "callsite-record",
+        "@ai-matrx/detail",
+        "@amplitude/rrweb-record"
+      ],
+      "probes": [
+        "cdr"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "telecom",
+      "id": "diameter",
+      "q": "diameter protocol",
+      "tokens": [
+        "diameter"
+      ],
+      "note": "diameter signalling",
+      "npmMatches": 3,
+      "npmParsers": [
+        "@eqxjs/transporter-diameter"
+      ],
+      "npmMcp": [],
+      "npmTop": [
+        "nodered-contrib-diameter",
+        "schemes",
+        "@eqxjs/transporter-diameter"
+      ],
+      "probes": [
+        "diameter"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "telecom",
+      "id": "gtp",
+      "q": "gtp gprs",
+      "tokens": [
+        "gtp"
+      ],
+      "note": "GPRS tunnelling protocol",
+      "npmMatches": 6,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "@multi-game-engines/adapter-gtp",
+        "fuego",
+        "@sabaki/gtp"
+      ],
+      "probes": [
+        "gtp"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "telecom",
+      "id": "isup",
+      "q": "isup",
+      "tokens": [
+        "isup"
+      ],
+      "note": "ISDN user part",
+      "npmMatches": 3,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "isup",
+        "monocle-isup",
+        "hubot-isup"
+      ],
+      "probes": [
+        "isup"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "telecom",
+      "id": "mnp",
+      "q": "mobile number portability",
+      "tokens": [
+        "portability"
+      ],
+      "note": "number portability",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "file-entry-cache",
+        "def-codes",
+        "is-mobile"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "telecom",
+      "id": "ngap",
+      "q": "ngap 5g",
+      "tokens": [
+        "ngap"
+      ],
+      "note": "5G NG application protocol",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "telkomsel-product-mcp",
+        "@alotop/dsh-notify-hub",
+        "huawei-lte-api"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "telecom",
+      "id": "rtp",
+      "q": "rtp realtime transport",
+      "tokens": [
+        "rtp"
+      ],
+      "note": "realtime transport protocol",
+      "npmMatches": 2,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "@supabase/realtime-js",
+        "@memberjunction/ai-bridge-ringcentral",
+        "werift-rtp"
+      ],
+      "probes": [
+        "rtp",
+        "rtp-parser"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "telecom",
+      "id": "sdp",
+      "q": "sdp session description",
+      "tokens": [
+        "sdp"
+      ],
+      "note": "session description protocol",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [],
+      "probes": [
+        "sdp"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": "rate limited",
+      "mcpError": null
+    },
+    {
+      "lane": "telecom",
+      "id": "ss7",
+      "q": "ss7",
+      "tokens": [
+        "ss7"
+      ],
+      "note": "signalling system 7",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [
+        "wifi-security-mcp-server"
+      ],
+      "npmTop": [
+        "wifi-security-mcp-server",
+        "vertojs",
+        "v3-events-calendar"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "lane": "telecom",
+      "id": "tmforum",
+      "q": "tm forum open api",
+      "tokens": [
+        "tmf",
+        "tm forum"
+      ],
+      "note": "telecom management APIs",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmMcp": [],
+      "npmTop": [
+        "bluebird",
+        "react-native-esc-pos-printer-sdk",
+        "prosemirror-history"
+      ],
+      "probes": [
+        "tmf"
+      ],
+      "mcpNames": [],
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    }
+  ]
+}

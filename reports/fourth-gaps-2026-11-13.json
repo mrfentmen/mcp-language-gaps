@@ -1,0 +1,2037 @@
+{
+  "scannedAt": "2026-11-13",
+  "results": [
+    {
+      "id": "beancount",
+      "q": "beancount",
+      "tokens": [
+        "beancount"
+      ],
+      "domain": "Accounting",
+      "ext": ".beancount",
+      "note": "plain text books",
+      "npmMatches": 19,
+      "npmParsers": [
+        "beancount",
+        "tree-sitter-beancount",
+        "@beancount-trans/dsh",
+        "@fengkx/tree-sitter-beancount",
+        "@snomiao/beancount-formatter"
+      ],
+      "npmTop": [
+        "beancount",
+        "lezer-beancount",
+        "@rustledger/wasm",
+        "@lotsa/verdant-lang-beancount"
+      ],
+      "probes": [
+        "beancount",
+        "beancount-parser"
+      ],
+      "mcpNames": [
+        "io.beancount/beancount"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ifc",
+      "q": "ifc building",
+      "tokens": [
+        "ifc"
+      ],
+      "domain": "AEC",
+      "ext": ".ifc",
+      "note": "BIM models",
+      "npmMatches": 28,
+      "npmParsers": [
+        "web-ifc",
+        "@ifc-lite/encoding",
+        "@ifc-lite/wasm-lifecycle",
+        "@ifc-lite/pointcloud",
+        "@ifc-lite/ifcx"
+      ],
+      "npmTop": [
+        "web-ifc",
+        "@ifc-lite/data",
+        "@ifc-lite/encoding",
+        "@ifc-lite/wasm"
+      ],
+      "probes": [
+        "ifc"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "asyncapi",
+      "q": "asyncapi",
+      "tokens": [
+        "asyncapi"
+      ],
+      "domain": "API",
+      "ext": ".yaml",
+      "note": "event APIs",
+      "npmMatches": 29,
+      "npmParsers": [
+        "@asyncapi/parser",
+        "@asyncapi/converter",
+        "@asyncapi/protobuf-schema-parser",
+        "@asyncapi/avro-schema-parser",
+        "@scalar/asyncapi-validator"
+      ],
+      "npmTop": [
+        "@asyncapi/specs",
+        "@asyncapi/parser",
+        "@scalar/asyncapi-upgrader",
+        "@asyncapi/react-component"
+      ],
+      "probes": [
+        "asyncapi",
+        "asyncapi-parser"
+      ],
+      "mcpNames": [
+        "io.github.sadri-dridi/asyncapi-ok"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "votable",
+      "q": "votable",
+      "tokens": [
+        "votable"
+      ],
+      "domain": "Astronomy",
+      "ext": ".vot",
+      "note": "astronomy tables",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "jsvotable",
+        "@tedius-npm/newman",
+        "@starfetch-js/core",
+        "@pipeworx/mcp-esa-gaia"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ldf",
+      "q": "lin description",
+      "tokens": [
+        "ldf"
+      ],
+      "domain": "Automotive",
+      "ext": ".ldf",
+      "note": "LIN networks",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@linear/cli",
+        "@types/hammerjs",
+        "get-symbol-description",
+        "rehype-callouts"
+      ],
+      "probes": [
+        "ldf"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "arinc424",
+      "q": "arinc 424",
+      "tokens": [
+        "arinc424",
+        "arinc 424"
+      ],
+      "domain": "Aviation",
+      "ext": ".txt",
+      "note": "navigation data",
+      "npmMatches": 2,
+      "npmParsers": [
+        "@arinc424/core"
+      ],
+      "npmTop": [
+        "@arinc424/core",
+        "@squawk/procedure-data",
+        "@squawk/procedures",
+        "cannon-es"
+      ],
+      "probes": [
+        "arinc424"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "fasta",
+      "q": "fasta",
+      "tokens": [
+        "fasta"
+      ],
+      "domain": "Bioinformatics",
+      "ext": ".fasta",
+      "note": "sequence records",
+      "npmMatches": 14,
+      "npmParsers": [
+        "fasta",
+        "biojs-io-fasta",
+        "bionode-fasta",
+        "fasta-parser",
+        "fasta-js"
+      ],
+      "npmTop": [
+        "@gmod/indexedfasta",
+        "fasta",
+        "@gmod/faidx",
+        "biojs-io-fasta"
+      ],
+      "probes": [
+        "fasta",
+        "fasta-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "fastq",
+      "q": "fastq",
+      "tokens": [
+        "fastq"
+      ],
+      "domain": "Bioinformatics",
+      "ext": ".fastq",
+      "note": "sequencing reads",
+      "npmMatches": 8,
+      "npmParsers": [
+        "bionode-fastq",
+        "tree-sitter-fastq"
+      ],
+      "npmTop": [
+        "fastq",
+        "@henrygd/queue",
+        "@abtnode/queue",
+        "bionode-fastq"
+      ],
+      "probes": [
+        "fastq"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "cmake",
+      "q": "cmake",
+      "tokens": [
+        "cmake"
+      ],
+      "domain": "Build",
+      "ext": "CMakeLists.txt",
+      "note": "CMake build files",
+      "npmMatches": 29,
+      "npmParsers": [],
+      "npmTop": [
+        "cmake",
+        "cmake-ts",
+        "cmake-bare",
+        "cmake-npm"
+      ],
+      "probes": [
+        "cmake"
+      ],
+      "mcpNames": [
+        "io.github.mrfentmen/cmake-mcp"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "meson",
+      "q": "meson build",
+      "tokens": [
+        "meson"
+      ],
+      "domain": "Build",
+      "ext": "meson.build",
+      "note": "Meson builds",
+      "npmMatches": 5,
+      "npmParsers": [],
+      "npmTop": [
+        "@xpack-dev-tools/meson-build",
+        "@mmomtchev/meson-xpack",
+        "cmake-meson",
+        "@mmomtchev/hadron"
+      ],
+      "probes": [
+        "meson"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "iges",
+      "q": "iges",
+      "tokens": [
+        "iges"
+      ],
+      "domain": "CAD",
+      "ext": ".igs",
+      "note": "CAD exchange",
+      "npmMatches": 3,
+      "npmParsers": [
+        "three-iges-loader",
+        "@thi.ng/iges"
+      ],
+      "npmTop": [
+        "@plasius/gpu-model-iges",
+        "@tx-code/occt-js",
+        "@file-viewer/geometry-engine",
+        "three-iges-loader"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "icalendar",
+      "q": "icalendar",
+      "tokens": [
+        "icalendar",
+        "ics"
+      ],
+      "domain": "Calendar",
+      "ext": ".ics",
+      "note": "calendar events",
+      "npmMatches": 15,
+      "npmParsers": [
+        "icalendar",
+        "@happyvertical/icalendar",
+        "@sdxc/icalendar",
+        "@koumoul/icalendar",
+        "icalendar-events"
+      ],
+      "npmTop": [
+        "icalendar",
+        "@fullcalendar/icalendar",
+        "node-ical",
+        "ical-expander"
+      ],
+      "probes": [
+        "icalendar"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "sdf",
+      "q": "sdf molecule",
+      "tokens": [
+        "sdf"
+      ],
+      "domain": "Chemistry",
+      "ext": ".sdf",
+      "note": "structure records",
+      "npmMatches": 8,
+      "npmParsers": [
+        "sdf-parser"
+      ],
+      "npmTop": [
+        "svg-path-sdf",
+        "webgl-sdf-generator",
+        "bitmap-sdf",
+        "@mapbox/tiny-sdf"
+      ],
+      "probes": [
+        "sdf",
+        "sdf-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "smiles",
+      "q": "smiles molecule",
+      "tokens": [
+        "smiles"
+      ],
+      "domain": "Chemistry",
+      "ext": ".smi",
+      "note": "molecule strings",
+      "npmMatches": 2,
+      "npmParsers": [
+        "rehype-smiles",
+        "smiles-drawer"
+      ],
+      "npmTop": [
+        "rehype-smiles",
+        "smiles-drawer",
+        "@ai-gui/plugin-molecule",
+        "@kent-tokyo/chematic"
+      ],
+      "probes": [
+        "smiles"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "xyz",
+      "q": "xyz molecule",
+      "tokens": [
+        "xyz"
+      ],
+      "domain": "Chemistry",
+      "ext": ".xyz",
+      "note": "atom coordinates",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "@coral-xyz/anchor",
+        "@solana/codecs-strings",
+        "@lavamoat/aa",
+        "@react-native-community/netinfo"
+      ],
+      "probes": [
+        "xyz"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "fen",
+      "q": "fen chess",
+      "tokens": [
+        "fen"
+      ],
+      "domain": "Chess",
+      "ext": ".fen",
+      "note": "board positions",
+      "npmMatches": 4,
+      "npmParsers": [
+        "@chess-fu/fen-parser"
+      ],
+      "npmTop": [
+        "fen-chess-board",
+        "chessops",
+        "react-fen-chess-board",
+        "cm-chessboard"
+      ],
+      "probes": [
+        "fen"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "pgn",
+      "q": "pgn chess",
+      "tokens": [
+        "pgn"
+      ],
+      "domain": "Chess",
+      "ext": ".pgn",
+      "note": "chess games",
+      "npmMatches": 9,
+      "npmParsers": [
+        "@chess-pgn/chess-pgn",
+        "@mliebelt/pgn-parser",
+        "@jackstenglein/pgn-parser",
+        "pgn-parser",
+        "pgn-chess"
+      ],
+      "npmTop": [
+        "@chess-pgn/chess-pgn",
+        "@mliebelt/pgn-parser",
+        "chessops",
+        "@lichess-org/chessground"
+      ],
+      "probes": [
+        "pgn",
+        "pgn-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "hcl",
+      "q": "hcl terraform",
+      "tokens": [
+        "hcl"
+      ],
+      "domain": "Config",
+      "ext": ".hcl",
+      "note": "Terraform config",
+      "npmMatches": 9,
+      "npmParsers": [
+        "@evops/hcl-terraform-parser",
+        "hcl-to-json",
+        "js-hcl-parser"
+      ],
+      "npmTop": [
+        "@evops/hcl-terraform-parser",
+        "@cdktf/hcl2json",
+        "@lancejpollard/tierra.aws.cloud.js",
+        "@cdktn/hcl-tools"
+      ],
+      "probes": [
+        "hcl",
+        "hcl-parser",
+        "parse-hcl"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "nix",
+      "q": "nix language",
+      "tokens": [
+        "nix"
+      ],
+      "domain": "Config",
+      "ext": ".nix",
+      "note": "Nix expressions",
+      "npmMatches": 6,
+      "npmParsers": [
+        "coc-nix",
+        "nix-clap"
+      ],
+      "npmTop": [
+        "@lotsa/verdant-lang-nix",
+        "@codincod/codemirror-lang-nix",
+        "coc-nix",
+        "@syntastica/lang-nix"
+      ],
+      "probes": [
+        "nix"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "vcard",
+      "q": "vcard",
+      "tokens": [
+        "vcard"
+      ],
+      "domain": "Contacts",
+      "ext": ".vcf",
+      "note": "contact cards",
+      "npmMatches": 23,
+      "npmParsers": [
+        "vcard",
+        "vcard-parser",
+        "@covve/easy-vcard",
+        "ngx-vcard",
+        "@lepirlouit/vcard-parser"
+      ],
+      "npmTop": [
+        "vcard",
+        "vcard-parser",
+        "vcard-creator",
+        "ical.js"
+      ],
+      "probes": [
+        "vcard",
+        "vcard-parser"
+      ],
+      "mcpNames": [
+        "com.bestremotetools/qr-barcode-wifi-vcard-sepa",
+        "io.github.mrfentmen/vcard-mcp",
+        "io.github.sadri-dridi/vcard-ok"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "beerxml",
+      "q": "beerxml",
+      "tokens": [
+        "beerxml"
+      ],
+      "domain": "Craft",
+      "ext": ".xml",
+      "note": "recipes",
+      "npmMatches": 5,
+      "npmParsers": [
+        "mmum-beerxml-converter",
+        "mmum-beerxml-converter-beta",
+        "beerxml-ts"
+      ],
+      "npmTop": [
+        "beerxml",
+        "mmum-beerxml-converter",
+        "mmum-beerxml-converter-beta",
+        "brauhaus-beerxml"
+      ],
+      "probes": [
+        "beerxml"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "s1000d",
+      "q": "s1000d",
+      "tokens": [
+        "s1000d"
+      ],
+      "domain": "Defense",
+      "ext": ".xml",
+      "note": "technical publications",
+      "npmMatches": 5,
+      "npmParsers": [
+        "@shuji-bonji/s1000d-core",
+        "@shuji-bonji/s1000d-verify-mcp",
+        "@shuji-bonji/s1000d-brex-mcp",
+        "@shuji-bonji/s1000d-reader-mcp"
+      ],
+      "npmTop": [
+        "@shuji-bonji/s1000d-core",
+        "@shuji-bonji/s1000d-verify-mcp",
+        "@shuji-bonji/s1000d-brex-mcp",
+        "@shuji-bonji/s1000d-reader-mcp"
+      ],
+      "probes": [],
+      "mcpNames": [
+        "io.github.shuji-bonji/s1000d-brex-mcp",
+        "io.github.shuji-bonji/s1000d-reader-mcp",
+        "io.github.shuji-bonji/s1000d-verify-mcp",
+        "io.github.shuji-bonji/s1000d-writer-mcp"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ldif",
+      "q": "ldif",
+      "tokens": [
+        "ldif"
+      ],
+      "domain": "Directory",
+      "ext": ".ldif",
+      "note": "LDAP entries",
+      "npmMatches": 5,
+      "npmParsers": [
+        "ldif",
+        "ldif-stream",
+        "ldif-essentials",
+        "ldif-reader",
+        "ldif-hufsm"
+      ],
+      "npmTop": [
+        "ldif",
+        "ldif-stream",
+        "ldif-essentials",
+        "@lukachi/rn-csca"
+      ],
+      "probes": [
+        "ldif"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "eml",
+      "q": "eml email",
+      "tokens": [
+        "eml"
+      ],
+      "domain": "Email",
+      "ext": ".eml",
+      "note": "email messages",
+      "npmMatches": 8,
+      "npmParsers": [
+        "eml-parser",
+        "eml-to-pdf-converter",
+        "eml-email-to-markdown",
+        "eml-parse-js",
+        "eml-format"
+      ],
+      "npmTop": [
+        "eml-generator",
+        "@goatcheese/mdmailer",
+        "eml-parser",
+        "eml-to-pdf-converter"
+      ],
+      "probes": [
+        "eml",
+        "eml-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "gcode",
+      "q": "gcode",
+      "tokens": [
+        "gcode"
+      ],
+      "domain": "Fabrication",
+      "ext": ".gcode",
+      "note": "machine tool paths",
+      "npmMatches": 24,
+      "npmParsers": [
+        "gcode",
+        "gcode-json-converter",
+        "gcode-parser",
+        "@chestnutlabs/gcode-bgcode"
+      ],
+      "npmTop": [
+        "gcode",
+        "gcode-preview",
+        "@sindarius/gcodeviewer",
+        "@chestnutlabs/gcode-containers"
+      ],
+      "probes": [
+        "gcode",
+        "gcode-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "camt",
+      "q": "camt.053",
+      "tokens": [
+        "camt"
+      ],
+      "domain": "Finance",
+      "ext": ".xml",
+      "note": "bank statements",
+      "npmMatches": 3,
+      "npmParsers": [
+        "camt-parser",
+        "n8n-nodes-camt-053-parser",
+        "@fin.cx/camt"
+      ],
+      "npmTop": [
+        "dsh-bankrec",
+        "camt-parser",
+        "sepa-validator-mcp",
+        "@ekwo-ai/camt053"
+      ],
+      "probes": [
+        "camt",
+        "camt-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "iso20022",
+      "q": "iso20022",
+      "tokens": [
+        "iso20022"
+      ],
+      "domain": "Finance",
+      "ext": ".xml",
+      "note": "payments messages",
+      "npmMatches": 16,
+      "npmParsers": [
+        "iso20022",
+        "@beneficial-strategies/iso20022-validate",
+        "@beneficial-strategies/iso20022-react",
+        "@beneficial-strategies/iso20022-serialize",
+        "@beneficial-strategies/iso20022-react-ui"
+      ],
+      "npmTop": [
+        "iso20022",
+        "iso20022.js",
+        "@taprsvp/iso20022_external_codes",
+        "camt-parser"
+      ],
+      "probes": [
+        "iso20022"
+      ],
+      "mcpNames": [
+        "io.github.CSOAI-ORG/iso20022-bridge-mcp",
+        "io.github.kreativeManish/iso20022-navigator",
+        "io.github.sebastienrousseau/ap2-iso20022",
+        "io.github.sebastienrousseau/iso20022-bank-profile-mcp"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "nacha",
+      "q": "nacha ach",
+      "tokens": [
+        "nacha"
+      ],
+      "domain": "Finance",
+      "ext": ".ach",
+      "note": "ACH batches",
+      "npmMatches": 4,
+      "npmParsers": [
+        "@midlandsbank/node-nacha"
+      ],
+      "npmTop": [
+        "@midlandsbank/node-nacha",
+        "@ach/ach",
+        "@asterdoc/essentials",
+        "achkit"
+      ],
+      "probes": [
+        "nacha"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ofx",
+      "q": "ofx finance",
+      "tokens": [
+        "ofx"
+      ],
+      "domain": "Finance",
+      "ext": ".ofx",
+      "note": "bank downloads",
+      "npmMatches": 7,
+      "npmParsers": [
+        "ofx-js",
+        "@hublaw/ofx-parser",
+        "node-ofx-parser",
+        "ofx",
+        "ofx-convertjs"
+      ],
+      "npmTop": [
+        "ofx-js",
+        "ofx-data-extractor",
+        "@hublaw/ofx-parser",
+        "node-ofx-parser"
+      ],
+      "probes": [
+        "ofx",
+        "ofx-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "qif",
+      "q": "qif finance",
+      "tokens": [
+        "qif"
+      ],
+      "domain": "Finance",
+      "ext": ".qif",
+      "note": "Quicken interchange",
+      "npmMatches": 1,
+      "npmParsers": [
+        "qif-ts"
+      ],
+      "npmTop": [
+        "@kamino-finance/scope-sdk",
+        "@spritz-finance/api-client",
+        "@kamino-finance/farms-sdk",
+        "@kamino-finance/kliquidity-sdk"
+      ],
+      "probes": [
+        "qif"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "afm",
+      "q": "afm font metrics",
+      "tokens": [
+        "afm"
+      ],
+      "domain": "Fonts",
+      "ext": ".afm",
+      "note": "font metrics",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@pdf-lib/standard-fonts",
+        "@capsizecss/unpack",
+        "font-measure",
+        "@opentelemetry/exporter-metrics-otlp-http"
+      ],
+      "probes": [
+        "afm"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "fea",
+      "q": "opentype feature",
+      "tokens": [
+        "fea"
+      ],
+      "domain": "Fonts",
+      "ext": ".fea",
+      "note": "OpenType features",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@zilero/gulp-font-switcher",
+        "@alialhajhussein/modern-arabic-font",
+        "fontkit",
+        "utility-opentype"
+      ],
+      "probes": [
+        "fea"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "sfd",
+      "q": "sfd fontforge",
+      "tokens": [
+        "sfd"
+      ],
+      "domain": "Fonts",
+      "ext": ".sfd",
+      "note": "FontForge sources",
+      "npmMatches": 2,
+      "npmParsers": [],
+      "npmTop": [
+        "@syntax-syllogism/sfd",
+        "json-to-markdown-table",
+        "mem-font",
+        "fontforge"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "gedcom",
+      "q": "gedcom",
+      "tokens": [
+        "gedcom"
+      ],
+      "domain": "Genealogy",
+      "ext": ".ged",
+      "note": "family trees",
+      "npmMatches": 19,
+      "npmParsers": [
+        "gedcom",
+        "read-gedcom",
+        "parse-gedcom",
+        "@treeviz/gedcom-x",
+        "@treeviz/gedcom-parser"
+      ],
+      "npmTop": [
+        "gedcom",
+        "read-gedcom",
+        "parse-gedcom",
+        "@treeviz/gedcom-x"
+      ],
+      "probes": [
+        "gedcom",
+        "gedcom-parser",
+        "parse-gedcom"
+      ],
+      "mcpNames": [
+        "io.github.theluckystrike/gedcom-charts"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "gff3",
+      "q": "gff3",
+      "tokens": [
+        "gff3"
+      ],
+      "domain": "Genomics",
+      "ext": ".gff3",
+      "note": "gene annotations",
+      "npmMatches": 3,
+      "npmParsers": [],
+      "npmTop": [
+        "@jbrowse/plugin-gff3",
+        "@gmod/gff",
+        "@gmod/gff-nostream",
+        "@jbrowse/text-indexing-core"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "gtf",
+      "q": "gtf gene",
+      "tokens": [
+        "gtf"
+      ],
+      "domain": "Genomics",
+      "ext": ".gtf",
+      "note": "gene transfer format",
+      "npmMatches": 2,
+      "npmParsers": [
+        "gtf-nostream",
+        "@gmod/gtf"
+      ],
+      "npmTop": [
+        "gtf-nostream",
+        "domains2genome",
+        "@gmod/gtf",
+        "@ebi-gene-expression-group/anatomogram"
+      ],
+      "probes": [
+        "gtf"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "cityjson",
+      "q": "cityjson",
+      "tokens": [
+        "cityjson"
+      ],
+      "domain": "Geospatial",
+      "ext": ".json",
+      "note": "3D city models",
+      "npmMatches": 14,
+      "npmParsers": [
+        "cityjson-threejs-loader",
+        "@cityjson/cjconv",
+        "@giro3d/piero-plugin-cityjson",
+        "@nexgen-os/cityjson",
+        "@cityjson/cjconv-core"
+      ],
+      "npmTop": [
+        "cityjson-threejs-loader",
+        "@cityjson/cjconv",
+        "@giro3d/piero-plugin-cityjson",
+        "@nexgen-os/cityjson"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "geojson",
+      "q": "geojson",
+      "tokens": [
+        "geojson"
+      ],
+      "domain": "Geospatial",
+      "ext": ".geojson",
+      "note": "vector features",
+      "npmMatches": 26,
+      "npmParsers": [
+        "geojson-validation"
+      ],
+      "npmTop": [
+        "geojson",
+        "@types/geojson",
+        "geojson-rbush",
+        "geojson-vt"
+      ],
+      "probes": [
+        "geojson",
+        "geojson-parser"
+      ],
+      "mcpNames": [
+        "io.github.iowarp/geojson-mcp",
+        "io.github.sadri-dridi/geojson-ok"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "gpx",
+      "q": "gpx",
+      "tokens": [
+        "gpx"
+      ],
+      "domain": "Geospatial",
+      "ext": ".gpx",
+      "note": "GPS tracks",
+      "npmMatches": 19,
+      "npmParsers": [
+        "@dwayneparton/geojson-to-gpx",
+        "gpx-parser-builder",
+        "gpx-parse",
+        "gpx-parser-ts",
+        "gpx-parser-lite"
+      ],
+      "npmTop": [
+        "@tmcw/togeojson",
+        "gpx-builder",
+        "@mapbox/togeojson",
+        "@dwayneparton/geojson-to-gpx"
+      ],
+      "probes": [
+        "gpx",
+        "parse-gpx"
+      ],
+      "mcpNames": [
+        "com.101globalcapital/gpx",
+        "io.github.sadri-dridi/gpx-ok"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "kml",
+      "q": "kml",
+      "tokens": [
+        "kml"
+      ],
+      "domain": "Geospatial",
+      "ext": ".kml",
+      "note": "map overlays",
+      "npmMatches": 16,
+      "npmParsers": [
+        "@loaders.gl/kml",
+        "geojson-to-kml",
+        "parse-kml",
+        "gtran-kml",
+        "js-kml-parser"
+      ],
+      "npmTop": [
+        "@tmcw/togeojson",
+        "@maphubs/tokml",
+        "@placemarkio/tokml",
+        "@mapbox/togeojson"
+      ],
+      "probes": [
+        "kml",
+        "kml-parser",
+        "parse-kml"
+      ],
+      "mcpNames": [
+        "io.github.HiroyukiFuruno/kml"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "osm",
+      "q": "openstreetmap xml",
+      "tokens": [
+        "osm"
+      ],
+      "domain": "Geospatial",
+      "ext": ".osm",
+      "note": "OSM extracts",
+      "npmMatches": 4,
+      "npmParsers": [
+        "osm-read",
+        "osm-read-bj",
+        "osm-read-boolive",
+        "osm-read-enhanced"
+      ],
+      "npmTop": [
+        "osm-read",
+        "oa2osm",
+        "osm-read-bj",
+        "osm-read-boolive"
+      ],
+      "probes": [
+        "osm"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "wkt",
+      "q": "wkt geometry",
+      "tokens": [
+        "wkt"
+      ],
+      "domain": "Geospatial",
+      "ext": ".wkt",
+      "note": "geometry text",
+      "npmMatches": 9,
+      "npmParsers": [
+        "@terraformer/wkt",
+        "@loaders.gl/wkt",
+        "wkt-parser",
+        "wkt-parser-helper",
+        "wkt-crs"
+      ],
+      "npmTop": [
+        "@math.gl/wkb",
+        "@terraformer/wkt",
+        "wkx",
+        "@loaders.gl/wkt"
+      ],
+      "probes": [
+        "wkt",
+        "wkt-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "rinex",
+      "q": "rinex",
+      "tokens": [
+        "rinex"
+      ],
+      "domain": "GNSS",
+      "ext": ".rnx",
+      "note": "satellite observations",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "gnss-js",
+        "@neilberkman/sidereon",
+        "rinex-ui"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "tei",
+      "q": "tei xml",
+      "tokens": [
+        "tei"
+      ],
+      "domain": "Humanities",
+      "ext": ".tei",
+      "note": "text encoding",
+      "npmMatches": 2,
+      "npmParsers": [
+        "tei-xml-fmt"
+      ],
+      "npmTop": [
+        "CETEIcean",
+        "tei-xml-fmt",
+        "@recogito/standoff-converter",
+        "mondrian-entries"
+      ],
+      "probes": [
+        "tei",
+        "tei-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "protobuf",
+      "q": "protobuf",
+      "tokens": [
+        "protobuf",
+        "proto"
+      ],
+      "domain": "IDL",
+      "ext": ".proto",
+      "note": "Protocol Buffers",
+      "npmMatches": 28,
+      "npmParsers": [
+        "@apollo/usage-reporting-protobuf",
+        "resolve-protobuf-schema",
+        "apollo-engine-reporting-protobuf",
+        "it-protobuf-stream",
+        "pg-proto-parser"
+      ],
+      "npmTop": [
+        "protobuf",
+        "@bufbuild/protobuf",
+        "@types/google-protobuf",
+        "@apollo/usage-reporting-protobuf"
+      ],
+      "probes": [
+        "protobuf",
+        "protobuf-parser"
+      ],
+      "mcpNames": [
+        "io.github.sadri-dridi/protobuf-ok"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "smithy",
+      "q": "smithy idl",
+      "tokens": [
+        "smithy"
+      ],
+      "domain": "IDL",
+      "ext": ".smithy",
+      "note": "Smithy services",
+      "npmMatches": 15,
+      "npmParsers": [
+        "@smithy/core",
+        "@smithy/types",
+        "@smithy/middleware-apply-body-checksum",
+        "@smithy/util-stream-node",
+        "@smithy/typecheck"
+      ],
+      "npmTop": [
+        "@deloryx/contracts-tracking",
+        "@smithy/fetch-http-handler",
+        "@smithy/signature-v4",
+        "@smithy/core"
+      ],
+      "probes": [
+        "smithy"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "thrift",
+      "q": "thrift idl",
+      "tokens": [
+        "thrift"
+      ],
+      "domain": "IDL",
+      "ext": ".thrift",
+      "note": "Thrift services",
+      "npmMatches": 18,
+      "npmParsers": [
+        "@c4a/extract-thrift",
+        "node-thrift-parser",
+        "thrift-support"
+      ],
+      "npmTop": [
+        "@creditkarma/thrift-typescript",
+        "@c4a/extract-thrift",
+        "idl",
+        "@vality/tsthrift-compiler"
+      ],
+      "probes": [
+        "thrift",
+        "thrift-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "nodeset",
+      "q": "opc ua nodeset",
+      "tokens": [
+        "nodeset"
+      ],
+      "domain": "Industrial",
+      "ext": ".xml",
+      "note": "OPC UA address space",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "node-opcua-json",
+        "node-opcua-uanodeset-json",
+        "node-opcua",
+        "node-opcua-server"
+      ],
+      "probes": [
+        "nodeset"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "marc21",
+      "q": "marc21",
+      "tokens": [
+        "marc21",
+        "marc"
+      ],
+      "domain": "Library",
+      "ext": ".mrc",
+      "note": "catalog records",
+      "npmMatches": 28,
+      "npmParsers": [
+        "@haybarn/ext-marc21-h2-0-0-wasm-threads",
+        "@haybarn/ext-marc21-h2-0-0-wasm-eh",
+        "marc-store-ts",
+        "@haybarn/ext-marc21-h1-5-6-wasm-eh",
+        "@haybarn/ext-marc21-h1-5-6-wasm-mvp"
+      ],
+      "npmTop": [
+        "@haybarn/ext-marc21-h2-0-0-linux-x64",
+        "@haybarn/ext-marc21-h2-0-0-win32-x64",
+        "@haybarn/ext-marc21-h2-0-0-darwin-arm64",
+        "@haybarn/ext-marc21-h2-0-0-linux-arm64"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "mods",
+      "q": "mods xml",
+      "tokens": [
+        "mods"
+      ],
+      "domain": "Library",
+      "ext": ".xml",
+      "note": "bibliographic metadata",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "fast-xml-parser",
+        "xml-naming",
+        "fast-xml-builder",
+        "xmlchars"
+      ],
+      "probes": [
+        "mods"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "prometheus",
+      "q": "prometheus exposition",
+      "tokens": [
+        "prometheus"
+      ],
+      "domain": "Monitoring",
+      "ext": ".txt",
+      "note": "metrics exposition",
+      "npmMatches": 20,
+      "npmParsers": [
+        "@voltro/plugin-prometheus",
+        "parse-prometheus-text-format"
+      ],
+      "npmTop": [
+        "@limiq/prometheus",
+        "@opentelemetry/exporter-prometheus",
+        "@prometheus-io/client",
+        "prometheus-remote-write"
+      ],
+      "probes": [
+        "prometheus"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "abc-notation",
+      "q": "abc notation music",
+      "tokens": [
+        "abc notation"
+      ],
+      "domain": "Music",
+      "ext": ".abc",
+      "note": "folk tunes",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@miadi/ava8-core",
+        "abcjs",
+        "@tonaljs/abc-notation",
+        "postcss-color-functional-notation"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "chordpro",
+      "q": "chordpro",
+      "tokens": [
+        "chordpro"
+      ],
+      "domain": "Music",
+      "ext": ".cho",
+      "note": "chords and lyrics",
+      "npmMatches": 15,
+      "npmParsers": [
+        "chordpro-core",
+        "@hosanna/chordpro",
+        "js-chordpro",
+        "@chordsketch/chordpro-lite",
+        "songbook-chordpro"
+      ],
+      "npmTop": [
+        "chordpro",
+        "@chordbook/codemirror-lang-chordpro",
+        "chordpro-core",
+        "@hosanna/chordpro"
+      ],
+      "probes": [
+        "chordpro",
+        "chordpro-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "humdrum",
+      "q": "humdrum kern",
+      "tokens": [
+        "humdrum",
+        "kern"
+      ],
+      "domain": "Music",
+      "ext": ".krn",
+      "note": "humdrum scores",
+      "npmMatches": 23,
+      "npmParsers": [
+        "@leonio/kern-ux-mcp",
+        "@public-ui/theme-kern",
+        "kern-orm"
+      ],
+      "npmTop": [
+        "@kern-ux/native",
+        "@types/seedrandom",
+        "@kern-ux-annex/kern-react-kit",
+        "@leonio/kern-ux-mcp"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "lilypond",
+      "q": "lilypond",
+      "tokens": [
+        "lilypond"
+      ],
+      "domain": "Music",
+      "ext": ".ly",
+      "note": "engraved scores",
+      "npmMatches": 14,
+      "npmParsers": [
+        "@sightread/lilypond-wasm",
+        "@sightread/lilypond-eventdocument"
+      ],
+      "npmTop": [
+        "astro-lilypond",
+        "lilypond-2-xml",
+        "@sightread/lilypond-wasm",
+        "lilynode"
+      ],
+      "probes": [],
+      "mcpNames": [
+        "io.github.mrfentmen/lilypond-mcp"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "alto",
+      "q": "alto xml ocr",
+      "tokens": [
+        "alto"
+      ],
+      "domain": "OCR",
+      "ext": ".xml",
+      "note": "OCR page layout",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "fast-xml-parser",
+        "xml-naming",
+        "fast-xml-builder",
+        "xmlchars"
+      ],
+      "probes": [
+        "alto"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "excellon",
+      "q": "excellon drill",
+      "tokens": [
+        "excellon"
+      ],
+      "domain": "PCB",
+      "ext": ".drl",
+      "note": "drill files",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "circuit-json-to-gerber",
+        "@syncfusion/ej2-pivotview",
+        "@jsreport/jsreport-browser-client",
+        "dsh-drill-script-check"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "gerber",
+      "q": "gerber pcb",
+      "tokens": [
+        "gerber"
+      ],
+      "domain": "PCB",
+      "ext": ".gbr",
+      "note": "PCB layers",
+      "npmMatches": 9,
+      "npmParsers": [
+        "gerber-parser",
+        "@sctg/gerber-parser",
+        "circuit-json-to-gerber"
+      ],
+      "npmTop": [
+        "pcb-marker-desktop",
+        "pcb-stackup-core",
+        "gerber-to-svg",
+        "circuit-json"
+      ],
+      "probes": [
+        "gerber-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ipc2581",
+      "q": "ipc2581",
+      "tokens": [
+        "ipc2581"
+      ],
+      "domain": "PCB",
+      "ext": ".xml",
+      "note": "PCB product data",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "scl",
+      "q": "iec 61850 scl",
+      "tokens": [
+        "scl"
+      ],
+      "domain": "Power",
+      "ext": ".scd",
+      "note": "substation config",
+      "npmMatches": 5,
+      "npmParsers": [
+        "@sudokupad/penpa-to-scl"
+      ],
+      "npmTop": [
+        "@openscd/oscd-api",
+        "@omicronenergy/oscd-editor-source",
+        "@omicronenergy/oscd-api",
+        "@omicronenergy/oscd-menu-save"
+      ],
+      "probes": [
+        "scl",
+        "scl-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "jats",
+      "q": "jats",
+      "tokens": [
+        "jats"
+      ],
+      "domain": "Publishing",
+      "ext": ".xml",
+      "note": "journal articles",
+      "npmMatches": 16,
+      "npmParsers": [
+        "jats-fetch",
+        "jats-to-myst",
+        "jats-convert",
+        "texture-plugin-jats",
+        "@ncbijs/jats"
+      ],
+      "npmTop": [
+        "jats-xml",
+        "jats-fetch",
+        "jats-utils",
+        "myst-to-jats"
+      ],
+      "probes": [
+        "jats"
+      ],
+      "mcpNames": [
+        "io.github.sadri-dridi/jats-ok"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "onix",
+      "q": "onix xml book",
+      "tokens": [
+        "onix"
+      ],
+      "domain": "Publishing",
+      "ext": ".xml",
+      "note": "book metadata",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "xpath",
+        "xmldoc",
+        "fast-xml-parser",
+        "sparqlxml-parse"
+      ],
+      "probes": [
+        "onix",
+        "onix-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "fdx",
+      "q": "final draft fdx",
+      "tokens": [
+        "fdx"
+      ],
+      "domain": "Screenplay",
+      "ext": ".fdx",
+      "note": "Final Draft scripts",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "screenplay-js",
+        "@sudobility/writing_formats",
+        "ajv-draft-04",
+        "strip-final-newline"
+      ],
+      "probes": [
+        "fdx"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "fountain",
+      "q": "fountain screenplay",
+      "tokens": [
+        "fountain"
+      ],
+      "domain": "Screenplay",
+      "ext": ".fountain",
+      "note": "plain text scripts",
+      "npmMatches": 3,
+      "npmParsers": [
+        "eleventy-plugin-fountain",
+        "fountain-js"
+      ],
+      "npmTop": [
+        "@tsukuri/core",
+        "@fountainjs/vue",
+        "eleventy-plugin-fountain",
+        "@goldenrod-app/hyperion"
+      ],
+      "probes": [
+        "fountain",
+        "fountain-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "snort",
+      "q": "snort rules",
+      "tokens": [
+        "snort"
+      ],
+      "domain": "Security",
+      "ext": ".rules",
+      "note": "IDS rules",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "snort-filter",
+        "eslint-plugin-vue",
+        "@react-native/eslint-plugin",
+        "json-rules-engine"
+      ],
+      "probes": [
+        "snort"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "yara",
+      "q": "yara rules",
+      "tokens": [
+        "yara"
+      ],
+      "domain": "Security",
+      "ext": ".yar",
+      "note": "detection rules",
+      "npmMatches": 10,
+      "npmParsers": [],
+      "npmTop": [
+        "@litko/yara-x",
+        "@litko/yara-x-linux-x64-gnu",
+        "@litko/yara-x-linux-arm64-gnu",
+        "@litko/yara-x-darwin-arm64"
+      ],
+      "probes": [
+        "yara"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "zeek",
+      "q": "zeek logs",
+      "tokens": [
+        "zeek"
+      ],
+      "domain": "Security",
+      "ext": ".log",
+      "note": "network logs",
+      "npmMatches": 5,
+      "npmParsers": [
+        "@haybarn/ext-zeek-h2-0-0",
+        "@haybarn/ext-zeek-h2-0-0-wasm-eh",
+        "@haybarn/ext-zeek-h2-0-0-wasm-threads"
+      ],
+      "npmTop": [
+        "zeek-mcp",
+        "@opentelemetry/sdk-logs",
+        "@opentelemetry/api-logs",
+        "@opentelemetry/exporter-logs-otlp-http"
+      ],
+      "probes": [
+        "zeek"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "pdb",
+      "q": "pdb protein",
+      "tokens": [
+        "pdb"
+      ],
+      "domain": "Structural bio",
+      "ext": ".pdb",
+      "note": "protein structures",
+      "npmMatches": 6,
+      "npmParsers": [
+        "pdb-parser-js",
+        "pdb-mcp",
+        "pdb-guid",
+        "parse-pdb"
+      ],
+      "npmTop": [
+        "pdb-parser-js",
+        "molstar",
+        "@rcsb/rcsb-saguaro",
+        "@rcsb/rcsb-saguaro-app"
+      ],
+      "probes": [
+        "pdb",
+        "parse-pdb"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "srt",
+      "q": "srt subtitles",
+      "tokens": [
+        "srt"
+      ],
+      "domain": "Subtitles",
+      "ext": ".srt",
+      "note": "subtitle tracks",
+      "npmMatches": 12,
+      "npmParsers": [
+        "parse-srt",
+        "convert-srt-to-ass",
+        "@almanime/srt-to-ass",
+        "srt-stream",
+        "srt-parser-2"
+      ],
+      "npmTop": [
+        "parse-srt",
+        "convert-srt-to-ass",
+        "subchunk",
+        "@almanime/srt-to-ass"
+      ],
+      "probes": [
+        "srt",
+        "srt-parser",
+        "parse-srt"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ttml",
+      "q": "ttml",
+      "tokens": [
+        "ttml"
+      ],
+      "domain": "Subtitles",
+      "ext": ".ttml",
+      "note": "timed text",
+      "npmMatches": 9,
+      "npmParsers": [
+        "ttml",
+        "@music-lyric-kit/plugin-format-ttml",
+        "@syncfm/ttml",
+        "@ioris/parser-ttml"
+      ],
+      "npmTop": [
+        "ttml",
+        "@applemusic-like-lyrics/ttml",
+        "@braccato/parsers",
+        "@byomakase/omakase-ttconv-ts"
+      ],
+      "probes": [
+        "ttml"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "webvtt",
+      "q": "webvtt",
+      "tokens": [
+        "webvtt"
+      ],
+      "domain": "Subtitles",
+      "ext": ".vtt",
+      "note": "web captions",
+      "npmMatches": 12,
+      "npmParsers": [
+        "webvtt",
+        "webvtt-parser",
+        "node-webvtt",
+        "@types/webvtt-parser",
+        "srt-webvtt"
+      ],
+      "npmTop": [
+        "webvtt",
+        "webvtt-parser",
+        "node-webvtt",
+        "@types/webvtt-parser"
+      ],
+      "probes": [
+        "webvtt",
+        "webvtt-parser"
+      ],
+      "mcpNames": [
+        "io.github.mrfentmen/webvtt-mcp"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "sbml",
+      "q": "sbml",
+      "tokens": [
+        "sbml"
+      ],
+      "domain": "Systems bio",
+      "ext": ".sbml",
+      "note": "systems biology models",
+      "npmMatches": 2,
+      "npmParsers": [],
+      "npmTop": [
+        "libsbmljs_stable",
+        "@pipeworx/mcp-biomodels",
+        "libsbmljs_experimental",
+        "sbml_websim"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "metar",
+      "q": "metar",
+      "tokens": [
+        "metar"
+      ],
+      "domain": "Weather",
+      "ext": ".metar",
+      "note": "weather reports",
+      "npmMatches": 18,
+      "npmParsers": [
+        "metar",
+        "metar-taf-parser",
+        "aewx-metar-parser",
+        "metar-plot",
+        "metar-js"
+      ],
+      "npmTop": [
+        "metar",
+        "metar-taf-parser",
+        "aewx-metar-parser",
+        "metar-plot"
+      ],
+      "probes": [
+        "metar",
+        "metar-parser"
+      ],
+      "mcpNames": [
+        "io.github.daedalus/mcp-metar",
+        "io.github.mrfentmen/metar-mcp"
+      ],
+      "npmError": null,
+      "mcpError": null
+    }
+  ]
+}

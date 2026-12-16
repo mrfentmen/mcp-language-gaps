@@ -1,0 +1,3109 @@
+{
+  "scannedAt": "2026-11-13",
+  "results": [
+    {
+      "id": "graphql-sdl",
+      "q": "graphql schema",
+      "tokens": [
+        "graphql"
+      ],
+      "domain": "API",
+      "ext": ".graphql",
+      "note": "GraphQL schemas",
+      "npmMatches": 20,
+      "npmParsers": [
+        "@octokit/graphql-schema",
+        "get-graphql-schema",
+        "graphql-schema-utilities",
+        "format-graphql",
+        "@graphql-inspector/url-loader",
+        "@graphql-inspector/git-loader"
+      ],
+      "npmTop": [
+        "@octokit/graphql-schema",
+        "get-graphql-schema",
+        "@aws-amplify/graphql-schema-generator",
+        "nexus"
+      ],
+      "probes": [
+        "graphql",
+        "graphql-parser"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "arxml",
+      "q": "autosar arxml",
+      "tokens": [
+        "arxml",
+        "autosar"
+      ],
+      "domain": "Automotive",
+      "ext": ".arxml",
+      "note": "AUTOSAR models",
+      "npmMatches": 5,
+      "npmParsers": [
+        "@h2loop/autosar",
+        "@mrfentmen/autosar-arxml-mcp",
+        "@anik-2/autosar"
+      ],
+      "npmTop": [
+        "@h2loop/autosar",
+        "@h2loop/automotive",
+        "omni-viewer-core",
+        "autonomousguy"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "fibex",
+      "q": "fibex",
+      "tokens": [
+        "fibex"
+      ],
+      "domain": "Automotive",
+      "ext": ".xml",
+      "note": "vehicle bus descriptions",
+      "npmMatches": 1,
+      "npmParsers": [
+        "@mrfentmen/fibex-mcp"
+      ],
+      "npmTop": [
+        "jermsoft-wirelesscore",
+        "fba-cli",
+        "@mrfentmen/fibex-mcp"
+      ],
+      "probes": [],
+      "mcpNames": [
+        "io.github.mrfentmen/fibex-mcp"
+      ],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "bitbake",
+      "q": "bitbake recipe",
+      "tokens": [
+        "bitbake"
+      ],
+      "domain": "Build",
+      "ext": ".bb",
+      "note": "Yocto recipes",
+      "npmMatches": 2,
+      "npmParsers": [],
+      "npmTop": [
+        "prismarine-recipe",
+        "sweetalert2",
+        "@jitl/recipe-data-scraper",
+        "@amplitude/rrweb-plugin-console-record"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "justfile",
+      "q": "justfile",
+      "tokens": [
+        "just"
+      ],
+      "domain": "Build",
+      "ext": "justfile",
+      "note": "just recipes",
+      "npmMatches": 13,
+      "npmParsers": [],
+      "npmTop": [
+        "makefmt",
+        "@langify-org/dsh-tasks",
+        "just-claude",
+        "@justinmoon/agent-tools"
+      ],
+      "probes": [
+        "just"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "kconfig",
+      "q": "kconfig",
+      "tokens": [
+        "kconfig"
+      ],
+      "domain": "Build",
+      "ext": "Kconfig",
+      "note": "kernel configuration",
+      "npmMatches": 4,
+      "npmParsers": [],
+      "npmTop": [
+        "@lotsa/verdant-lang-kconfig",
+        "tree-sitter-kconfig",
+        "@arborium/kconfig",
+        "kconfiglib-ts"
+      ],
+      "probes": [],
+      "mcpNames": [
+        "io.github.0xmortuex/kconfig-mcp"
+      ],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ninja",
+      "q": "ninja build",
+      "tokens": [
+        "ninja"
+      ],
+      "domain": "Build",
+      "ext": ".ninja",
+      "note": "Ninja builds",
+      "npmMatches": 16,
+      "npmParsers": [],
+      "npmTop": [
+        "@xpack-dev-tools/ninja-build",
+        "@esy-cross/ninja-build",
+        "ninja-build",
+        "ninja-build-gen"
+      ],
+      "probes": [
+        "ninja"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "starlark",
+      "q": "starlark",
+      "tokens": [
+        "starlark"
+      ],
+      "domain": "Build",
+      "ext": ".bzl",
+      "note": "Bazel rules",
+      "npmMatches": 14,
+      "npmParsers": [
+        "@mrfentmen/starlark-mcp"
+      ],
+      "npmTop": [
+        "starlark-webasm",
+        "@telorun/starlark",
+        "@arborium/starlark",
+        "tree-sitter-starlark"
+      ],
+      "probes": [
+        "starlark"
+      ],
+      "mcpNames": [
+        "io.github.mrfentmen/starlark-mcp"
+      ],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "taskfile",
+      "q": "taskfile",
+      "tokens": [
+        "taskfile"
+      ],
+      "domain": "Build",
+      "ext": "Taskfile.yml",
+      "note": "task runners",
+      "npmMatches": 7,
+      "npmParsers": [
+        "prettier-plugin-taskfile",
+        "@gilangjavier/agent-taskfile"
+      ],
+      "npmTop": [
+        "taskfile",
+        "@ryusuke410/go-task-cli",
+        "prettier-plugin-taskfile",
+        "run-taskfile"
+      ],
+      "probes": [
+        "taskfile"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "cue",
+      "q": "cue language",
+      "tokens": [
+        "cue"
+      ],
+      "domain": "Config",
+      "ext": ".cue",
+      "note": "CUE definitions",
+      "npmMatches": 9,
+      "npmParsers": [
+        "@mark1russell7/cue",
+        "@procedures/cue",
+        "cue-parser"
+      ],
+      "npmTop": [
+        "@lotsa/verdant-lang-cue",
+        "codemirror-lang-cue",
+        "m3u8-parser",
+        "videojs-vtt.js"
+      ],
+      "probes": [
+        "cue",
+        "cue-parser"
+      ],
+      "mcpNames": [],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "dhall",
+      "q": "dhall",
+      "tokens": [
+        "dhall"
+      ],
+      "domain": "Config",
+      "ext": ".dhall",
+      "note": "Dhall configs",
+      "npmMatches": 13,
+      "npmParsers": [
+        "@mrfentmen/dhall-mcp"
+      ],
+      "npmTop": [
+        "dhall-to-json-cli",
+        "@lotsa/verdant-lang-dhall",
+        "tree-sitter-dhall",
+        "dhall-json"
+      ],
+      "probes": [],
+      "mcpNames": [
+        "io.github.mrfentmen/dhall-mcp",
+        "io.github.sadri-dridi/dhall-ok"
+      ],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "nickel",
+      "q": "nickel config",
+      "tokens": [
+        "nickel"
+      ],
+      "domain": "Config",
+      "ext": ".ncl",
+      "note": "Nickel configs",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "@expressots/boost-ts",
+        "@eslint/config-array",
+        "eslint-config-prettier",
+        "rc"
+      ],
+      "probes": [
+        "nickel"
+      ],
+      "mcpNames": [],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "procfile",
+      "q": "procfile",
+      "tokens": [
+        "procfile"
+      ],
+      "domain": "Deploy",
+      "ext": "Procfile",
+      "note": "process types",
+      "npmMatches": 5,
+      "npmParsers": [
+        "procfile-parser",
+        "parse-procfile",
+        "@catesworks/skill-procfile-manager"
+      ],
+      "npmTop": [
+        "procfile",
+        "flamebird",
+        "@celsian/adapter-railway",
+        "gryn"
+      ],
+      "probes": [
+        "procfile",
+        "procfile-parser"
+      ],
+      "mcpNames": [
+        "io.github.mrfentmen/procfile-mcp"
+      ],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "dts",
+      "q": "device tree source",
+      "tokens": [
+        "dts",
+        "devicetree"
+      ],
+      "domain": "Embedded",
+      "ext": ".dts",
+      "note": "device tree sources",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "devicetreesource",
+        "@statsig/js-client",
+        "@statsig/react-bindings",
+        "react-native-device-info"
+      ],
+      "probes": [
+        "dts",
+        "dts-parser"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "linker-script",
+      "q": "linker script ld",
+      "tokens": [
+        "linker"
+      ],
+      "domain": "Embedded",
+      "ext": ".ld",
+      "note": "linker memory maps",
+      "npmMatches": 3,
+      "npmParsers": [],
+      "npmTop": [
+        "pug-linker",
+        "jsonld",
+        "grunt-sails-linker",
+        "@frogcat/ttl2jsonld"
+      ],
+      "probes": [
+        "linker"
+      ],
+      "mcpNames": [],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "openocd-config",
+      "q": "openocd config",
+      "tokens": [
+        "openocd"
+      ],
+      "domain": "Embedded",
+      "ext": ".cfg",
+      "note": "debugger configs",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "@xpack-dev-tools/openocd",
+        "@eslint/config-array",
+        "eslint-config-prettier",
+        "@hpmicro-tools/hpmsdkctl"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "srec",
+      "q": "srec motorola",
+      "tokens": [
+        "srec"
+      ],
+      "domain": "Embedded",
+      "ext": ".srec",
+      "note": "Motorola S-records",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "node-srec",
+        "asm80",
+        "m68k-lsp-server",
+        "motorola-datawedge-cordova-plugin"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "svd",
+      "q": "cmsis svd",
+      "tokens": [
+        "svd"
+      ],
+      "domain": "Embedded",
+      "ext": ".svd",
+      "note": "CMSIS device descriptions",
+      "npmMatches": 5,
+      "npmParsers": [
+        "duh-svd"
+      ],
+      "npmTop": [
+        "svd-js",
+        "dapjs",
+        "svd2c",
+        "xsvd"
+      ],
+      "probes": [
+        "svd"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ieee2030-5",
+      "q": "ieee 2030.5",
+      "tokens": [
+        "2030"
+      ],
+      "domain": "Energy",
+      "ext": ".xml",
+      "note": "smart energy profile",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@prandogabriel/ieee2030.5-mcp",
+        "@xtuc/ieee754",
+        "ieee754",
+        "long"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "openadr",
+      "q": "openadr",
+      "tokens": [
+        "openadr"
+      ],
+      "domain": "Energy",
+      "ext": ".xml",
+      "note": "demand response",
+      "npmMatches": 3,
+      "npmParsers": [
+        "@mrfentmen/openadr-mcp"
+      ],
+      "npmTop": [
+        "@celabs/openadr-ven",
+        "node-red-contrib-openadr",
+        "@anl-ioc/node-red-contrib-oadr-ven",
+        "energyatit-mcp-server"
+      ],
+      "probes": [],
+      "mcpNames": [
+        "io.github.mrfentmen/openadr-mcp"
+      ],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "bai2",
+      "q": "bai2",
+      "tokens": [
+        "bai2"
+      ],
+      "domain": "Finance",
+      "ext": ".bai",
+      "note": "bank reconciliation",
+      "npmMatches": 4,
+      "npmParsers": [
+        "@numeric-io/bai2-parser",
+        "bai2",
+        "bai2-parser",
+        "@finparse/bai2"
+      ],
+      "npmTop": [
+        "@numeric-io/bai2-parser",
+        "bai2",
+        "bai2-parser",
+        "@finparse/bai2"
+      ],
+      "probes": [
+        "bai2",
+        "bai2-parser"
+      ],
+      "mcpNames": [
+        "io.github.Geornaden/bai2-bank-statement-parser-mcp"
+      ],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "mt535",
+      "q": "mt535",
+      "tokens": [
+        "mt535"
+      ],
+      "domain": "Finance",
+      "ext": ".535",
+      "note": "securities statements",
+      "npmMatches": 1,
+      "npmParsers": [
+        "@mrfentmen/mt535-mcp"
+      ],
+      "npmTop": [
+        "@coderoftime/fints",
+        "@mrfentmen/mt535-mcp"
+      ],
+      "probes": [],
+      "mcpNames": [
+        "io.github.mrfentmen/mt535-mcp"
+      ],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "astm-e1394",
+      "q": "astm e1394",
+      "tokens": [
+        "astm"
+      ],
+      "domain": "Healthcare",
+      "ext": ".txt",
+      "note": "lab instrument link",
+      "npmMatches": 13,
+      "npmParsers": [
+        "@cosyte/astm",
+        "node-astm",
+        "astm"
+      ],
+      "npmTop": [
+        "@cosyte/astm",
+        "@cosyte/synth",
+        "formulab",
+        "@astm/astm-member-app-my-account-header"
+      ],
+      "probes": [
+        "astm"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "nemsis",
+      "q": "nemsis",
+      "tokens": [
+        "nemsis"
+      ],
+      "domain": "Healthcare",
+      "ext": ".xml",
+      "note": "EMS run reports",
+      "npmMatches": 1,
+      "npmParsers": [
+        "nemsis-ts"
+      ],
+      "npmTop": [
+        "@traumatrial/match",
+        "nemsis-ts"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "x12-835",
+      "q": "x12 835",
+      "tokens": [
+        "x12"
+      ],
+      "domain": "Healthcare",
+      "ext": ".835",
+      "note": "insurance remittance",
+      "npmMatches": 14,
+      "npmParsers": [
+        "@cosyte/x12",
+        "node-x12",
+        "x12-parser",
+        "node-x12-edi",
+        "@rip-lang/x12",
+        "@ediflow/x12"
+      ],
+      "npmTop": [
+        "era-835",
+        "@cosyte/x12",
+        "node-x12",
+        "x12-parser"
+      ],
+      "probes": [
+        "x12",
+        "x12-parser"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "jwt",
+      "q": "jwt",
+      "tokens": [
+        "jwt"
+      ],
+      "domain": "Identity",
+      "ext": ".jwt",
+      "note": "JSON web tokens",
+      "npmMatches": 28,
+      "npmParsers": [
+        "jwt-decode",
+        "react-jwt",
+        "@types/jwt-encode",
+        "@kinde/jwt-decoder",
+        "@kinde/jwt-validator",
+        "express-oauth2-jwt-bearer"
+      ],
+      "npmTop": [
+        "jwt-decode",
+        "express-jwt",
+        "@fastify/jwt",
+        "@types/passport-jwt"
+      ],
+      "probes": [
+        "jwt",
+        "jwt-parser"
+      ],
+      "mcpNames": [
+        "ai.getvda/authenticated-llm-jwt-agent",
+        "ai.getvda/fastapi-auth-token-jwt-service",
+        "ai.getvda/llm-orchestration-jwt-agent",
+        "ai.getvda/password-hashing-and-jwt-service"
+      ],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "saml-metadata",
+      "q": "saml metadata",
+      "tokens": [
+        "saml"
+      ],
+      "domain": "Identity",
+      "ext": ".xml",
+      "note": "SAML metadata",
+      "npmMatches": 15,
+      "npmParsers": [
+        "passport-saml-metadata",
+        "saml-metadata",
+        "saml-metadata-parser",
+        "@authhero/saml"
+      ],
+      "npmTop": [
+        "@types/passport-saml-metadata",
+        "passport-saml-metadata",
+        "@node-saml/node-saml",
+        "@node-saml/passport-saml"
+      ],
+      "probes": [
+        "saml"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "asn1",
+      "q": "asn1",
+      "tokens": [
+        "asn1"
+      ],
+      "domain": "IDL",
+      "ext": ".asn1",
+      "note": "ASN.1 modules",
+      "npmMatches": 28,
+      "npmParsers": [
+        "asn1",
+        "parse-asn1",
+        "asn1-ber",
+        "@panva/asn1.js",
+        "@peculiar/asn1-pfx",
+        "@peculiar/asn1-pkcs8"
+      ],
+      "npmTop": [
+        "asn1",
+        "parse-asn1",
+        "@types/asn1",
+        "asn1.js-rfc2560"
+      ],
+      "probes": [
+        "asn1",
+        "asn1-parser"
+      ],
+      "mcpNames": [
+        "io.github.OSSNokalva/asn1-mcp",
+        "io.github.mrfentmen/asn1-mcp"
+      ],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "cddl",
+      "q": "cddl",
+      "tokens": [
+        "cddl"
+      ],
+      "domain": "IDL",
+      "ext": ".cddl",
+      "note": "CBOR schemas",
+      "npmMatches": 6,
+      "npmParsers": [
+        "cddl",
+        "@harmoniclabs/cddl",
+        "@grinstead/cddl"
+      ],
+      "npmTop": [
+        "cddl",
+        "cddl2ts",
+        "@cbortech/cbor",
+        "cddlparser"
+      ],
+      "probes": [
+        "cddl"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "canopen-eds",
+      "q": "canopen eds",
+      "tokens": [
+        "canopen"
+      ],
+      "domain": "Industrial",
+      "ext": ".eds",
+      "note": "CANopen object dictionaries",
+      "npmMatches": 3,
+      "npmParsers": [
+        "canopen-eds",
+        "bufferstack-canopen-core"
+      ],
+      "npmTop": [
+        "canopen-eds",
+        "@equinor/eds-tokens",
+        "@equinor/eds-utils",
+        "canopen"
+      ],
+      "probes": [
+        "canopen"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "plcopen",
+      "q": "plcopen xml",
+      "tokens": [
+        "plcopen"
+      ],
+      "domain": "Industrial",
+      "ext": ".xml",
+      "note": "PLC automation projects",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "fast-xml-parser",
+        "xml-naming",
+        "fast-xml-builder",
+        "xmlchars"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ead",
+      "q": "ead xml",
+      "tokens": [
+        "ead"
+      ],
+      "domain": "Library",
+      "ext": ".xml",
+      "note": "archival descriptions",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "fast-xml-parser",
+        "xml-naming",
+        "fast-xml-builder",
+        "xmlchars"
+      ],
+      "probes": [
+        "ead"
+      ],
+      "mcpNames": [],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "mets",
+      "q": "mets",
+      "tokens": [
+        "mets"
+      ],
+      "domain": "Library",
+      "ext": ".xml",
+      "note": "digital objects",
+      "npmMatches": 4,
+      "npmParsers": [],
+      "npmTop": [
+        "@meteor.ia/cli",
+        "klodvps",
+        "@thestanforddaily/archives-web",
+        "mets-generator"
+      ],
+      "probes": [
+        "mets"
+      ],
+      "mcpNames": [
+        "io.github.mrfentmen/mets-mcp"
+      ],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "crontab",
+      "q": "crontab",
+      "tokens": [
+        "crontab"
+      ],
+      "domain": "Linux",
+      "ext": "crontab",
+      "note": "scheduled jobs",
+      "npmMatches": 15,
+      "npmParsers": [
+        "crontab",
+        "crontab-converter",
+        "crontab-parse",
+        "operations-orchestration-crontab"
+      ],
+      "npmTop": [
+        "crontab",
+        "cron-parser",
+        "think-crontab",
+        "node-crontab"
+      ],
+      "probes": [
+        "crontab",
+        "crontab-parser"
+      ],
+      "mcpNames": [
+        "io.github.Br0ski777/crontab-generator",
+        "io.github.pipeworx-io/crontab"
+      ],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "crypttab",
+      "q": "crypttab",
+      "tokens": [
+        "crypttab"
+      ],
+      "domain": "Linux",
+      "ext": "crypttab",
+      "note": "encrypted volumes",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "desktop-entry",
+      "q": "desktop entry",
+      "tokens": [
+        "desktop"
+      ],
+      "domain": "Linux",
+      "ext": ".desktop",
+      "note": "freedesktop launchers",
+      "npmMatches": 10,
+      "npmParsers": [
+        "desktop-entry-parser",
+        "@domicile-desktop/system-apps"
+      ],
+      "npmTop": [
+        "freedesktop-desktop-entry",
+        "desktop-launch",
+        "dsh-desktop-entry",
+        "node-x11-desktop-entry"
+      ],
+      "probes": [
+        "desktop"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "exports",
+      "q": "nfs exports",
+      "tokens": [
+        "exports"
+      ],
+      "domain": "Linux",
+      "ext": "exports",
+      "note": "NFS shares",
+      "npmMatches": 7,
+      "npmParsers": [
+        "parse-imports-exports"
+      ],
+      "npmTop": [
+        "node-exports-info",
+        "resolve-pkg-maps",
+        "fix-dts-default-cjs-exports",
+        "@red-hat-developer-hub/cli"
+      ],
+      "probes": [
+        "exports"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "fstab",
+      "q": "fstab",
+      "tokens": [
+        "fstab"
+      ],
+      "domain": "Linux",
+      "ext": "fstab",
+      "note": "mount tables",
+      "npmMatches": 2,
+      "npmParsers": [],
+      "npmTop": [
+        "node-fstab",
+        "@bleed-believer/mechty-fstab",
+        "@ai-ecoverse/wasm-mount",
+        "@jcoreio/kexec"
+      ],
+      "probes": [],
+      "mcpNames": [
+        "io.github.sadri-dridi/fstab-ok"
+      ],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "limits-conf",
+      "q": "limits.conf",
+      "tokens": [
+        "limits"
+      ],
+      "domain": "Linux",
+      "ext": "limits.conf",
+      "note": "resource limits",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@sysopkit/linux",
+        "hohenheim"
+      ],
+      "probes": [
+        "limits"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "pam-config",
+      "q": "pam config",
+      "tokens": [
+        "pam"
+      ],
+      "domain": "Linux",
+      "ext": ".pam",
+      "note": "PAM stacks",
+      "npmMatches": 8,
+      "npmParsers": [],
+      "npmTop": [
+        "aiservermanager",
+        "pam-diff",
+        "pam-eslint-config",
+        "@pam-ai/pam-eslint-config"
+      ],
+      "probes": [
+        "pam"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "sudoers",
+      "q": "sudoers",
+      "tokens": [
+        "sudoers"
+      ],
+      "domain": "Linux",
+      "ext": "sudoers",
+      "note": "sudo policy",
+      "npmMatches": 2,
+      "npmParsers": [],
+      "npmTop": [
+        "eslint-config-sudoers-vue",
+        "@kipras/sudoers",
+        "@signalk/set-system-time",
+        "bypass-vpn"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "sysctl-conf",
+      "q": "sysctl",
+      "tokens": [
+        "sysctl"
+      ],
+      "domain": "Linux",
+      "ext": ".conf",
+      "note": "kernel tunables",
+      "npmMatches": 3,
+      "npmParsers": [],
+      "npmTop": [
+        "sysctl",
+        "node-sysctl",
+        "homebridge-temperature-sysctl",
+        "@foxglove/rtps"
+      ],
+      "probes": [
+        "sysctl"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "systemd-unit",
+      "q": "systemd unit",
+      "tokens": [
+        "systemd"
+      ],
+      "domain": "Linux",
+      "ext": ".service",
+      "note": "systemd units",
+      "npmMatches": 10,
+      "npmParsers": [
+        "@mh-cbon/sp-systemd-unit",
+        "systemd-unitfile"
+      ],
+      "npmTop": [
+        "@gongt/systemd-unit-generator",
+        "@agentproto/sandbox-box",
+        "@tinoy/pi-probe",
+        "@agentproto/sandbox-instabox"
+      ],
+      "probes": [
+        "systemd",
+        "systemd-parser"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "cef",
+      "q": "cef log",
+      "tokens": [
+        "cef"
+      ],
+      "domain": "Logs",
+      "ext": ".cef",
+      "note": "ArcSight events",
+      "npmMatches": 15,
+      "npmParsers": [
+        "@cef-ai/cli"
+      ],
+      "npmTop": [
+        "@lynx-js/cef-webview",
+        "@wdio/electrobun-service",
+        "@cef-ai/vault-sdk",
+        "@cef-ai/cli"
+      ],
+      "probes": [
+        "cef",
+        "cef-parser"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "gelf",
+      "q": "gelf",
+      "tokens": [
+        "gelf"
+      ],
+      "domain": "Logs",
+      "ext": ".gelf",
+      "note": "Graylog messages",
+      "npmMatches": 22,
+      "npmParsers": [
+        "gelf",
+        "gelf-stream",
+        "pino-gelf",
+        "gelf-transformer",
+        "bunyan-gelf-formatter",
+        "gelf-stream-renewed"
+      ],
+      "npmTop": [
+        "gelf",
+        "gelf-stream",
+        "@log4js-node/gelf",
+        "winston-gelf"
+      ],
+      "probes": [
+        "gelf"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "leef",
+      "q": "leef log",
+      "tokens": [
+        "leef"
+      ],
+      "domain": "Logs",
+      "ext": ".leef",
+      "note": "LEEF events",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "syslog-pro",
+        "log-symbols",
+        "log-update",
+        "ansi-styles"
+      ],
+      "probes": [
+        "leef"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "syslog",
+      "q": "syslog",
+      "tokens": [
+        "syslog"
+      ],
+      "domain": "Logs",
+      "ext": ".log",
+      "note": "syslog messages",
+      "npmMatches": 27,
+      "npmParsers": [
+        "syslog-parse",
+        "pino-syslog",
+        "syslog-serialize",
+        "node-red-contrib-syslog"
+      ],
+      "npmTop": [
+        "syslog",
+        "winston-syslog",
+        "modern-syslog",
+        "haraka-plugin-syslog"
+      ],
+      "probes": [
+        "syslog"
+      ],
+      "mcpNames": [
+        "io.github.sadri-dridi/syslog-ok",
+        "tv.tootie/syslog-mcp"
+      ],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "logql",
+      "q": "logql",
+      "tokens": [
+        "logql"
+      ],
+      "domain": "Monitoring",
+      "ext": ".logql",
+      "note": "Loki queries",
+      "npmMatches": 9,
+      "npmParsers": [
+        "@sigyn/logql",
+        "logql-query-box",
+        "@oxynote/lezer-logql",
+        "node-logql"
+      ],
+      "npmTop": [
+        "@grafana/lezer-logql",
+        "@grafana/monaco-logql",
+        "@sigyn/logql",
+        "@logql/apollo-plugin"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "promql",
+      "q": "promql",
+      "tokens": [
+        "promql"
+      ],
+      "domain": "Monitoring",
+      "ext": ".promql",
+      "note": "Prometheus queries",
+      "npmMatches": 24,
+      "npmParsers": [
+        "promql-ast",
+        "@qxip/promql-parser-js",
+        "@promql-validator/monaco",
+        "@promql-validator/codemirror",
+        "@promql-validator/react",
+        "@oxynote/lezer-promql"
+      ],
+      "npmTop": [
+        "@prometheus-io/lezer-promql",
+        "monaco-promql",
+        "@prometheus-io/codemirror-promql",
+        "@elastic/esql-promql-grammar"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "traceql",
+      "q": "traceql",
+      "tokens": [
+        "traceql"
+      ],
+      "domain": "Monitoring",
+      "ext": ".traceql",
+      "note": "Tempo queries",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "@grafana/lezer-traceql",
+        "@crvouga/mockingbird-service-tempo",
+        "openclaw-grafana-lens",
+        "@tummycrypt/tinyland-otel"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "dhcpd-conf",
+      "q": "dhcpd.conf",
+      "tokens": [
+        "dhcpd"
+      ],
+      "domain": "Network",
+      "ext": "dhcpd.conf",
+      "note": "DHCP configs",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "on-dhcp-proxy",
+        "on-dhcp-proxy-y1",
+        "on-dhcp-proxy-kevin01",
+        "on-dhcp-proxy-y2"
+      ],
+      "probes": [
+        "dhcpd"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "dns-zone",
+      "q": "dns zone file",
+      "tokens": [
+        "zone"
+      ],
+      "domain": "Network",
+      "ext": ".zone",
+      "note": "DNS zones",
+      "npmMatches": 5,
+      "npmParsers": [
+        "zone-file",
+        "@fungible-systems/zone-file",
+        "amazon-route-53-dns-zone-file"
+      ],
+      "npmTop": [
+        "dns-zonefile",
+        "zone-file",
+        "dnsz",
+        "@fungible-systems/zone-file"
+      ],
+      "probes": [
+        "zone"
+      ],
+      "mcpNames": [],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ipsec-conf",
+      "q": "ipsec config",
+      "tokens": [
+        "ipsec"
+      ],
+      "domain": "Network",
+      "ext": "ipsec.conf",
+      "note": "IPsec tunnels",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@eslint/config-array",
+        "eslint-config-prettier",
+        "rc",
+        "env-paths"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "mib",
+      "q": "snmp mib",
+      "tokens": [
+        "mib"
+      ],
+      "domain": "Network",
+      "ext": ".mib",
+      "note": "SNMP MIBs",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "net-snmp",
+        "snmp-native",
+        "@types/net-snmp",
+        "file-saver"
+      ],
+      "probes": [
+        "mib"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "named-conf",
+      "q": "named.conf",
+      "tokens": [
+        "named"
+      ],
+      "domain": "Network",
+      "ext": "named.conf",
+      "note": "BIND configs",
+      "npmMatches": 1,
+      "npmParsers": [
+        "named-conf"
+      ],
+      "npmTop": [
+        "named-conf",
+        "@nictool/dns-nameserver",
+        "bind-cli"
+      ],
+      "probes": [
+        "named"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "openvpn-config",
+      "q": "openvpn config",
+      "tokens": [
+        "openvpn"
+      ],
+      "domain": "Network",
+      "ext": ".ovpn",
+      "note": "OpenVPN profiles",
+      "npmMatches": 6,
+      "npmParsers": [],
+      "npmTop": [
+        "openvpn-config-splitter",
+        "openvpn-config-builder",
+        "react-native-simple-openvpn",
+        "telnet-openvpn"
+      ],
+      "probes": [
+        "openvpn"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "radius-config",
+      "q": "freeradius config",
+      "tokens": [
+        "radius"
+      ],
+      "domain": "Network",
+      "ext": ".conf",
+      "note": "RADIUS configs",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@trickfilm400/freeradius-config-parser",
+        "@eslint/config-array",
+        "eslint-config-prettier",
+        "rc"
+      ],
+      "probes": [
+        "radius"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "tacacs-config",
+      "q": "tacacs config",
+      "tokens": [
+        "tacacs"
+      ],
+      "domain": "Network",
+      "ext": ".conf",
+      "note": "TACACS configs",
+      "npmMatches": 2,
+      "npmParsers": [],
+      "npmTop": [
+        "@noction/tacacs-plus",
+        "@eslint/config-array",
+        "eslint-config-prettier",
+        "tacacs-plus"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "wireguard-config",
+      "q": "wireguard config",
+      "tokens": [
+        "wireguard"
+      ],
+      "domain": "Network",
+      "ext": ".conf",
+      "note": "WireGuard tunnels",
+      "npmMatches": 8,
+      "npmParsers": [
+        "@pasarguard/wireguard-config-kit",
+        "wireguard-config-parser"
+      ],
+      "npmTop": [
+        "@pasarguard/wireguard-config-kit",
+        "wg2nssurge",
+        "wireguard-tools",
+        "@ollamawg/cli"
+      ],
+      "probes": [
+        "wireguard"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "wireshark-filter",
+      "q": "wireshark display filter",
+      "tokens": [
+        "wireshark"
+      ],
+      "domain": "Network",
+      "ext": ".txt",
+      "note": "display filters",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "wirebuddy",
+        "@csstools/postcss-normalize-display-values",
+        "filter-obj",
+        "@rolldown/pluginutils"
+      ],
+      "probes": [
+        "wireshark"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "yang",
+      "q": "yang model",
+      "tokens": [
+        "yang"
+      ],
+      "domain": "Network",
+      "ext": ".yang",
+      "note": "YANG models",
+      "npmMatches": 6,
+      "npmParsers": [
+        "yang-js"
+      ],
+      "npmTop": [
+        "yang-express",
+        "yang-swagger",
+        "yang-cord",
+        "yang-cc"
+      ],
+      "probes": [
+        "yang",
+        "yang-parser"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "apkbuild",
+      "q": "apkbuild alpine",
+      "tokens": [
+        "apkbuild"
+      ],
+      "domain": "Packaging",
+      "ext": "APKBUILD",
+      "note": "Alpine packages",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@valkey/valkey-glide-linux-x64-musl",
+        "@valkey/valkey-glide",
+        "@valkey/valkey-glide-linux-x64-gnu",
+        "pidusage"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "debian-control",
+      "q": "debian control",
+      "tokens": [
+        "debian"
+      ],
+      "domain": "Packaging",
+      "ext": "control",
+      "note": "Debian package metadata",
+      "npmMatches": 3,
+      "npmParsers": [
+        "debian-control-parser",
+        "debian-control"
+      ],
+      "npmTop": [
+        "readcontrol",
+        "control-parser",
+        "debian-control-parser",
+        "@alertor/standard-version-updater-deb-control"
+      ],
+      "probes": [
+        "debian"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ebuild",
+      "q": "ebuild gentoo",
+      "tokens": [
+        "ebuild"
+      ],
+      "domain": "Packaging",
+      "ext": ".ebuild",
+      "note": "Gentoo packages",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "blake2",
+        "@chojs23/concord",
+        "scrcpy",
+        "@pwrs/asimonim"
+      ],
+      "probes": [
+        "ebuild"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "gemspec",
+      "q": "gemspec",
+      "tokens": [
+        "gemspec"
+      ],
+      "domain": "Packaging",
+      "ext": ".gemspec",
+      "note": "Ruby gem specs",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "gemfile-parser",
+        "win.robust-auth-client",
+        "win-cloud",
+        "robust-auth"
+      ],
+      "probes": [],
+      "mcpNames": [
+        "io.github.sadri-dridi/gemspec-ok"
+      ],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "manifest-mf",
+      "q": "jar manifest",
+      "tokens": [
+        "manifest"
+      ],
+      "domain": "Packaging",
+      "ext": "MANIFEST.MF",
+      "note": "JAR manifests",
+      "npmMatches": 10,
+      "npmParsers": [
+        "@stdlib/utils-library-manifest",
+        "office-addin-manifest",
+        "@pnpm/read-project-manifest"
+      ],
+      "npmTop": [
+        "popsicle-cookie-jar",
+        "recheck-jar",
+        "fetch-cookie",
+        "vnu-jar"
+      ],
+      "probes": [
+        "manifest",
+        "manifest-parser"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "nuspec",
+      "q": "nuspec",
+      "tokens": [
+        "nuspec"
+      ],
+      "domain": "Packaging",
+      "ext": ".nuspec",
+      "note": "NuGet manifests",
+      "npmMatches": 1,
+      "npmParsers": [
+        "@rune-temp/nuspec"
+      ],
+      "npmTop": [
+        "gulp-proactive-nugetpack",
+        "nuget-pckg",
+        "@steinringer/nuget-pckg",
+        "@rune-temp/nuspec"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "pkgbuild",
+      "q": "pkgbuild arch",
+      "tokens": [
+        "pkgbuild"
+      ],
+      "domain": "Packaging",
+      "ext": "PKGBUILD",
+      "note": "Arch packages",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "npm-pkgbuild",
+        "arch",
+        "read-binary-file-arch",
+        "@xhmikosr/os-filter-obj"
+      ],
+      "probes": [
+        "pkgbuild"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "podspec",
+      "q": "podspec",
+      "tokens": [
+        "podspec"
+      ],
+      "domain": "Packaging",
+      "ext": ".podspec",
+      "note": "CocoaPods specs",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": "rate limited",
+      "mcpError": null
+    },
+    {
+      "id": "rpm-spec",
+      "q": "rpm spec",
+      "tokens": [
+        "rpm"
+      ],
+      "domain": "Packaging",
+      "ext": ".spec",
+      "note": "RPM specs",
+      "npmMatches": 5,
+      "npmParsers": [
+        "@snyk/rpm-parser"
+      ],
+      "npmTop": [
+        "speculate",
+        "highlightjs-rpm-specfile",
+        "specit",
+        "autorpmspec"
+      ],
+      "probes": [
+        "rpm"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "casbin",
+      "q": "casbin",
+      "tokens": [
+        "casbin"
+      ],
+      "domain": "Policy",
+      "ext": ".conf",
+      "note": "Casbin models",
+      "npmMatches": 26,
+      "npmParsers": [
+        "@casbin/expression-eval"
+      ],
+      "npmTop": [
+        "casbin",
+        "casbin-prisma-adapter",
+        "casbin-mongoose-adapter",
+        "casbin-mongodb-adapter"
+      ],
+      "probes": [
+        "casbin"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "cedar",
+      "q": "cedar policy",
+      "tokens": [
+        "cedar"
+      ],
+      "domain": "Policy",
+      "ext": ".cedar",
+      "note": "Cedar policies",
+      "npmMatches": 11,
+      "npmParsers": [
+        "@auto-nomos/cedar",
+        "cedar-mcp-server"
+      ],
+      "npmTop": [
+        "@cedar-policy/mcp-schema-generator-wasm",
+        "@highflame/policy",
+        "@cedar-policy/cedar-wasm",
+        "@stackone/policy"
+      ],
+      "probes": [
+        "cedar"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "rego",
+      "q": "rego policy",
+      "tokens": [
+        "rego"
+      ],
+      "domain": "Policy",
+      "ext": ".rego",
+      "note": "OPA policies",
+      "npmMatches": 4,
+      "npmParsers": [
+        "rego-deparser"
+      ],
+      "npmTop": [
+        "@styra/highlightjs-rego",
+        "@opensoftware/gatekeeper",
+        "@agent-custody/receipts",
+        "@open-policy-agent/opa-wasm"
+      ],
+      "probes": [
+        "rego"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "xacml",
+      "q": "xacml",
+      "tokens": [
+        "xacml"
+      ],
+      "domain": "Policy",
+      "ext": ".xml",
+      "note": "access control",
+      "npmMatches": 3,
+      "npmParsers": [],
+      "npmTop": [
+        "xacml",
+        "@axiomatics/xacml-node",
+        "xacml-wso2",
+        "null-authorization"
+      ],
+      "probes": [
+        "xacml"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "jdf",
+      "q": "jdf print",
+      "tokens": [
+        "jdf"
+      ],
+      "domain": "Print",
+      "ext": ".jdf",
+      "note": "print job tickets",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "@jsonjoy.com/fs-print",
+        "react-to-print",
+        "@base2/pretty-print-object",
+        "@univerjs-pro/print"
+      ],
+      "probes": [
+        "jdf"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ppml",
+      "q": "ppml",
+      "tokens": [
+        "ppml"
+      ],
+      "domain": "Print",
+      "ext": ".ppml",
+      "note": "personalized print",
+      "npmMatches": 2,
+      "npmParsers": [
+        "@mrfentmen/ppml-mcp"
+      ],
+      "npmTop": [
+        "@xieyuheng/ppml.js",
+        "@mrfentmen/ppml-mcp"
+      ],
+      "probes": [],
+      "mcpNames": [
+        "io.github.mrfentmen/ppml-mcp"
+      ],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ris",
+      "q": "ris citation",
+      "tokens": [
+        "ris"
+      ],
+      "domain": "Publishing",
+      "ext": ".ris",
+      "note": "citation exports",
+      "npmMatches": 6,
+      "npmParsers": [
+        "@citation-js/plugin-ris",
+        "@pipeworx/mcp-at-ris",
+        "astrocite-ris",
+        "ris-mcp-ts"
+      ],
+      "npmTop": [
+        "@citation-js/plugin-ris",
+        "@citation-js/cli",
+        "@citation-js/core",
+        "@citation-js/plugin-csl"
+      ],
+      "probes": [
+        "ris"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "adif",
+      "q": "adif",
+      "tokens": [
+        "adif"
+      ],
+      "domain": "RF",
+      "ext": ".adi",
+      "note": "amateur radio logs",
+      "npmMatches": 8,
+      "npmParsers": [
+        "adif",
+        "adif-parser-ts",
+        "@ham2k/lib-qson-adif",
+        "adif-gsp",
+        "modiov-kilanu-adif"
+      ],
+      "npmTop": [
+        "adif",
+        "adif-parser-ts",
+        "tcadif",
+        "@ham2k/lib-qson-adif"
+      ],
+      "probes": [
+        "adif"
+      ],
+      "mcpNames": [
+        "io.github.qso-graph/adif-mcp"
+      ],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "cabrillo",
+      "q": "cabrillo",
+      "tokens": [
+        "cabrillo"
+      ],
+      "domain": "RF",
+      "ext": ".cbr",
+      "note": "contest logs",
+      "npmMatches": 2,
+      "npmParsers": [
+        "@ham2k/lib-qson-cabrillo"
+      ],
+      "npmTop": [
+        "cabrillo",
+        "@ham2k/lib-qson-cabrillo",
+        "hamlogparse4print"
+      ],
+      "probes": [
+        "cabrillo"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "sigmf",
+      "q": "sigmf",
+      "tokens": [
+        "sigmf"
+      ],
+      "domain": "RF",
+      "ext": ".sigmf",
+      "note": "radio recordings",
+      "npmMatches": 1,
+      "npmParsers": [
+        "sigmf"
+      ],
+      "npmTop": [
+        "sigmf"
+      ],
+      "probes": [
+        "sigmf"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "apparmor",
+      "q": "apparmor profile",
+      "tokens": [
+        "apparmor"
+      ],
+      "domain": "Security",
+      "ext": ".profile",
+      "note": "AppArmor policies",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "@exodus/electron-installer-debian-apparmor",
+        "opencode-sandbox",
+        "@pdfkiln/pdfkiln",
+        "firefox-profile"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "auditd",
+      "q": "auditd rules",
+      "tokens": [
+        "auditd"
+      ],
+      "domain": "Security",
+      "ext": ".rules",
+      "note": "Linux audit rules",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "eslint-plugin-vue",
+        "@react-native/eslint-plugin",
+        "json-rules-engine",
+        "@sinonjs/commons"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "csaf",
+      "q": "csaf",
+      "tokens": [
+        "csaf"
+      ],
+      "domain": "Security",
+      "ext": ".json",
+      "note": "security advisories",
+      "npmMatches": 9,
+      "npmParsers": [
+        "@csaf-rs/csaf-rs",
+        "@secvisogram/csaf-validator-lib",
+        "@secvisogram/csaf-validator-service",
+        "@csaf-poc/csaf-webview",
+        "@csaf-rs/vers-like-specifier",
+        "@csaf-rs/vers-rs"
+      ],
+      "npmTop": [
+        "@csaf-rs/csaf-rs",
+        "@secvisogram/html-template",
+        "@secvisogram/csaf-validator-lib",
+        "@cyanheads/cisa-cybersecurity-mcp-server"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "cvss-vector",
+      "q": "cvss vector",
+      "tokens": [
+        "cvss"
+      ],
+      "domain": "Security",
+      "ext": ".txt",
+      "note": "severity vectors",
+      "npmMatches": 8,
+      "npmParsers": [
+        "@rohit_coder/cvss",
+        "@brightsec/cvss",
+        "cvss-score-calculator"
+      ],
+      "npmTop": [
+        "ae-cvss-calculator",
+        "@turingpointde/cvss.js",
+        "cvss4",
+        "@pandatix/js-cvss"
+      ],
+      "probes": [
+        "cvss"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "cyclonedx",
+      "q": "cyclonedx",
+      "tokens": [
+        "cyclonedx"
+      ],
+      "domain": "Security",
+      "ext": ".json",
+      "note": "SBOMs",
+      "npmMatches": 21,
+      "npmParsers": [],
+      "npmTop": [
+        "@cyclonedx/cyclonedx-library",
+        "@cyclonedx/cyclonedx-npm",
+        "@cyclonedx/cdxgen",
+        "@cyclonedx/yarn-plugin-cyclonedx"
+      ],
+      "probes": [
+        "cyclonedx"
+      ],
+      "mcpNames": [
+        "io.github.CSOAI-ORG/sbom-cyclonedx-mcp",
+        "io.github.sadri-dridi/cyclonedx-ok"
+      ],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "falco",
+      "q": "falco rules",
+      "tokens": [
+        "falco"
+      ],
+      "domain": "Security",
+      "ext": ".yaml",
+      "note": "Falco rules",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@xshieldai/agent-kernel",
+        "eslint-plugin-vue",
+        "@react-native/eslint-plugin",
+        "json-rules-engine"
+      ],
+      "probes": [
+        "falco"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "misp",
+      "q": "misp",
+      "tokens": [
+        "misp"
+      ],
+      "domain": "Security",
+      "ext": ".json",
+      "note": "threat sharing",
+      "npmMatches": 7,
+      "npmParsers": [
+        "misp",
+        "hawk-soar-app-misp-host",
+        "hawk-soar-app-misp-domain"
+      ],
+      "npmTop": [
+        "misp",
+        "misp-mcp",
+        "hash-sentinel",
+        "@tocharianou/misp-mcp-server"
+      ],
+      "probes": [
+        "misp"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "nessus",
+      "q": "nessus xml",
+      "tokens": [
+        "nessus"
+      ],
+      "domain": "Security",
+      "ext": ".nessus",
+      "note": "Nessus scans",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "fast-xml-parser",
+        "xml-naming",
+        "fast-xml-builder",
+        "xmlchars"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "nmap-xml",
+      "q": "nmap xml",
+      "tokens": [
+        "nmap"
+      ],
+      "domain": "Security",
+      "ext": ".xml",
+      "note": "Nmap scans",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "fast-xml-parser",
+        "nastymap",
+        "xml-naming",
+        "fast-xml-builder"
+      ],
+      "probes": [
+        "nmap"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "openioc",
+      "q": "openioc",
+      "tokens": [
+        "openioc"
+      ],
+      "domain": "Security",
+      "ext": ".ioc",
+      "note": "IOC bundles",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "openscap",
+      "q": "openscap xml",
+      "tokens": [
+        "openscap"
+      ],
+      "domain": "Security",
+      "ext": ".xml",
+      "note": "SCAP results",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "fast-xml-parser",
+        "xml-naming",
+        "fast-xml-builder",
+        "xmlchars"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "openvas",
+      "q": "openvas xml",
+      "tokens": [
+        "openvas"
+      ],
+      "domain": "Security",
+      "ext": ".xml",
+      "note": "OpenVAS reports",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "fast-xml-parser",
+        "xml-naming",
+        "fast-xml-builder",
+        "xmlchars"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ossec",
+      "q": "ossec rules",
+      "tokens": [
+        "ossec"
+      ],
+      "domain": "Security",
+      "ext": ".xml",
+      "note": "OSSEC rules",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "eslint-plugin-vue",
+        "@react-native/eslint-plugin",
+        "json-rules-engine",
+        "@sinonjs/commons"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "sarif",
+      "q": "sarif",
+      "tokens": [
+        "sarif"
+      ],
+      "domain": "Security",
+      "ext": ".sarif",
+      "note": "static analysis results",
+      "npmMatches": 29,
+      "npmParsers": [
+        "jscpd-sarif-reporter",
+        "@secretlint/secretlint-formatter-sarif",
+        "@microsoft/eslint-formatter-sarif",
+        "sarif-codeclimate",
+        "stylelint-sarif-formatter",
+        "axe-sarif-converter"
+      ],
+      "npmTop": [
+        "@types/sarif",
+        "node-sarif-builder",
+        "jscpd-sarif-reporter",
+        "@secretlint/secretlint-formatter-sarif"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "seccomp",
+      "q": "seccomp profile",
+      "tokens": [
+        "seccomp"
+      ],
+      "domain": "Security",
+      "ext": ".json",
+      "note": "seccomp profiles",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [],
+      "probes": [
+        "seccomp"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": "rate limited",
+      "mcpError": null
+    },
+    {
+      "id": "selinux",
+      "q": "selinux policy",
+      "tokens": [
+        "selinux"
+      ],
+      "domain": "Security",
+      "ext": ".te",
+      "note": "SELinux policies",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "helmet",
+        "content-security-policy-parser",
+        "http-cache-semantics",
+        "@pulumi/policy"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "sigma",
+      "q": "sigma rules",
+      "tokens": [
+        "sigma"
+      ],
+      "domain": "Security",
+      "ext": ".yml",
+      "note": "Sigma detections",
+      "npmMatches": 19,
+      "npmParsers": [],
+      "npmTop": [
+        "retrohound",
+        "sigma",
+        "@react-sigma/core",
+        "@kernelforge/triage"
+      ],
+      "probes": [
+        "sigma"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "spdx",
+      "q": "spdx",
+      "tokens": [
+        "spdx"
+      ],
+      "domain": "Security",
+      "ext": ".spdx",
+      "note": "license SBOMs",
+      "npmMatches": 25,
+      "npmParsers": [
+        "spdx-expression-parse",
+        "spdx-expression-validate",
+        "@types/spdx-expression-parse",
+        "spdx-vir"
+      ],
+      "npmTop": [
+        "spdx-expression-parse",
+        "spdx-correct",
+        "spdx-license-ids",
+        "spdx-exceptions"
+      ],
+      "probes": [
+        "spdx"
+      ],
+      "mcpNames": [
+        "io.github.jmshinhwa/spdx-license-field-lint",
+        "io.github.mrfentmen/spdx-mcp",
+        "io.github.pipeworx-io/spdx-license",
+        "io.github.sadri-dridi/spdx-expr-ok"
+      ],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "stix",
+      "q": "stix",
+      "tokens": [
+        "stix"
+      ],
+      "domain": "Security",
+      "ext": ".json",
+      "note": "threat intelligence",
+      "npmMatches": 25,
+      "npmParsers": [
+        "@octavelaventure/stix",
+        "stix-schema",
+        "stix-gates",
+        "@stix-rust/node",
+        "python-stix",
+        "@stix-rust/wasm"
+      ],
+      "npmTop": [
+        "stix",
+        "@fontsource/stix-two-text",
+        "@fontsource/stix-two-math",
+        "@security-alliance/stix"
+      ],
+      "probes": [
+        "stix"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "suricata",
+      "q": "suricata rules",
+      "tokens": [
+        "suricata"
+      ],
+      "domain": "Security",
+      "ext": ".rules",
+      "note": "Suricata rules",
+      "npmMatches": 3,
+      "npmParsers": [
+        "tree-sitter-suricata-rules"
+      ],
+      "npmTop": [
+        "suricata-sid-db",
+        "@aws-sdk/client-network-firewall",
+        "surify-cli",
+        "tree-sitter-suricata-rules"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "swid",
+      "q": "swid",
+      "tokens": [
+        "swid"
+      ],
+      "domain": "Security",
+      "ext": ".xml",
+      "note": "software identities",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@nscaamano/espn-fantasy-client",
+        "@nscaamano/espn-fantasy-core",
+        "espn-fantasy-baseball",
+        "espn-fantasy-wnba-api"
+      ],
+      "probes": [],
+      "mcpNames": [
+        "io.github.sadri-dridi/swid-ok"
+      ],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "wazuh",
+      "q": "wazuh rules",
+      "tokens": [
+        "wazuh"
+      ],
+      "domain": "Security",
+      "ext": ".xml",
+      "note": "Wazuh rules",
+      "npmMatches": 1,
+      "npmParsers": [
+        "wazuh-mcp"
+      ],
+      "npmTop": [
+        "wazuh-mcp",
+        "personal-device-scanner-mcp",
+        "eslint-plugin-vue",
+        "@react-native/eslint-plugin"
+      ],
+      "probes": [
+        "wazuh"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "apache-conf",
+      "q": "apache config",
+      "tokens": [
+        "apache"
+      ],
+      "domain": "Server",
+      "ext": ".conf",
+      "note": "Apache configs",
+      "npmMatches": 3,
+      "npmParsers": [
+        "apache-arrow"
+      ],
+      "npmTop": [
+        "tonto",
+        "error-page",
+        "@degreesign/migrate",
+        "apacheconf"
+      ],
+      "probes": [
+        "apache"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "caddyfile",
+      "q": "caddyfile",
+      "tokens": [
+        "caddy"
+      ],
+      "domain": "Server",
+      "ext": "Caddyfile",
+      "note": "Caddy configs",
+      "npmMatches": 8,
+      "npmParsers": [
+        "caddy-baron",
+        "@snomiao/caddy-baron"
+      ],
+      "npmTop": [
+        "@arborium/caddy",
+        "@arylo/caddyfile-sdk",
+        "ts-caddyfile",
+        "caddy-cli-manager"
+      ],
+      "probes": [
+        "caddy"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "haproxy-conf",
+      "q": "haproxy config",
+      "tokens": [
+        "haproxy"
+      ],
+      "domain": "Server",
+      "ext": "haproxy.cfg",
+      "note": "HAProxy configs",
+      "npmMatches": 4,
+      "npmParsers": [
+        "haproxy-config",
+        "haproxy-config-cli"
+      ],
+      "npmTop": [
+        "havalidate",
+        "generate-haproxy",
+        "haproxy-config",
+        "haconfig"
+      ],
+      "probes": [
+        "haproxy"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "nginx-conf",
+      "q": "nginx config",
+      "tokens": [
+        "nginx"
+      ],
+      "domain": "Server",
+      "ext": "nginx.conf",
+      "note": "nginx configs",
+      "npmMatches": 20,
+      "npmParsers": [
+        "nginx-config-formatter",
+        "nginx-format",
+        "@webantic/nginx-config-parser",
+        "vscode-nginx-format",
+        "nginx-conf-parser",
+        "nginx-config-format"
+      ],
+      "npmTop": [
+        "nginx-config-formatter",
+        "akamai-nginx",
+        "nx-as",
+        "a3ensite"
+      ],
+      "probes": [
+        "nginx"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "sshd-config",
+      "q": "sshd config",
+      "tokens": [
+        "sshd"
+      ],
+      "domain": "Server",
+      "ext": "sshd_config",
+      "note": "SSH daemon configs",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@eslint/config-array",
+        "eslint-config-prettier",
+        "rc",
+        "env-paths"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "varnish-vcl",
+      "q": "varnish vcl",
+      "tokens": [
+        "vcl",
+        "varnish"
+      ],
+      "domain": "Server",
+      "ext": ".vcl",
+      "note": "Varnish policies",
+      "npmMatches": 18,
+      "npmParsers": [
+        "@allenai/eslint-config-varnish"
+      ],
+      "npmTop": [
+        "@financial-times/useragent_parser",
+        "varnish-generator",
+        "@allenai/varnish-theme",
+        "@lando/varnish"
+      ],
+      "probes": [
+        "vcl",
+        "vcl-parser"
+      ],
+      "mcpNames": [],
+      "ownNpm": false,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "edifact",
+      "q": "edifact",
+      "tokens": [
+        "edifact"
+      ],
+      "domain": "Supply chain",
+      "ext": ".edi",
+      "note": "UN/EDIFACT messages",
+      "npmMatches": 19,
+      "npmParsers": [
+        "edifact",
+        "@makakwastaken/ts-edifact",
+        "@ediflow/edifact",
+        "ts-edifact",
+        "edifact-parser",
+        "edifact-lib"
+      ],
+      "npmTop": [
+        "edifact",
+        "@makakwastaken/ts-edifact",
+        "@ediflow/edifact",
+        "ts-edifact"
+      ],
+      "probes": [
+        "edifact",
+        "edifact-parser"
+      ],
+      "mcpNames": [
+        "io.github.mrfentmen/edifact-mcp"
+      ],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "gs1-gdsn",
+      "q": "gdsn",
+      "tokens": [
+        "gdsn"
+      ],
+      "domain": "Supply chain",
+      "ext": ".xml",
+      "note": "product data sync",
+      "npmMatches": 2,
+      "npmParsers": [
+        "@mrfentmen/gs1-gdsn-mcp"
+      ],
+      "npmTop": [
+        "gdsn",
+        "@mrfentmen/gs1-gdsn-mcp"
+      ],
+      "probes": [
+        "gdsn"
+      ],
+      "mcpNames": [
+        "io.github.mrfentmen/gs1-gdsn-mcp"
+      ],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "rosettanet",
+      "q": "rosettanet",
+      "tokens": [
+        "rosettanet"
+      ],
+      "domain": "Supply chain",
+      "ext": ".xml",
+      "note": "high-tech EDI",
+      "npmMatches": 3,
+      "npmParsers": [
+        "@mrfentmen/rosettanet-mcp"
+      ],
+      "npmTop": [
+        "rosettanet",
+        "rosettanet-get-starknet-impl",
+        "@mrfentmen/rosettanet-mcp"
+      ],
+      "probes": [
+        "rosettanet"
+      ],
+      "mcpNames": [
+        "io.github.mrfentmen/rosettanet-mcp"
+      ],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "tradacoms",
+      "q": "tradacoms",
+      "tokens": [
+        "tradacoms"
+      ],
+      "domain": "Supply chain",
+      "ext": ".txt",
+      "note": "UK retail EDI",
+      "npmMatches": 1,
+      "npmParsers": [
+        "@mrfentmen/tradacoms-mcp"
+      ],
+      "npmTop": [
+        "@nsoftware/ipworksedi",
+        "@nsoftware/edisdk",
+        "@mrfentmen/tradacoms-mcp"
+      ],
+      "probes": [],
+      "mcpNames": [
+        "io.github.mrfentmen/tradacoms-mcp"
+      ],
+      "ownNpm": true,
+      "ownRepo": false,
+      "npmError": null,
+      "mcpError": null
+    }
+  ]
+}

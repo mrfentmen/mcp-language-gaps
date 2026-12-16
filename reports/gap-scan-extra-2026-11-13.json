@@ -1,0 +1,589 @@
+{
+  "scannedAt": "2026-11-13",
+  "results": [
+    {
+      "id": "ieee2030-5",
+      "q": "ieee 2030.5",
+      "tokens": [
+        "2030"
+      ],
+      "domain": "Energy",
+      "ext": ".xml",
+      "note": "smart energy profile",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@prandogabriel/ieee2030.5-mcp",
+        "@xtuc/ieee754",
+        "ieee754",
+        "long",
+        "json-bigint",
+        "@xtuc/long"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "openadr",
+      "q": "openadr",
+      "tokens": [
+        "openadr"
+      ],
+      "domain": "Energy",
+      "ext": ".xml",
+      "note": "demand response",
+      "npmMatches": 2,
+      "npmParsers": [],
+      "npmTop": [
+        "@celabs/openadr-ven",
+        "node-red-contrib-openadr",
+        "@anl-ioc/node-red-contrib-oadr-ven",
+        "energyatit-mcp-server",
+        "node-red-contrib-arcus-orchestration",
+        "@energyatit/mcp-server"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "bai2",
+      "q": "bai2",
+      "tokens": [
+        "bai2"
+      ],
+      "domain": "Finance",
+      "ext": ".bai",
+      "note": "bank reconciliation report",
+      "npmMatches": 4,
+      "npmParsers": [
+        "@numeric-io/bai2-parser",
+        "bai2",
+        "bai2-parser",
+        "@finparse/bai2"
+      ],
+      "npmTop": [
+        "@numeric-io/bai2-parser",
+        "bai2",
+        "bai2-parser",
+        "@finparse/bai2",
+        "finparse",
+        "bai-btrs-active-parsers"
+      ],
+      "probes": [
+        "bai2",
+        "bai2-parser"
+      ],
+      "mcpNames": [
+        "io.github.Geornaden/bai2-bank-statement-parser-mcp"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "mt535",
+      "q": "mt535",
+      "tokens": [
+        "mt535"
+      ],
+      "domain": "Finance",
+      "ext": ".535",
+      "note": "securities statement",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@coderoftime/fints"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "astm-e1394",
+      "q": "astm e1394",
+      "tokens": [
+        "astm"
+      ],
+      "domain": "Healthcare",
+      "ext": ".txt",
+      "note": "lab instrument link",
+      "npmMatches": 14,
+      "npmParsers": [
+        "@cosyte/astm",
+        "node-astm",
+        "astm"
+      ],
+      "npmTop": [
+        "@cosyte/astm",
+        "@cosyte/synth",
+        "formulab",
+        "@astm/astm-member-app-my-account-header",
+        "astm-ux-design-system",
+        "@cosyte/cli"
+      ],
+      "probes": [
+        "astm"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "nemsis",
+      "q": "nemsis",
+      "tokens": [
+        "nemsis"
+      ],
+      "domain": "Healthcare",
+      "ext": ".xml",
+      "note": "EMS run reports",
+      "npmMatches": 1,
+      "npmParsers": [
+        "nemsis-ts"
+      ],
+      "npmTop": [
+        "@traumatrial/match",
+        "nemsis-ts"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "x12-835",
+      "q": "x12 835",
+      "tokens": [
+        "x12"
+      ],
+      "domain": "Healthcare",
+      "ext": ".835",
+      "note": "insurance remittance",
+      "npmMatches": 16,
+      "npmParsers": [
+        "@cosyte/x12",
+        "node-x12",
+        "x12-parser",
+        "node-x12-edi",
+        "@rip-lang/x12",
+        "@stanzaapi/x12-parser"
+      ],
+      "npmTop": [
+        "era-835",
+        "@cosyte/x12",
+        "node-x12",
+        "x12-parser",
+        "node-x12-edi",
+        "edi_parser_835"
+      ],
+      "probes": [
+        "x12",
+        "x12-parser"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ead",
+      "q": "ead",
+      "tokens": [
+        "ead"
+      ],
+      "domain": "Library",
+      "ext": ".xml",
+      "note": "archival description",
+      "npmMatches": 9,
+      "npmParsers": [
+        "@g-digital/n8n-nodes-ead-factory"
+      ],
+      "npmTop": [
+        "ead",
+        "@g-digital/mcp-ead-enterprise-suite",
+        "@g-digital/mcp-ead-factory",
+        "c-prot-ead-module",
+        "eadparser",
+        "com.cprot.ead"
+      ],
+      "probes": [
+        "ead"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "mets",
+      "q": "mets",
+      "tokens": [
+        "mets"
+      ],
+      "domain": "Library",
+      "ext": ".xml",
+      "note": "digital object metadata",
+      "npmMatches": 4,
+      "npmParsers": [],
+      "npmTop": [
+        "@meteor.ia/cli",
+        "klodvps",
+        "@thestanforddaily/archives-web",
+        "mets-generator",
+        "mets-marlins-live",
+        "marlins-mets-live"
+      ],
+      "probes": [
+        "mets"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "mods",
+      "q": "mods",
+      "tokens": [
+        "mods"
+      ],
+      "domain": "Library",
+      "ext": ".xml",
+      "note": "bibliographic metadata",
+      "npmMatches": 21,
+      "npmParsers": [
+        "mods",
+        "@deepseek-ai/dsh-experimental-claude-code-mods",
+        "@qilin-agent/experimental-claude-code-mods",
+        "@qlzt/dsh-experimental-claude-code-mods"
+      ],
+      "npmTop": [
+        "mods",
+        "@g3nomaly/mods",
+        "@g3nomaly/g3n-mods",
+        "@pkmn/mods",
+        "cc-mods",
+        "claude-code-mods"
+      ],
+      "probes": [
+        "mods"
+      ],
+      "mcpNames": [
+        "io.github.sadri-dridi/mods-ok",
+        "net.libertycity/mods"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "lilypond",
+      "q": "lilypond",
+      "tokens": [
+        "lilypond"
+      ],
+      "domain": "Music",
+      "ext": ".ly",
+      "note": "music notation source",
+      "npmMatches": 14,
+      "npmParsers": [
+        "@sightread/lilypond-wasm",
+        "@sightread/lilypond-eventdocument"
+      ],
+      "npmTop": [
+        "astro-lilypond",
+        "lilypond-2-xml",
+        "@sightread/lilypond-wasm",
+        "lilynode",
+        "codemirror-lang-lilypond",
+        "mscx2ly"
+      ],
+      "probes": [],
+      "mcpNames": [
+        "io.github.mrfentmen/lilypond-mcp"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ipfix",
+      "q": "ipfix",
+      "tokens": [
+        "ipfix"
+      ],
+      "domain": "Network",
+      "ext": ".ipfix",
+      "note": "flow export",
+      "npmMatches": 3,
+      "npmParsers": [
+        "ipfix_node",
+        "@eliware/ipfix"
+      ],
+      "npmTop": [
+        "ipfix",
+        "ipfix_node",
+        "hepfix.js",
+        "@gavinaiken/netflowv9",
+        "node-netflowv9",
+        "@eliware/ipfix"
+      ],
+      "probes": [
+        "ipfix"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "afp",
+      "q": "afp print",
+      "tokens": [
+        "afp"
+      ],
+      "domain": "Print",
+      "ext": ".afp",
+      "note": "advanced function presentation",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "@jsonjoy.com/fs-print",
+        "react-to-print",
+        "@base2/pretty-print-object",
+        "puppeteer-afp",
+        "@univerjs-pro/print",
+        "@univerjs-pro/sheets-print"
+      ],
+      "probes": [
+        "afp"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "jdf",
+      "q": "jdf print",
+      "tokens": [
+        "jdf"
+      ],
+      "domain": "Print",
+      "ext": ".jdf",
+      "note": "print job ticket",
+      "npmMatches": 2,
+      "npmParsers": [
+        "@uurtech/jdf"
+      ],
+      "npmTop": [
+        "@jsonjoy.com/fs-print",
+        "react-to-print",
+        "@base2/pretty-print-object",
+        "@univerjs-pro/print",
+        "@univerjs-pro/sheets-print",
+        "@univerjs-pro/docs-print"
+      ],
+      "probes": [
+        "jdf"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ppml",
+      "q": "ppml",
+      "tokens": [
+        "ppml"
+      ],
+      "domain": "Print",
+      "ext": ".ppml",
+      "note": "personalized print",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "@xieyuheng/ppml.js"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "ris",
+      "q": "ris",
+      "tokens": [
+        "ris"
+      ],
+      "domain": "Publishing",
+      "ext": ".ris",
+      "note": "citation export",
+      "npmMatches": 37,
+      "npmParsers": [
+        "@citation-js/plugin-ris",
+        "astrocite-ris",
+        "ris-mcp-ts",
+        "@pipeworx/mcp-at-ris",
+        "@customcommander/ris",
+        "@calltelemetry/cisco-ris-mcp"
+      ],
+      "npmTop": [
+        "@citation-js/plugin-ris",
+        "astrocite-ris",
+        "ris-mcp-ts",
+        "ris",
+        "@ris/webpack-config",
+        "@ris/cli"
+      ],
+      "probes": [
+        "ris"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "adif",
+      "q": "adif",
+      "tokens": [
+        "adif"
+      ],
+      "domain": "RF",
+      "ext": ".adi",
+      "note": "amateur radio log",
+      "npmMatches": 8,
+      "npmParsers": [
+        "adif",
+        "adif-parser-ts",
+        "@ham2k/lib-qson-adif",
+        "adif-gsp",
+        "modiov-kilanu-adif"
+      ],
+      "npmTop": [
+        "adif",
+        "adif-parser-ts",
+        "tcadif",
+        "@ham2k/lib-qson-adif",
+        "quisenim",
+        "hamlogparse4print"
+      ],
+      "probes": [
+        "adif"
+      ],
+      "mcpNames": [
+        "io.github.qso-graph/adif-mcp"
+      ],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "cabrillo",
+      "q": "cabrillo",
+      "tokens": [
+        "cabrillo"
+      ],
+      "domain": "RF",
+      "ext": ".cbr",
+      "note": "contest log",
+      "npmMatches": 2,
+      "npmParsers": [
+        "@ham2k/lib-qson-cabrillo"
+      ],
+      "npmTop": [
+        "cabrillo",
+        "@ham2k/lib-qson-cabrillo",
+        "hamlogparse4print"
+      ],
+      "probes": [
+        "cabrillo"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "sigmf",
+      "q": "sigmf",
+      "tokens": [
+        "sigmf"
+      ],
+      "domain": "RF",
+      "ext": ".sigmf",
+      "note": "radio recordings",
+      "npmMatches": 1,
+      "npmParsers": [
+        "sigmf"
+      ],
+      "npmTop": [
+        "sigmf"
+      ],
+      "probes": [
+        "sigmf"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "gs1-gdsn",
+      "q": "gdsn",
+      "tokens": [
+        "gdsn"
+      ],
+      "domain": "Supply chain",
+      "ext": ".xml",
+      "note": "product data sync",
+      "npmMatches": 1,
+      "npmParsers": [],
+      "npmTop": [
+        "gdsn"
+      ],
+      "probes": [
+        "gdsn"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "rosettanet",
+      "q": "rosettanet",
+      "tokens": [
+        "rosettanet"
+      ],
+      "domain": "Supply chain",
+      "ext": ".xml",
+      "note": "high-tech supply EDI",
+      "npmMatches": 2,
+      "npmParsers": [],
+      "npmTop": [
+        "rosettanet",
+        "rosettanet-get-starknet-impl"
+      ],
+      "probes": [
+        "rosettanet"
+      ],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    },
+    {
+      "id": "tradacoms",
+      "q": "tradacoms",
+      "tokens": [
+        "tradacoms"
+      ],
+      "domain": "Supply chain",
+      "ext": ".txt",
+      "note": "UK retail EDI",
+      "npmMatches": 0,
+      "npmParsers": [],
+      "npmTop": [
+        "@nsoftware/ipworksedi",
+        "@nsoftware/edisdk"
+      ],
+      "probes": [],
+      "mcpNames": [],
+      "npmError": null,
+      "mcpError": null
+    }
+  ]
+}

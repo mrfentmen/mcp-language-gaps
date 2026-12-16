@@ -1,0 +1,296 @@
+{
+  "checkedAt": "2026-11-13",
+  "results": [
+    {
+      "id": "mei",
+      "packages": [
+        {
+          "name": "@musikisum/educandu-plugin-mei-studio",
+          "description": "An educandu plugin to import MEI (Music Encoding Initiative) files and display musical notation",
+          "version": "1.1.3",
+          "parser": true
+        },
+        {
+          "name": "@cao-mei-you-ren/avue-types",
+          "description": "Avue 的类型声明",
+          "version": "1.1.0",
+          "parser": false
+        }
+      ],
+      "parsers": [
+        "@musikisum/educandu-plugin-mei-studio"
+      ],
+      "probes": [
+        {
+          "name": "mei",
+          "description": ""
+        },
+        {
+          "name": "meijs",
+          "description": "a minimal, simple and helpful library for you"
+        },
+        {
+          "name": "verovio",
+          "description": "This is the stable version of the verovio package"
+        }
+      ],
+      "mcpNames": [],
+      "mcpError": null
+    },
+    {
+      "id": "mol2",
+      "packages": [],
+      "parsers": [],
+      "probes": [
+        {
+          "name": "3dmol",
+          "description": "JavaScript/TypeScript molecular visualization library"
+        }
+      ],
+      "mcpNames": [
+        "io.github.amol21p/interactive-terminal"
+      ],
+      "mcpError": null
+    },
+    {
+      "id": "ome-tiff",
+      "packages": [
+        {
+          "name": "@vitessce/ome-tiff",
+          "description": "",
+          "version": "4.1.3",
+          "parser": false
+        }
+      ],
+      "parsers": [],
+      "probes": [
+        {
+          "name": "geotiff",
+          "description": "GeoTIFF image decoding in JavaScript"
+        }
+      ],
+      "mcpNames": [],
+      "mcpError": null
+    },
+    {
+      "id": "cml",
+      "packages": [
+        {
+          "name": "@svta/cml-cta",
+          "description": "Common functionality for CTA standards including CTA-608/CEA-608",
+          "version": "1.0.10",
+          "parser": false
+        },
+        {
+          "name": "@svta/cml-id3",
+          "description": "ID3 tag parsing functionality",
+          "version": "1.0.10",
+          "parser": true
+        },
+        {
+          "name": "@svta/cml-cmsd",
+          "description": "Common Media Server Data (CMSD) encoding and decoding",
+          "version": "1.1.2",
+          "parser": true
+        },
+        {
+          "name": "@svta/cml-structured-field-values",
+          "description": "RFC8941 Structured Field Values implementation",
+          "version": "1.1.7",
+          "parser": false
+        },
+        {
+          "name": "@svta/cml-dash",
+          "description": "DASH manifest parsing functionality",
+          "version": "1.0.10",
+          "parser": true
+        },
+        {
+          "name": "@svta/cml-608",
+          "description": "CTA-608/CEA-608 closed captioning functionality",
+          "version": "1.1.1",
+          "parser": false
+        },
+        {
+          "name": "@svta/cml-request",
+          "description": "Common Media Request and Response types",
+          "version": "1.0.22",
+          "parser": false
+        },
+        {
+          "name": "@svta/cml-xml",
+          "description": "XML parsing utilities",
+          "version": "1.2.2",
+          "parser": true
+        },
+        {
+          "name": "@svta/cml-cmcd",
+          "description": "Common Media Client Data (CMCD) encoding and decoding",
+          "version": "2.8.4",
+          "parser": true
+        },
+        {
+          "name": "@svta/cml-iso-bmff",
+          "description": "ISO Base Media File Format (ISOBMFF) parsing functionality",
+          "version": "1.0.7",
+          "parser": true
+        },
+        {
+          "name": "@svta/cml-utils",
+          "description": "Common utility functions for media processing",
+          "version": "1.7.0",
+          "parser": false
+        },
+        {
+          "name": "@svta/cml-error-codes",
+          "description": "SVTA standardized streaming error codes",
+          "version": "0.1.2",
+          "parser": false
+        },
+        {
+          "name": "@dvcorg/cml",
+          "description": "<p align=\"center\"> <img src=\"https://static.iterative.ai/img/cml/title_strip_trim.png\" width=400> </p>",
+          "version": "0.20.6",
+          "parser": false
+        },
+        {
+          "name": "@lucid-evolution/cml",
+          "description": "cardano-multiplatform-lib WebAssembly build used by Lucid Evolution",
+          "version": "0.1.2",
+          "parser": false
+        },
+        {
+          "name": "@svta/cml-webvtt",
+          "description": "WebVTT parsing and rendering functionality",
+          "version": "1.0.10",
+          "parser": true
+        },
+        {
+          "name": "@svta/cml-cmaf-ham",
+          "description": "CMAF Hypothetical Application Model (HAM) functionality",
+          "version": "0.25.0",
+          "parser": false
+        },
+        {
+          "name": "@svta/cml-drm",
+          "description": "Digital Rights Management (DRM) functionality",
+          "version": "1.1.12",
+          "parser": false
+        },
+        {
+          "name": "@svta/cml-iso-8601",
+          "description": "ISO 8601 date/time handling functionality",
+          "version": "1.0.3",
+          "parser": false
+        },
+        {
+          "name": "@svta/cml-content-steering",
+          "description": "Content steering functionality",
+          "version": "0.23.1",
+          "parser": false
+        },
+        {
+          "name": "@salesforce/plugin-bre-to-cml",
+          "description": "Plugin for migrating BRE based configurator rules to CML.",
+          "version": "1.3.11",
+          "parser": false
+        },
+        {
+          "name": "@svta/cml-c2pa",
+          "description": "C2PA (Coalition for Content Provenance and Authenticity) live video validation for BMFF/MP4 containers",
+          "version": "1.7.0",
+          "parser": true
+        },
+        {
+          "name": "@machinemetrics/cml-core",
+          "description": "CML language core: expressions, document schema and validator, data graph, endpoint manifest and scopes",
+          "version": "0.3.4",
+          "parser": true
+        },
+        {
+          "name": "@svta/cml-abr",
+          "description": "Bitrate selection functionality",
+          "version": "0.3.0",
+          "parser": false
+        },
+        {
+          "name": "@arohitu/revcloud-cml-cli",
+          "description": "A CLI tool to automate the deployment of Salesforce Advanced Configurator (CML) configurations.",
+          "version": "1.10.0",
+          "parser": false
+        },
+        {
+          "name": "@svta/cml-throughput",
+          "description": "Throughput estimation functionality",
+          "version": "1.2.0",
+          "parser": false
+        }
+      ],
+      "parsers": [
+        "@svta/cml-id3",
+        "@svta/cml-cmsd",
+        "@svta/cml-dash",
+        "@svta/cml-xml",
+        "@svta/cml-cmcd",
+        "@svta/cml-iso-bmff",
+        "@svta/cml-webvtt",
+        "@svta/cml-c2pa",
+        "@machinemetrics/cml-core"
+      ],
+      "probes": [
+        {
+          "name": "cml",
+          "description": "Component Markup Language. It's like QML for the browser."
+        }
+      ],
+      "mcpNames": [],
+      "mcpError": null
+    },
+    {
+      "id": "mrc",
+      "packages": [],
+      "parsers": [],
+      "probes": [
+        {
+          "name": "mrc",
+          "description": "Workout file parser library, suitable for `.mrc` and `.erg` files, with first-class TypeScript support."
+        }
+      ],
+      "mcpNames": [],
+      "mcpError": null
+    },
+    {
+      "id": "ebu-stl",
+      "packages": [],
+      "parsers": [],
+      "probes": [
+        {
+          "name": "stl-parser",
+          "description": "STL-parser is a transform stream which convert STL-files to newline separated JSON events for each face."
+        }
+      ],
+      "mcpNames": [],
+      "mcpError": null
+    },
+    {
+      "id": "aidx",
+      "packages": [
+        {
+          "name": "aidx",
+          "description": "A CLI bridge between local code and LLMs. Copy context to clipboard and apply AI changes safely with diffs.",
+          "version": "1.0.8",
+          "parser": false
+        }
+      ],
+      "parsers": [],
+      "probes": [
+        {
+          "name": "aidx",
+          "description": "A CLI bridge between local code and LLMs. Copy context to clipboard and apply AI changes safely with diffs."
+        }
+      ],
+      "mcpNames": [],
+      "mcpError": null
+    }
+  ]
+}

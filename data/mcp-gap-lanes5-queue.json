@@ -1,0 +1,4502 @@
+[
+ {
+  "name": "asvab-study-plan-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Planner",
+  "concept": "Asvab Study Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "asvab-study-tracker-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Tracker",
+  "concept": "Asvab Study Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "asvab-study-compare-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Compare",
+  "concept": "Asvab Study Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "asvab-study-guide-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Guide",
+  "concept": "Asvab Study Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "asvab-study-checklist-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Checklist",
+  "concept": "Asvab Study Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "asvab-study-audit-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Audit",
+  "concept": "Asvab Study Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "military-pcs-move-plan-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Planner",
+  "concept": "Military Pcs Move Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "military-pcs-move-tracker-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Tracker",
+  "concept": "Military Pcs Move Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "military-pcs-move-compare-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Compare",
+  "concept": "Military Pcs Move Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "military-pcs-move-guide-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Guide",
+  "concept": "Military Pcs Move Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "military-pcs-move-checklist-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Checklist",
+  "concept": "Military Pcs Move Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "military-pcs-move-audit-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Audit",
+  "concept": "Military Pcs Move Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "va-benefits-claim-plan-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Planner",
+  "concept": "Va Benefits Claim Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "va-benefits-claim-tracker-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Tracker",
+  "concept": "Va Benefits Claim Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "va-benefits-claim-compare-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Compare",
+  "concept": "Va Benefits Claim Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "va-benefits-claim-guide-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Guide",
+  "concept": "Va Benefits Claim Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "va-benefits-claim-checklist-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Checklist",
+  "concept": "Va Benefits Claim Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "va-benefits-claim-audit-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Audit",
+  "concept": "Va Benefits Claim Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "gi-bill-school-pick-plan-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Planner",
+  "concept": "Gi Bill School Pick Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "gi-bill-school-pick-tracker-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Tracker",
+  "concept": "Gi Bill School Pick Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "gi-bill-school-pick-compare-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Compare",
+  "concept": "Gi Bill School Pick Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "gi-bill-school-pick-guide-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Guide",
+  "concept": "Gi Bill School Pick Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "gi-bill-school-pick-checklist-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Checklist",
+  "concept": "Gi Bill School Pick Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "gi-bill-school-pick-audit-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Audit",
+  "concept": "Gi Bill School Pick Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "pt-fitness-test-prep-plan-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Planner",
+  "concept": "Pt Fitness Test Prep Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pt-fitness-test-prep-tracker-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Tracker",
+  "concept": "Pt Fitness Test Prep Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "pt-fitness-test-prep-compare-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Compare",
+  "concept": "Pt Fitness Test Prep Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "pt-fitness-test-prep-guide-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Guide",
+  "concept": "Pt Fitness Test Prep Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "pt-fitness-test-prep-checklist-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Checklist",
+  "concept": "Pt Fitness Test Prep Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "pt-fitness-test-prep-audit-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Audit",
+  "concept": "Pt Fitness Test Prep Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "ruck-march-train-plan-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Planner",
+  "concept": "Ruck March Train Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ruck-march-train-tracker-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Tracker",
+  "concept": "Ruck March Train Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "ruck-march-train-compare-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Compare",
+  "concept": "Ruck March Train Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "ruck-march-train-guide-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Guide",
+  "concept": "Ruck March Train Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "ruck-march-train-checklist-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Checklist",
+  "concept": "Ruck March Train Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "ruck-march-train-audit-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Audit",
+  "concept": "Ruck March Train Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "land-nav-basics-plan-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Planner",
+  "concept": "Land Nav Basics Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "land-nav-basics-tracker-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Tracker",
+  "concept": "Land Nav Basics Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "land-nav-basics-compare-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Compare",
+  "concept": "Land Nav Basics Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "land-nav-basics-guide-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Guide",
+  "concept": "Land Nav Basics Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "land-nav-basics-checklist-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Checklist",
+  "concept": "Land Nav Basics Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "land-nav-basics-audit-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Audit",
+  "concept": "Land Nav Basics Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "military-discount-finder-plan-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Planner",
+  "concept": "Military Discount Finder Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "military-discount-finder-tracker-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Tracker",
+  "concept": "Military Discount Finder Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "military-discount-finder-compare-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Compare",
+  "concept": "Military Discount Finder Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "military-discount-finder-guide-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Guide",
+  "concept": "Military Discount Finder Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "military-discount-finder-checklist-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Checklist",
+  "concept": "Military Discount Finder Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "military-discount-finder-audit-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Audit",
+  "concept": "Military Discount Finder Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "deployment-pack-list-plan-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Planner",
+  "concept": "Deployment Pack List Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "deployment-pack-list-tracker-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Tracker",
+  "concept": "Deployment Pack List Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "deployment-pack-list-compare-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Compare",
+  "concept": "Deployment Pack List Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "deployment-pack-list-guide-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Guide",
+  "concept": "Deployment Pack List Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "deployment-pack-list-checklist-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Checklist",
+  "concept": "Deployment Pack List Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "deployment-pack-list-audit-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Audit",
+  "concept": "Deployment Pack List Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "veteran-job-search-plan-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Planner",
+  "concept": "Veteran Job Search Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "veteran-job-search-tracker-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Tracker",
+  "concept": "Veteran Job Search Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "veteran-job-search-compare-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Compare",
+  "concept": "Veteran Job Search Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "veteran-job-search-guide-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Guide",
+  "concept": "Veteran Job Search Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "veteran-job-search-checklist-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Checklist",
+  "concept": "Veteran Job Search Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "veteran-job-search-audit-mcp",
+  "lane": "Military",
+  "laneId": "military",
+  "angle": "Audit",
+  "concept": "Veteran Job Search Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "police-academy-prep-plan-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Planner",
+  "concept": "Police Academy Prep Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "police-academy-prep-tracker-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Tracker",
+  "concept": "Police Academy Prep Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "police-academy-prep-compare-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Compare",
+  "concept": "Police Academy Prep Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "police-academy-prep-guide-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Guide",
+  "concept": "Police Academy Prep Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "police-academy-prep-checklist-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Checklist",
+  "concept": "Police Academy Prep Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "police-academy-prep-audit-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Audit",
+  "concept": "Police Academy Prep Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "k9-unit-guide-plan-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Planner",
+  "concept": "K9 Unit Guide Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "k9-unit-guide-tracker-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Tracker",
+  "concept": "K9 Unit Guide Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "k9-unit-guide-compare-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Compare",
+  "concept": "K9 Unit Guide Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "k9-unit-guide-guide-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Guide",
+  "concept": "K9 Unit Guide Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "k9-unit-guide-checklist-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Checklist",
+  "concept": "K9 Unit Guide Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "k9-unit-guide-audit-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Audit",
+  "concept": "K9 Unit Guide Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "detective-case-basics-plan-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Planner",
+  "concept": "Detective Case Basics Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "detective-case-basics-tracker-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Tracker",
+  "concept": "Detective Case Basics Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "detective-case-basics-compare-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Compare",
+  "concept": "Detective Case Basics Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "detective-case-basics-guide-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Guide",
+  "concept": "Detective Case Basics Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "detective-case-basics-checklist-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Checklist",
+  "concept": "Detective Case Basics Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "detective-case-basics-audit-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Audit",
+  "concept": "Detective Case Basics Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "patrol-shift-plan-plan-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Planner",
+  "concept": "Patrol Shift Plan Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "patrol-shift-plan-tracker-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Tracker",
+  "concept": "Patrol Shift Plan Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "patrol-shift-plan-compare-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Compare",
+  "concept": "Patrol Shift Plan Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "patrol-shift-plan-guide-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Guide",
+  "concept": "Patrol Shift Plan Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "patrol-shift-plan-checklist-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Checklist",
+  "concept": "Patrol Shift Plan Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "patrol-shift-plan-audit-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Audit",
+  "concept": "Patrol Shift Plan Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "traffic-stop-safety-plan-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Planner",
+  "concept": "Traffic Stop Safety Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "traffic-stop-safety-tracker-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Tracker",
+  "concept": "Traffic Stop Safety Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "traffic-stop-safety-compare-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Compare",
+  "concept": "Traffic Stop Safety Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "traffic-stop-safety-guide-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Guide",
+  "concept": "Traffic Stop Safety Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "traffic-stop-safety-checklist-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Checklist",
+  "concept": "Traffic Stop Safety Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "traffic-stop-safety-audit-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Audit",
+  "concept": "Traffic Stop Safety Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "community-policing-plan-plan-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Planner",
+  "concept": "Community Policing Plan Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "community-policing-plan-tracker-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Tracker",
+  "concept": "Community Policing Plan Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "community-policing-plan-compare-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Compare",
+  "concept": "Community Policing Plan Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "community-policing-plan-guide-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Guide",
+  "concept": "Community Policing Plan Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "community-policing-plan-checklist-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Checklist",
+  "concept": "Community Policing Plan Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "community-policing-plan-audit-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Audit",
+  "concept": "Community Policing Plan Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "police-dispatch-basics-plan-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Planner",
+  "concept": "Police Dispatch Basics Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "police-dispatch-basics-tracker-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Tracker",
+  "concept": "Police Dispatch Basics Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "police-dispatch-basics-compare-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Compare",
+  "concept": "Police Dispatch Basics Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "police-dispatch-basics-guide-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Guide",
+  "concept": "Police Dispatch Basics Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "police-dispatch-basics-checklist-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Checklist",
+  "concept": "Police Dispatch Basics Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "police-dispatch-basics-audit-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Audit",
+  "concept": "Police Dispatch Basics Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "evidence-log-guide-plan-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Planner",
+  "concept": "Evidence Log Guide Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "evidence-log-guide-tracker-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Tracker",
+  "concept": "Evidence Log Guide Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "evidence-log-guide-compare-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Compare",
+  "concept": "Evidence Log Guide Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "evidence-log-guide-guide-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Guide",
+  "concept": "Evidence Log Guide Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "evidence-log-guide-checklist-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Checklist",
+  "concept": "Evidence Log Guide Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "evidence-log-guide-audit-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Audit",
+  "concept": "Evidence Log Guide Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "police-background-prep-plan-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Planner",
+  "concept": "Police Background Prep Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "police-background-prep-tracker-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Tracker",
+  "concept": "Police Background Prep Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "police-background-prep-compare-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Compare",
+  "concept": "Police Background Prep Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "police-background-prep-guide-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Guide",
+  "concept": "Police Background Prep Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "police-background-prep-checklist-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Checklist",
+  "concept": "Police Background Prep Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "police-background-prep-audit-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Audit",
+  "concept": "Police Background Prep Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "school-resource-guide-plan-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Planner",
+  "concept": "School Resource Guide Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "school-resource-guide-tracker-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Tracker",
+  "concept": "School Resource Guide Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "school-resource-guide-compare-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Compare",
+  "concept": "School Resource Guide Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "school-resource-guide-guide-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Guide",
+  "concept": "School Resource Guide Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "school-resource-guide-checklist-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Checklist",
+  "concept": "School Resource Guide Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "school-resource-guide-audit-mcp",
+  "lane": "Police",
+  "laneId": "police",
+  "angle": "Audit",
+  "concept": "School Resource Guide Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "fire-academy-prep-plan-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Planner",
+  "concept": "Fire Academy Prep Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fire-academy-prep-tracker-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Tracker",
+  "concept": "Fire Academy Prep Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "fire-academy-prep-compare-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Compare",
+  "concept": "Fire Academy Prep Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "fire-academy-prep-guide-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Guide",
+  "concept": "Fire Academy Prep Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "fire-academy-prep-checklist-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Checklist",
+  "concept": "Fire Academy Prep Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "fire-academy-prep-audit-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Audit",
+  "concept": "Fire Academy Prep Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "fire-inspection-check-plan-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Planner",
+  "concept": "Fire Inspection Check Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fire-inspection-check-tracker-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Tracker",
+  "concept": "Fire Inspection Check Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "fire-inspection-check-compare-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Compare",
+  "concept": "Fire Inspection Check Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "fire-inspection-check-guide-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Guide",
+  "concept": "Fire Inspection Check Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "fire-inspection-check-checklist-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Checklist",
+  "concept": "Fire Inspection Check Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "fire-inspection-check-audit-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Audit",
+  "concept": "Fire Inspection Check Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "wildland-fire-prep-plan-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Planner",
+  "concept": "Wildland Fire Prep Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wildland-fire-prep-tracker-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Tracker",
+  "concept": "Wildland Fire Prep Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "wildland-fire-prep-compare-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Compare",
+  "concept": "Wildland Fire Prep Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "wildland-fire-prep-guide-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Guide",
+  "concept": "Wildland Fire Prep Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "wildland-fire-prep-checklist-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Checklist",
+  "concept": "Wildland Fire Prep Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "wildland-fire-prep-audit-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Audit",
+  "concept": "Wildland Fire Prep Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "fire-engine-check-plan-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Planner",
+  "concept": "Fire Engine Check Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fire-engine-check-tracker-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Tracker",
+  "concept": "Fire Engine Check Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "fire-engine-check-compare-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Compare",
+  "concept": "Fire Engine Check Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "fire-engine-check-guide-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Guide",
+  "concept": "Fire Engine Check Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "fire-engine-check-checklist-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Checklist",
+  "concept": "Fire Engine Check Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "fire-engine-check-audit-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Audit",
+  "concept": "Fire Engine Check Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "hydrant-map-guide-plan-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Planner",
+  "concept": "Hydrant Map Guide Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hydrant-map-guide-tracker-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Tracker",
+  "concept": "Hydrant Map Guide Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "hydrant-map-guide-compare-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Compare",
+  "concept": "Hydrant Map Guide Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "hydrant-map-guide-guide-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Guide",
+  "concept": "Hydrant Map Guide Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "hydrant-map-guide-checklist-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Checklist",
+  "concept": "Hydrant Map Guide Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "hydrant-map-guide-audit-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Audit",
+  "concept": "Hydrant Map Guide Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "home-fire-escape-plan-plan-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Planner",
+  "concept": "Home Fire Escape Plan Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "home-fire-escape-plan-tracker-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Tracker",
+  "concept": "Home Fire Escape Plan Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "home-fire-escape-plan-compare-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Compare",
+  "concept": "Home Fire Escape Plan Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "home-fire-escape-plan-guide-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Guide",
+  "concept": "Home Fire Escape Plan Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "home-fire-escape-plan-checklist-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Checklist",
+  "concept": "Home Fire Escape Plan Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "home-fire-escape-plan-audit-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Audit",
+  "concept": "Home Fire Escape Plan Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "smoke-alarm-check-plan-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Planner",
+  "concept": "Smoke Alarm Check Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "smoke-alarm-check-tracker-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Tracker",
+  "concept": "Smoke Alarm Check Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "smoke-alarm-check-compare-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Compare",
+  "concept": "Smoke Alarm Check Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "smoke-alarm-check-guide-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Guide",
+  "concept": "Smoke Alarm Check Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "smoke-alarm-check-checklist-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Checklist",
+  "concept": "Smoke Alarm Check Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "smoke-alarm-check-audit-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Audit",
+  "concept": "Smoke Alarm Check Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "fire-station-rota-plan-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Planner",
+  "concept": "Fire Station Rota Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fire-station-rota-tracker-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Tracker",
+  "concept": "Fire Station Rota Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "fire-station-rota-compare-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Compare",
+  "concept": "Fire Station Rota Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "fire-station-rota-guide-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Guide",
+  "concept": "Fire Station Rota Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "fire-station-rota-checklist-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Checklist",
+  "concept": "Fire Station Rota Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "fire-station-rota-audit-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Audit",
+  "concept": "Fire Station Rota Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "hose-lay-basics-plan-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Planner",
+  "concept": "Hose Lay Basics Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hose-lay-basics-tracker-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Tracker",
+  "concept": "Hose Lay Basics Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "hose-lay-basics-compare-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Compare",
+  "concept": "Hose Lay Basics Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "hose-lay-basics-guide-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Guide",
+  "concept": "Hose Lay Basics Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "hose-lay-basics-checklist-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Checklist",
+  "concept": "Hose Lay Basics Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "hose-lay-basics-audit-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Audit",
+  "concept": "Hose Lay Basics Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "firefighter-fitness-prep-plan-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Planner",
+  "concept": "Firefighter Fitness Prep Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "firefighter-fitness-prep-tracker-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Tracker",
+  "concept": "Firefighter Fitness Prep Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "firefighter-fitness-prep-compare-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Compare",
+  "concept": "Firefighter Fitness Prep Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "firefighter-fitness-prep-guide-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Guide",
+  "concept": "Firefighter Fitness Prep Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "firefighter-fitness-prep-checklist-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Checklist",
+  "concept": "Firefighter Fitness Prep Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "firefighter-fitness-prep-audit-mcp",
+  "lane": "Fire Dept",
+  "laneId": "fire-dept",
+  "angle": "Audit",
+  "concept": "Firefighter Fitness Prep Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "emt-exam-prep-plan-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Planner",
+  "concept": "Emt Exam Prep Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "emt-exam-prep-tracker-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Tracker",
+  "concept": "Emt Exam Prep Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "emt-exam-prep-compare-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Compare",
+  "concept": "Emt Exam Prep Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "emt-exam-prep-guide-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Guide",
+  "concept": "Emt Exam Prep Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "emt-exam-prep-checklist-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Checklist",
+  "concept": "Emt Exam Prep Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "emt-exam-prep-audit-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Audit",
+  "concept": "Emt Exam Prep Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "paramedic-skills-guide-plan-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Planner",
+  "concept": "Paramedic Skills Guide Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "paramedic-skills-guide-tracker-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Tracker",
+  "concept": "Paramedic Skills Guide Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "paramedic-skills-guide-compare-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Compare",
+  "concept": "Paramedic Skills Guide Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "paramedic-skills-guide-guide-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Guide",
+  "concept": "Paramedic Skills Guide Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "paramedic-skills-guide-checklist-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Checklist",
+  "concept": "Paramedic Skills Guide Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "paramedic-skills-guide-audit-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Audit",
+  "concept": "Paramedic Skills Guide Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "ambulance-rig-check-plan-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Planner",
+  "concept": "Ambulance Rig Check Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ambulance-rig-check-tracker-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Tracker",
+  "concept": "Ambulance Rig Check Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "ambulance-rig-check-compare-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Compare",
+  "concept": "Ambulance Rig Check Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "ambulance-rig-check-guide-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Guide",
+  "concept": "Ambulance Rig Check Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "ambulance-rig-check-checklist-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Checklist",
+  "concept": "Ambulance Rig Check Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "ambulance-rig-check-audit-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Audit",
+  "concept": "Ambulance Rig Check Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "cpr-refresher-plan-plan-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Planner",
+  "concept": "Cpr Refresher Plan Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cpr-refresher-plan-tracker-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Tracker",
+  "concept": "Cpr Refresher Plan Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "cpr-refresher-plan-compare-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Compare",
+  "concept": "Cpr Refresher Plan Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "cpr-refresher-plan-guide-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Guide",
+  "concept": "Cpr Refresher Plan Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "cpr-refresher-plan-checklist-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Checklist",
+  "concept": "Cpr Refresher Plan Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "cpr-refresher-plan-audit-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Audit",
+  "concept": "Cpr Refresher Plan Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "home-first-aid-build-plan-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Planner",
+  "concept": "Home First Aid Build Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "home-first-aid-build-tracker-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Tracker",
+  "concept": "Home First Aid Build Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "home-first-aid-build-compare-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Compare",
+  "concept": "Home First Aid Build Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "home-first-aid-build-guide-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Guide",
+  "concept": "Home First Aid Build Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "home-first-aid-build-checklist-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Checklist",
+  "concept": "Home First Aid Build Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "home-first-aid-build-audit-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Audit",
+  "concept": "Home First Aid Build Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "triage-basics-guide-plan-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Planner",
+  "concept": "Triage Basics Guide Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "triage-basics-guide-tracker-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Tracker",
+  "concept": "Triage Basics Guide Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "triage-basics-guide-compare-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Compare",
+  "concept": "Triage Basics Guide Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "triage-basics-guide-guide-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Guide",
+  "concept": "Triage Basics Guide Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "triage-basics-guide-checklist-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Checklist",
+  "concept": "Triage Basics Guide Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "triage-basics-guide-audit-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Audit",
+  "concept": "Triage Basics Guide Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "ems-dispatch-basics-plan-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Planner",
+  "concept": "Ems Dispatch Basics Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ems-dispatch-basics-tracker-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Tracker",
+  "concept": "Ems Dispatch Basics Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "ems-dispatch-basics-compare-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Compare",
+  "concept": "Ems Dispatch Basics Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "ems-dispatch-basics-guide-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Guide",
+  "concept": "Ems Dispatch Basics Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "ems-dispatch-basics-checklist-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Checklist",
+  "concept": "Ems Dispatch Basics Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "ems-dispatch-basics-audit-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Audit",
+  "concept": "Ems Dispatch Basics Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "patient-handoff-guide-plan-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Planner",
+  "concept": "Patient Handoff Guide Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "patient-handoff-guide-tracker-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Tracker",
+  "concept": "Patient Handoff Guide Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "patient-handoff-guide-compare-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Compare",
+  "concept": "Patient Handoff Guide Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "patient-handoff-guide-guide-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Guide",
+  "concept": "Patient Handoff Guide Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "patient-handoff-guide-checklist-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Checklist",
+  "concept": "Patient Handoff Guide Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "patient-handoff-guide-audit-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Audit",
+  "concept": "Patient Handoff Guide Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "ambulance-stock-check-plan-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Planner",
+  "concept": "Ambulance Stock Check Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ambulance-stock-check-tracker-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Tracker",
+  "concept": "Ambulance Stock Check Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "ambulance-stock-check-compare-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Compare",
+  "concept": "Ambulance Stock Check Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "ambulance-stock-check-guide-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Guide",
+  "concept": "Ambulance Stock Check Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "ambulance-stock-check-checklist-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Checklist",
+  "concept": "Ambulance Stock Check Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "ambulance-stock-check-audit-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Audit",
+  "concept": "Ambulance Stock Check Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "emergency-drive-safety-plan-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Planner",
+  "concept": "Emergency Drive Safety Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "emergency-drive-safety-tracker-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Tracker",
+  "concept": "Emergency Drive Safety Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "emergency-drive-safety-compare-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Compare",
+  "concept": "Emergency Drive Safety Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "emergency-drive-safety-guide-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Guide",
+  "concept": "Emergency Drive Safety Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "emergency-drive-safety-checklist-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Checklist",
+  "concept": "Emergency Drive Safety Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "emergency-drive-safety-audit-mcp",
+  "lane": "EMS First Response",
+  "laneId": "ems-first-response",
+  "angle": "Audit",
+  "concept": "Emergency Drive Safety Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "er-visit-prep-plan-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Planner",
+  "concept": "Er Visit Prep Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "er-visit-prep-tracker-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Tracker",
+  "concept": "Er Visit Prep Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "er-visit-prep-compare-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Compare",
+  "concept": "Er Visit Prep Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "er-visit-prep-guide-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Guide",
+  "concept": "Er Visit Prep Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "er-visit-prep-checklist-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Checklist",
+  "concept": "Er Visit Prep Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "er-visit-prep-audit-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Audit",
+  "concept": "Er Visit Prep Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "hospital-bag-pack-plan-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Planner",
+  "concept": "Hospital Bag Pack Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hospital-bag-pack-tracker-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Tracker",
+  "concept": "Hospital Bag Pack Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "hospital-bag-pack-compare-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Compare",
+  "concept": "Hospital Bag Pack Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "hospital-bag-pack-guide-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Guide",
+  "concept": "Hospital Bag Pack Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "hospital-bag-pack-checklist-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Checklist",
+  "concept": "Hospital Bag Pack Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "hospital-bag-pack-audit-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Audit",
+  "concept": "Hospital Bag Pack Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "patient-advocate-guide-plan-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Planner",
+  "concept": "Patient Advocate Guide Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "patient-advocate-guide-tracker-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Tracker",
+  "concept": "Patient Advocate Guide Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "patient-advocate-guide-compare-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Compare",
+  "concept": "Patient Advocate Guide Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "patient-advocate-guide-guide-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Guide",
+  "concept": "Patient Advocate Guide Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "patient-advocate-guide-checklist-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Checklist",
+  "concept": "Patient Advocate Guide Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "patient-advocate-guide-audit-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Audit",
+  "concept": "Patient Advocate Guide Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "discharge-plan-check-plan-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Planner",
+  "concept": "Discharge Plan Check Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "discharge-plan-check-tracker-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Tracker",
+  "concept": "Discharge Plan Check Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "discharge-plan-check-compare-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Compare",
+  "concept": "Discharge Plan Check Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "discharge-plan-check-guide-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Guide",
+  "concept": "Discharge Plan Check Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "discharge-plan-check-checklist-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Checklist",
+  "concept": "Discharge Plan Check Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "discharge-plan-check-audit-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Audit",
+  "concept": "Discharge Plan Check Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "med-list-tracker-plan-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Planner",
+  "concept": "Med List Tracker Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "med-list-tracker-tracker-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Tracker",
+  "concept": "Med List Tracker Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "med-list-tracker-compare-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Compare",
+  "concept": "Med List Tracker Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "med-list-tracker-guide-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Guide",
+  "concept": "Med List Tracker Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "med-list-tracker-checklist-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Checklist",
+  "concept": "Med List Tracker Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "med-list-tracker-audit-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Audit",
+  "concept": "Med List Tracker Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "visiting-hours-guide-plan-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Planner",
+  "concept": "Visiting Hours Guide Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "visiting-hours-guide-tracker-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Tracker",
+  "concept": "Visiting Hours Guide Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "visiting-hours-guide-compare-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Compare",
+  "concept": "Visiting Hours Guide Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "visiting-hours-guide-guide-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Guide",
+  "concept": "Visiting Hours Guide Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "visiting-hours-guide-checklist-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Checklist",
+  "concept": "Visiting Hours Guide Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "visiting-hours-guide-audit-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Audit",
+  "concept": "Visiting Hours Guide Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "surgery-prep-checklist-plan-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Planner",
+  "concept": "Surgery Prep Checklist Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "surgery-prep-checklist-tracker-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Tracker",
+  "concept": "Surgery Prep Checklist Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "surgery-prep-checklist-compare-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Compare",
+  "concept": "Surgery Prep Checklist Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "surgery-prep-checklist-guide-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Guide",
+  "concept": "Surgery Prep Checklist Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "surgery-prep-checklist-checklist-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Checklist",
+  "concept": "Surgery Prep Checklist Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "surgery-prep-checklist-audit-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Audit",
+  "concept": "Surgery Prep Checklist Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "insurance-preauth-guide-plan-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Planner",
+  "concept": "Insurance Preauth Guide Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "insurance-preauth-guide-tracker-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Tracker",
+  "concept": "Insurance Preauth Guide Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "insurance-preauth-guide-compare-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Compare",
+  "concept": "Insurance Preauth Guide Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "insurance-preauth-guide-guide-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Guide",
+  "concept": "Insurance Preauth Guide Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "insurance-preauth-guide-checklist-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Checklist",
+  "concept": "Insurance Preauth Guide Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "insurance-preauth-guide-audit-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Audit",
+  "concept": "Insurance Preauth Guide Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "telehealth-visit-prep-plan-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Planner",
+  "concept": "Telehealth Visit Prep Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "telehealth-visit-prep-tracker-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Tracker",
+  "concept": "Telehealth Visit Prep Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "telehealth-visit-prep-compare-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Compare",
+  "concept": "Telehealth Visit Prep Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "telehealth-visit-prep-guide-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Guide",
+  "concept": "Telehealth Visit Prep Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "telehealth-visit-prep-checklist-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Checklist",
+  "concept": "Telehealth Visit Prep Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "telehealth-visit-prep-audit-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Audit",
+  "concept": "Telehealth Visit Prep Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ },
+ {
+  "name": "hospital-bill-review-plan-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Planner",
+  "concept": "Hospital Bill Review Planner",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hospital-bill-review-tracker-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Tracker",
+  "concept": "Hospital Bill Review Tracker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Models",
+   "Prices",
+   "Stock",
+   "Shifts"
+  ]
+ },
+ {
+  "name": "hospital-bill-review-compare-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Compare",
+  "concept": "Hospital Bill Review Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Options",
+   "Prices",
+   "Pros",
+   "Cons"
+  ]
+ },
+ {
+  "name": "hospital-bill-review-guide-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Guide",
+  "concept": "Hospital Bill Review Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Steps",
+   "Tips",
+   "Gear",
+   "Safety"
+  ]
+ },
+ {
+  "name": "hospital-bill-review-checklist-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Checklist",
+  "concept": "Hospital Bill Review Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Items",
+   "Steps",
+   "Checks",
+   "Ready"
+  ]
+ },
+ {
+  "name": "hospital-bill-review-audit-mcp",
+  "lane": "Hospital",
+  "laneId": "hospital",
+  "angle": "Audit",
+  "concept": "Hospital Bill Review Audit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Review",
+   "Gaps",
+   "Scores",
+   "Fixes"
+  ]
+ }
+]

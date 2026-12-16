@@ -1,0 +1,8447 @@
+[
+ {
+  "name": "3d-printer-filament-mcp",
+  "lane": "3d Printer",
+  "laneId": "3d-printer",
+  "angle": "Tracker",
+  "concept": "3d Printer Filament",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "3d-printer-troubleshoot-mcp",
+  "lane": "3d Printer",
+  "laneId": "3d-printer",
+  "angle": "Audit",
+  "concept": "3d Printer Troubleshoot",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "72-hour-kit-guide-mcp",
+  "lane": "72 Hour",
+  "laneId": "72-hour",
+  "angle": "Planner",
+  "concept": "72 Hour Kit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "acorn-leach-guide-mcp",
+  "lane": "Acorn Leach",
+  "laneId": "acorn-leach",
+  "angle": "Matcher",
+  "concept": "Acorn Leach Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "air-fryer-convert-chart-mcp",
+  "lane": "Air Fryer",
+  "laneId": "air-fryer",
+  "angle": "Archive",
+  "concept": "Air Fryer Convert",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "air-purifier-filter-mcp",
+  "lane": "Air Purifier",
+  "laneId": "air-purifier",
+  "angle": "Budget",
+  "concept": "Air Purifier Filter",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "allergy-free-lunch-mcp",
+  "lane": "Allergy Free",
+  "laneId": "allergy-free",
+  "angle": "Simulator",
+  "concept": "Allergy Free Lunch",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "almond-harvest-guide-mcp",
+  "lane": "Almond Harvest",
+  "laneId": "almond-harvest",
+  "angle": "Compare",
+  "concept": "Almond Harvest Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "alternator-test-guide-mcp",
+  "lane": "Alternator Test",
+  "laneId": "alternator-test",
+  "angle": "Tracker",
+  "concept": "Alternator Test Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "altimeter-calibrate-guide-mcp",
+  "lane": "Altimeter Calibrate",
+  "laneId": "altimeter-calibrate",
+  "angle": "Audit",
+  "concept": "Altimeter Calibrate Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "aluminum-wire-fix-mcp",
+  "lane": "Aluminum Wire",
+  "laneId": "aluminum-wire",
+  "angle": "Planner",
+  "concept": "Aluminum Wire Fix",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ambulance-convert-guide-mcp",
+  "lane": "Ambulance Convert",
+  "laneId": "ambulance-convert",
+  "angle": "Matcher",
+  "concept": "Ambulance Convert Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "amish-pantry-guide-mcp",
+  "lane": "Amish Pantry",
+  "laneId": "amish-pantry",
+  "angle": "Archive",
+  "concept": "Amish Pantry Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "antler-shed-hunt-mcp",
+  "lane": "Antler Shed",
+  "laneId": "antler-shed",
+  "angle": "Budget",
+  "concept": "Antler Shed Hunt",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "apple-tree-prune-guide-mcp",
+  "lane": "Apple Tree",
+  "laneId": "apple-tree",
+  "angle": "Simulator",
+  "concept": "Apple Tree Prune",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "arrowhead-hunt-ethics-mcp",
+  "lane": "Arrowhead Hunt",
+  "laneId": "arrowhead-hunt",
+  "angle": "Compare",
+  "concept": "Arrowhead Hunt Ethics",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "asbestos-tile-guide-mcp",
+  "lane": "Asbestos Tile",
+  "laneId": "asbestos-tile",
+  "angle": "Tracker",
+  "concept": "Asbestos Tile Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "attic-fan-guide-mcp",
+  "lane": "Attic Fan",
+  "laneId": "attic-fan",
+  "angle": "Audit",
+  "concept": "Attic Fan Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "attic-insulation-guide-mcp",
+  "lane": "Attic Insulation",
+  "laneId": "attic-insulation",
+  "angle": "Planner",
+  "concept": "Attic Insulation Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "atv-oil-change-mcp",
+  "lane": "Atv Oil",
+  "laneId": "atv-oil",
+  "angle": "Matcher",
+  "concept": "Atv Oil Change",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "auger-blade-sharpen-mcp",
+  "lane": "Auger Blade",
+  "laneId": "auger-blade",
+  "angle": "Archive",
+  "concept": "Auger Blade Sharpen",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "avalanche-beacon-guide-mcp",
+  "lane": "Avalanche Beacon",
+  "laneId": "avalanche-beacon",
+  "angle": "Budget",
+  "concept": "Avalanche Beacon Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "avocado-pit-grow-mcp",
+  "lane": "Avocado Pit",
+  "laneId": "avocado-pit",
+  "angle": "Simulator",
+  "concept": "Avocado Pit Grow",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "azalea-care-guide-mcp",
+  "lane": "Azalea Care",
+  "laneId": "azalea-care",
+  "angle": "Compare",
+  "concept": "Azalea Care Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "baby-food-maker-guide-mcp",
+  "lane": "Baby Food",
+  "laneId": "baby-food",
+  "angle": "Tracker",
+  "concept": "Baby Food Maker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "backpack-fit-guide-mcp",
+  "lane": "Backpack Fit",
+  "laneId": "backpack-fit",
+  "angle": "Audit",
+  "concept": "Backpack Fit Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "baitcaster-backlash-fix-mcp",
+  "lane": "Baitcaster Backlash",
+  "laneId": "baitcaster-backlash",
+  "angle": "Planner",
+  "concept": "Baitcaster Backlash Fix",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bar-cart-setup-mcp",
+  "lane": "Bar Cart",
+  "laneId": "bar-cart",
+  "angle": "Matcher",
+  "concept": "Bar Cart Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "barn-door-hang-guide-mcp",
+  "lane": "Barn Door",
+  "laneId": "barn-door",
+  "angle": "Archive",
+  "concept": "Barn Door Hang",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "barometer-read-guide-mcp",
+  "lane": "Barometer Read",
+  "laneId": "barometer-read",
+  "angle": "Budget",
+  "concept": "Barometer Read Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "baseboard-install-guide-mcp",
+  "lane": "Baseboard Install",
+  "laneId": "baseboard-install",
+  "angle": "Simulator",
+  "concept": "Baseboard Install Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bath-bomb-recipe-mcp",
+  "lane": "Bath Bomb",
+  "laneId": "bath-bomb",
+  "angle": "Compare",
+  "concept": "Bath Bomb Recipe",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bathroom-fan-size-mcp",
+  "lane": "Bathroom Fan",
+  "laneId": "bathroom-fan",
+  "angle": "Tracker",
+  "concept": "Bathroom Fan Size",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "battery-terminal-clean-mcp",
+  "lane": "Battery Terminal",
+  "laneId": "battery-terminal",
+  "angle": "Audit",
+  "concept": "Battery Terminal Clean",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bbq-brisket-timer-mcp",
+  "lane": "Bbq Brisket",
+  "laneId": "bbq-brisket",
+  "angle": "Planner",
+  "concept": "Bbq Brisket Timer",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bear-bag-hang-guide-mcp",
+  "lane": "Bear Bag",
+  "laneId": "bear-bag",
+  "angle": "Matcher",
+  "concept": "Bear Bag Hang",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bear-canister-guide-mcp",
+  "lane": "Bear Canister",
+  "laneId": "bear-canister",
+  "angle": "Archive",
+  "concept": "Bear Canister Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "beehive-starter-guide-mcp",
+  "lane": "Beehive Starter",
+  "laneId": "beehive-starter",
+  "angle": "Budget",
+  "concept": "Beehive Starter Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "berry-id-safety-mcp",
+  "lane": "Berry Id",
+  "laneId": "berry-id",
+  "angle": "Simulator",
+  "concept": "Berry Id Safety",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bike-rack-install-mcp",
+  "lane": "Bike Rack",
+  "laneId": "bike-rack",
+  "angle": "Compare",
+  "concept": "Bike Rack Install",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "blackout-curtain-guide-mcp",
+  "lane": "Blackout Curtain",
+  "laneId": "blackout-curtain",
+  "angle": "Tracker",
+  "concept": "Blackout Curtain Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "blind-install-guide-mcp",
+  "lane": "Blind Install",
+  "laneId": "blind-install",
+  "angle": "Audit",
+  "concept": "Blind Install Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "blueberry-bush-guide-mcp",
+  "lane": "Blueberry Bush",
+  "laneId": "blueberry-bush",
+  "angle": "Planner",
+  "concept": "Blueberry Bush Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "boat-winterize-guide-mcp",
+  "lane": "Boat Winterize",
+  "laneId": "boat-winterize",
+  "angle": "Matcher",
+  "concept": "Boat Winterize Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bonsai-prune-guide-mcp",
+  "lane": "Bonsai Prune",
+  "laneId": "bonsai-prune",
+  "angle": "Archive",
+  "concept": "Bonsai Prune Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "boondock-solar-guide-mcp",
+  "lane": "Boondock Solar",
+  "laneId": "boondock-solar",
+  "angle": "Budget",
+  "concept": "Boondock Solar Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bow-drill-fire-guide-mcp",
+  "lane": "Bow Drill",
+  "laneId": "bow-drill",
+  "angle": "Simulator",
+  "concept": "Bow Drill Fire",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bowfish-guide-mcp",
+  "lane": "Bowfish Guide",
+  "laneId": "bowfish-guide",
+  "angle": "Compare",
+  "concept": "Bowfish Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "box-truck-convert-mcp",
+  "lane": "Box Truck",
+  "laneId": "box-truck",
+  "angle": "Tracker",
+  "concept": "Box Truck Convert",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "brake-pad-replace-mcp",
+  "lane": "Brake Pad",
+  "laneId": "brake-pad",
+  "angle": "Audit",
+  "concept": "Brake Pad Replace",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bread-machine-recipe-mcp",
+  "lane": "Bread Machine",
+  "laneId": "bread-machine",
+  "angle": "Planner",
+  "concept": "Bread Machine Recipe",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "breaker-panel-guide-mcp",
+  "lane": "Breaker Panel",
+  "laneId": "breaker-panel",
+  "angle": "Matcher",
+  "concept": "Breaker Panel Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "bumper-scratch-fix-mcp",
+  "lane": "Bumper Scratch",
+  "laneId": "bumper-scratch",
+  "angle": "Archive",
+  "concept": "Bumper Scratch Fix",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "butter-churn-guide-mcp",
+  "lane": "Butter Churn",
+  "laneId": "butter-churn",
+  "angle": "Budget",
+  "concept": "Butter Churn Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cabin-filter-change-mcp",
+  "lane": "Cabin Filter",
+  "laneId": "cabin-filter",
+  "angle": "Simulator",
+  "concept": "Cabin Filter Change",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "camp-coffee-percolator-mcp",
+  "lane": "Camp Coffee",
+  "laneId": "camp-coffee",
+  "angle": "Compare",
+  "concept": "Camp Coffee Percolator",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "camp-permit-guide-mcp",
+  "lane": "Camp Permit",
+  "laneId": "camp-permit",
+  "angle": "Tracker",
+  "concept": "Camp Permit Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "camp-pie-guide-mcp",
+  "lane": "Camp Pie",
+  "laneId": "camp-pie",
+  "angle": "Audit",
+  "concept": "Camp Pie Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "camp-shower-setup-mcp",
+  "lane": "Camp Shower",
+  "laneId": "camp-shower",
+  "angle": "Planner",
+  "concept": "Camp Shower Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "camp-stove-fuel-guide-mcp",
+  "lane": "Camp Stove",
+  "laneId": "camp-stove",
+  "angle": "Matcher",
+  "concept": "Camp Stove Fuel",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "candle-making-guide-mcp",
+  "lane": "Candle Making",
+  "laneId": "candle-making",
+  "angle": "Archive",
+  "concept": "Candle Making Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "candle-safety-guide-mcp",
+  "lane": "Candle Safety",
+  "laneId": "candle-safety",
+  "angle": "Budget",
+  "concept": "Candle Safety Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "canning-safety-guide-mcp",
+  "lane": "Canning Safety",
+  "laneId": "canning-safety",
+  "angle": "Simulator",
+  "concept": "Canning Safety Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "canyoneer-anchor-guide-mcp",
+  "lane": "Canyoneer Anchor",
+  "laneId": "canyoneer-anchor",
+  "angle": "Compare",
+  "concept": "Canyoneer Anchor Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "car-wash-soap-guide-mcp",
+  "lane": "Car Wash",
+  "laneId": "car-wash",
+  "angle": "Tracker",
+  "concept": "Car Wash Soap",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cargo-bike-guide-mcp",
+  "lane": "Cargo Bike",
+  "laneId": "cargo-bike",
+  "angle": "Audit",
+  "concept": "Cargo Bike Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "carpet-cleaner-guide-mcp",
+  "lane": "Carpet Cleaner",
+  "laneId": "carpet-cleaner",
+  "angle": "Planner",
+  "concept": "Carpet Cleaner Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cast-iron-restore-guide-mcp",
+  "lane": "Cast Iron",
+  "laneId": "cast-iron",
+  "angle": "Matcher",
+  "concept": "Cast Iron Restore",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cast-iron-rust-fix-mcp",
+  "lane": "Cast Iron",
+  "laneId": "cast-iron",
+  "angle": "Archive",
+  "concept": "Cast Iron Rust",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cattail-eat-guide-mcp",
+  "lane": "Cattail Eat",
+  "laneId": "cattail-eat",
+  "angle": "Budget",
+  "concept": "Cattail Eat Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "caulk-line-guide-mcp",
+  "lane": "Caulk Line",
+  "laneId": "caulk-line",
+  "angle": "Simulator",
+  "concept": "Caulk Line Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cave-pack-guide-mcp",
+  "lane": "Cave Pack",
+  "laneId": "cave-pack",
+  "angle": "Compare",
+  "concept": "Cave Pack Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cedar-closet-guide-mcp",
+  "lane": "Cedar Closet",
+  "laneId": "cedar-closet",
+  "angle": "Tracker",
+  "concept": "Cedar Closet Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ceiling-fan-install-mcp",
+  "lane": "Ceiling Fan",
+  "laneId": "ceiling-fan",
+  "angle": "Audit",
+  "concept": "Ceiling Fan Install",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cereal-dispenser-guide-mcp",
+  "lane": "Cereal Dispenser",
+  "laneId": "cereal-dispenser",
+  "angle": "Planner",
+  "concept": "Cereal Dispenser Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "chain-link-fix-guide-mcp",
+  "lane": "Chain Link",
+  "laneId": "chain-link",
+  "angle": "Matcher",
+  "concept": "Chain Link Fix",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "chainsaw-sharpen-guide-mcp",
+  "lane": "Chainsaw Sharpen",
+  "laneId": "chainsaw-sharpen",
+  "angle": "Archive",
+  "concept": "Chainsaw Sharpen Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "chalk-paint-guide-mcp",
+  "lane": "Chalk Paint",
+  "laneId": "chalk-paint",
+  "angle": "Budget",
+  "concept": "Chalk Paint Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "chanterelle-id-guide-mcp",
+  "lane": "Chanterelle Id",
+  "laneId": "chanterelle-id",
+  "angle": "Simulator",
+  "concept": "Chanterelle Id Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "charcoal-vs-gas-guide-mcp",
+  "lane": "Charcoal Vs",
+  "laneId": "charcoal-vs",
+  "angle": "Compare",
+  "concept": "Charcoal Vs Gas",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "charcuterie-board-guide-mcp",
+  "lane": "Charcuterie Board",
+  "laneId": "charcuterie-board",
+  "angle": "Tracker",
+  "concept": "Charcuterie Board Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cheese-making-guide-mcp",
+  "lane": "Cheese Making",
+  "laneId": "cheese-making",
+  "angle": "Audit",
+  "concept": "Cheese Making Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cheese-pairing-guide-mcp",
+  "lane": "Cheese Pairing",
+  "laneId": "cheese-pairing",
+  "angle": "Planner",
+  "concept": "Cheese Pairing Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "chestnut-roast-guide-mcp",
+  "lane": "Chestnut Roast",
+  "laneId": "chestnut-roast",
+  "angle": "Matcher",
+  "concept": "Chestnut Roast Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "chicken-coop-plan-mcp",
+  "lane": "Chicken Coop",
+  "laneId": "chicken-coop",
+  "angle": "Archive",
+  "concept": "Chicken Coop Plan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "chicken-feed-guide-mcp",
+  "lane": "Chicken Feed",
+  "laneId": "chicken-feed",
+  "angle": "Budget",
+  "concept": "Chicken Feed Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "chimney-starter-guide-mcp",
+  "lane": "Chimney Starter",
+  "laneId": "chimney-starter",
+  "angle": "Simulator",
+  "concept": "Chimney Starter Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "chimney-sweep-guide-mcp",
+  "lane": "Chimney Sweep",
+  "laneId": "chimney-sweep",
+  "angle": "Compare",
+  "concept": "Chimney Sweep Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "christmas-ham-glaze-mcp",
+  "lane": "Christmas Ham",
+  "laneId": "christmas-ham",
+  "angle": "Tracker",
+  "concept": "Christmas Ham Glaze",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "clam-dig-guide-mcp",
+  "lane": "Clam Dig",
+  "laneId": "clam-dig",
+  "angle": "Audit",
+  "concept": "Clam Dig Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "clay-bar-guide-mcp",
+  "lane": "Clay Bar",
+  "laneId": "clay-bar",
+  "angle": "Planner",
+  "concept": "Clay Bar Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "climb-belay-guide-mcp",
+  "lane": "Climb Belay",
+  "laneId": "climb-belay",
+  "angle": "Matcher",
+  "concept": "Climb Belay Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "closet-rod-height-mcp",
+  "lane": "Closet Rod",
+  "laneId": "closet-rod",
+  "angle": "Archive",
+  "concept": "Closet Rod Height",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "clothes-rack-dry-guide-mcp",
+  "lane": "Clothes Rack",
+  "laneId": "clothes-rack",
+  "angle": "Budget",
+  "concept": "Clothes Rack Dry",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cloud-read-guide-mcp",
+  "lane": "Cloud Read",
+  "laneId": "cloud-read",
+  "angle": "Simulator",
+  "concept": "Cloud Read Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cloudberry-pick-guide-mcp",
+  "lane": "Cloudberry Pick",
+  "laneId": "cloudberry-pick",
+  "angle": "Compare",
+  "concept": "Cloudberry Pick Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cnc-router-guide-mcp",
+  "lane": "Cnc Router",
+  "laneId": "cnc-router",
+  "angle": "Tracker",
+  "concept": "Cnc Router Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "co-detector-guide-mcp",
+  "lane": "Co Detector",
+  "laneId": "co-detector",
+  "angle": "Audit",
+  "concept": "Co Detector Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "coat-hook-height-mcp",
+  "lane": "Coat Hook",
+  "laneId": "coat-hook",
+  "angle": "Planner",
+  "concept": "Coat Hook Height",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "coffee-station-setup-mcp",
+  "lane": "Coffee Station",
+  "laneId": "coffee-station",
+  "angle": "Matcher",
+  "concept": "Coffee Station Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cold-brew-ratio-guide-mcp",
+  "lane": "Cold Brew",
+  "laneId": "cold-brew",
+  "angle": "Archive",
+  "concept": "Cold Brew Ratio",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "compass-declination-guide-mcp",
+  "lane": "Compass Declination",
+  "laneId": "compass-declination",
+  "angle": "Budget",
+  "concept": "Compass Declination Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "compost-bin-guide-mcp",
+  "lane": "Compost Bin",
+  "laneId": "compost-bin",
+  "angle": "Simulator",
+  "concept": "Compost Bin Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "coolant-flush-guide-mcp",
+  "lane": "Coolant Flush",
+  "laneId": "coolant-flush",
+  "angle": "Compare",
+  "concept": "Coolant Flush Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cooler-pack-guide-mcp",
+  "lane": "Cooler Pack",
+  "laneId": "cooler-pack",
+  "angle": "Tracker",
+  "concept": "Cooler Pack Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "crab-pot-rig-guide-mcp",
+  "lane": "Crab Pot",
+  "laneId": "crab-pot",
+  "angle": "Audit",
+  "concept": "Crab Pot Rig",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "crabapple-jelly-guide-mcp",
+  "lane": "Crabapple Jelly",
+  "laneId": "crabapple-jelly",
+  "angle": "Planner",
+  "concept": "Crabapple Jelly Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "crampon-fit-guide-mcp",
+  "lane": "Crampon Fit",
+  "laneId": "crampon-fit",
+  "angle": "Matcher",
+  "concept": "Crampon Fit Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "crawlspace-vapor-guide-mcp",
+  "lane": "Crawlspace Vapor",
+  "laneId": "crawlspace-vapor",
+  "angle": "Archive",
+  "concept": "Crawlspace Vapor Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "crevasse-rescue-basics-mcp",
+  "lane": "Crevasse Rescue",
+  "laneId": "crevasse-rescue",
+  "angle": "Budget",
+  "concept": "Crevasse Rescue Basics",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "crochet-stitch-guide-mcp",
+  "lane": "Crochet Stitch",
+  "laneId": "crochet-stitch",
+  "angle": "Simulator",
+  "concept": "Crochet Stitch Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cross-stitch-pattern-mcp",
+  "lane": "Cross Stitch",
+  "laneId": "cross-stitch",
+  "angle": "Compare",
+  "concept": "Cross Stitch Pattern",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "crowberry-pick-guide-mcp",
+  "lane": "Crowberry Pick",
+  "laneId": "crowberry-pick",
+  "angle": "Tracker",
+  "concept": "Crowberry Pick Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "crown-molding-guide-mcp",
+  "lane": "Crown Molding",
+  "laneId": "crown-molding",
+  "angle": "Audit",
+  "concept": "Crown Molding Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cucumber-trellis-guide-mcp",
+  "lane": "Cucumber Trellis",
+  "laneId": "cucumber-trellis",
+  "angle": "Planner",
+  "concept": "Cucumber Trellis Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "currant-jelly-guide-mcp",
+  "lane": "Currant Jelly",
+  "laneId": "currant-jelly",
+  "angle": "Matcher",
+  "concept": "Currant Jelly Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "curtain-rod-hang-guide-mcp",
+  "lane": "Curtain Rod",
+  "laneId": "curtain-rod",
+  "angle": "Archive",
+  "concept": "Curtain Rod Hang",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "cutting-board-oil-guide-mcp",
+  "lane": "Cutting Board",
+  "laneId": "cutting-board",
+  "angle": "Budget",
+  "concept": "Cutting Board Oil",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dahlia-tuber-guide-mcp",
+  "lane": "Dahlia Tuber",
+  "laneId": "dahlia-tuber",
+  "angle": "Simulator",
+  "concept": "Dahlia Tuber Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dairy-free-cheese-guide-mcp",
+  "lane": "Dairy Free",
+  "laneId": "dairy-free",
+  "angle": "Compare",
+  "concept": "Dairy Free Cheese",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dandelion-green-guide-mcp",
+  "lane": "Dandelion Green",
+  "laneId": "dandelion-green",
+  "angle": "Tracker",
+  "concept": "Dandelion Green Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "deadbolt-install-guide-mcp",
+  "lane": "Deadbolt Install",
+  "laneId": "deadbolt-install",
+  "angle": "Audit",
+  "concept": "Deadbolt Install Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "debris-hut-build-mcp",
+  "lane": "Debris Hut",
+  "laneId": "debris-hut",
+  "angle": "Planner",
+  "concept": "Debris Hut Build",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "deck-board-replace-mcp",
+  "lane": "Deck Board",
+  "laneId": "deck-board",
+  "angle": "Matcher",
+  "concept": "Deck Board Replace",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "deck-stain-guide-mcp",
+  "lane": "Deck Stain",
+  "laneId": "deck-stain",
+  "angle": "Archive",
+  "concept": "Deck Stain Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "deer-stand-place-guide-mcp",
+  "lane": "Deer Stand",
+  "laneId": "deer-stand",
+  "angle": "Budget",
+  "concept": "Deer Stand Place",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dehumidifier-size-guide-mcp",
+  "lane": "Dehumidifier Size",
+  "laneId": "dehumidifier-size",
+  "angle": "Simulator",
+  "concept": "Dehumidifier Size Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dehydrator-jerky-guide-mcp",
+  "lane": "Dehydrator Jerky",
+  "laneId": "dehydrator-jerky",
+  "angle": "Compare",
+  "concept": "Dehydrator Jerky Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dent-puller-guide-mcp",
+  "lane": "Dent Puller",
+  "laneId": "dent-puller",
+  "angle": "Tracker",
+  "concept": "Dent Puller Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dim-sum-guide-mcp",
+  "lane": "Dim Sum",
+  "laneId": "dim-sum",
+  "angle": "Audit",
+  "concept": "Dim Sum Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dirt-bike-mix-ratio-mcp",
+  "lane": "Dirt Bike",
+  "laneId": "dirt-bike",
+  "angle": "Planner",
+  "concept": "Dirt Bike Mix",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dishwasher-install-guide-mcp",
+  "lane": "Dishwasher Install",
+  "laneId": "dishwasher-install",
+  "angle": "Matcher",
+  "concept": "Dishwasher Install Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dispersed-camp-guide-mcp",
+  "lane": "Dispersed Camp",
+  "laneId": "dispersed-camp",
+  "angle": "Archive",
+  "concept": "Dispersed Camp Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "door-weatherstrip-guide-mcp",
+  "lane": "Door Weatherstrip",
+  "laneId": "door-weatherstrip",
+  "angle": "Budget",
+  "concept": "Door Weatherstrip Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "doorbell-camera-setup-mcp",
+  "lane": "Doorbell Camera",
+  "laneId": "doorbell-camera",
+  "angle": "Simulator",
+  "concept": "Doorbell Camera Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "downrigger-setup-guide-mcp",
+  "lane": "Downrigger Setup",
+  "laneId": "downrigger-setup",
+  "angle": "Compare",
+  "concept": "Downrigger Setup Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "draft-stopper-guide-mcp",
+  "lane": "Draft Stopper",
+  "laneId": "draft-stopper",
+  "angle": "Tracker",
+  "concept": "Draft Stopper Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "driftwood-collect-guide-mcp",
+  "lane": "Driftwood Collect",
+  "laneId": "driftwood-collect",
+  "angle": "Audit",
+  "concept": "Driftwood Collect Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "drill-bit-sharpen-mcp",
+  "lane": "Drill Bit",
+  "laneId": "drill-bit",
+  "angle": "Planner",
+  "concept": "Drill Bit Sharpen",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "drip-line-layout-mcp",
+  "lane": "Drip Line",
+  "laneId": "drip-line",
+  "angle": "Matcher",
+  "concept": "Drip Line Layout",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dryer-sheet-alt-guide-mcp",
+  "lane": "Dryer Sheet",
+  "laneId": "dryer-sheet",
+  "angle": "Archive",
+  "concept": "Dryer Sheet Alt",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dryer-vent-clean-mcp",
+  "lane": "Dryer Vent",
+  "laneId": "dryer-vent",
+  "angle": "Budget",
+  "concept": "Dryer Vent Clean",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "drywall-patch-guide-mcp",
+  "lane": "Drywall Patch",
+  "laneId": "drywall-patch",
+  "angle": "Simulator",
+  "concept": "Drywall Patch Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "duck-blind-build-mcp",
+  "lane": "Duck Blind",
+  "laneId": "duck-blind",
+  "angle": "Compare",
+  "concept": "Duck Blind Build",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "duck-coop-guide-mcp",
+  "lane": "Duck Coop",
+  "laneId": "duck-coop",
+  "angle": "Tracker",
+  "concept": "Duck Coop Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "dutch-oven-bread-mcp",
+  "lane": "Dutch Oven",
+  "laneId": "dutch-oven",
+  "angle": "Audit",
+  "concept": "Dutch Oven Bread",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "e-bike-compare-guide-mcp",
+  "lane": "E Bike",
+  "laneId": "e-bike",
+  "angle": "Planner",
+  "concept": "E Bike Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "earthquake-strap-guide-mcp",
+  "lane": "Earthquake Strap",
+  "laneId": "earthquake-strap",
+  "angle": "Matcher",
+  "concept": "Earthquake Strap Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "easter-ham-guide-mcp",
+  "lane": "Easter Ham",
+  "laneId": "easter-ham",
+  "angle": "Archive",
+  "concept": "Easter Ham Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "egg-incubator-guide-mcp",
+  "lane": "Egg Incubator",
+  "laneId": "egg-incubator",
+  "angle": "Budget",
+  "concept": "Egg Incubator Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "elderberry-syrup-guide-mcp",
+  "lane": "Elderberry Syrup",
+  "laneId": "elderberry-syrup",
+  "angle": "Simulator",
+  "concept": "Elderberry Syrup Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "elk-call-guide-mcp",
+  "lane": "Elk Call",
+  "laneId": "elk-call",
+  "angle": "Compare",
+  "concept": "Elk Call Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "embroidery-machine-guide-mcp",
+  "lane": "Embroidery Machine",
+  "laneId": "embroidery-machine",
+  "angle": "Tracker",
+  "concept": "Embroidery Machine Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "engine-air-filter-mcp",
+  "lane": "Engine Air",
+  "laneId": "engine-air",
+  "angle": "Audit",
+  "concept": "Engine Air Filter",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "escape-ladder-guide-mcp",
+  "lane": "Escape Ladder",
+  "laneId": "escape-ladder",
+  "angle": "Planner",
+  "concept": "Escape Ladder Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "espresso-shot-timer-mcp",
+  "lane": "Espresso Shot",
+  "laneId": "espresso-shot",
+  "angle": "Matcher",
+  "concept": "Espresso Shot Timer",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "essential-oil-dilution-mcp",
+  "lane": "Essential Oil",
+  "laneId": "essential-oil",
+  "angle": "Archive",
+  "concept": "Essential Oil Dilution",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ev-charger-install-mcp",
+  "lane": "Ev Charger",
+  "laneId": "ev-charger",
+  "angle": "Budget",
+  "concept": "Ev Charger Install",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ev-tax-credit-guide-mcp",
+  "lane": "Ev Tax",
+  "laneId": "ev-tax",
+  "angle": "Simulator",
+  "concept": "Ev Tax Credit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "evaporative-cooler-guide-mcp",
+  "lane": "Evaporative Cooler",
+  "laneId": "evaporative-cooler",
+  "angle": "Compare",
+  "concept": "Evaporative Cooler Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "faucet-cartridge-fix-mcp",
+  "lane": "Faucet Cartridge",
+  "laneId": "faucet-cartridge",
+  "angle": "Tracker",
+  "concept": "Faucet Cartridge Fix",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fence-picket-fix-mcp",
+  "lane": "Fence Picket",
+  "laneId": "fence-picket",
+  "angle": "Audit",
+  "concept": "Fence Picket Fix",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fermentation-crock-guide-mcp",
+  "lane": "Fermentation Crock",
+  "laneId": "fermentation-crock",
+  "angle": "Planner",
+  "concept": "Fermentation Crock Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fiddlehead-id-guide-mcp",
+  "lane": "Fiddlehead Id",
+  "laneId": "fiddlehead-id",
+  "angle": "Matcher",
+  "concept": "Fiddlehead Id Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fifth-wheel-guide-mcp",
+  "lane": "Fifth Wheel",
+  "laneId": "fifth-wheel",
+  "angle": "Archive",
+  "concept": "Fifth Wheel Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fig-harvest-guide-mcp",
+  "lane": "Fig Harvest",
+  "laneId": "fig-harvest",
+  "angle": "Budget",
+  "concept": "Fig Harvest Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fig-tree-winter-guide-mcp",
+  "lane": "Fig Tree",
+  "laneId": "fig-tree",
+  "angle": "Simulator",
+  "concept": "Fig Tree Winter",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fire-extinguisher-guide-mcp",
+  "lane": "Fire Extinguisher",
+  "laneId": "fire-extinguisher",
+  "angle": "Compare",
+  "concept": "Fire Extinguisher Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fire-pit-build-guide-mcp",
+  "lane": "Fire Pit",
+  "laneId": "fire-pit",
+  "angle": "Tracker",
+  "concept": "Fire Pit Build",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fire-truck-party-guide-mcp",
+  "lane": "Fire Truck",
+  "laneId": "fire-truck",
+  "angle": "Audit",
+  "concept": "Fire Truck Party",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fireplace-damper-guide-mcp",
+  "lane": "Fireplace Damper",
+  "laneId": "fireplace-damper",
+  "angle": "Planner",
+  "concept": "Fireplace Damper Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "firewood-moisture-guide-mcp",
+  "lane": "Firewood Moisture",
+  "laneId": "firewood-moisture",
+  "angle": "Matcher",
+  "concept": "Firewood Moisture Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "firewood-stack-guide-mcp",
+  "lane": "Firewood Stack",
+  "laneId": "firewood-stack",
+  "angle": "Archive",
+  "concept": "Firewood Stack Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fish-trap-build-mcp",
+  "lane": "Fish Trap",
+  "laneId": "fish-trap",
+  "angle": "Budget",
+  "concept": "Fish Trap Build",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "flashlight-battery-guide-mcp",
+  "lane": "Flashlight Battery",
+  "laneId": "flashlight-battery",
+  "angle": "Simulator",
+  "concept": "Flashlight Battery Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "flint-strike-guide-mcp",
+  "lane": "Flint Strike",
+  "laneId": "flint-strike",
+  "angle": "Compare",
+  "concept": "Flint Strike Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "flood-vent-guide-mcp",
+  "lane": "Flood Vent",
+  "laneId": "flood-vent",
+  "angle": "Tracker",
+  "concept": "Flood Vent Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fly-tie-starter-mcp",
+  "lane": "Fly Tie",
+  "laneId": "fly-tie",
+  "angle": "Audit",
+  "concept": "Fly Tie Starter",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fossil-hunt-guide-mcp",
+  "lane": "Fossil Hunt",
+  "laneId": "fossil-hunt",
+  "angle": "Planner",
+  "concept": "Fossil Hunt Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "freeze-dryer-guide-mcp",
+  "lane": "Freeze Dryer",
+  "laneId": "freeze-dryer",
+  "angle": "Matcher",
+  "concept": "Freeze Dryer Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "freezer-inventory-guide-mcp",
+  "lane": "Freezer Inventory",
+  "laneId": "freezer-inventory",
+  "angle": "Archive",
+  "concept": "Freezer Inventory Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "freezer-meal-plan-mcp",
+  "lane": "Freezer Meal",
+  "laneId": "freezer-meal",
+  "angle": "Budget",
+  "concept": "Freezer Meal Plan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "french-drain-guide-mcp",
+  "lane": "French Drain",
+  "laneId": "french-drain",
+  "angle": "Simulator",
+  "concept": "French Drain Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "french-press-ratio-guide-mcp",
+  "lane": "French Press",
+  "laneId": "french-press",
+  "angle": "Compare",
+  "concept": "French Press Ratio",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fridge-organize-guide-mcp",
+  "lane": "Fridge Organize",
+  "laneId": "fridge-organize",
+  "angle": "Tracker",
+  "concept": "Fridge Organize Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "frog-gig-guide-mcp",
+  "lane": "Frog Gig",
+  "laneId": "frog-gig",
+  "angle": "Audit",
+  "concept": "Frog Gig Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "front-load-smell-fix-mcp",
+  "lane": "Front Load",
+  "laneId": "front-load",
+  "angle": "Planner",
+  "concept": "Front Load Smell",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "furnace-filter-guide-mcp",
+  "lane": "Furnace Filter",
+  "laneId": "furnace-filter",
+  "angle": "Matcher",
+  "concept": "Furnace Filter Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "fuse-box-upgrade-mcp",
+  "lane": "Fuse Box",
+  "laneId": "fuse-box",
+  "angle": "Archive",
+  "concept": "Fuse Box Upgrade",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "gaiter-fit-guide-mcp",
+  "lane": "Gaiter Fit",
+  "laneId": "gaiter-fit",
+  "angle": "Budget",
+  "concept": "Gaiter Fit Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "game-call-guide-mcp",
+  "lane": "Game Call",
+  "laneId": "game-call",
+  "angle": "Simulator",
+  "concept": "Game Call Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "garage-door-tune-mcp",
+  "lane": "Garage Door",
+  "laneId": "garage-door",
+  "angle": "Compare",
+  "concept": "Garage Door Tune",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "garage-organize-guide-mcp",
+  "lane": "Garage Organize",
+  "laneId": "garage-organize",
+  "angle": "Tracker",
+  "concept": "Garage Organize Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "garbage-disposal-fix-mcp",
+  "lane": "Garbage Disposal",
+  "laneId": "garbage-disposal",
+  "angle": "Audit",
+  "concept": "Garbage Disposal Fix",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "garlic-plant-guide-mcp",
+  "lane": "Garlic Plant",
+  "laneId": "garlic-plant",
+  "angle": "Planner",
+  "concept": "Garlic Plant Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "gas-can-stabilizer-mcp",
+  "lane": "Gas Can",
+  "laneId": "gas-can",
+  "angle": "Matcher",
+  "concept": "Gas Can Stabilizer",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "gate-latch-guide-mcp",
+  "lane": "Gate Latch",
+  "laneId": "gate-latch",
+  "angle": "Archive",
+  "concept": "Gate Latch Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "gazebo-kit-guide-mcp",
+  "lane": "Gazebo Kit",
+  "laneId": "gazebo-kit",
+  "angle": "Budget",
+  "concept": "Gazebo Kit Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "generator-interlock-guide-mcp",
+  "lane": "Generator Interlock",
+  "laneId": "generator-interlock",
+  "angle": "Simulator",
+  "concept": "Generator Interlock Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "generator-sizing-guide-mcp",
+  "lane": "Generator Sizing",
+  "laneId": "generator-sizing",
+  "angle": "Compare",
+  "concept": "Generator Sizing Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "geode-crack-guide-mcp",
+  "lane": "Geode Crack",
+  "laneId": "geode-crack",
+  "angle": "Tracker",
+  "concept": "Geode Crack Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "glacier-travel-basics-mcp",
+  "lane": "Glacier Travel",
+  "laneId": "glacier-travel",
+  "angle": "Audit",
+  "concept": "Glacier Travel Basics",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "gluten-free-baking-mcp",
+  "lane": "Gluten Free",
+  "laneId": "gluten-free",
+  "angle": "Planner",
+  "concept": "Gluten Free Baking",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "go-bag-checklist-mcp",
+  "lane": "Go Bag",
+  "laneId": "go-bag",
+  "angle": "Matcher",
+  "concept": "Go Bag Checklist",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "goat-fence-guide-mcp",
+  "lane": "Goat Fence",
+  "laneId": "goat-fence",
+  "angle": "Archive",
+  "concept": "Goat Fence Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "gold-pan-guide-mcp",
+  "lane": "Gold Pan",
+  "laneId": "gold-pan",
+  "angle": "Budget",
+  "concept": "Gold Pan Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "goose-decoy-spread-mcp",
+  "lane": "Goose Decoy",
+  "laneId": "goose-decoy",
+  "angle": "Simulator",
+  "concept": "Goose Decoy Spread",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "gooseberry-pick-guide-mcp",
+  "lane": "Gooseberry Pick",
+  "laneId": "gooseberry-pick",
+  "angle": "Compare",
+  "concept": "Gooseberry Pick Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "gps-waypoint-guide-mcp",
+  "lane": "Gps Waypoint",
+  "laneId": "gps-waypoint",
+  "angle": "Tracker",
+  "concept": "Gps Waypoint Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "grape-vine-prune-guide-mcp",
+  "lane": "Grape Vine",
+  "laneId": "grape-vine",
+  "angle": "Audit",
+  "concept": "Grape Vine Prune",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "greywater-system-guide-mcp",
+  "lane": "Greywater System",
+  "laneId": "greywater-system",
+  "angle": "Planner",
+  "concept": "Greywater System Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "grill-grate-clean-guide-mcp",
+  "lane": "Grill Grate",
+  "laneId": "grill-grate",
+  "angle": "Matcher",
+  "concept": "Grill Grate Clean",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "gutter-clean-guide-mcp",
+  "lane": "Gutter Clean",
+  "laneId": "gutter-clean",
+  "angle": "Archive",
+  "concept": "Gutter Clean Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "gutter-guard-guide-mcp",
+  "lane": "Gutter Guard",
+  "laneId": "gutter-guard",
+  "angle": "Budget",
+  "concept": "Gutter Guard Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "gutter-heat-cable-mcp",
+  "lane": "Gutter Heat",
+  "laneId": "gutter-heat",
+  "angle": "Simulator",
+  "concept": "Gutter Heat Cable",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "halal-cart-guide-mcp",
+  "lane": "Halal Cart",
+  "laneId": "halal-cart",
+  "angle": "Compare",
+  "concept": "Halal Cart Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hammock-hang-angle-mcp",
+  "lane": "Hammock Hang",
+  "laneId": "hammock-hang",
+  "angle": "Tracker",
+  "concept": "Hammock Hang Angle",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hand-crank-radio-mcp",
+  "lane": "Hand Crank",
+  "laneId": "hand-crank",
+  "angle": "Audit",
+  "concept": "Hand Crank Radio",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hazelnut-harvest-guide-mcp",
+  "lane": "Hazelnut Harvest",
+  "laneId": "hazelnut-harvest",
+  "angle": "Planner",
+  "concept": "Hazelnut Harvest Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "headlamp-lumen-guide-mcp",
+  "lane": "Headlamp Lumen",
+  "laneId": "headlamp-lumen",
+  "angle": "Matcher",
+  "concept": "Headlamp Lumen Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "headlight-bulb-change-mcp",
+  "lane": "Headlight Bulb",
+  "laneId": "headlight-bulb",
+  "angle": "Archive",
+  "concept": "Headlight Bulb Change",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "headlight-restore-guide-mcp",
+  "lane": "Headlight Restore",
+  "laneId": "headlight-restore",
+  "angle": "Budget",
+  "concept": "Headlight Restore Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "heat-pump-guide-mcp",
+  "lane": "Heat Pump",
+  "laneId": "heat-pump",
+  "angle": "Simulator",
+  "concept": "Heat Pump Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "heated-blanket-safety-mcp",
+  "lane": "Heated Blanket",
+  "laneId": "heated-blanket",
+  "angle": "Compare",
+  "concept": "Heated Blanket Safety",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hedge-trimmer-guide-mcp",
+  "lane": "Hedge Trimmer",
+  "laneId": "hedge-trimmer",
+  "angle": "Tracker",
+  "concept": "Hedge Trimmer Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "herb-garden-plan-mcp",
+  "lane": "Herb Garden",
+  "laneId": "herb-garden",
+  "angle": "Audit",
+  "concept": "Herb Garden Plan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hickory-nut-crack-mcp",
+  "lane": "Hickory Nut",
+  "laneId": "hickory-nut",
+  "angle": "Planner",
+  "concept": "Hickory Nut Crack",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hitch-size-guide-mcp",
+  "lane": "Hitch Size",
+  "laneId": "hitch-size",
+  "angle": "Matcher",
+  "concept": "Hitch Size Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "homebrew-beer-guide-mcp",
+  "lane": "Homebrew Beer",
+  "laneId": "homebrew-beer",
+  "angle": "Archive",
+  "concept": "Homebrew Beer Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "honey-extract-guide-mcp",
+  "lane": "Honey Extract",
+  "laneId": "honey-extract",
+  "angle": "Budget",
+  "concept": "Honey Extract Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "horse-carriage-guide-mcp",
+  "lane": "Horse Carriage",
+  "laneId": "horse-carriage",
+  "angle": "Simulator",
+  "concept": "Horse Carriage Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hose-bib-fix-guide-mcp",
+  "lane": "Hose Bib",
+  "laneId": "hose-bib",
+  "angle": "Compare",
+  "concept": "Hose Bib Fix",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hot-smoker-guide-mcp",
+  "lane": "Hot Smoker",
+  "laneId": "hot-smoker",
+  "angle": "Tracker",
+  "concept": "Hot Smoker Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hot-tub-chemical-guide-mcp",
+  "lane": "Hot Tub",
+  "laneId": "hot-tub",
+  "angle": "Audit",
+  "concept": "Hot Tub Chemical",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "huckleberry-pick-guide-mcp",
+  "lane": "Huckleberry Pick",
+  "laneId": "huckleberry-pick",
+  "angle": "Planner",
+  "concept": "Huckleberry Pick Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "humidifier-clean-guide-mcp",
+  "lane": "Humidifier Clean",
+  "laneId": "humidifier-clean",
+  "angle": "Matcher",
+  "concept": "Humidifier Clean Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hurricane-shutter-guide-mcp",
+  "lane": "Hurricane Shutter",
+  "laneId": "hurricane-shutter",
+  "angle": "Archive",
+  "concept": "Hurricane Shutter Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hybrid-battery-guide-mcp",
+  "lane": "Hybrid Battery",
+  "laneId": "hybrid-battery",
+  "angle": "Budget",
+  "concept": "Hybrid Battery Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "hydrangea-color-guide-mcp",
+  "lane": "Hydrangea Color",
+  "laneId": "hydrangea-color",
+  "angle": "Simulator",
+  "concept": "Hydrangea Color Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ice-axe-length-mcp",
+  "lane": "Ice Axe",
+  "laneId": "ice-axe",
+  "angle": "Compare",
+  "concept": "Ice Axe Length",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ice-cream-maker-guide-mcp",
+  "lane": "Ice Cream",
+  "laneId": "ice-cream",
+  "angle": "Tracker",
+  "concept": "Ice Cream Maker",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ice-fishing-guide-mcp",
+  "lane": "Ice Fishing",
+  "laneId": "ice-fishing",
+  "angle": "Audit",
+  "concept": "Ice Fishing Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ice-maker-clean-guide-mcp",
+  "lane": "Ice Maker",
+  "laneId": "ice-maker",
+  "angle": "Planner",
+  "concept": "Ice Maker Clean",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ice-melt-compare-mcp",
+  "lane": "Ice Melt",
+  "laneId": "ice-melt",
+  "angle": "Matcher",
+  "concept": "Ice Melt Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ice-shelter-setup-mcp",
+  "lane": "Ice Shelter",
+  "laneId": "ice-shelter",
+  "angle": "Archive",
+  "concept": "Ice Shelter Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ice-skate-sharpen-mcp",
+  "lane": "Ice Skate",
+  "laneId": "ice-skate",
+  "angle": "Budget",
+  "concept": "Ice Skate Sharpen",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "igloo-block-guide-mcp",
+  "lane": "Igloo Block",
+  "laneId": "igloo-block",
+  "angle": "Simulator",
+  "concept": "Igloo Block Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "inline-skate-brake-guide-mcp",
+  "lane": "Inline Skate",
+  "laneId": "inline-skate",
+  "angle": "Compare",
+  "concept": "Inline Skate Brake",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "instant-pot-cheat-sheet-mcp",
+  "lane": "Instant Pot",
+  "laneId": "instant-pot",
+  "angle": "Tracker",
+  "concept": "Instant Pot Cheat",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ironing-board-setup-mcp",
+  "lane": "Ironing Board",
+  "laneId": "ironing-board",
+  "angle": "Audit",
+  "concept": "Ironing Board Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "jet-ski-winterize-mcp",
+  "lane": "Jet Ski",
+  "laneId": "jet-ski",
+  "angle": "Planner",
+  "concept": "Jet Ski Winterize",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "jump-start-guide-mcp",
+  "lane": "Jump Start",
+  "laneId": "jump-start",
+  "angle": "Matcher",
+  "concept": "Jump Start Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "junk-drawer-organize-mcp",
+  "lane": "Junk Drawer",
+  "laneId": "junk-drawer",
+  "angle": "Archive",
+  "concept": "Junk Drawer Organize",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "kegerator-setup-guide-mcp",
+  "lane": "Kegerator Setup",
+  "laneId": "kegerator-setup",
+  "angle": "Budget",
+  "concept": "Kegerator Setup Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "kerosene-heater-safety-mcp",
+  "lane": "Kerosene Heater",
+  "laneId": "kerosene-heater",
+  "angle": "Simulator",
+  "concept": "Kerosene Heater Safety",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "key-hook-guide-mcp",
+  "lane": "Key Hook",
+  "laneId": "key-hook",
+  "angle": "Compare",
+  "concept": "Key Hook Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "kimchi-ferment-guide-mcp",
+  "lane": "Kimchi Ferment",
+  "laneId": "kimchi-ferment",
+  "angle": "Tracker",
+  "concept": "Kimchi Ferment Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "kindling-split-guide-mcp",
+  "lane": "Kindling Split",
+  "laneId": "kindling-split",
+  "angle": "Audit",
+  "concept": "Kindling Split Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "knife-sharpen-guide-mcp",
+  "lane": "Knife Sharpen",
+  "laneId": "knife-sharpen",
+  "angle": "Planner",
+  "concept": "Knife Sharpen Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "knitting-pattern-guide-mcp",
+  "lane": "Knitting Pattern",
+  "laneId": "knitting-pattern",
+  "angle": "Matcher",
+  "concept": "Knitting Pattern Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "knob-tube-wire-guide-mcp",
+  "lane": "Knob Tube",
+  "laneId": "knob-tube",
+  "angle": "Archive",
+  "concept": "Knob Tube Wire",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "knot-bowline-guide-mcp",
+  "lane": "Knot Bowline",
+  "laneId": "knot-bowline",
+  "angle": "Budget",
+  "concept": "Knot Bowline Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "knot-clove-hitch-mcp",
+  "lane": "Knot Clove",
+  "laneId": "knot-clove",
+  "angle": "Simulator",
+  "concept": "Knot Clove Hitch",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "knot-trucker-hitch-mcp",
+  "lane": "Knot Trucker",
+  "laneId": "knot-trucker",
+  "angle": "Compare",
+  "concept": "Knot Trucker Hitch",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "knot-tying-guide-mcp",
+  "lane": "Knot Tying",
+  "laneId": "knot-tying",
+  "angle": "Tracker",
+  "concept": "Knot Tying Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "kombucha-brew-guide-mcp",
+  "lane": "Kombucha Brew",
+  "laneId": "kombucha-brew",
+  "angle": "Audit",
+  "concept": "Kombucha Brew Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "kosher-kitchen-guide-mcp",
+  "lane": "Kosher Kitchen",
+  "laneId": "kosher-kitchen",
+  "angle": "Planner",
+  "concept": "Kosher Kitchen Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "landscape-light-guide-mcp",
+  "lane": "Landscape Light",
+  "laneId": "landscape-light",
+  "angle": "Matcher",
+  "concept": "Landscape Light Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lantern-mantle-guide-mcp",
+  "lane": "Lantern Mantle",
+  "laneId": "lantern-mantle",
+  "angle": "Archive",
+  "concept": "Lantern Mantle Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "laser-engraver-guide-mcp",
+  "lane": "Laser Engraver",
+  "laneId": "laser-engraver",
+  "angle": "Budget",
+  "concept": "Laser Engraver Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lashing-tripod-guide-mcp",
+  "lane": "Lashing Tripod",
+  "laneId": "lashing-tripod",
+  "angle": "Simulator",
+  "concept": "Lashing Tripod Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "laundry-strip-guide-mcp",
+  "lane": "Laundry Strip",
+  "laneId": "laundry-strip",
+  "angle": "Compare",
+  "concept": "Laundry Strip Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lawn-mower-blade-mcp",
+  "lane": "Lawn Mower",
+  "laneId": "lawn-mower",
+  "angle": "Tracker",
+  "concept": "Lawn Mower Blade",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lead-paint-test-guide-mcp",
+  "lane": "Lead Paint",
+  "laneId": "lead-paint",
+  "angle": "Audit",
+  "concept": "Lead Paint Test",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lead-pipe-check-guide-mcp",
+  "lane": "Lead Pipe",
+  "laneId": "lead-pipe",
+  "angle": "Planner",
+  "concept": "Lead Pipe Check",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "leader-length-guide-mcp",
+  "lane": "Leader Length",
+  "laneId": "leader-length",
+  "angle": "Matcher",
+  "concept": "Leader Length Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "leaf-blower-compare-mcp",
+  "lane": "Leaf Blower",
+  "laneId": "leaf-blower",
+  "angle": "Archive",
+  "concept": "Leaf Blower Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lean-to-build-guide-mcp",
+  "lane": "Lean To",
+  "laneId": "lean-to",
+  "angle": "Budget",
+  "concept": "Lean To Build",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "leave-no-trace-guide-mcp",
+  "lane": "Leave No",
+  "laneId": "leave-no",
+  "angle": "Simulator",
+  "concept": "Leave No Trace",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lemon-tree-indoor-mcp",
+  "lane": "Lemon Tree",
+  "laneId": "lemon-tree",
+  "angle": "Compare",
+  "concept": "Lemon Tree Indoor",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "license-plate-light-mcp",
+  "lane": "License Plate",
+  "laneId": "license-plate",
+  "angle": "Tracker",
+  "concept": "License Plate Light",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "light-dimmer-install-mcp",
+  "lane": "Light Dimmer",
+  "laneId": "light-dimmer",
+  "angle": "Audit",
+  "concept": "Light Dimmer Install",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lilac-prune-guide-mcp",
+  "lane": "Lilac Prune",
+  "laneId": "lilac-prune",
+  "angle": "Planner",
+  "concept": "Lilac Prune Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "limousine-rental-guide-mcp",
+  "lane": "Limousine Rental",
+  "laneId": "limousine-rental",
+  "angle": "Matcher",
+  "concept": "Limousine Rental Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lingonberry-pick-guide-mcp",
+  "lane": "Lingonberry Pick",
+  "laneId": "lingonberry-pick",
+  "angle": "Archive",
+  "concept": "Lingonberry Pick Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lip-balm-recipe-mcp",
+  "lane": "Lip Balm",
+  "laneId": "lip-balm",
+  "angle": "Budget",
+  "concept": "Lip Balm Recipe",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "liquor-shelf-guide-mcp",
+  "lane": "Liquor Shelf",
+  "laneId": "liquor-shelf",
+  "angle": "Simulator",
+  "concept": "Liquor Shelf Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lobster-gauge-guide-mcp",
+  "lane": "Lobster Gauge",
+  "laneId": "lobster-gauge",
+  "angle": "Compare",
+  "concept": "Lobster Gauge Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "log-splitter-guide-mcp",
+  "lane": "Log Splitter",
+  "laneId": "log-splitter",
+  "angle": "Tracker",
+  "concept": "Log Splitter Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "longboard-slide-guide-mcp",
+  "lane": "Longboard Slide",
+  "laneId": "longboard-slide",
+  "angle": "Audit",
+  "concept": "Longboard Slide Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "loquat-eat-guide-mcp",
+  "lane": "Loquat Eat",
+  "laneId": "loquat-eat",
+  "angle": "Planner",
+  "concept": "Loquat Eat Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lotion-bar-recipe-mcp",
+  "lane": "Lotion Bar",
+  "laneId": "lotion-bar",
+  "angle": "Matcher",
+  "concept": "Lotion Bar Recipe",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "lunchbox-idea-guide-mcp",
+  "lane": "Lunchbox Idea",
+  "laneId": "lunchbox-idea",
+  "angle": "Archive",
+  "concept": "Lunchbox Idea Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "macrame-guide-mcp",
+  "lane": "Macrame Guide",
+  "laneId": "macrame-guide",
+  "angle": "Budget",
+  "concept": "Macrame Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mailbox-post-guide-mcp",
+  "lane": "Mailbox Post",
+  "laneId": "mailbox-post",
+  "angle": "Simulator",
+  "concept": "Mailbox Post Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mango-pit-grow-mcp",
+  "lane": "Mango Pit",
+  "laneId": "mango-pit",
+  "angle": "Compare",
+  "concept": "Mango Pit Grow",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "map-fold-guide-mcp",
+  "lane": "Map Fold",
+  "laneId": "map-fold",
+  "angle": "Tracker",
+  "concept": "Map Fold Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "maple-tap-guide-mcp",
+  "lane": "Maple Tap",
+  "laneId": "maple-tap",
+  "angle": "Audit",
+  "concept": "Maple Tap Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "matcha-whisk-guide-mcp",
+  "lane": "Matcha Whisk",
+  "laneId": "matcha-whisk",
+  "angle": "Planner",
+  "concept": "Matcha Whisk Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "maul-vs-axe-guide-mcp",
+  "lane": "Maul Vs",
+  "laneId": "maul-vs",
+  "angle": "Matcher",
+  "concept": "Maul Vs Axe",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "meal-prep-sunday-guide-mcp",
+  "lane": "Meal Prep",
+  "laneId": "meal-prep",
+  "angle": "Archive",
+  "concept": "Meal Prep Sunday",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "metal-detect-permit-mcp",
+  "lane": "Metal Detect",
+  "laneId": "metal-detect",
+  "angle": "Budget",
+  "concept": "Metal Detect Permit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "metal-roof-guide-mcp",
+  "lane": "Metal Roof",
+  "laneId": "metal-roof",
+  "angle": "Simulator",
+  "concept": "Metal Roof Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "microfiber-wash-guide-mcp",
+  "lane": "Microfiber Wash",
+  "laneId": "microfiber-wash",
+  "angle": "Compare",
+  "concept": "Microfiber Wash Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "microgreen-tray-guide-mcp",
+  "lane": "Microgreen Tray",
+  "laneId": "microgreen-tray",
+  "angle": "Tracker",
+  "concept": "Microgreen Tray Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "microwave-vent-guide-mcp",
+  "lane": "Microwave Vent",
+  "laneId": "microwave-vent",
+  "angle": "Audit",
+  "concept": "Microwave Vent Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "milk-paint-guide-mcp",
+  "lane": "Milk Paint",
+  "laneId": "milk-paint",
+  "angle": "Planner",
+  "concept": "Milk Paint Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mine-tour-safety-mcp",
+  "lane": "Mine Tour",
+  "laneId": "mine-tour",
+  "angle": "Matcher",
+  "concept": "Mine Tour Safety",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mini-split-install-mcp",
+  "lane": "Mini Split",
+  "laneId": "mini-split",
+  "angle": "Archive",
+  "concept": "Mini Split Install",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mirror-hang-guide-mcp",
+  "lane": "Mirror Hang",
+  "laneId": "mirror-hang",
+  "angle": "Budget",
+  "concept": "Mirror Hang Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "miter-saw-guide-mcp",
+  "lane": "Miter Saw",
+  "laneId": "miter-saw",
+  "angle": "Simulator",
+  "concept": "Miter Saw Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "monarch-waystation-guide-mcp",
+  "lane": "Monarch Waystation",
+  "laneId": "monarch-waystation",
+  "angle": "Compare",
+  "concept": "Monarch Waystation Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "morel-hunt-guide-mcp",
+  "lane": "Morel Hunt",
+  "laneId": "morel-hunt",
+  "angle": "Tracker",
+  "concept": "Morel Hunt Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mormon-food-storage-mcp",
+  "lane": "Mormon Food",
+  "laneId": "mormon-food",
+  "angle": "Audit",
+  "concept": "Mormon Food Storage",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "moth-trap-guide-mcp",
+  "lane": "Moth Trap",
+  "laneId": "moth-trap",
+  "angle": "Planner",
+  "concept": "Moth Trap Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mulberry-pick-guide-mcp",
+  "lane": "Mulberry Pick",
+  "laneId": "mulberry-pick",
+  "angle": "Matcher",
+  "concept": "Mulberry Pick Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "mushroom-log-guide-mcp",
+  "lane": "Mushroom Log",
+  "laneId": "mushroom-log",
+  "angle": "Archive",
+  "concept": "Mushroom Log Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "needlepoint-guide-mcp",
+  "lane": "Needlepoint Guide",
+  "laneId": "needlepoint-guide",
+  "angle": "Budget",
+  "concept": "Needlepoint Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nettle-harvest-guide-mcp",
+  "lane": "Nettle Harvest",
+  "laneId": "nettle-harvest",
+  "angle": "Simulator",
+  "concept": "Nettle Harvest Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "nut-free-snack-guide-mcp",
+  "lane": "Nut Free",
+  "laneId": "nut-free",
+  "angle": "Compare",
+  "concept": "Nut Free Snack",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "oil-change-interval-mcp",
+  "lane": "Oil Change",
+  "laneId": "oil-change",
+  "angle": "Tracker",
+  "concept": "Oil Change Interval",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "oil-lamp-guide-mcp",
+  "lane": "Oil Lamp",
+  "laneId": "oil-lamp",
+  "angle": "Audit",
+  "concept": "Oil Lamp Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "olive-cure-guide-mcp",
+  "lane": "Olive Cure",
+  "laneId": "olive-cure",
+  "angle": "Planner",
+  "concept": "Olive Cure Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "onion-set-guide-mcp",
+  "lane": "Onion Set",
+  "laneId": "onion-set",
+  "angle": "Matcher",
+  "concept": "Onion Set Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "orange-peel-texture-mcp",
+  "lane": "Orange Peel",
+  "laneId": "orange-peel",
+  "angle": "Archive",
+  "concept": "Orange Peel Texture",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "orchid-rebloom-guide-mcp",
+  "lane": "Orchid Rebloom",
+  "laneId": "orchid-rebloom",
+  "angle": "Budget",
+  "concept": "Orchid Rebloom Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "outdoor-faucet-cover-mcp",
+  "lane": "Outdoor Faucet",
+  "laneId": "outdoor-faucet",
+  "angle": "Simulator",
+  "concept": "Outdoor Faucet Cover",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "outdoor-pizza-dough-mcp",
+  "lane": "Outdoor Pizza",
+  "laneId": "outdoor-pizza",
+  "angle": "Compare",
+  "concept": "Outdoor Pizza Dough",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "outlet-gfci-guide-mcp",
+  "lane": "Outlet Gfci",
+  "laneId": "outlet-gfci",
+  "angle": "Tracker",
+  "concept": "Outlet Gfci Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "oyster-shuck-guide-mcp",
+  "lane": "Oyster Shuck",
+  "laneId": "oyster-shuck",
+  "angle": "Audit",
+  "concept": "Oyster Shuck Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pantry-label-guide-mcp",
+  "lane": "Pantry Label",
+  "laneId": "pantry-label",
+  "angle": "Planner",
+  "concept": "Pantry Label Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "paracord-bracelet-guide-mcp",
+  "lane": "Paracord Bracelet",
+  "laneId": "paracord-bracelet",
+  "angle": "Matcher",
+  "concept": "Paracord Bracelet Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "party-bus-guide-mcp",
+  "lane": "Party Bus",
+  "laneId": "party-bus",
+  "angle": "Archive",
+  "concept": "Party Bus Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pasta-maker-guide-mcp",
+  "lane": "Pasta Maker",
+  "laneId": "pasta-maker",
+  "angle": "Budget",
+  "concept": "Pasta Maker Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "patio-slab-guide-mcp",
+  "lane": "Patio Slab",
+  "laneId": "patio-slab",
+  "angle": "Simulator",
+  "concept": "Patio Slab Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pawpaw-patch-guide-mcp",
+  "lane": "Pawpaw Patch",
+  "laneId": "pawpaw-patch",
+  "angle": "Compare",
+  "concept": "Pawpaw Patch Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "peach-tree-thin-guide-mcp",
+  "lane": "Peach Tree",
+  "laneId": "peach-tree",
+  "angle": "Tracker",
+  "concept": "Peach Tree Thin",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pecan-harvest-guide-mcp",
+  "lane": "Pecan Harvest",
+  "laneId": "pecan-harvest",
+  "angle": "Audit",
+  "concept": "Pecan Harvest Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pedestal-sink-install-mcp",
+  "lane": "Pedestal Sink",
+  "laneId": "pedestal-sink",
+  "angle": "Planner",
+  "concept": "Pedestal Sink Install",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pedicab-tour-guide-mcp",
+  "lane": "Pedicab Tour",
+  "laneId": "pedicab-tour",
+  "angle": "Matcher",
+  "concept": "Pedicab Tour Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pegboard-layout-guide-mcp",
+  "lane": "Pegboard Layout",
+  "laneId": "pegboard-layout",
+  "angle": "Archive",
+  "concept": "Pegboard Layout Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pellet-grill-guide-mcp",
+  "lane": "Pellet Grill",
+  "laneId": "pellet-grill",
+  "angle": "Budget",
+  "concept": "Pellet Grill Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pellet-stove-guide-mcp",
+  "lane": "Pellet Stove",
+  "laneId": "pellet-stove",
+  "angle": "Simulator",
+  "concept": "Pellet Stove Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "peony-support-guide-mcp",
+  "lane": "Peony Support",
+  "laneId": "peony-support",
+  "angle": "Compare",
+  "concept": "Peony Support Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pepper-grow-guide-mcp",
+  "lane": "Pepper Grow",
+  "laneId": "pepper-grow",
+  "angle": "Tracker",
+  "concept": "Pepper Grow Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "perfume-blend-guide-mcp",
+  "lane": "Perfume Blend",
+  "laneId": "perfume-blend",
+  "angle": "Audit",
+  "concept": "Perfume Blend Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pergola-build-plan-mcp",
+  "lane": "Pergola Build",
+  "laneId": "pergola-build",
+  "angle": "Planner",
+  "concept": "Pergola Build Plan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "persimmon-ripen-guide-mcp",
+  "lane": "Persimmon Ripen",
+  "laneId": "persimmon-ripen",
+  "angle": "Matcher",
+  "concept": "Persimmon Ripen Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pho-spot-finder-mcp",
+  "lane": "Pho Spot",
+  "laneId": "pho-spot",
+  "angle": "Archive",
+  "concept": "Pho Spot Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pie-iron-recipe-mcp",
+  "lane": "Pie Iron",
+  "laneId": "pie-iron",
+  "angle": "Budget",
+  "concept": "Pie Iron Recipe",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pine-nut-harvest-mcp",
+  "lane": "Pine Nut",
+  "laneId": "pine-nut",
+  "angle": "Simulator",
+  "concept": "Pine Nut Harvest",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pineapple-top-grow-mcp",
+  "lane": "Pineapple Top",
+  "laneId": "pineapple-top",
+  "angle": "Compare",
+  "concept": "Pineapple Top Grow",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pistachio-harvest-guide-mcp",
+  "lane": "Pistachio Harvest",
+  "laneId": "pistachio-harvest",
+  "angle": "Tracker",
+  "concept": "Pistachio Harvest Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pitcher-filter-compare-mcp",
+  "lane": "Pitcher Filter",
+  "laneId": "pitcher-filter",
+  "angle": "Audit",
+  "concept": "Pitcher Filter Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pizza-oven-guide-mcp",
+  "lane": "Pizza Oven",
+  "laneId": "pizza-oven",
+  "angle": "Planner",
+  "concept": "Pizza Oven Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "plantation-shutter-guide-mcp",
+  "lane": "Plantation Shutter",
+  "laneId": "plantation-shutter",
+  "angle": "Matcher",
+  "concept": "Plantation Shutter Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "playset-anchor-guide-mcp",
+  "lane": "Playset Anchor",
+  "laneId": "playset-anchor",
+  "angle": "Archive",
+  "concept": "Playset Anchor Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pocket-door-fix-mcp",
+  "lane": "Pocket Door",
+  "laneId": "pocket-door",
+  "angle": "Budget",
+  "concept": "Pocket Door Fix",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "poke-bowl-builder-mcp",
+  "lane": "Poke Bowl",
+  "laneId": "poke-bowl",
+  "angle": "Simulator",
+  "concept": "Poke Bowl Builder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pole-saw-guide-mcp",
+  "lane": "Pole Saw",
+  "laneId": "pole-saw",
+  "angle": "Compare",
+  "concept": "Pole Saw Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pollinator-garden-guide-mcp",
+  "lane": "Pollinator Garden",
+  "laneId": "pollinator-garden",
+  "angle": "Tracker",
+  "concept": "Pollinator Garden Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "polyurethane-coat-guide-mcp",
+  "lane": "Polyurethane Coat",
+  "laneId": "polyurethane-coat",
+  "angle": "Audit",
+  "concept": "Polyurethane Coat Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pomegranate-pick-guide-mcp",
+  "lane": "Pomegranate Pick",
+  "laneId": "pomegranate-pick",
+  "angle": "Planner",
+  "concept": "Pomegranate Pick Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pond-pump-size-guide-mcp",
+  "lane": "Pond Pump",
+  "laneId": "pond-pump",
+  "angle": "Matcher",
+  "concept": "Pond Pump Size",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pool-chemical-guide-mcp",
+  "lane": "Pool Chemical",
+  "laneId": "pool-chemical",
+  "angle": "Archive",
+  "concept": "Pool Chemical Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "popcorn-ceiling-fix-mcp",
+  "lane": "Popcorn Ceiling",
+  "laneId": "popcorn-ceiling",
+  "angle": "Budget",
+  "concept": "Popcorn Ceiling Fix",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "porta-potty-guide-mcp",
+  "lane": "Porta Potty",
+  "laneId": "porta-potty",
+  "angle": "Simulator",
+  "concept": "Porta Potty Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "portable-ac-vent-guide-mcp",
+  "lane": "Portable Ac",
+  "laneId": "portable-ac",
+  "angle": "Compare",
+  "concept": "Portable Ac Vent",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "potato-tower-guide-mcp",
+  "lane": "Potato Tower",
+  "laneId": "potato-tower",
+  "angle": "Tracker",
+  "concept": "Potato Tower Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pour-over-ratio-guide-mcp",
+  "lane": "Pour Over",
+  "laneId": "pour-over",
+  "angle": "Audit",
+  "concept": "Pour Over Ratio",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pressure-canner-guide-mcp",
+  "lane": "Pressure Canner",
+  "laneId": "pressure-canner",
+  "angle": "Planner",
+  "concept": "Pressure Canner Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pressure-washer-tip-guide-mcp",
+  "lane": "Pressure Washer",
+  "laneId": "pressure-washer",
+  "angle": "Matcher",
+  "concept": "Pressure Washer Tip",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "probe-line-guide-mcp",
+  "lane": "Probe Line",
+  "laneId": "probe-line",
+  "angle": "Archive",
+  "concept": "Probe Line Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "propane-tank-exchange-mcp",
+  "lane": "Propane Tank",
+  "laneId": "propane-tank",
+  "angle": "Budget",
+  "concept": "Propane Tank Exchange",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pulled-pork-guide-mcp",
+  "lane": "Pulled Pork",
+  "laneId": "pulled-pork",
+  "angle": "Simulator",
+  "concept": "Pulled Pork Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "pumpkin-grow-guide-mcp",
+  "lane": "Pumpkin Grow",
+  "laneId": "pumpkin-grow",
+  "angle": "Compare",
+  "concept": "Pumpkin Grow Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "quilting-pattern-guide-mcp",
+  "lane": "Quilting Pattern",
+  "laneId": "quilting-pattern",
+  "angle": "Tracker",
+  "concept": "Quilting Pattern Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "quince-jelly-guide-mcp",
+  "lane": "Quince Jelly",
+  "laneId": "quince-jelly",
+  "angle": "Audit",
+  "concept": "Quince Jelly Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "quinzee-build-guide-mcp",
+  "lane": "Quinzee Build",
+  "laneId": "quinzee-build",
+  "angle": "Planner",
+  "concept": "Quinzee Build Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "radiant-barrier-guide-mcp",
+  "lane": "Radiant Barrier",
+  "laneId": "radiant-barrier",
+  "angle": "Matcher",
+  "concept": "Radiant Barrier Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "rain-barrel-setup-mcp",
+  "lane": "Rain Barrel",
+  "laneId": "rain-barrel",
+  "angle": "Archive",
+  "concept": "Rain Barrel Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "rain-garden-guide-mcp",
+  "lane": "Rain Garden",
+  "laneId": "rain-garden",
+  "angle": "Budget",
+  "concept": "Rain Garden Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "raised-bed-soil-guide-mcp",
+  "lane": "Raised Bed",
+  "laneId": "raised-bed",
+  "angle": "Simulator",
+  "concept": "Raised Bed Soil",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ramen-shop-finder-mcp",
+  "lane": "Ramen Shop",
+  "laneId": "ramen-shop",
+  "angle": "Compare",
+  "concept": "Ramen Shop Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ramp-harvest-ethics-mcp",
+  "lane": "Ramp Harvest",
+  "laneId": "ramp-harvest",
+  "angle": "Tracker",
+  "concept": "Ramp Harvest Ethics",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "range-hood-duct-guide-mcp",
+  "lane": "Range Hood",
+  "laneId": "range-hood",
+  "angle": "Audit",
+  "concept": "Range Hood Duct",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "rappel-setup-guide-mcp",
+  "lane": "Rappel Setup",
+  "laneId": "rappel-setup",
+  "angle": "Planner",
+  "concept": "Rappel Setup Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "raspberry-prune-guide-mcp",
+  "lane": "Raspberry Prune",
+  "laneId": "raspberry-prune",
+  "angle": "Matcher",
+  "concept": "Raspberry Prune Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "recumbent-bike-guide-mcp",
+  "lane": "Recumbent Bike",
+  "laneId": "recumbent-bike",
+  "angle": "Archive",
+  "concept": "Recumbent Bike Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "reverse-osmosis-guide-mcp",
+  "lane": "Reverse Osmosis",
+  "laneId": "reverse-osmosis",
+  "angle": "Budget",
+  "concept": "Reverse Osmosis Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "riding-mower-belt-mcp",
+  "lane": "Riding Mower",
+  "laneId": "riding-mower",
+  "angle": "Simulator",
+  "concept": "Riding Mower Belt",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "robot-vacuum-map-mcp",
+  "lane": "Robot Vacuum",
+  "laneId": "robot-vacuum",
+  "angle": "Compare",
+  "concept": "Robot Vacuum Map",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "rock-tumbler-guide-mcp",
+  "lane": "Rock Tumbler",
+  "laneId": "rock-tumbler",
+  "angle": "Tracker",
+  "concept": "Rock Tumbler Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "rockhound-hammer-guide-mcp",
+  "lane": "Rockhound Hammer",
+  "laneId": "rockhound-hammer",
+  "angle": "Audit",
+  "concept": "Rockhound Hammer Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "roller-skate-guide-mcp",
+  "lane": "Roller Skate",
+  "laneId": "roller-skate",
+  "angle": "Planner",
+  "concept": "Roller Skate Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "roof-box-install-mcp",
+  "lane": "Roof Box",
+  "laneId": "roof-box",
+  "angle": "Matcher",
+  "concept": "Roof Box Install",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "roof-rake-guide-mcp",
+  "lane": "Roof Rake",
+  "laneId": "roof-rake",
+  "angle": "Archive",
+  "concept": "Roof Rake Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "roof-shingle-repair-mcp",
+  "lane": "Roof Shingle",
+  "laneId": "roof-shingle",
+  "angle": "Budget",
+  "concept": "Roof Shingle Repair",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "rose-hip-tea-guide-mcp",
+  "lane": "Rose Hip",
+  "laneId": "rose-hip",
+  "angle": "Simulator",
+  "concept": "Rose Hip Tea",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "rose-prune-guide-mcp",
+  "lane": "Rose Prune",
+  "laneId": "rose-prune",
+  "angle": "Compare",
+  "concept": "Rose Prune Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "rotor-resurface-guide-mcp",
+  "lane": "Rotor Resurface",
+  "laneId": "rotor-resurface",
+  "angle": "Tracker",
+  "concept": "Rotor Resurface Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "router-bit-guide-mcp",
+  "lane": "Router Bit",
+  "laneId": "router-bit",
+  "angle": "Audit",
+  "concept": "Router Bit Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "rv-level-block-guide-mcp",
+  "lane": "Rv Level",
+  "laneId": "rv-level",
+  "angle": "Planner",
+  "concept": "Rv Level Block",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "rv-sewer-hose-guide-mcp",
+  "lane": "Rv Sewer",
+  "laneId": "rv-sewer",
+  "angle": "Matcher",
+  "concept": "Rv Sewer Hose",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "rv-winterize-guide-mcp",
+  "lane": "Rv Winterize",
+  "laneId": "rv-winterize",
+  "angle": "Archive",
+  "concept": "Rv Winterize Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "salmonberry-pick-guide-mcp",
+  "lane": "Salmonberry Pick",
+  "laneId": "salmonberry-pick",
+  "angle": "Budget",
+  "concept": "Salmonberry Pick Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "salt-pool-convert-guide-mcp",
+  "lane": "Salt Pool",
+  "laneId": "salt-pool",
+  "angle": "Simulator",
+  "concept": "Salt Pool Convert",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sandpaper-grit-guide-mcp",
+  "lane": "Sandpaper Grit",
+  "laneId": "sandpaper-grit",
+  "angle": "Compare",
+  "concept": "Sandpaper Grit Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sauerkraut-ferment-guide-mcp",
+  "lane": "Sauerkraut Ferment",
+  "laneId": "sauerkraut-ferment",
+  "angle": "Tracker",
+  "concept": "Sauerkraut Ferment Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "scent-control-guide-mcp",
+  "lane": "Scent Control",
+  "laneId": "scent-control",
+  "angle": "Audit",
+  "concept": "Scent Control Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "school-bus-convert-mcp",
+  "lane": "School Bus",
+  "laneId": "school-bus",
+  "angle": "Planner",
+  "concept": "School Bus Convert",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "scooter-rental-guide-mcp",
+  "lane": "Scooter Rental",
+  "laneId": "scooter-rental",
+  "angle": "Matcher",
+  "concept": "Scooter Rental Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "scramble-grade-guide-mcp",
+  "lane": "Scramble Grade",
+  "laneId": "scramble-grade",
+  "angle": "Archive",
+  "concept": "Scramble Grade Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "screen-print-guide-mcp",
+  "lane": "Screen Print",
+  "laneId": "screen-print",
+  "angle": "Budget",
+  "concept": "Screen Print Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "screen-repair-guide-mcp",
+  "lane": "Screen Repair",
+  "laneId": "screen-repair",
+  "angle": "Simulator",
+  "concept": "Screen Repair Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sea-glass-hunt-mcp",
+  "lane": "Sea Glass",
+  "laneId": "sea-glass",
+  "angle": "Compare",
+  "concept": "Sea Glass Hunt",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "seed-starting-guide-mcp",
+  "lane": "Seed Starting",
+  "laneId": "seed-starting",
+  "angle": "Tracker",
+  "concept": "Seed Starting Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "segway-tour-guide-mcp",
+  "lane": "Segway Tour",
+  "laneId": "segway-tour",
+  "angle": "Audit",
+  "concept": "Segway Tour Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "septic-tank-guide-mcp",
+  "lane": "Septic Tank",
+  "laneId": "septic-tank",
+  "angle": "Planner",
+  "concept": "Septic Tank Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "serger-thread-guide-mcp",
+  "lane": "Serger Thread",
+  "laneId": "serger-thread",
+  "angle": "Matcher",
+  "concept": "Serger Thread Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "serpentine-belt-guide-mcp",
+  "lane": "Serpentine Belt",
+  "laneId": "serpentine-belt",
+  "angle": "Archive",
+  "concept": "Serpentine Belt Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sewing-pattern-guide-mcp",
+  "lane": "Sewing Pattern",
+  "laneId": "sewing-pattern",
+  "angle": "Budget",
+  "concept": "Sewing Pattern Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "shark-tooth-hunt-mcp",
+  "lane": "Shark Tooth",
+  "laneId": "shark-tooth",
+  "angle": "Simulator",
+  "concept": "Shark Tooth Hunt",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "shed-foundation-guide-mcp",
+  "lane": "Shed Foundation",
+  "laneId": "shed-foundation",
+  "angle": "Compare",
+  "concept": "Shed Foundation Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "shell-collect-guide-mcp",
+  "lane": "Shell Collect",
+  "laneId": "shell-collect",
+  "angle": "Tracker",
+  "concept": "Shell Collect Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "shiplap-install-guide-mcp",
+  "lane": "Shiplap Install",
+  "laneId": "shiplap-install",
+  "angle": "Audit",
+  "concept": "Shiplap Install Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "shoe-rack-plan-mcp",
+  "lane": "Shoe Rack",
+  "laneId": "shoe-rack",
+  "angle": "Planner",
+  "concept": "Shoe Rack Plan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "shower-tile-regrout-mcp",
+  "lane": "Shower Tile",
+  "laneId": "shower-tile",
+  "angle": "Matcher",
+  "concept": "Shower Tile Regrout",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "signal-mirror-guide-mcp",
+  "lane": "Signal Mirror",
+  "laneId": "signal-mirror",
+  "angle": "Archive",
+  "concept": "Signal Mirror Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "skateboard-trick-guide-mcp",
+  "lane": "Skateboard Trick",
+  "laneId": "skateboard-trick",
+  "angle": "Budget",
+  "concept": "Skateboard Trick Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "ski-wax-guide-mcp",
+  "lane": "Ski Wax",
+  "laneId": "ski-wax",
+  "angle": "Simulator",
+  "concept": "Ski Wax Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "skylight-leak-guide-mcp",
+  "lane": "Skylight Leak",
+  "laneId": "skylight-leak",
+  "angle": "Compare",
+  "concept": "Skylight Leak Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "slackline-setup-guide-mcp",
+  "lane": "Slackline Setup",
+  "laneId": "slackline-setup",
+  "angle": "Tracker",
+  "concept": "Slackline Setup Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sled-pick-guide-mcp",
+  "lane": "Sled Pick",
+  "laneId": "sled-pick",
+  "angle": "Audit",
+  "concept": "Sled Pick Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sleeping-bag-temp-guide-mcp",
+  "lane": "Sleeping Bag",
+  "laneId": "sleeping-bag",
+  "angle": "Planner",
+  "concept": "Sleeping Bag Temp",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "smart-lock-setup-mcp",
+  "lane": "Smart Lock",
+  "laneId": "smart-lock",
+  "angle": "Matcher",
+  "concept": "Smart Lock Setup",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "smoke-detector-place-mcp",
+  "lane": "Smoke Detector",
+  "laneId": "smoke-detector",
+  "angle": "Archive",
+  "concept": "Smoke Detector Place",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "smoked-ribs-guide-mcp",
+  "lane": "Smoked Ribs",
+  "laneId": "smoked-ribs",
+  "angle": "Budget",
+  "concept": "Smoked Ribs Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "snare-wire-guide-mcp",
+  "lane": "Snare Wire",
+  "laneId": "snare-wire",
+  "angle": "Simulator",
+  "concept": "Snare Wire Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "snow-blower-guide-mcp",
+  "lane": "Snow Blower",
+  "laneId": "snow-blower",
+  "angle": "Compare",
+  "concept": "Snow Blower Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "snow-shovel-compare-mcp",
+  "lane": "Snow Shovel",
+  "laneId": "snow-shovel",
+  "angle": "Tracker",
+  "concept": "Snow Shovel Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "snow-trench-guide-mcp",
+  "lane": "Snow Trench",
+  "laneId": "snow-trench",
+  "angle": "Audit",
+  "concept": "Snow Trench Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "snowboard-wax-guide-mcp",
+  "lane": "Snowboard Wax",
+  "laneId": "snowboard-wax",
+  "angle": "Planner",
+  "concept": "Snowboard Wax Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "soap-making-guide-mcp",
+  "lane": "Soap Making",
+  "laneId": "soap-making",
+  "angle": "Matcher",
+  "concept": "Soap Making Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "solar-battery-size-mcp",
+  "lane": "Solar Battery",
+  "laneId": "solar-battery",
+  "angle": "Archive",
+  "concept": "Solar Battery Size",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "solar-panel-clean-guide-mcp",
+  "lane": "Solar Panel",
+  "laneId": "solar-panel",
+  "angle": "Budget",
+  "concept": "Solar Panel Clean",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "solar-still-build-mcp",
+  "lane": "Solar Still",
+  "laneId": "solar-still",
+  "angle": "Simulator",
+  "concept": "Solar Still Build",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sourdough-starter-guide-mcp",
+  "lane": "Sourdough Starter",
+  "laneId": "sourdough-starter",
+  "angle": "Compare",
+  "concept": "Sourdough Starter Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sous-vide-time-chart-mcp",
+  "lane": "Sous Vide",
+  "laneId": "sous-vide",
+  "angle": "Tracker",
+  "concept": "Sous Vide Time",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "space-heater-safety-mcp",
+  "lane": "Space Heater",
+  "laneId": "space-heater",
+  "angle": "Audit",
+  "concept": "Space Heater Safety",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "spare-tire-change-mcp",
+  "lane": "Spare Tire",
+  "laneId": "spare-tire",
+  "angle": "Planner",
+  "concept": "Spare Tire Change",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "spark-plug-gap-guide-mcp",
+  "lane": "Spark Plug",
+  "laneId": "spark-plug",
+  "angle": "Matcher",
+  "concept": "Spark Plug Gap",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "spearfish-guide-mcp",
+  "lane": "Spearfish Guide",
+  "laneId": "spearfish-guide",
+  "angle": "Archive",
+  "concept": "Spearfish Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "spice-rack-layout-mcp",
+  "lane": "Spice Rack",
+  "laneId": "spice-rack",
+  "angle": "Budget",
+  "concept": "Spice Rack Layout",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "spin-cast-guide-mcp",
+  "lane": "Spin Cast",
+  "laneId": "spin-cast",
+  "angle": "Simulator",
+  "concept": "Spin Cast Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "spin-mop-compare-mcp",
+  "lane": "Spin Mop",
+  "laneId": "spin-mop",
+  "angle": "Compare",
+  "concept": "Spin Mop Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sprinkler-head-fix-mcp",
+  "lane": "Sprinkler Head",
+  "laneId": "sprinkler-head",
+  "angle": "Tracker",
+  "concept": "Sprinkler Head Fix",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sprout-jar-guide-mcp",
+  "lane": "Sprout Jar",
+  "laneId": "sprout-jar",
+  "angle": "Audit",
+  "concept": "Sprout Jar Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "srt-climb-guide-mcp",
+  "lane": "Srt Climb",
+  "laneId": "srt-climb",
+  "angle": "Planner",
+  "concept": "Srt Climb Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "star-nav-basics-mcp",
+  "lane": "Star Nav",
+  "laneId": "star-nav",
+  "angle": "Matcher",
+  "concept": "Star Nav Basics",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "steam-mop-guide-mcp",
+  "lane": "Steam Mop",
+  "laneId": "steam-mop",
+  "angle": "Archive",
+  "concept": "Steam Mop Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "stick-vacuum-compare-mcp",
+  "lane": "Stick Vacuum",
+  "laneId": "stick-vacuum",
+  "angle": "Budget",
+  "concept": "Stick Vacuum Compare",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "storm-door-install-mcp",
+  "lane": "Storm Door",
+  "laneId": "storm-door",
+  "angle": "Simulator",
+  "concept": "Storm Door Install",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "strawberry-patch-guide-mcp",
+  "lane": "Strawberry Patch",
+  "laneId": "strawberry-patch",
+  "angle": "Compare",
+  "concept": "Strawberry Patch Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "string-trimmer-line-mcp",
+  "lane": "String Trimmer",
+  "laneId": "string-trimmer",
+  "angle": "Tracker",
+  "concept": "String Trimmer Line",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sublimation-print-guide-mcp",
+  "lane": "Sublimation Print",
+  "laneId": "sublimation-print",
+  "angle": "Audit",
+  "concept": "Sublimation Print Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "succulent-care-guide-mcp",
+  "lane": "Succulent Care",
+  "laneId": "succulent-care",
+  "angle": "Planner",
+  "concept": "Succulent Care Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sump-pump-guide-mcp",
+  "lane": "Sump Pump",
+  "laneId": "sump-pump",
+  "angle": "Matcher",
+  "concept": "Sump Pump Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sunflower-grow-guide-mcp",
+  "lane": "Sunflower Grow",
+  "laneId": "sunflower-grow",
+  "angle": "Archive",
+  "concept": "Sunflower Grow Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "surge-protector-guide-mcp",
+  "lane": "Surge Protector",
+  "laneId": "surge-protector",
+  "angle": "Budget",
+  "concept": "Surge Protector Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sushi-grade-fish-guide-mcp",
+  "lane": "Sushi Grade",
+  "laneId": "sushi-grade",
+  "angle": "Simulator",
+  "concept": "Sushi Grade Fish",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "sweet-potato-slip-guide-mcp",
+  "lane": "Sweet Potato",
+  "laneId": "sweet-potato",
+  "angle": "Compare",
+  "concept": "Sweet Potato Slip",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "table-saw-safety-mcp",
+  "lane": "Table Saw",
+  "laneId": "table-saw",
+  "angle": "Tracker",
+  "concept": "Table Saw Safety",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "taco-truck-finder-mcp",
+  "lane": "Taco Truck",
+  "laneId": "taco-truck",
+  "angle": "Audit",
+  "concept": "Taco Truck Finder",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tail-light-bulb-guide-mcp",
+  "lane": "Tail Light",
+  "laneId": "tail-light",
+  "angle": "Planner",
+  "concept": "Tail Light Bulb",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tandem-bike-guide-mcp",
+  "lane": "Tandem Bike",
+  "laneId": "tandem-bike",
+  "angle": "Matcher",
+  "concept": "Tandem Bike Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tankless-heater-guide-mcp",
+  "lane": "Tankless Heater",
+  "laneId": "tankless-heater",
+  "angle": "Archive",
+  "concept": "Tankless Heater Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tarp-ridgeline-guide-mcp",
+  "lane": "Tarp Ridgeline",
+  "laneId": "tarp-ridgeline",
+  "angle": "Budget",
+  "concept": "Tarp Ridgeline Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tea-storage-guide-mcp",
+  "lane": "Tea Storage",
+  "laneId": "tea-storage",
+  "angle": "Simulator",
+  "concept": "Tea Storage Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tent-seam-seal-guide-mcp",
+  "lane": "Tent Seam",
+  "laneId": "tent-seam",
+  "angle": "Compare",
+  "concept": "Tent Seam Seal",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "thanksgiving-turkey-timer-mcp",
+  "lane": "Thanksgiving Turkey",
+  "laneId": "thanksgiving-turkey",
+  "angle": "Tracker",
+  "concept": "Thanksgiving Turkey Timer",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "thermostat-wire-guide-mcp",
+  "lane": "Thermostat Wire",
+  "laneId": "thermostat-wire",
+  "angle": "Audit",
+  "concept": "Thermostat Wire Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "thimbleberry-pick-guide-mcp",
+  "lane": "Thimbleberry Pick",
+  "laneId": "thimbleberry-pick",
+  "angle": "Planner",
+  "concept": "Thimbleberry Pick Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tide-chart-read-mcp",
+  "lane": "Tide Chart",
+  "laneId": "tide-chart",
+  "angle": "Matcher",
+  "concept": "Tide Chart Read",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tile-grout-guide-mcp",
+  "lane": "Tile Grout",
+  "laneId": "tile-grout",
+  "angle": "Archive",
+  "concept": "Tile Grout Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tip-up-rig-guide-mcp",
+  "lane": "Tip Up",
+  "laneId": "tip-up",
+  "angle": "Budget",
+  "concept": "Tip Up Rig",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tire-pressure-chart-mcp",
+  "lane": "Tire Pressure",
+  "laneId": "tire-pressure",
+  "angle": "Simulator",
+  "concept": "Tire Pressure Chart",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tire-rotation-pattern-mcp",
+  "lane": "Tire Rotation",
+  "laneId": "tire-rotation",
+  "angle": "Compare",
+  "concept": "Tire Rotation Pattern",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "toddler-meal-guide-mcp",
+  "lane": "Toddler Meal",
+  "laneId": "toddler-meal",
+  "angle": "Tracker",
+  "concept": "Toddler Meal Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "toilet-flapper-fix-mcp",
+  "lane": "Toilet Flapper",
+  "laneId": "toilet-flapper",
+  "angle": "Audit",
+  "concept": "Toilet Flapper Fix",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "toilet-wax-ring-guide-mcp",
+  "lane": "Toilet Wax",
+  "laneId": "toilet-wax",
+  "angle": "Planner",
+  "concept": "Toilet Wax Ring",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tomato-grow-guide-mcp",
+  "lane": "Tomato Grow",
+  "laneId": "tomato-grow",
+  "angle": "Matcher",
+  "concept": "Tomato Grow Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tornado-shelter-guide-mcp",
+  "lane": "Tornado Shelter",
+  "laneId": "tornado-shelter",
+  "angle": "Archive",
+  "concept": "Tornado Shelter Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "touchless-wash-guide-mcp",
+  "lane": "Touchless Wash",
+  "laneId": "touchless-wash",
+  "angle": "Budget",
+  "concept": "Touchless Wash Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "towel-bar-anchor-guide-mcp",
+  "lane": "Towel Bar",
+  "laneId": "towel-bar",
+  "angle": "Simulator",
+  "concept": "Towel Bar Anchor",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "toy-hauler-guide-mcp",
+  "lane": "Toy Hauler",
+  "laneId": "toy-hauler",
+  "angle": "Compare",
+  "concept": "Toy Hauler Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "trail-cam-place-guide-mcp",
+  "lane": "Trail Cam",
+  "laneId": "trail-cam",
+  "angle": "Tracker",
+  "concept": "Trail Cam Place",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "trail-marker-guide-mcp",
+  "lane": "Trail Marker",
+  "laneId": "trail-marker",
+  "angle": "Audit",
+  "concept": "Trail Marker Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "trailer-brake-guide-mcp",
+  "lane": "Trailer Brake",
+  "laneId": "trailer-brake",
+  "angle": "Planner",
+  "concept": "Trailer Brake Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "trailer-wire-guide-mcp",
+  "lane": "Trailer Wire",
+  "laneId": "trailer-wire",
+  "angle": "Matcher",
+  "concept": "Trailer Wire Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "trampoline-safety-guide-mcp",
+  "lane": "Trampoline Safety",
+  "laneId": "trampoline-safety",
+  "angle": "Archive",
+  "concept": "Trampoline Safety Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "transfer-switch-guide-mcp",
+  "lane": "Transfer Switch",
+  "laneId": "transfer-switch",
+  "angle": "Budget",
+  "concept": "Transfer Switch Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "transmission-fluid-guide-mcp",
+  "lane": "Transmission Fluid",
+  "laneId": "transmission-fluid",
+  "angle": "Simulator",
+  "concept": "Transmission Fluid Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "trap-line-guide-mcp",
+  "lane": "Trap Line",
+  "laneId": "trap-line",
+  "angle": "Compare",
+  "concept": "Trap Line Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tree-stand-safety-mcp",
+  "lane": "Tree Stand",
+  "laneId": "tree-stand",
+  "angle": "Tracker",
+  "concept": "Tree Stand Safety",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "trekking-pole-length-mcp",
+  "lane": "Trekking Pole",
+  "laneId": "trekking-pole",
+  "angle": "Audit",
+  "concept": "Trekking Pole Length",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "trolley-rental-guide-mcp",
+  "lane": "Trolley Rental",
+  "laneId": "trolley-rental",
+  "angle": "Planner",
+  "concept": "Trolley Rental Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "truck-camper-guide-mcp",
+  "lane": "Truck Camper",
+  "laneId": "truck-camper",
+  "angle": "Matcher",
+  "concept": "Truck Camper Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tub-refinish-guide-mcp",
+  "lane": "Tub Refinish",
+  "laneId": "tub-refinish",
+  "angle": "Archive",
+  "concept": "Tub Refinish Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tube-slope-guide-mcp",
+  "lane": "Tube Slope",
+  "laneId": "tube-slope",
+  "angle": "Budget",
+  "concept": "Tube Slope Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "tulip-force-guide-mcp",
+  "lane": "Tulip Force",
+  "laneId": "tulip-force",
+  "angle": "Simulator",
+  "concept": "Tulip Force Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "turkey-call-guide-mcp",
+  "lane": "Turkey Call",
+  "laneId": "turkey-call",
+  "angle": "Compare",
+  "concept": "Turkey Call Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "turkey-fryer-safety-mcp",
+  "lane": "Turkey Fryer",
+  "laneId": "turkey-fryer",
+  "angle": "Tracker",
+  "concept": "Turkey Fryer Safety",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "two-way-radio-guide-mcp",
+  "lane": "Two Way",
+  "laneId": "two-way",
+  "angle": "Audit",
+  "concept": "Two Way Radio",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "under-bed-store-guide-mcp",
+  "lane": "Under Bed",
+  "laneId": "under-bed",
+  "angle": "Planner",
+  "concept": "Under Bed Store",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "under-sink-filter-mcp",
+  "lane": "Under Sink",
+  "laneId": "under-sink",
+  "angle": "Matcher",
+  "concept": "Under Sink Filter",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "undercarriage-rust-guide-mcp",
+  "lane": "Undercarriage Rust",
+  "laneId": "undercarriage-rust",
+  "angle": "Archive",
+  "concept": "Undercarriage Rust Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "unicycle-learn-guide-mcp",
+  "lane": "Unicycle Learn",
+  "laneId": "unicycle-learn",
+  "angle": "Budget",
+  "concept": "Unicycle Learn Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "utv-belt-change-mcp",
+  "lane": "Utv Belt",
+  "laneId": "utv-belt",
+  "angle": "Simulator",
+  "concept": "Utv Belt Change",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "vacuum-bag-guide-mcp",
+  "lane": "Vacuum Bag",
+  "laneId": "vacuum-bag",
+  "angle": "Compare",
+  "concept": "Vacuum Bag Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "van-build-layout-mcp",
+  "lane": "Van Build",
+  "laneId": "van-build",
+  "angle": "Tracker",
+  "concept": "Van Build Layout",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "vanity-install-guide-mcp",
+  "lane": "Vanity Install",
+  "laneId": "vanity-install",
+  "angle": "Audit",
+  "concept": "Vanity Install Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "vegetable-garden-plan-mcp",
+  "lane": "Vegetable Garden",
+  "laneId": "vegetable-garden",
+  "angle": "Planner",
+  "concept": "Vegetable Garden Plan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "vermicompost-guide-mcp",
+  "lane": "Vermicompost Guide",
+  "laneId": "vermicompost-guide",
+  "angle": "Matcher",
+  "concept": "Vermicompost Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "vermiculite-guide-mcp",
+  "lane": "Vermiculite Guide",
+  "laneId": "vermiculite-guide",
+  "angle": "Archive",
+  "concept": "Vermiculite Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "via-ferrata-kit-guide-mcp",
+  "lane": "Via Ferrata",
+  "laneId": "via-ferrata",
+  "angle": "Budget",
+  "concept": "Via Ferrata Kit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "vinyl-cutter-guide-mcp",
+  "lane": "Vinyl Cutter",
+  "laneId": "vinyl-cutter",
+  "angle": "Simulator",
+  "concept": "Vinyl Cutter Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wag-bag-guide-mcp",
+  "lane": "Wag Bag",
+  "laneId": "wag-bag",
+  "angle": "Compare",
+  "concept": "Wag Bag Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wainscot-install-guide-mcp",
+  "lane": "Wainscot Install",
+  "laneId": "wainscot-install",
+  "angle": "Tracker",
+  "concept": "Wainscot Install Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "walkway-paver-guide-mcp",
+  "lane": "Walkway Paver",
+  "laneId": "walkway-paver",
+  "angle": "Audit",
+  "concept": "Walkway Paver Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wallpaper-hang-guide-mcp",
+  "lane": "Wallpaper Hang",
+  "laneId": "wallpaper-hang",
+  "angle": "Planner",
+  "concept": "Wallpaper Hang Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "walnut-husk-guide-mcp",
+  "lane": "Walnut Husk",
+  "laneId": "walnut-husk",
+  "angle": "Matcher",
+  "concept": "Walnut Husk Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "water-filter-backflush-mcp",
+  "lane": "Water Filter",
+  "laneId": "water-filter",
+  "angle": "Archive",
+  "concept": "Water Filter Backflush",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "water-filter-change-mcp",
+  "lane": "Water Filter",
+  "laneId": "water-filter",
+  "angle": "Budget",
+  "concept": "Water Filter Change",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "water-heater-flush-mcp",
+  "lane": "Water Heater",
+  "laneId": "water-heater",
+  "angle": "Simulator",
+  "concept": "Water Heater Flush",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "water-softener-guide-mcp",
+  "lane": "Water Softener",
+  "laneId": "water-softener",
+  "angle": "Compare",
+  "concept": "Water Softener Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "water-storage-guide-mcp",
+  "lane": "Water Storage",
+  "laneId": "water-storage",
+  "angle": "Tracker",
+  "concept": "Water Storage Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "water-test-kit-guide-mcp",
+  "lane": "Water Test",
+  "laneId": "water-test",
+  "angle": "Audit",
+  "concept": "Water Test Kit",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "waterfall-build-guide-mcp",
+  "lane": "Waterfall Build",
+  "laneId": "waterfall-build",
+  "angle": "Planner",
+  "concept": "Waterfall Build Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wax-vs-ceramic-guide-mcp",
+  "lane": "Wax Vs",
+  "laneId": "wax-vs",
+  "angle": "Matcher",
+  "concept": "Wax Vs Ceramic",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "weather-radio-guide-mcp",
+  "lane": "Weather Radio",
+  "laneId": "weather-radio",
+  "angle": "Archive",
+  "concept": "Weather Radio Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "weight-dist-hitch-guide-mcp",
+  "lane": "Weight Dist",
+  "laneId": "weight-dist",
+  "angle": "Budget",
+  "concept": "Weight Dist Hitch",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "well-pump-guide-mcp",
+  "lane": "Well Pump",
+  "laneId": "well-pump",
+  "angle": "Simulator",
+  "concept": "Well Pump Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "whistle-signal-guide-mcp",
+  "lane": "Whistle Signal",
+  "laneId": "whistle-signal",
+  "angle": "Compare",
+  "concept": "Whistle Signal Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "whittle-knife-safety-mcp",
+  "lane": "Whittle Knife",
+  "laneId": "whittle-knife",
+  "angle": "Tracker",
+  "concept": "Whittle Knife Safety",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "whole-house-fan-guide-mcp",
+  "lane": "Whole House",
+  "laneId": "whole-house",
+  "angle": "Audit",
+  "concept": "Whole House Fan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "whole-house-filter-mcp",
+  "lane": "Whole House",
+  "laneId": "whole-house",
+  "angle": "Planner",
+  "concept": "Whole House Filter",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wildflower-meadow-guide-mcp",
+  "lane": "Wildflower Meadow",
+  "laneId": "wildflower-meadow",
+  "angle": "Matcher",
+  "concept": "Wildflower Meadow Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "window-ac-size-guide-mcp",
+  "lane": "Window Ac",
+  "laneId": "window-ac",
+  "angle": "Archive",
+  "concept": "Window Ac Size",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "window-balance-fix-mcp",
+  "lane": "Window Balance",
+  "laneId": "window-balance",
+  "angle": "Budget",
+  "concept": "Window Balance Fix",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "window-caulk-guide-mcp",
+  "lane": "Window Caulk",
+  "laneId": "window-caulk",
+  "angle": "Simulator",
+  "concept": "Window Caulk Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "window-film-guide-mcp",
+  "lane": "Window Film",
+  "laneId": "window-film",
+  "angle": "Compare",
+  "concept": "Window Film Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "windshield-chip-fix-mcp",
+  "lane": "Windshield Chip",
+  "laneId": "windshield-chip",
+  "angle": "Tracker",
+  "concept": "Windshield Chip Fix",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wine-pairing-guide-mcp",
+  "lane": "Wine Pairing",
+  "laneId": "wine-pairing",
+  "angle": "Audit",
+  "concept": "Wine Pairing Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wine-rack-temp-guide-mcp",
+  "lane": "Wine Rack",
+  "laneId": "wine-rack",
+  "angle": "Planner",
+  "concept": "Wine Rack Temp",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wiper-blade-size-mcp",
+  "lane": "Wiper Blade",
+  "laneId": "wiper-blade",
+  "angle": "Matcher",
+  "concept": "Wiper Blade Size",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wok-season-guide-mcp",
+  "lane": "Wok Season",
+  "laneId": "wok-season",
+  "angle": "Archive",
+  "concept": "Wok Season Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wood-glue-guide-mcp",
+  "lane": "Wood Glue",
+  "laneId": "wood-glue",
+  "angle": "Budget",
+  "concept": "Wood Glue Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wood-stain-guide-mcp",
+  "lane": "Wood Stain",
+  "laneId": "wood-stain",
+  "angle": "Simulator",
+  "concept": "Wood Stain Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wood-stove-guide-mcp",
+  "lane": "Wood Stove",
+  "laneId": "wood-stove",
+  "angle": "Compare",
+  "concept": "Wood Stove Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "wool-dryer-ball-guide-mcp",
+  "lane": "Wool Dryer",
+  "laneId": "wool-dryer",
+  "angle": "Tracker",
+  "concept": "Wool Dryer Ball",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "workbench-build-plan-mcp",
+  "lane": "Workbench Build",
+  "laneId": "workbench-build",
+  "angle": "Audit",
+  "concept": "Workbench Build Plan",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ },
+ {
+  "name": "yogurt-maker-guide-mcp",
+  "lane": "Yogurt Maker",
+  "laneId": "yogurt-maker",
+  "angle": "Planner",
+  "concept": "Yogurt Maker Guide",
+  "summary": "Real local JSON analysis. No paid API.",
+  "source": "public docs",
+  "labels": [
+   "Coverage",
+   "Gaps",
+   "Costs",
+   "Deadlines"
+  ]
+ }
+]

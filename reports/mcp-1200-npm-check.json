@@ -1,0 +1,6011 @@
+{
+  "checkedAt": "2026-11-13",
+  "total": 1200,
+  "counts": {
+    "available": 1200
+  },
+  "taken": [],
+  "unknown": [],
+  "results": [
+    {
+      "id": "fashion-capsule-wardrobe-match-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-capsule-wardrobe-plan-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-color-match-plan-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-capsule-wardrobe-check-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-capsule-wardrobe-cost-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-capsule-wardrobe-sim-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-color-match-match-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-color-match-check-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-color-match-index-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-capsule-wardrobe-index-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-color-match-cost-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-fabric-care-cost-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-fabric-care-match-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-fabric-care-check-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-fabric-care-sim-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-fabric-care-index-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-fit-tailoring-plan-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-fit-tailoring-check-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-fabric-care-plan-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-color-match-sim-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-trend-cycle-plan-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-fit-tailoring-cost-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-fit-tailoring-match-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-fit-tailoring-sim-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-fit-tailoring-index-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-trend-cycle-index-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-trend-cycle-check-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-trend-cycle-sim-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-trend-cycle-cost-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "fashion-trend-cycle-match-mcp",
+      "lane": "fashion",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-laundry-cycle-match-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-closet-inventory-match-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-closet-inventory-sim-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-closet-inventory-plan-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-closet-inventory-cost-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-laundry-cycle-index-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-laundry-cycle-plan-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-closet-inventory-check-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-laundry-cycle-check-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-closet-inventory-index-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-laundry-cycle-cost-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-laundry-cycle-sim-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-travel-capsule-check-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-travel-capsule-plan-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-travel-capsule-cost-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-travel-capsule-match-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-travel-capsule-index-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-travel-capsule-sim-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-repair-queue-plan-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-repair-queue-check-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-repair-queue-cost-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-seasonal-storage-match-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-repair-queue-match-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-seasonal-storage-check-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-repair-queue-sim-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-seasonal-storage-cost-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-repair-queue-index-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-seasonal-storage-index-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-seasonal-storage-plan-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "wardrobe-seasonal-storage-sim-mcp",
+      "lane": "wardrobe",
+      "status": "available"
+    },
+    {
+      "id": "makeup-foundation-shade-check-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-foundation-shade-sim-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-makeup-expiry-check-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-foundation-shade-plan-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-foundation-shade-index-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-foundation-shade-cost-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-foundation-shade-match-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-makeup-expiry-index-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-makeup-expiry-plan-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-makeup-expiry-match-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-look-recreate-check-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-look-recreate-sim-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-look-recreate-index-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-makeup-expiry-cost-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-look-recreate-plan-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-brush-hygiene-check-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-look-recreate-match-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-brush-hygiene-plan-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-makeup-expiry-sim-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-look-recreate-cost-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-brush-hygiene-match-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-brush-hygiene-index-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-event-look-plan-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-event-look-check-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-brush-hygiene-cost-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-event-look-sim-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-event-look-cost-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-event-look-match-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-event-look-index-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "makeup-brush-hygiene-sim-mcp",
+      "lane": "makeup",
+      "status": "available"
+    },
+    {
+      "id": "skincare-routine-conflict-cost-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-ingredient-stack-check-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-routine-conflict-sim-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-routine-conflict-match-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-routine-conflict-plan-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-routine-conflict-index-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-routine-conflict-check-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-ingredient-stack-index-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-ingredient-stack-plan-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-ingredient-stack-match-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-ingredient-stack-cost-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-ingredient-stack-sim-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-sun-exposure-plan-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-barrier-repair-plan-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-barrier-repair-match-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-barrier-repair-check-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-barrier-repair-cost-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-sun-exposure-check-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-barrier-repair-index-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-barrier-repair-sim-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-patch-test-match-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-sun-exposure-cost-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-sun-exposure-sim-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-sun-exposure-index-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-patch-test-plan-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-sun-exposure-match-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-patch-test-cost-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-patch-test-index-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-patch-test-check-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "skincare-patch-test-sim-mcp",
+      "lane": "skincare",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-native-planting-check-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-yard-drainage-match-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-yard-drainage-cost-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-yard-drainage-index-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-yard-drainage-sim-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-yard-drainage-plan-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-native-planting-match-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-native-planting-plan-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-yard-drainage-check-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-native-planting-index-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-patio-shade-plan-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-native-planting-sim-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-lawn-water-index-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-lawn-water-plan-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-lawn-water-cost-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-lawn-water-match-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-patio-shade-check-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-lawn-water-sim-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-native-planting-cost-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-lawn-water-check-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-patio-shade-cost-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-patio-shade-match-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-patio-shade-index-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-slope-erosion-sim-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-slope-erosion-cost-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-slope-erosion-plan-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-slope-erosion-match-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-patio-shade-sim-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-slope-erosion-check-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "landscaping-slope-erosion-index-mcp",
+      "lane": "landscaping",
+      "status": "available"
+    },
+    {
+      "id": "gardening-balcony-garden-match-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-balcony-garden-check-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-balcony-garden-cost-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-seed-starting-index-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-balcony-garden-index-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-balcony-garden-plan-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-balcony-garden-sim-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-seed-starting-check-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-seed-starting-plan-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-seed-starting-match-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-seed-starting-sim-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-soil-health-check-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-seed-starting-cost-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-soil-health-match-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-soil-health-cost-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-soil-health-index-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-soil-health-plan-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-pest-watch-plan-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-soil-health-sim-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-pest-watch-check-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-container-water-sim-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-container-water-index-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-pest-watch-match-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-container-water-cost-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-pest-watch-cost-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-container-water-plan-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-container-water-match-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-pest-watch-index-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-container-water-check-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "gardening-pest-watch-sim-mcp",
+      "lane": "gardening",
+      "status": "available"
+    },
+    {
+      "id": "electronics-phone-battery-match-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-phone-battery-check-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-phone-battery-plan-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-phone-battery-index-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-phone-battery-sim-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-laptop-thermal-match-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-phone-battery-cost-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-laptop-thermal-plan-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-laptop-thermal-index-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-laptop-thermal-check-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-cable-test-check-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-board-corrosion-match-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-laptop-thermal-sim-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-cable-test-plan-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-board-corrosion-index-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-laptop-thermal-cost-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-board-corrosion-sim-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-board-corrosion-cost-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-board-corrosion-check-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-board-corrosion-plan-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-cable-test-index-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-repair-parts-match-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-cable-test-cost-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-repair-parts-plan-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-repair-parts-index-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-repair-parts-cost-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-repair-parts-check-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-cable-test-sim-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-cable-test-match-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "electronics-repair-parts-sim-mcp",
+      "lane": "electronics",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-device-compat-plan-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-automation-conflict-match-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-automation-conflict-index-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-device-compat-cost-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-device-compat-sim-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-automation-conflict-plan-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-device-compat-match-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-device-compat-check-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-device-compat-index-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-automation-conflict-check-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-automation-conflict-sim-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-automation-conflict-cost-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-network-congestion-cost-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-network-congestion-match-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-network-congestion-sim-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-network-congestion-index-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-privacy-audit-check-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-network-congestion-plan-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-privacy-audit-plan-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-network-congestion-check-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-privacy-audit-cost-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-privacy-audit-match-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-privacy-audit-index-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-privacy-audit-sim-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-energy-schedule-index-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-energy-schedule-match-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-energy-schedule-sim-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-energy-schedule-cost-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-energy-schedule-check-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "smart-home-energy-schedule-plan-mcp",
+      "lane": "smart-home",
+      "status": "available"
+    },
+    {
+      "id": "snow-roof-snow-load-check-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-roof-snow-load-plan-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-roof-snow-load-index-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-roof-snow-load-sim-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-driveway-clear-index-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-roof-snow-load-match-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-driveway-clear-plan-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-driveway-clear-match-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-roof-snow-load-cost-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-driveway-clear-check-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-winter-travel-cost-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-ski-wax-plan-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-driveway-clear-cost-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-driveway-clear-sim-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-winter-travel-match-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-winter-travel-sim-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-winter-travel-plan-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-winter-travel-index-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-winter-travel-check-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-ski-wax-check-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-ski-wax-match-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-freeze-pipes-check-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-ski-wax-sim-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-freeze-pipes-match-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-freeze-pipes-index-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-freeze-pipes-cost-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-ski-wax-index-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-ski-wax-cost-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-freeze-pipes-plan-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "snow-freeze-pipes-sim-mcp",
+      "lane": "snow",
+      "status": "available"
+    },
+    {
+      "id": "summer-heat-index-plan-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-heat-index-sim-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-heat-index-index-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-window-shade-plan-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-window-shade-check-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-heat-index-check-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-window-shade-match-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-window-shade-index-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-heat-index-cost-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-heat-index-match-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-window-shade-cost-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-hydration-plan-index-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-summer-wardrobe-plan-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-window-shade-sim-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-hydration-plan-cost-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-hydration-plan-match-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-hydration-plan-check-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-hydration-plan-sim-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-summer-wardrobe-check-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-hydration-plan-plan-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-summer-wardrobe-index-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-cooling-cost-check-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-cooling-cost-match-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-cooling-cost-index-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-cooling-cost-sim-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-cooling-cost-cost-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-summer-wardrobe-cost-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-summer-wardrobe-match-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-cooling-cost-plan-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "summer-summer-wardrobe-sim-mcp",
+      "lane": "summer",
+      "status": "available"
+    },
+    {
+      "id": "rain-roof-leak-check-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-roof-leak-cost-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-roof-leak-match-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-rain-garden-check-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-roof-leak-sim-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-rain-garden-plan-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-rain-garden-match-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-roof-leak-index-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-roof-leak-plan-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-rain-garden-index-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-rain-garden-cost-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-commute-rain-index-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-commute-rain-cost-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-basement-damp-check-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-commute-rain-check-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-rain-garden-sim-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-commute-rain-sim-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-commute-rain-match-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-commute-rain-plan-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-basement-damp-plan-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-basement-damp-match-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-basement-damp-sim-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-basement-damp-cost-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-cistern-sizing-match-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-basement-damp-index-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-cistern-sizing-plan-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-cistern-sizing-check-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-cistern-sizing-index-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-cistern-sizing-cost-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "rain-cistern-sizing-sim-mcp",
+      "lane": "rain",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-route-cost-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-route-match-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-route-sim-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-route-index-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-route-plan-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-route-check-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-basement-flood-check-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-basement-flood-match-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-basement-flood-plan-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-basement-flood-index-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-basement-flood-sim-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-insurance-match-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-basement-flood-cost-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-insurance-plan-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-insurance-index-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-insurance-check-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-sandbag-plan-plan-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-insurance-sim-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-sandbag-plan-check-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-insurance-cost-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-sandbag-plan-match-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-archive-match-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-sandbag-plan-index-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-sandbag-plan-cost-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-archive-index-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-archive-plan-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-sandbag-plan-sim-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-archive-cost-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-archive-check-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "flood-flood-archive-sim-mcp",
+      "lane": "flood",
+      "status": "available"
+    },
+    {
+      "id": "disaster-go-bag-index-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-go-bag-plan-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-shelter-route-check-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-shelter-route-index-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-go-bag-match-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-go-bag-cost-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-go-bag-check-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-shelter-route-match-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-shelter-route-plan-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-go-bag-sim-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-power-outage-check-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-family-reunify-match-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-shelter-route-sim-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-family-reunify-index-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-shelter-route-cost-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-family-reunify-cost-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-family-reunify-check-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-family-reunify-plan-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-family-reunify-sim-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-power-outage-plan-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-power-outage-match-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-power-outage-cost-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-power-outage-index-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-disaster-supplies-check-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-disaster-supplies-plan-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-disaster-supplies-index-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-power-outage-sim-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-disaster-supplies-match-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-disaster-supplies-cost-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "disaster-disaster-supplies-sim-mcp",
+      "lane": "disaster",
+      "status": "available"
+    },
+    {
+      "id": "earth-rock-id-match-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-soil-profile-check-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-rock-id-check-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-rock-id-sim-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-rock-id-index-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-rock-id-plan-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-soil-profile-plan-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-rock-id-cost-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-soil-profile-index-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-soil-profile-match-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-soil-profile-cost-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-soil-profile-sim-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-landslide-risk-check-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-landslide-risk-plan-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-landslide-risk-match-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-landslide-risk-sim-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-landslide-risk-cost-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-landslide-risk-index-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-groundwater-check-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-groundwater-plan-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-groundwater-cost-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-groundwater-index-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-groundwater-match-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-fossil-site-match-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-groundwater-sim-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-fossil-site-index-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-fossil-site-check-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-fossil-site-plan-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-fossil-site-sim-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "earth-fossil-site-cost-mcp",
+      "lane": "earth",
+      "status": "available"
+    },
+    {
+      "id": "weather-storm-window-check-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-microclimate-plan-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-microclimate-check-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-microclimate-cost-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-microclimate-index-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-microclimate-match-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-microclimate-sim-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-storm-window-plan-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-storm-window-match-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-storm-window-index-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-storm-window-sim-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-storm-window-cost-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-fog-visibility-plan-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-fog-visibility-check-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-fog-visibility-match-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-fog-visibility-sim-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-fog-visibility-index-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-wind-corridor-plan-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-fog-visibility-cost-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-wind-corridor-check-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-pollen-burst-check-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-wind-corridor-sim-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-wind-corridor-match-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-pollen-burst-match-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-wind-corridor-index-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-pollen-burst-index-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-pollen-burst-sim-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-wind-corridor-cost-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-pollen-burst-plan-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "weather-pollen-burst-cost-mcp",
+      "lane": "weather",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-indoor-voc-plan-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-indoor-voc-match-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-indoor-voc-sim-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-smoke-pm25-check-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-indoor-voc-index-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-smoke-pm25-match-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-indoor-voc-check-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-smoke-pm25-plan-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-indoor-voc-cost-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-smoke-pm25-index-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-smoke-pm25-cost-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-smoke-pm25-sim-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-commute-exposure-check-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-commute-exposure-match-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-commute-exposure-sim-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-commute-exposure-plan-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-purifier-sizing-check-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-commute-exposure-cost-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-commute-exposure-index-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-purifier-sizing-plan-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-purifier-sizing-sim-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-purifier-sizing-cost-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-mold-spore-match-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-mold-spore-check-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-purifier-sizing-match-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-mold-spore-index-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-purifier-sizing-index-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-mold-spore-cost-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-mold-spore-plan-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "air-quality-mold-spore-sim-mcp",
+      "lane": "air-quality",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-defensible-space-match-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-defensible-space-check-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-defensible-space-plan-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-defensible-space-cost-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-defensible-space-sim-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-ember-risk-index-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-ember-risk-plan-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-ember-risk-match-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-ember-risk-check-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-defensible-space-index-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-evac-route-plan-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-smoke-shelter-check-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-evac-route-check-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-ember-risk-cost-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-evac-route-index-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-evac-route-match-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-evac-route-sim-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-ember-risk-sim-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-smoke-shelter-plan-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-evac-route-cost-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-smoke-shelter-match-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-smoke-shelter-index-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-burn-scar-check-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-burn-scar-match-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-smoke-shelter-sim-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-burn-scar-plan-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-smoke-shelter-cost-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-burn-scar-index-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-burn-scar-cost-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "wildfire-burn-scar-sim-mcp",
+      "lane": "wildfire",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-home-retrofit-match-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-home-retrofit-sim-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-home-retrofit-cost-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-fault-distance-check-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-home-retrofit-check-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-home-retrofit-plan-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-home-retrofit-index-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-fault-distance-plan-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-fault-distance-match-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-fault-distance-index-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-fault-distance-cost-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-fault-distance-sim-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-emergency-water-check-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-emergency-water-match-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-emergency-water-sim-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-emergency-water-plan-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-emergency-water-cost-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-emergency-water-index-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-soft-story-check-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-soft-story-plan-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-aftershock-plan-plan-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-aftershock-plan-cost-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-soft-story-cost-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-soft-story-match-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-aftershock-plan-index-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-soft-story-sim-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-aftershock-plan-check-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-soft-story-index-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-aftershock-plan-match-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "earthquake-aftershock-plan-sim-mcp",
+      "lane": "earthquake",
+      "status": "available"
+    },
+    {
+      "id": "nyc-subway-access-sim-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-subway-access-plan-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-subway-access-check-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-apartment-noise-plan-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-apartment-noise-check-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-subway-access-match-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-subway-access-index-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-apartment-noise-match-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-subway-access-cost-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-apartment-noise-index-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-street-parking-plan-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-street-parking-match-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-bagel-route-check-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-street-parking-check-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-street-parking-cost-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-bagel-route-plan-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-street-parking-sim-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-street-parking-index-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-apartment-noise-sim-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-apartment-noise-cost-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-bagel-route-cost-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-rent-commute-match-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-rent-commute-cost-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-bagel-route-index-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-rent-commute-plan-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-bagel-route-match-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-bagel-route-sim-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-rent-commute-sim-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-rent-commute-check-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "nyc-rent-commute-index-mcp",
+      "lane": "nyc",
+      "status": "available"
+    },
+    {
+      "id": "la-traffic-window-plan-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-traffic-window-check-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-traffic-window-index-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-traffic-window-match-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-fire-zone-plan-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-traffic-window-sim-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-fire-zone-check-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-traffic-window-cost-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-fire-zone-match-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-fire-zone-index-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-fire-zone-cost-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-beach-water-plan-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-fire-zone-sim-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-beach-water-match-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-beach-water-check-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-beach-water-index-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-beach-water-cost-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-film-permit-check-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-beach-water-sim-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-film-permit-plan-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-film-permit-index-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-taco-route-check-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-film-permit-sim-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-taco-route-match-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-film-permit-match-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-taco-route-plan-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-film-permit-cost-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-taco-route-index-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-taco-route-cost-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "la-taco-route-sim-mcp",
+      "lane": "la",
+      "status": "available"
+    },
+    {
+      "id": "california-water-district-match-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-water-district-index-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-water-district-sim-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-water-district-cost-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-water-district-plan-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-water-district-check-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-fire-insurance-check-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-fire-insurance-plan-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-fire-insurance-match-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-fire-insurance-index-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-coastal-erosion-plan-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-fire-insurance-sim-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-coastal-erosion-match-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-coastal-erosion-index-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-fire-insurance-cost-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-coastal-erosion-check-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-coastal-erosion-cost-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-coastal-erosion-sim-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-quake-kit-check-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-quake-kit-plan-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-quake-kit-sim-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-quake-kit-match-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-quake-kit-index-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-quake-kit-cost-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-state-park-check-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-state-park-index-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-state-park-cost-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-state-park-plan-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-state-park-match-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "california-state-park-sim-mcp",
+      "lane": "california",
+      "status": "available"
+    },
+    {
+      "id": "nasa-launch-window-check-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-satellite-pass-check-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-satellite-pass-match-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-launch-window-match-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-launch-window-index-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-launch-window-cost-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-launch-window-plan-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-launch-window-sim-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-satellite-pass-plan-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-satellite-pass-index-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-satellite-pass-sim-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-moon-phase-match-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-moon-phase-check-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-satellite-pass-cost-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-moon-phase-sim-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-moon-phase-index-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-moon-phase-cost-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-asteroid-close-check-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-asteroid-close-plan-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-moon-phase-plan-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-asteroid-close-match-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-asteroid-close-cost-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-asteroid-close-sim-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-asteroid-close-index-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-meteor-shower-sim-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-meteor-shower-check-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-meteor-shower-plan-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-meteor-shower-index-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "nasa-meteor-shower-match-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "ibm-jcl-job-check-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-jcl-job-index-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-jcl-job-plan-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-jcl-job-match-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "nasa-meteor-shower-cost-mcp",
+      "lane": "nasa",
+      "status": "available"
+    },
+    {
+      "id": "ibm-cobol-copybook-check-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-jcl-job-cost-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-jcl-job-sim-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-cobol-copybook-plan-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-cobol-copybook-match-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-cobol-copybook-sim-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-cobol-copybook-index-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-cics-transaction-check-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-cobol-copybook-cost-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-cics-transaction-plan-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-cics-transaction-match-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-cics-transaction-index-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-db2-plan-check-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-cics-transaction-cost-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-cics-transaction-sim-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-db2-plan-plan-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-db2-plan-match-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-db2-plan-index-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-db2-plan-cost-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-zos-dataset-plan-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-db2-plan-sim-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-zos-dataset-index-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-zos-dataset-check-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-zos-dataset-cost-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "ibm-zos-dataset-match-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-adoption-plan-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "ibm-zos-dataset-sim-mcp",
+      "lane": "ibm",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-adoption-check-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-adoption-match-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-puppy-schedule-plan-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-puppy-schedule-match-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-adoption-index-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-puppy-schedule-check-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-adoption-sim-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-adoption-cost-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-puppy-schedule-index-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-puppy-schedule-cost-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-puppy-schedule-sim-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-reactivity-plan-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-reactivity-check-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-reactivity-index-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-reactivity-sim-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-reactivity-match-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-reactivity-cost-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-senior-dog-check-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-senior-dog-plan-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-senior-dog-match-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-senior-dog-cost-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-senior-dog-sim-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-enrichment-check-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-senior-dog-index-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-enrichment-plan-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-enrichment-index-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-enrichment-match-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-enrichment-cost-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "cats-cat-adoption-plan-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "dogs-dog-enrichment-sim-mcp",
+      "lane": "dogs",
+      "status": "available"
+    },
+    {
+      "id": "cats-cat-adoption-match-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-cat-adoption-check-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-cat-adoption-index-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-litter-box-check-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-cat-adoption-cost-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-cat-adoption-sim-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-litter-box-match-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-litter-box-plan-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-litter-box-cost-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-cat-enrichment-check-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-cat-enrichment-match-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-cat-enrichment-plan-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-litter-box-sim-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-litter-box-index-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-cat-enrichment-index-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-cat-enrichment-cost-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-cat-enrichment-sim-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-senior-cat-check-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-multi-cat-check-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-senior-cat-match-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-senior-cat-cost-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-senior-cat-plan-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-senior-cat-index-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-multi-cat-match-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-multi-cat-plan-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-senior-cat-sim-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-multi-cat-cost-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "cats-multi-cat-index-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "animals-bird-strike-index-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-bird-strike-plan-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-bird-strike-match-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-bird-strike-cost-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-bird-strike-check-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-bird-strike-sim-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-backyard-habitat-check-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-backyard-habitat-plan-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-backyard-habitat-match-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "cats-multi-cat-sim-mcp",
+      "lane": "cats",
+      "status": "available"
+    },
+    {
+      "id": "animals-backyard-habitat-index-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-backyard-habitat-cost-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-backyard-habitat-sim-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-track-id-match-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-track-id-plan-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-track-id-check-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-track-id-cost-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-track-id-index-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-track-id-sim-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-amphibian-pond-check-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-amphibian-pond-match-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-pollinator-corridor-plan-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-amphibian-pond-plan-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-amphibian-pond-index-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-amphibian-pond-cost-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-amphibian-pond-sim-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-pollinator-corridor-match-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-pollinator-corridor-check-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-pollinator-corridor-index-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "animals-pollinator-corridor-cost-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "petco-pet-food-shelf-life-index-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "animals-pollinator-corridor-sim-mcp",
+      "lane": "animals",
+      "status": "available"
+    },
+    {
+      "id": "petco-pet-food-shelf-life-match-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-pet-food-shelf-life-check-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-product-fit-check-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-pet-food-shelf-life-sim-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-pet-food-shelf-life-plan-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-pet-food-shelf-life-cost-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-product-fit-plan-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-product-fit-match-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-prescription-refill-check-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-prescription-refill-index-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-product-fit-sim-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-product-fit-cost-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-prescription-refill-cost-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-prescription-refill-match-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-product-fit-index-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-prescription-refill-sim-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-store-stock-check-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-prescription-refill-plan-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-store-stock-sim-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-grooming-slot-match-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-store-stock-cost-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-grooming-slot-plan-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-store-stock-index-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-store-stock-plan-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-grooming-slot-check-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-grooming-slot-index-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-store-stock-match-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "petco-grooming-slot-cost-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-maintenance-index-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-maintenance-cost-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-maintenance-match-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-maintenance-plan-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-tire-wear-plan-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-maintenance-check-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-tire-wear-check-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-maintenance-sim-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "petco-grooming-slot-sim-mcp",
+      "lane": "petco",
+      "status": "available"
+    },
+    {
+      "id": "cars-tire-wear-match-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-wash-plan-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-wash-check-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-wash-cost-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-wash-sim-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-tire-wear-cost-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-tire-wear-sim-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-wash-match-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-tire-wear-index-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-wash-index-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-road-trip-pack-check-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-road-trip-pack-cost-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-road-trip-pack-sim-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-resale-match-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-road-trip-pack-plan-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-resale-plan-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-road-trip-pack-match-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-resale-check-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-resale-index-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-road-trip-pack-index-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-resale-cost-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-obd-codes-check-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-obd-codes-plan-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-obd-codes-sim-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "cars-car-resale-sim-mcp",
+      "lane": "cars",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-live-sensor-plan-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-obd-codes-cost-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-obd-codes-index-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-obd-codes-match-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-live-sensor-check-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-live-sensor-match-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-live-sensor-cost-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-ev-battery-plan-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-ev-battery-index-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-ev-battery-cost-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-ev-battery-check-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-live-sensor-sim-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-live-sensor-index-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-brake-noise-check-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-ev-battery-match-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-ev-battery-sim-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-brake-noise-plan-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-brake-noise-cost-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-brake-noise-index-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-brake-noise-sim-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-brake-noise-match-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-misfire-cost-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-misfire-plan-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-misfire-check-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-misfire-match-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-misfire-index-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-used-listing-plan-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-used-listing-sim-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "auto-diagnostics-misfire-sim-mcp",
+      "lane": "auto-diagnostics",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-used-listing-check-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-used-listing-cost-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-insurance-quote-plan-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-insurance-quote-match-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-used-listing-match-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-used-listing-index-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-insurance-quote-check-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-insurance-quote-index-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-insurance-quote-cost-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-lease-vs-buy-cost-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-insurance-quote-sim-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-lease-vs-buy-match-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-lease-vs-buy-plan-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-lease-vs-buy-check-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-lease-vs-buy-sim-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-lease-vs-buy-index-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-test-drive-check-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-trade-in-match-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-test-drive-match-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-test-drive-sim-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-trade-in-plan-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-trade-in-check-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-test-drive-index-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-test-drive-plan-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-test-drive-cost-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-trade-in-index-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-trade-in-cost-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "car-buying-trade-in-sim-mcp",
+      "lane": "car-buying",
+      "status": "available"
+    },
+    {
+      "id": "technology-api-spec-plan-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-api-spec-cost-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-dependency-tree-plan-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-api-spec-check-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-dependency-tree-match-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-api-spec-match-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-dependency-tree-check-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-api-spec-index-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-api-spec-sim-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-log-anomaly-index-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-log-anomaly-match-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-log-anomaly-cost-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-log-anomaly-check-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-log-anomaly-sim-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-dependency-tree-sim-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-log-anomaly-plan-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-runbook-gap-check-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-dependency-tree-index-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-dependency-tree-cost-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-runbook-gap-match-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-architecture-decision-check-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-architecture-decision-plan-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-runbook-gap-cost-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-architecture-decision-cost-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-runbook-gap-index-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-architecture-decision-match-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-runbook-gap-sim-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-runbook-gap-plan-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "technology-architecture-decision-index-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-shelf-load-check-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-paint-estimate-cost-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-paint-estimate-plan-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-paint-estimate-sim-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-paint-estimate-check-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "technology-architecture-decision-sim-mcp",
+      "lane": "technology",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-paint-estimate-match-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-shelf-load-plan-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-paint-estimate-index-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-shelf-load-match-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-outlet-safety-check-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-shelf-load-index-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-outlet-safety-index-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-shelf-load-cost-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-shelf-load-sim-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-outlet-safety-plan-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-renovation-budget-check-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-outlet-safety-match-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-outlet-safety-cost-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-outlet-safety-sim-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-renovation-budget-index-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-closet-build-plan-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-renovation-budget-match-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-closet-build-match-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-closet-build-index-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-renovation-budget-cost-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-renovation-budget-plan-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-renovation-budget-sim-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-closet-build-cost-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-closet-build-check-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "home-diy-closet-build-sim-mcp",
+      "lane": "home-diy",
+      "status": "available"
+    },
+    {
+      "id": "food-restaurant-wait-check-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-pantry-expiry-index-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-pantry-expiry-match-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-pantry-expiry-plan-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-restaurant-wait-plan-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-pantry-expiry-sim-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-pantry-expiry-cost-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-pantry-expiry-check-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-restaurant-wait-match-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-restaurant-wait-sim-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-restaurant-wait-index-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-restaurant-wait-cost-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-cross-contamination-plan-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-cross-contamination-match-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-cross-contamination-index-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-cross-contamination-check-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-cross-contamination-cost-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-cross-contamination-sim-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-grocery-budget-check-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-recipe-scaling-check-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-grocery-budget-index-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-grocery-budget-sim-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-recipe-scaling-match-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-grocery-budget-match-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-grocery-budget-plan-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-recipe-scaling-cost-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-recipe-scaling-index-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-recipe-scaling-plan-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "food-grocery-budget-cost-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "transit-bike-route-check-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-bus-reliability-check-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-bus-reliability-cost-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-bike-route-match-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-bus-reliability-plan-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-bus-reliability-match-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-bus-reliability-index-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "food-recipe-scaling-sim-mcp",
+      "lane": "food",
+      "status": "available"
+    },
+    {
+      "id": "transit-bus-reliability-sim-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-bike-route-plan-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-bike-route-cost-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-bike-route-sim-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-accessible-station-plan-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-bike-route-index-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-accessible-station-index-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-accessible-station-check-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-accessible-station-match-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-accessible-station-sim-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-park-and-ride-check-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-accessible-station-cost-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-park-and-ride-plan-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-park-and-ride-index-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-park-and-ride-match-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-park-and-ride-sim-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-micromobility-plan-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-micromobility-check-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-micromobility-cost-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-micromobility-index-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-park-and-ride-cost-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "transit-micromobility-match-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "travel-hike-difficulty-plan-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "transit-micromobility-sim-mcp",
+      "lane": "transit",
+      "status": "available"
+    },
+    {
+      "id": "travel-hike-difficulty-check-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-hike-difficulty-cost-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-hike-difficulty-match-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-campsite-shade-check-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-hike-difficulty-sim-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-hike-difficulty-index-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-campsite-shade-match-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-campsite-shade-plan-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-campsite-shade-sim-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-roadtrip-ev-match-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-campsite-shade-cost-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-roadtrip-ev-cost-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-roadtrip-ev-check-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-campsite-shade-index-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-roadtrip-ev-index-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-roadtrip-ev-sim-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-roadtrip-ev-plan-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-passport-expiry-check-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-passport-expiry-plan-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-passport-expiry-match-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-passport-expiry-cost-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-passport-expiry-index-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-passport-expiry-sim-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-weather-window-index-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-weather-window-match-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-weather-window-check-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-weather-window-cost-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "travel-weather-window-plan-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "fitness-running-load-index-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-sleep-debt-plan-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-running-load-plan-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-running-load-check-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-running-load-match-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "travel-weather-window-sim-mcp",
+      "lane": "travel",
+      "status": "available"
+    },
+    {
+      "id": "fitness-sleep-debt-check-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-running-load-cost-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-running-load-sim-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-sleep-debt-match-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-strength-progress-check-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-sleep-debt-index-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-strength-progress-match-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-sleep-debt-sim-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-strength-progress-index-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-sleep-debt-cost-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-strength-progress-plan-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-strength-progress-sim-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-strength-progress-cost-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-mobility-check-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-hydration-check-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-mobility-index-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-hydration-index-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-mobility-cost-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-mobility-match-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-mobility-plan-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-mobility-sim-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-hydration-plan-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-hydration-match-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "fitness-hydration-cost-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "education-lesson-plan-check-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "fitness-hydration-sim-mcp",
+      "lane": "fitness",
+      "status": "available"
+    },
+    {
+      "id": "education-lesson-plan-match-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-reading-level-check-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-lesson-plan-sim-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-lesson-plan-index-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-reading-level-match-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-lesson-plan-cost-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-reading-level-plan-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-lesson-plan-plan-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-homework-help-sim-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-homework-help-check-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-homework-help-match-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-reading-level-index-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-homework-help-plan-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-homework-help-index-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-science-fair-check-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-reading-level-sim-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-reading-level-cost-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-homework-help-cost-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-science-fair-cost-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-science-fair-sim-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-science-fair-plan-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-science-fair-match-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-science-fair-index-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-study-break-match-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-study-break-cost-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-study-break-check-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-study-break-index-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "education-study-break-plan-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "music-sample-clearance-plan-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-sample-clearance-match-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-sample-clearance-check-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-sample-clearance-index-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "education-study-break-sim-mcp",
+      "lane": "education",
+      "status": "available"
+    },
+    {
+      "id": "music-sample-clearance-sim-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-mix-balance-match-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-mix-balance-check-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-mix-balance-plan-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-sample-clearance-cost-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-mix-balance-cost-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-mix-balance-index-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-mix-balance-sim-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-pedal-chain-check-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-vinyl-care-index-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-pedal-chain-match-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-pedal-chain-index-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-pedal-chain-sim-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-pedal-chain-plan-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-vinyl-care-plan-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-pedal-chain-cost-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-vinyl-care-cost-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-vinyl-care-match-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-vinyl-care-check-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-vinyl-care-sim-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-setlist-pacing-check-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-setlist-pacing-match-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-setlist-pacing-index-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-setlist-pacing-plan-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "sports-marathon-pace-check-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "music-setlist-pacing-cost-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "music-setlist-pacing-sim-mcp",
+      "lane": "music",
+      "status": "available"
+    },
+    {
+      "id": "sports-marathon-pace-plan-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-marathon-pace-match-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-marathon-pace-sim-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-basketball-shot-match-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-marathon-pace-index-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-basketball-shot-plan-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-basketball-shot-check-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-marathon-pace-cost-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-soccer-load-check-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-basketball-shot-sim-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-basketball-shot-cost-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-basketball-shot-index-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-soccer-load-index-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-soccer-load-plan-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-tennis-string-check-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-soccer-load-match-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-soccer-load-cost-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-soccer-load-sim-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-tennis-string-plan-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-tennis-string-match-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-tennis-string-index-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-tennis-string-cost-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-fantasy-lineup-cost-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-fantasy-lineup-match-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-tennis-string-sim-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-fantasy-lineup-index-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-fantasy-lineup-check-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "sports-fantasy-lineup-plan-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-wheelchair-route-match-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-wheelchair-route-check-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-wheelchair-route-plan-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "sports-fantasy-lineup-sim-mcp",
+      "lane": "sports",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-caption-quality-sim-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-wheelchair-route-cost-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-caption-quality-index-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-caption-quality-match-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-wheelchair-route-index-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-contrast-audit-check-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-caption-quality-check-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-wheelchair-route-sim-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-caption-quality-plan-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-caption-quality-cost-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-contrast-audit-plan-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-contrast-audit-match-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-contrast-audit-cost-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-contrast-audit-index-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-contrast-audit-sim-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-screen-reader-plan-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-screen-reader-check-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-screen-reader-index-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-screen-reader-match-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-screen-reader-cost-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-screen-reader-sim-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-event-access-plan-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-event-access-check-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-event-access-match-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-event-access-cost-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-event-access-sim-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    },
+    {
+      "id": "accessibility-event-access-index-mcp",
+      "lane": "accessibility",
+      "status": "available"
+    }
+  ]
+}
